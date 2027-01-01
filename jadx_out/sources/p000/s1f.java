@@ -1,57 +1,79 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.view.Surface;
+import java.util.List;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class s1f {
+public interface s1f {
     /* renamed from: a */
-    public static String m24086a(dbe dbeVar) {
-        StringBuilder sb = new StringBuilder(dbeVar.mo5495k());
-        for (int i = 0; i < dbeVar.mo5495k(); i++) {
-            byte mo5492h = dbeVar.mo5492h(i);
-            if (mo5492h == 34) {
-                sb.append("\\\"");
-            } else if (mo5492h == 39) {
-                sb.append("\\'");
-            } else if (mo5492h != 92) {
-                switch (mo5492h) {
-                    case 7:
-                        sb.append("\\a");
-                        break;
-                    case 8:
-                        sb.append("\\b");
-                        break;
-                    case 9:
-                        sb.append("\\t");
-                        break;
-                    case 10:
-                        sb.append("\\n");
-                        break;
-                    case 11:
-                        sb.append("\\v");
-                        break;
-                    case 12:
-                        sb.append("\\f");
-                        break;
-                    case 13:
-                        sb.append("\\r");
-                        break;
-                    default:
-                        if (mo5492h < 32 || mo5492h > 126) {
-                            sb.append('\\');
-                            sb.append((char) (((mo5492h >>> 6) & 3) + 48));
-                            sb.append((char) (((mo5492h >>> 3) & 7) + 48));
-                            sb.append((char) ((mo5492h & 7) + 48));
-                            break;
-                        } else {
-                            sb.append((char) mo5492h);
-                            break;
-                        }
-                        break;
-                }
-            } else {
-                sb.append("\\\\");
-            }
-        }
-        return sb.toString();
-    }
+    Surface mo11792a();
+
+    /* renamed from: b */
+    void mo11793b();
+
+    /* renamed from: c */
+    void mo11794c(float f);
+
+    /* renamed from: d */
+    boolean mo11795d();
+
+    /* renamed from: e */
+    void mo11796e();
+
+    /* renamed from: f */
+    void mo11797f(Surface surface, rja rjaVar);
+
+    /* renamed from: g */
+    boolean mo11798g(long j, q1f q1fVar);
+
+    /* renamed from: h */
+    void mo11799h();
+
+    /* renamed from: i */
+    void mo11800i(ld4 ld4Var);
+
+    /* renamed from: j */
+    void mo11801j();
+
+    /* renamed from: k */
+    void mo11802k(long j);
+
+    /* renamed from: l */
+    void mo11803l(int i);
+
+    /* renamed from: m */
+    void mo11804m();
+
+    /* renamed from: n */
+    boolean mo11805n(nl4 nl4Var);
+
+    /* renamed from: o */
+    void mo11806o(boolean z);
+
+    /* renamed from: p */
+    void mo11807p(List list);
+
+    /* renamed from: q */
+    void mo11808q(long j, long j2);
+
+    /* renamed from: r */
+    void mo11809r(boolean z);
+
+    void release();
+
+    /* renamed from: s */
+    boolean mo11810s(boolean z);
+
+    /* renamed from: t */
+    void mo11811t(zye zyeVar);
+
+    /* renamed from: u */
+    boolean mo11812u();
+
+    /* renamed from: v */
+    void mo11813v(int i, long j, nl4 nl4Var, List list);
+
+    /* renamed from: w */
+    void mo11814w();
 }

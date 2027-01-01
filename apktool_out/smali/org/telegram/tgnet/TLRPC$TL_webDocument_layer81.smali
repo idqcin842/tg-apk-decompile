@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_webDocument_layer81;
-.super Lorg/telegram/tgnet/TLRPC$TL_webDocument;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lyqc;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -23,7 +23,7 @@
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_webDocument;-><init>()V
+    invoke-direct {p0}, Lxqc;-><init>()V
 
     .line 2
     .line 3
@@ -45,7 +45,7 @@
     move-result-object v0
 
     .line 5
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$WebDocument;->url:Ljava/lang/String;
+    iput-object v0, p0, Lxqc;->url:Ljava/lang/String;
 
     .line 6
     .line 7
@@ -57,7 +57,7 @@
     move-result-wide v0
 
     .line 11
-    iput-wide v0, p0, Lorg/telegram/tgnet/TLRPC$WebDocument;->access_hash:J
+    iput-wide v0, p0, Lxqc;->access_hash:J
 
     .line 12
     .line 13
@@ -69,7 +69,7 @@
     move-result v0
 
     .line 17
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$WebDocument;->size:I
+    iput v0, p0, Lxqc;->size:I
 
     .line 18
     .line 19
@@ -81,39 +81,40 @@
     move-result-object v0
 
     .line 23
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$WebDocument;->mime_type:Ljava/lang/String;
+    iput-object v0, p0, Lxqc;->mime_type:Ljava/lang/String;
 
     .line 24
     .line 25
-    new-instance v0, Lodb;
+    new-instance v0, Lwod;
 
     .line 26
     .line 27
-    const/4 v1, 0x0
+    const/16 v1, 0x13
 
     .line 28
-    invoke-direct {v0, v1}, Lodb;-><init>(B)V
-
     .line 29
+    invoke-direct {v0, v1}, Lwod;-><init>(B)V
+
     .line 30
     .line 31
+    .line 32
     invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Lorg/telegram/tgnet/Vector$TLDeserializer;Z)Ljava/util/ArrayList;
 
-    .line 32
     .line 33
     .line 34
+    .line 35
     move-result-object v0
 
-    .line 35
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$WebDocument;->attributes:Ljava/util/ArrayList;
-
     .line 36
+    iput-object v0, p0, Lxqc;->attributes:Ljava/util/ArrayList;
+
     .line 37
+    .line 38
     invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
-    .line 38
     .line 39
     .line 40
+    .line 41
     return-void
 .end method
 
@@ -131,7 +132,7 @@
     .line 5
     .line 6
     .line 7
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$WebDocument;->url:Ljava/lang/String;
+    iget-object v0, p0, Lxqc;->url:Ljava/lang/String;
 
     .line 8
     .line 9
@@ -140,7 +141,7 @@
     .line 10
     .line 11
     .line 12
-    iget-wide v0, p0, Lorg/telegram/tgnet/TLRPC$WebDocument;->access_hash:J
+    iget-wide v0, p0, Lxqc;->access_hash:J
 
     .line 13
     .line 14
@@ -149,7 +150,7 @@
     .line 15
     .line 16
     .line 17
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$WebDocument;->size:I
+    iget v0, p0, Lxqc;->size:I
 
     .line 18
     .line 19
@@ -158,7 +159,7 @@
     .line 20
     .line 21
     .line 22
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$WebDocument;->mime_type:Ljava/lang/String;
+    iget-object v0, p0, Lxqc;->mime_type:Ljava/lang/String;
 
     .line 23
     .line 24
@@ -167,7 +168,7 @@
     .line 25
     .line 26
     .line 27
-    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$WebDocument;->attributes:Ljava/util/ArrayList;
+    iget-object p0, p0, Lxqc;->attributes:Ljava/util/ArrayList;
 
     .line 28
     .line 29

@@ -1,36 +1,30 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class l70 extends qg2 {
+import java.io.File;
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.Set;
+import p003j$.util.concurrent.ConcurrentHashMap;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public abstract class l70 {
 
     /* renamed from: a */
-    public final i70 f38545a;
+    public static final Set f39817a = Collections.newSetFromMap(new ConcurrentHashMap());
 
-    public l70(i70 i70Var) {
-        this.f38545a = i70Var;
-    }
-
-    public final boolean equals(Object obj) {
-        if (obj == this) {
-            return true;
+    /* renamed from: a */
+    public static void m15276a(File file, ArrayList arrayList) {
+        File[] listFiles;
+        if (file == null || (listFiles = file.listFiles()) == null) {
+            return;
         }
-        if (!(obj instanceof qg2)) {
-            return false;
+        for (File file2 : listFiles) {
+            if (file2.isDirectory()) {
+                m15276a(file2, arrayList);
+            } else if (!file2.getName().equals(".nomedia") && !f39817a.contains(file2.getAbsolutePath())) {
+                arrayList.add(new k70(file2));
+            }
         }
-        qg2 qg2Var = (qg2) obj;
-        Object obj2 = pg2.f57083a;
-        if (obj2.equals(obj2)) {
-            return this.f38545a.equals(((l70) qg2Var).f38545a);
-        }
-        return false;
-    }
-
-    public final int hashCode() {
-        return ((pg2.f57083a.hashCode() ^ 1000003) * 1000003) ^ this.f38545a.hashCode();
-    }
-
-    public final String toString() {
-        return "ClientInfo{clientType=" + pg2.f57083a + ", androidClientInfo=" + this.f38545a + "}";
     }
 }

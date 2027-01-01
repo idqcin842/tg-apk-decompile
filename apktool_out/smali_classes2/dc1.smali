@@ -1,106 +1,215 @@
 .class public final synthetic Ldc1;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
 
 
 # instance fields
-.field public final synthetic a:Lxc1;
+.field public final synthetic a:B
 
-.field public final synthetic b:Ljava/util/ArrayList;
-
-.field public final synthetic c:Ljava/util/ArrayList;
-
-.field public final synthetic d:Ljava/util/ArrayList;
-
-.field public final synthetic e:Landroid/view/View;
-
-.field public final synthetic f:F
-
-.field public final synthetic h:F
+.field public final synthetic b:Lec1;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lxc1;Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/ArrayList;Landroid/view/View;FF)V
+.method public synthetic constructor <init>(Lec1;B)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p2, p0, Ldc1;->a:B
 
     .line 2
     .line 3
+    iput-object p1, p0, Ldc1;->b:Lec1;
+
     .line 4
-    iput-object p1, p0, Ldc1;->a:Lxc1;
-
     .line 5
-    .line 6
-    iput-object p2, p0, Ldc1;->b:Ljava/util/ArrayList;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 6
     .line 7
     .line 8
-    iput-object p3, p0, Ldc1;->c:Ljava/util/ArrayList;
-
-    .line 9
-    .line 10
-    iput-object p4, p0, Ldc1;->d:Ljava/util/ArrayList;
-
-    .line 11
-    .line 12
-    iput-object p5, p0, Ldc1;->e:Landroid/view/View;
-
-    .line 13
-    .line 14
-    iput p6, p0, Ldc1;->f:F
-
-    .line 15
-    .line 16
-    iput p7, p0, Ldc1;->h:F
-
-    .line 17
-    .line 18
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 7
+.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
+    .locals 2
 
     .line 1
-    iget v5, p0, Ldc1;->f:F
+    iget-byte v0, p0, Ldc1;->a:B
 
     .line 2
     .line 3
-    iget v6, p0, Ldc1;->h:F
+    iget-object p0, p0, Ldc1;->b:Lec1;
 
     .line 4
     .line 5
-    iget-object v0, p0, Ldc1;->a:Lxc1;
+    packed-switch v0, :pswitch_data_0
 
     .line 6
     .line 7
-    iget-object v1, p0, Ldc1;->b:Ljava/util/ArrayList;
-
     .line 8
-    .line 9
-    iget-object v2, p0, Ldc1;->c:Ljava/util/ArrayList;
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
 
+    .line 9
     .line 10
     .line 11
-    iget-object v3, p0, Ldc1;->d:Ljava/util/ArrayList;
+    move-result-object p1
 
     .line 12
+    check-cast p1, Ljava/lang/Float;
+
     .line 13
-    iget-object v4, p0, Ldc1;->e:Landroid/view/View;
-
     .line 14
-    .line 15
-    invoke-virtual/range {v0 .. v6}, Lxc1;->T0(Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/ArrayList;Landroid/view/View;FF)V
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
 
+    .line 15
     .line 16
     .line 17
+    move-result p1
+
     .line 18
+    iput p1, p0, Lec1;->J:F
+
+    .line 19
+    .line 20
+    sget p1, Lw7e;->t6:I
+
+    .line 21
+    .line 22
+    iget-object v0, p0, Lec1;->b:Ls7e;
+
+    .line 23
+    .line 24
+    invoke-static {p1, v0}, Lw7e;->u0(ILs7e;)I
+
+    .line 25
+    .line 26
+    .line 27
+    move-result p1
+
+    .line 28
+    sget v1, Lw7e;->h6:I
+
+    .line 29
+    .line 30
+    invoke-static {v1, v0}, Lw7e;->u0(ILs7e;)I
+
+    .line 31
+    .line 32
+    .line 33
+    move-result v0
+
+    .line 34
+    iget v1, p0, Lec1;->J:F
+
+    .line 35
+    .line 36
+    invoke-static {v1, p1, v0}, Ljk2;->f(FII)I
+
+    .line 37
+    .line 38
+    .line 39
+    move-result p1
+
+    .line 40
+    iget-object v0, p0, Lec1;->e:Lqf2;
+
+    .line 41
+    .line 42
+    invoke-virtual {v0, p1}, Lqf2;->b(I)V
+
+    .line 43
+    .line 44
+    .line 45
+    iget-object p0, p0, Lec1;->f:Loo;
+
+    .line 46
+    .line 47
+    invoke-virtual {p0, p1}, Loo;->setTextColor(I)V
+
+    .line 48
+    .line 49
+    .line 50
     return-void
+
+    .line 51
+    :pswitch_0
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+
+    .line 52
+    .line 53
+    .line 54
+    move-result-object p1
+
+    .line 55
+    check-cast p1, Ljava/lang/Float;
+
+    .line 56
+    .line 57
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+
+    .line 58
+    .line 59
+    .line 60
+    move-result p1
+
+    .line 61
+    iput p1, p0, Lec1;->n:F
+
+    .line 62
+    .line 63
+    iget-object v0, p0, Lec1;->f:Loo;
+
+    .line 64
+    .line 65
+    const/high16 v1, 0x41800000    # 16.0f
+
+    .line 66
+    .line 67
+    invoke-static {v1}, Lgm;->M(F)I
+
+    .line 68
+    .line 69
+    .line 70
+    move-result v1
+
+    .line 71
+    int-to-float v1, v1
+
+    .line 72
+    mul-float/2addr p1, v1
+
+    .line 73
+    invoke-virtual {v0, p1}, Landroid/view/View;->setTranslationX(F)V
+
+    .line 74
+    .line 75
+    .line 76
+    iget-object p1, p0, Lec1;->d:Landroid/widget/ImageView;
+
+    .line 77
+    .line 78
+    iget p0, p0, Lec1;->n:F
+
+    .line 79
+    .line 80
+    invoke-virtual {p1, p0}, Landroid/view/View;->setAlpha(F)V
+
+    .line 81
+    .line 82
+    .line 83
+    return-void
+
+    .line 84
+    nop
+
+    .line 85
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

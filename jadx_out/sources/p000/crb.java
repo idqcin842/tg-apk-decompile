@@ -1,33 +1,14 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public enum crb extends vsb {
-    public crb() {
-        super("ScriptDataDoubleEscapedDash", 29);
-    }
+import org.telegram.tgnet.InputSerializedData;
 
-    @Override // p000.vsb
-    /* renamed from: c */
-    public final void mo1735c(fqb fqbVar, fh1 fh1Var) {
-        char m7539d = fh1Var.m7539d();
-        arb arbVar = vsb.f77711S;
-        if (m7539d == 0) {
-            fqbVar.m7779m(this);
-            fqbVar.m7772f((char) 65533);
-            fqbVar.f19374c = arbVar;
-        } else if (m7539d == '-') {
-            fqbVar.m7772f(m7539d);
-            fqbVar.f19374c = vsb.f77713U;
-        } else if (m7539d == '<') {
-            fqbVar.m7772f(m7539d);
-            fqbVar.f19374c = vsb.f77714V;
-        } else if (m7539d != 65535) {
-            fqbVar.m7772f(m7539d);
-            fqbVar.f19374c = arbVar;
-        } else {
-            fqbVar.m7778l(this);
-            fqbVar.f19374c = vsb.f77719a;
-        }
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class crb extends brb {
+    @Override // p000.brb, org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.peer = gub.m9282a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.msg_id = inputSerializedData.readInt32(z);
+        this.channel_id = inputSerializedData.readInt32(z);
     }
 }

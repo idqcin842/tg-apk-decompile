@@ -1,48 +1,34 @@
 package p000;
 
 import android.graphics.Canvas;
-import org.telegram.p006ui.LaunchActivity;
+import android.graphics.Paint;
+import android.graphics.drawable.Drawable;
+import android.text.style.ImageSpan;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
-public final class a8b extends b8b {
+public final class a8b extends ImageSpan {
 
-    /* renamed from: g */
-    public final /* synthetic */ ac3 f759g;
-
-    /* renamed from: h */
-    public final /* synthetic */ float f760h;
-
-    public a8b(ac3 ac3Var, float f) {
-        this.f759g = ac3Var;
-        this.f760h = f;
-    }
-
-    @Override // p000.b8b
     /* renamed from: a */
-    public final void mo481a(Canvas canvas, float f) {
-        float pow = (float) Math.pow(f, 16.0d);
-        ac3 ac3Var = this.f759g;
-        float f2 = this.f760h;
-        ac3Var.m748c(canvas, f2, f2, pow);
+    public final /* synthetic */ Drawable f713a;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public a8b(Drawable drawable, Drawable drawable2) {
+        super(drawable);
+        this.f713a = drawable2;
     }
 
-    @Override // p000.b8b
-    /* renamed from: e */
-    public final void mo482e() {
-        ac3 ac3Var = this.f759g;
-        ac3Var.post(new zb3(ac3Var, (byte) 1));
+    @Override // android.text.style.DynamicDrawableSpan, android.text.style.ReplacementSpan
+    public final void draw(Canvas canvas, CharSequence charSequence, int i, int i2, float f, int i3, int i4, int i5, Paint paint) {
+        canvas.save();
+        canvas.translate(0.0f, AbstractC0361gm.m8796M(1.0f) + ((i5 - i3) / 2));
+        this.f713a.setAlpha(paint.getAlpha());
+        super.draw(canvas, charSequence, i, i2, f, i3, i4, i5, paint);
+        canvas.restore();
     }
 
-    @Override // p000.b8b
-    /* renamed from: f */
-    public final void mo483f(boolean z) {
-        ac3 ac3Var = this.f759g;
-        ac3Var.f1398x = true;
-        ac3Var.invalidate();
-        if (z) {
-            ac3Var.getLocationInWindow(new int[2]);
-            LaunchActivity.m19488Z((ac3Var.getWidth() / 2.0f) + r5[0], (ac3Var.getHeight() / 2.0f) + r5[1], 1.0f);
-        }
+    @Override // android.text.style.DynamicDrawableSpan, android.text.style.ReplacementSpan
+    public final int getSize(Paint paint, CharSequence charSequence, int i, int i2, Paint.FontMetricsInt fontMetricsInt) {
+        return (super.getSize(paint, charSequence, i, i2, fontMetricsInt) / 3) << 1;
     }
 }

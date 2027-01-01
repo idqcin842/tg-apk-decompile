@@ -1,154 +1,121 @@
-.class public final synthetic Lq62;
+.class public final Lq62;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lorg/telegram/tgnet/RequestDelegate;
+.implements Landroid/text/TextWatcher;
 
 
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:Le72;
-
 
 # direct methods
-.method public synthetic constructor <init>(Le72;B)V
+.method public synthetic constructor <init>()V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    iput-byte v0, p0, Lq62;->a:B
+
+    .line 3
+    .line 4
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 5
+    .line 6
+    .line 7
+    return-void
+.end method
+
+.method public constructor <init>(Lgre;)V
+    .locals 0
+
+    const/4 p1, 0x1
+
+    iput-byte p1, p0, Lq62;->a:B
+
+    .line 8
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method private final a(Landroid/text/Editable;)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Lq62;->a:B
+    return-void
+.end method
 
-    .line 2
-    .line 3
-    iput-object p1, p0, Lq62;->b:Le72;
+.method private final b(Landroid/text/Editable;)V
+    .locals 0
 
-    .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    .line 1
+    return-void
+.end method
 
-    .line 6
-    .line 7
-    .line 8
+.method private final c(IIILjava/lang/CharSequence;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method private final d(IIILjava/lang/CharSequence;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method private final e(IIILjava/lang/CharSequence;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method private final f(IIILjava/lang/CharSequence;)V
+    .locals 0
+
+    .line 1
     return-void
 .end method
 
 
 # virtual methods
-.method public final run(Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/TLRPC$TL_error;)V
-    .locals 1
+.method public final afterTextChanged(Landroid/text/Editable;)V
+    .locals 0
 
     .line 1
-    iget-byte v0, p0, Lq62;->a:B
+    iget-byte p0, p0, Lq62;->a:B
 
     .line 2
     .line 3
-    iget-object p0, p0, Lq62;->b:Le72;
-
-    .line 4
-    .line 5
-    packed-switch v0, :pswitch_data_0
-
-    .line 6
-    .line 7
-    .line 8
-    new-instance p1, Lyu1;
-
-    .line 9
-    .line 10
-    const/16 v0, 0x19
-
-    .line 11
-    .line 12
-    invoke-direct {p1, p0, p2, v0}, Lyu1;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
-
-    .line 13
-    .line 14
-    .line 15
-    invoke-static {p1}, Lnl;->e3(Ljava/lang/Runnable;)V
-
-    .line 16
-    .line 17
-    .line 18
     return-void
+.end method
 
-    .line 19
-    :pswitch_0
-    new-instance p2, Lt62;
+.method public final beforeTextChanged(Ljava/lang/CharSequence;III)V
+    .locals 0
 
-    .line 20
-    .line 21
-    const/4 v0, 0x1
+    .line 1
+    iget-byte p0, p0, Lq62;->a:B
 
-    .line 22
-    invoke-direct {p2, p0, p1, v0}, Lt62;-><init>(Le72;Lorg/telegram/tgnet/TLObject;B)V
-
-    .line 23
-    .line 24
-    .line 25
-    invoke-static {p2}, Lnl;->e3(Ljava/lang/Runnable;)V
-
-    .line 26
-    .line 27
-    .line 28
+    .line 2
+    .line 3
     return-void
+.end method
 
-    .line 29
-    :pswitch_1
-    new-instance p2, Lt62;
+.method public final onTextChanged(Ljava/lang/CharSequence;III)V
+    .locals 0
 
-    .line 30
-    .line 31
-    const/4 v0, 0x0
+    .line 1
+    iget-byte p0, p0, Lq62;->a:B
 
-    .line 32
-    invoke-direct {p2, p0, p1, v0}, Lt62;-><init>(Le72;Lorg/telegram/tgnet/TLObject;B)V
-
-    .line 33
-    .line 34
-    .line 35
-    invoke-static {p2}, Lnl;->e3(Ljava/lang/Runnable;)V
-
-    .line 36
-    .line 37
-    .line 38
+    .line 2
+    .line 3
     return-void
-
-    .line 39
-    :pswitch_2
-    instance-of p1, p1, Lorg/telegram/tgnet/TLRPC$TL_boolTrue;
-
-    .line 40
-    .line 41
-    if-eqz p1, :cond_0
-
-    .line 42
-    .line 43
-    new-instance p1, Lr62;
-
-    .line 44
-    .line 45
-    const/4 p2, 0x3
-
-    .line 46
-    invoke-direct {p1, p0, p2}, Lr62;-><init>(Le72;B)V
-
-    .line 47
-    .line 48
-    .line 49
-    invoke-static {p1}, Lnl;->e3(Ljava/lang/Runnable;)V
-
-    .line 50
-    .line 51
-    .line 52
-    :cond_0
-    return-void
-
-    .line 53
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
 .end method

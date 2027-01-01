@@ -1,44 +1,76 @@
 package p000;
 
-import android.view.View;
-import org.telegram.messenger.web.R;
+import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.widget.FrameLayout;
+import android.widget.TextView;
+import org.telegram.p006ui.C1291m;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final /* synthetic */ class n28 implements View.OnLongClickListener {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class n28 extends FrameLayout {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f44222a;
+    public final Paint f45571a;
 
     /* renamed from: b */
-    public final /* synthetic */ d48 f44223b;
+    public float f45572b;
 
-    public /* synthetic */ n28(d48 d48Var, byte b) {
-        this.f44222a = b;
-        this.f44223b = d48Var;
+    /* renamed from: c */
+    public tma f45573c;
+
+    /* renamed from: d */
+    public final /* synthetic */ C1291m f45574d;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public n28(C1291m c1291m, Context context) {
+        super(context);
+        this.f45574d = c1291m;
+        this.f45571a = new Paint(1);
+        setWillNotDraw(false);
     }
 
-    @Override // android.view.View.OnLongClickListener
-    public final boolean onLongClick(View view) {
-        byte b = this.f44222a;
-        d48 d48Var = this.f44223b;
-        switch (b) {
-            case 0:
-                if (!d48Var.m4978p0(true)) {
-                    rq5 m23762I = rq5.m23762I(d48Var.f11294j0.f89570w, d48Var.f11262b0, view);
-                    m23762I.m23792b(R.drawable.msg_edit, s76.m24195M0(2131748554, null), new k28(d48Var, (byte) 6), false);
-                    m23762I.m23805l(R.drawable.menu_delete_paid, s76.m24195M0(2131748553, null), new k28(d48Var, (byte) 7), d48Var.f11301k3 > 0);
-                    m23762I.m23788Y(5);
-                    m23762I.f64246l0 = true;
-                    m23762I.m23795c0();
-                    break;
-                } else {
-                    break;
-                }
-            default:
-                d48Var.f11302l0.m25538j(d48Var.m4978p0(false));
-                break;
+    /* renamed from: a */
+    public final void m17304a(boolean z, boolean z2) {
+        tma tmaVar = this.f45573c;
+        if (tmaVar != null) {
+            tmaVar.m27994d();
         }
-        return true;
+        float f = z ? 1.0f : 0.0f;
+        if (!z2) {
+            this.f45572b = f;
+            TextView textView = this.f45574d.f56600Y;
+            if (textView != null) {
+                textView.setAlpha((f * 0.2f) + 0.8f);
+            }
+            invalidate();
+            return;
+        }
+        float f2 = this.f45572b;
+        if (f2 == f) {
+            return;
+        }
+        tma tmaVar2 = new tma(new ci4(f2 * 100.0f));
+        uma umaVar = new uma(f * 100.0f);
+        umaVar.m29221b(z ? 500.0f : 650.0f);
+        umaVar.m29220a(1.0f);
+        tmaVar2.f72728m = umaVar;
+        this.f45573c = tmaVar2;
+        tmaVar2.m27992b(new g30(this, (byte) 10));
+        this.f45573c.m27991a(new vt0(this, (byte) 7));
+        this.f45573c.m27998h();
+    }
+
+    @Override // android.view.View
+    public final void onDraw(Canvas canvas) {
+        super.onDraw(canvas);
+        int i = w7e.f81123I6;
+        C1291m c1291m = this.f45574d;
+        canvas.drawColor(c1291m.getThemedColor(i));
+        int themedColor = c1291m.getThemedColor(w7e.f81250Ni);
+        Paint paint = this.f45571a;
+        paint.setColor(themedColor);
+        canvas.drawCircle(x96.f85302a0 ? getWidth() - AbstractC0361gm.m8796M(28.0f) : AbstractC0361gm.m8796M(28.0f), -AbstractC0361gm.m8796M(28.0f), Math.max(getWidth(), getHeight()) * this.f45572b, paint);
     }
 }

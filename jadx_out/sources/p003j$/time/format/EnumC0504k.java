@@ -2,7 +2,7 @@ package p003j$.time.format;
 
 /* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
 /* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: j$.time.format.k */
 /* loaded from: classes4.dex */
 public final class EnumC0504k implements InterfaceC0499f {
@@ -12,7 +12,7 @@ public final class EnumC0504k implements InterfaceC0499f {
     public static final EnumC0504k STRICT;
 
     /* renamed from: a */
-    public static final /* synthetic */ EnumC0504k[] f31927a;
+    public static final /* synthetic */ EnumC0504k[] f31949a;
 
     static {
         EnumC0504k enumC0504k = new EnumC0504k("SENSITIVE", 0);
@@ -23,7 +23,7 @@ public final class EnumC0504k implements InterfaceC0499f {
         STRICT = enumC0504k3;
         EnumC0504k enumC0504k4 = new EnumC0504k("LENIENT", 3);
         LENIENT = enumC0504k4;
-        f31927a = new EnumC0504k[]{enumC0504k, enumC0504k2, enumC0504k3, enumC0504k4};
+        f31949a = new EnumC0504k[]{enumC0504k, enumC0504k2, enumC0504k3, enumC0504k4};
     }
 
     public static EnumC0504k valueOf(String str) {
@@ -31,12 +31,12 @@ public final class EnumC0504k implements InterfaceC0499f {
     }
 
     public static EnumC0504k[] values() {
-        return (EnumC0504k[]) f31927a.clone();
+        return (EnumC0504k[]) f31949a.clone();
     }
 
     @Override // p003j$.time.format.InterfaceC0499f
     /* renamed from: j */
-    public final boolean mo12493j(C0511r c0511r, StringBuilder sb) {
+    public final boolean mo12441j(C0511r c0511r, StringBuilder sb) {
         return true;
     }
 

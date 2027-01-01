@@ -12,159 +12,159 @@ import android.graphics.drawable.Drawable;
 import android.text.TextPaint;
 import android.view.View;
 import android.view.accessibility.AccessibilityNodeInfo;
-import p000.AbstractC1097nl;
-import p000.y41;
+import p000.AbstractC0361gm;
+import p000.vc2;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
 public class CheckBox extends View {
 
-    /* renamed from: I */
-    public static Paint f51518I;
-
-    /* renamed from: J */
-    public static Paint f51519J;
-
-    /* renamed from: K */
-    public static Paint f51520K;
-
     /* renamed from: L */
-    public static Paint f51521L;
+    public static Paint f53261L;
 
-    /* renamed from: E */
-    public int f51522E;
+    /* renamed from: M */
+    public static Paint f53262M;
 
-    /* renamed from: F */
-    public int f51523F;
+    /* renamed from: N */
+    public static Paint f53263N;
 
-    /* renamed from: G */
-    public int f51524G;
+    /* renamed from: O */
+    public static Paint f53264O;
 
     /* renamed from: H */
-    public String f51525H;
+    public int f53265H;
+
+    /* renamed from: I */
+    public int f53266I;
+
+    /* renamed from: J */
+    public int f53267J;
+
+    /* renamed from: K */
+    public String f53268K;
 
     /* renamed from: a */
-    public final Drawable f51526a;
+    public final Drawable f53269a;
 
     /* renamed from: b */
-    public final TextPaint f51527b;
+    public final TextPaint f53270b;
 
     /* renamed from: c */
-    public Bitmap f51528c;
+    public Bitmap f53271c;
 
     /* renamed from: d */
-    public Bitmap f51529d;
+    public Bitmap f53272d;
 
     /* renamed from: e */
-    public Canvas f51530e;
+    public Canvas f53273e;
 
     /* renamed from: f */
-    public Canvas f51531f;
+    public Canvas f53274f;
 
     /* renamed from: h */
-    public boolean f51532h;
+    public boolean f53275h;
 
     /* renamed from: n */
-    public boolean f51533n;
+    public boolean f53276n;
 
     /* renamed from: r */
-    public float f51534r;
+    public float f53277r;
 
     /* renamed from: s */
-    public ObjectAnimator f51535s;
+    public ObjectAnimator f53278s;
 
     /* renamed from: w */
-    public boolean f51536w;
+    public boolean f53279w;
 
     /* renamed from: x */
-    public boolean f51537x;
+    public boolean f53280x;
 
     /* renamed from: y */
-    public boolean f51538y;
+    public boolean f53281y;
 
     public CheckBox(Context context, int i) {
         super(context);
-        this.f51536w = true;
-        this.f51522E = 22;
-        if (f51518I == null) {
-            f51518I = new Paint(1);
+        this.f53279w = true;
+        this.f53265H = 22;
+        if (f53261L == null) {
+            f53261L = new Paint(1);
             Paint paint = new Paint(1);
-            f51519J = paint;
+            f53262M = paint;
             paint.setColor(0);
-            Paint paint2 = f51519J;
+            Paint paint2 = f53262M;
             PorterDuff.Mode mode = PorterDuff.Mode.CLEAR;
             paint2.setXfermode(new PorterDuffXfermode(mode));
             Paint paint3 = new Paint(1);
-            f51520K = paint3;
+            f53263N = paint3;
             paint3.setColor(0);
-            Paint paint4 = f51520K;
+            Paint paint4 = f53263N;
             Paint.Style style = Paint.Style.STROKE;
             paint4.setStyle(style);
-            f51520K.setXfermode(new PorterDuffXfermode(mode));
+            f53263N.setXfermode(new PorterDuffXfermode(mode));
             Paint paint5 = new Paint(1);
-            f51521L = paint5;
+            f53264O = paint5;
             paint5.setColor(-1);
-            f51521L.setStyle(style);
+            f53264O.setStyle(style);
         }
-        f51520K.setStrokeWidth(AbstractC1097nl.m16645M(28.0f));
-        f51521L.setStrokeWidth(AbstractC1097nl.m16645M(2.0f));
+        f53263N.setStrokeWidth(AbstractC0361gm.m8796M(28.0f));
+        f53264O.setStrokeWidth(AbstractC0361gm.m8796M(2.0f));
         TextPaint textPaint = new TextPaint(1);
-        this.f51527b = textPaint;
-        textPaint.setTextSize(AbstractC1097nl.m16645M(18.0f));
-        textPaint.setTypeface(AbstractC1097nl.m16785o());
-        this.f51526a = context.getResources().getDrawable(i).mutate();
+        this.f53270b = textPaint;
+        textPaint.setTextSize(AbstractC0361gm.m8796M(18.0f));
+        textPaint.setTypeface(AbstractC0361gm.m8940o());
+        this.f53269a = context.getResources().getDrawable(i).mutate();
     }
 
     /* renamed from: a */
-    public final void m19116a(boolean z) {
-        m19117b(z, false);
+    public final void m20080a(boolean z) {
+        m20081b(z, false);
     }
 
     /* renamed from: b */
-    public final void m19117b(boolean z, boolean z2) {
-        if (z == this.f51538y) {
+    public final void m20081b(boolean z, boolean z2) {
+        if (z == this.f53281y) {
             return;
         }
-        this.f51538y = z;
-        if (!this.f51537x || !z2) {
-            ObjectAnimator objectAnimator = this.f51535s;
+        this.f53281y = z;
+        if (!this.f53280x || !z2) {
+            ObjectAnimator objectAnimator = this.f53278s;
             if (objectAnimator != null) {
                 objectAnimator.cancel();
-                this.f51535s = null;
+                this.f53278s = null;
             }
             setProgress(z ? 1.0f : 0.0f);
             return;
         }
-        this.f51536w = z;
+        this.f53279w = z;
         ObjectAnimator ofFloat = ObjectAnimator.ofFloat(this, "progress", z ? 1.0f : 0.0f);
-        this.f51535s = ofFloat;
-        ofFloat.addListener(new y41((Object) this, (byte) 29));
-        this.f51535s.setDuration(300L);
-        this.f51535s.start();
+        this.f53278s = ofFloat;
+        ofFloat.addListener(new vc2((Object) this, (byte) 1));
+        this.f53278s.setDuration(300L);
+        this.f53278s.start();
     }
 
     /* renamed from: c */
-    public final void m19118c(int i, int i2) {
-        this.f51524G = i;
-        this.f51526a.setColorFilter(new PorterDuffColorFilter(i2, PorterDuff.Mode.MULTIPLY));
-        this.f51527b.setColor(i2);
+    public final void m20082c(int i, int i2) {
+        this.f53267J = i;
+        this.f53269a.setColorFilter(new PorterDuffColorFilter(i2, PorterDuff.Mode.MULTIPLY));
+        this.f53270b.setColor(i2);
         invalidate();
     }
 
     public float getProgress() {
-        return this.f51534r;
+        return this.f53277r;
     }
 
     @Override // android.view.View
     public final void onAttachedToWindow() {
         super.onAttachedToWindow();
-        this.f51537x = true;
+        this.f53280x = true;
     }
 
     @Override // android.view.View
     public final void onDetachedFromWindow() {
         super.onDetachedFromWindow();
-        this.f51537x = false;
+        this.f53280x = false;
     }
 
     /* JADX WARN: Removed duplicated region for block: B:28:0x007e  */
@@ -176,67 +176,67 @@ public class CheckBox extends View {
         Code decompiled incorrectly, please refer to instructions dump.
     */
     public final void onDraw(Canvas canvas) {
-        float m16645M;
-        if (getVisibility() != 0 || this.f51528c == null || this.f51529d == null) {
+        float m8796M;
+        if (getVisibility() != 0 || this.f53271c == null || this.f53272d == null) {
             return;
         }
-        if (this.f51532h || this.f51534r != 0.0f) {
-            f51520K.setStrokeWidth(AbstractC1097nl.m16645M(this.f51522E + 6));
-            this.f51528c.eraseColor(0);
+        if (this.f53275h || this.f53277r != 0.0f) {
+            f53263N.setStrokeWidth(AbstractC0361gm.m8796M(this.f53265H + 6));
+            this.f53271c.eraseColor(0);
             float measuredWidth = getMeasuredWidth() / 2;
-            float f = this.f51534r;
+            float f = this.f53277r;
             float f2 = f >= 0.5f ? 1.0f : f / 0.5f;
             float f3 = f < 0.5f ? 0.0f : (f - 0.5f) / 0.5f;
-            if (!this.f51536w) {
+            if (!this.f53279w) {
                 f = 1.0f - f;
             }
             if (f >= 0.2f) {
                 if (f < 0.4f) {
-                    m16645M = AbstractC1097nl.m16645M(2.0f) - (((f - 0.2f) * AbstractC1097nl.m16645M(2.0f)) / 0.2f);
+                    m8796M = AbstractC0361gm.m8796M(2.0f) - (((f - 0.2f) * AbstractC0361gm.m8796M(2.0f)) / 0.2f);
                 }
-                if (this.f51532h) {
-                    f51518I.setColor(1140850688);
-                    canvas.drawCircle(getMeasuredWidth() / 2, getMeasuredHeight() / 2, measuredWidth - AbstractC1097nl.m16645M(1.0f), f51518I);
-                    canvas.drawCircle(getMeasuredWidth() / 2, getMeasuredHeight() / 2, measuredWidth - AbstractC1097nl.m16645M(1.0f), f51521L);
+                if (this.f53275h) {
+                    f53261L.setColor(1140850688);
+                    canvas.drawCircle(getMeasuredWidth() / 2, getMeasuredHeight() / 2, measuredWidth - AbstractC0361gm.m8796M(1.0f), f53261L);
+                    canvas.drawCircle(getMeasuredWidth() / 2, getMeasuredHeight() / 2, measuredWidth - AbstractC0361gm.m8796M(1.0f), f53264O);
                 }
-                f51518I.setColor(this.f51524G);
-                if (this.f51533n) {
-                    measuredWidth -= AbstractC1097nl.m16645M(2.0f);
+                f53261L.setColor(this.f53267J);
+                if (this.f53276n) {
+                    measuredWidth -= AbstractC0361gm.m8796M(2.0f);
                 }
-                this.f51530e.drawCircle(getMeasuredWidth() / 2, getMeasuredHeight() / 2, measuredWidth, f51518I);
-                this.f51530e.drawCircle(getMeasuredWidth() / 2, getMeasuredHeight() / 2, (1.0f - f2) * measuredWidth, f51519J);
-                canvas.drawBitmap(this.f51528c, 0.0f, 0.0f, (Paint) null);
-                this.f51529d.eraseColor(0);
-                if (this.f51525H == null) {
-                    this.f51531f.drawText(this.f51525H, (getMeasuredWidth() - ((int) Math.ceil(r2.measureText(r0)))) / 2, AbstractC1097nl.m16645M(this.f51522E == 40 ? 28.0f : 21.0f), this.f51527b);
+                this.f53273e.drawCircle(getMeasuredWidth() / 2, getMeasuredHeight() / 2, measuredWidth, f53261L);
+                this.f53273e.drawCircle(getMeasuredWidth() / 2, getMeasuredHeight() / 2, (1.0f - f2) * measuredWidth, f53262M);
+                canvas.drawBitmap(this.f53271c, 0.0f, 0.0f, (Paint) null);
+                this.f53272d.eraseColor(0);
+                if (this.f53268K == null) {
+                    this.f53274f.drawText(this.f53268K, (getMeasuredWidth() - ((int) Math.ceil(r2.measureText(r0)))) / 2, AbstractC0361gm.m8796M(this.f53265H == 40 ? 28.0f : 21.0f), this.f53270b);
                 } else {
-                    Drawable drawable = this.f51526a;
+                    Drawable drawable = this.f53269a;
                     int intrinsicWidth = drawable.getIntrinsicWidth();
                     int intrinsicHeight = drawable.getIntrinsicHeight();
                     int measuredWidth2 = (getMeasuredWidth() - intrinsicWidth) / 2;
                     int measuredHeight = (getMeasuredHeight() - intrinsicHeight) / 2;
-                    int i = this.f51523F;
+                    int i = this.f53266I;
                     drawable.setBounds(measuredWidth2, measuredHeight + i, intrinsicWidth + measuredWidth2, measuredHeight + intrinsicHeight + i);
-                    drawable.draw(this.f51531f);
+                    drawable.draw(this.f53274f);
                 }
-                this.f51531f.drawCircle((getMeasuredWidth() / 2) - AbstractC1097nl.m16645M(2.5f), AbstractC1097nl.m16645M(4.0f) + (getMeasuredHeight() / 2), (1.0f - f3) * ((AbstractC1097nl.m16645M(6.0f) + getMeasuredWidth()) / 2), f51520K);
-                canvas.drawBitmap(this.f51529d, 0.0f, 0.0f, (Paint) null);
+                this.f53274f.drawCircle((getMeasuredWidth() / 2) - AbstractC0361gm.m8796M(2.5f), AbstractC0361gm.m8796M(4.0f) + (getMeasuredHeight() / 2), (1.0f - f3) * ((AbstractC0361gm.m8796M(6.0f) + getMeasuredWidth()) / 2), f53263N);
+                canvas.drawBitmap(this.f53272d, 0.0f, 0.0f, (Paint) null);
             }
-            m16645M = (AbstractC1097nl.m16645M(2.0f) * f) / 0.2f;
-            measuredWidth -= m16645M;
-            if (this.f51532h) {
+            m8796M = (AbstractC0361gm.m8796M(2.0f) * f) / 0.2f;
+            measuredWidth -= m8796M;
+            if (this.f53275h) {
             }
-            f51518I.setColor(this.f51524G);
-            if (this.f51533n) {
+            f53261L.setColor(this.f53267J);
+            if (this.f53276n) {
             }
-            this.f51530e.drawCircle(getMeasuredWidth() / 2, getMeasuredHeight() / 2, measuredWidth, f51518I);
-            this.f51530e.drawCircle(getMeasuredWidth() / 2, getMeasuredHeight() / 2, (1.0f - f2) * measuredWidth, f51519J);
-            canvas.drawBitmap(this.f51528c, 0.0f, 0.0f, (Paint) null);
-            this.f51529d.eraseColor(0);
-            if (this.f51525H == null) {
+            this.f53273e.drawCircle(getMeasuredWidth() / 2, getMeasuredHeight() / 2, measuredWidth, f53261L);
+            this.f53273e.drawCircle(getMeasuredWidth() / 2, getMeasuredHeight() / 2, (1.0f - f2) * measuredWidth, f53262M);
+            canvas.drawBitmap(this.f53271c, 0.0f, 0.0f, (Paint) null);
+            this.f53272d.eraseColor(0);
+            if (this.f53268K == null) {
             }
-            this.f51531f.drawCircle((getMeasuredWidth() / 2) - AbstractC1097nl.m16645M(2.5f), AbstractC1097nl.m16645M(4.0f) + (getMeasuredHeight() / 2), (1.0f - f3) * ((AbstractC1097nl.m16645M(6.0f) + getMeasuredWidth()) / 2), f51520K);
-            canvas.drawBitmap(this.f51529d, 0.0f, 0.0f, (Paint) null);
+            this.f53274f.drawCircle((getMeasuredWidth() / 2) - AbstractC0361gm.m8796M(2.5f), AbstractC0361gm.m8796M(4.0f) + (getMeasuredHeight() / 2), (1.0f - f3) * ((AbstractC0361gm.m8796M(6.0f) + getMeasuredWidth()) / 2), f53263N);
+            canvas.drawBitmap(this.f53272d, 0.0f, 0.0f, (Paint) null);
         }
     }
 
@@ -245,7 +245,7 @@ public class CheckBox extends View {
         super.onInitializeAccessibilityNodeInfo(accessibilityNodeInfo);
         accessibilityNodeInfo.setClassName("android.widget.CheckBox");
         accessibilityNodeInfo.setCheckable(true);
-        accessibilityNodeInfo.setChecked(this.f51538y);
+        accessibilityNodeInfo.setChecked(this.f53281y);
     }
 
     @Override // android.view.View
@@ -255,68 +255,68 @@ public class CheckBox extends View {
 
     @Override // android.view.View
     public void setBackgroundColor(int i) {
-        this.f51524G = i;
+        this.f53267J = i;
         invalidate();
     }
 
     public void setCheckColor(int i) {
-        this.f51526a.setColorFilter(new PorterDuffColorFilter(i, PorterDuff.Mode.MULTIPLY));
-        this.f51527b.setColor(i);
+        this.f53269a.setColorFilter(new PorterDuffColorFilter(i, PorterDuff.Mode.MULTIPLY));
+        this.f53270b.setColor(i);
         invalidate();
     }
 
     public void setCheckOffset(int i) {
-        this.f51523F = i;
+        this.f53266I = i;
     }
 
     public void setDrawBackground(boolean z) {
-        this.f51532h = z;
+        this.f53275h = z;
     }
 
     public void setHasBorder(boolean z) {
-        this.f51533n = z;
+        this.f53276n = z;
     }
 
     public void setNum(int i) {
         if (i >= 0) {
-            this.f51525H = String.valueOf(i + 1);
-        } else if (this.f51535s == null) {
-            this.f51525H = null;
+            this.f53268K = String.valueOf(i + 1);
+        } else if (this.f53278s == null) {
+            this.f53268K = null;
         }
         invalidate();
     }
 
     public void setProgress(float f) {
-        if (this.f51534r == f) {
+        if (this.f53277r == f) {
             return;
         }
-        this.f51534r = f;
+        this.f53277r = f;
         invalidate();
     }
 
     public void setSize(int i) {
-        this.f51522E = i;
+        this.f53265H = i;
         if (i == 40) {
-            this.f51527b.setTextSize(AbstractC1097nl.m16645M(24.0f));
+            this.f53270b.setTextSize(AbstractC0361gm.m8796M(24.0f));
         }
     }
 
     public void setStrokeWidth(int i) {
-        f51521L.setStrokeWidth(i);
+        f53264O.setStrokeWidth(i);
     }
 
     @Override // android.view.View
     public void setVisibility(int i) {
         super.setVisibility(i);
-        if (i == 0 && this.f51528c == null) {
+        if (i == 0 && this.f53271c == null) {
             try {
-                int m16645M = AbstractC1097nl.m16645M(this.f51522E);
-                int m16645M2 = AbstractC1097nl.m16645M(this.f51522E);
+                int m8796M = AbstractC0361gm.m8796M(this.f53265H);
+                int m8796M2 = AbstractC0361gm.m8796M(this.f53265H);
                 Bitmap.Config config = Bitmap.Config.ARGB_4444;
-                this.f51528c = Bitmap.createBitmap(m16645M, m16645M2, config);
-                this.f51530e = new Canvas(this.f51528c);
-                this.f51529d = Bitmap.createBitmap(AbstractC1097nl.m16645M(this.f51522E), AbstractC1097nl.m16645M(this.f51522E), config);
-                this.f51531f = new Canvas(this.f51529d);
+                this.f53271c = Bitmap.createBitmap(m8796M, m8796M2, config);
+                this.f53273e = new Canvas(this.f53271c);
+                this.f53272d = Bitmap.createBitmap(AbstractC0361gm.m8796M(this.f53265H), AbstractC0361gm.m8796M(this.f53265H), config);
+                this.f53274f = new Canvas(this.f53272d);
             } catch (Throwable unused) {
             }
         }

@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_userProfilePhoto;
 .super Lorg/telegram/tgnet/TLRPC$UserProfilePhoto;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -224,7 +224,7 @@
 
     .line 91
     .line 92
-    invoke-static {v0, p2}, Luj5;->B(Ljava/lang/String;[B)Landroid/graphics/Bitmap;
+    invoke-static {v0, p2}, Lem5;->B(Ljava/lang/String;[B)Landroid/graphics/Bitmap;
 
     .line 93
     .line 94
@@ -250,7 +250,7 @@
     move-exception p0
 
     .line 103
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 104
     .line 105

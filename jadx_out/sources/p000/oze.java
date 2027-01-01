@@ -1,28 +1,55 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.view.Choreographer;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class oze {
-
+public final class oze extends nze implements Choreographer.FrameCallback {
+    @Override // p000.nze
     /* renamed from: a */
-    public static ize f55822a;
-
-    /* renamed from: a */
-    public static int m21352a(int i) {
-        return (int) (Integer.rotateLeft((int) (i * (-862048943)), 15) * 461845907);
+    public final void mo18192a() {
+        long j;
+        this.f48934b.registerDisplayListener(this, jwe.m13857r(null));
+        this.f48933a.removeFrameCallback(this);
+        this.f48933a.postFrameCallback(this);
+        if (this.f48934b.getDisplay(0) != null) {
+            j = (long) (1.0E9d / r0.getRefreshRate());
+        } else {
+            y0g.m32563g("VideoFrameReleaseHelper", "Unable to query display refresh rate");
+            j = -9223372036854775807L;
+        }
+        this.f48936d = j;
     }
 
+    @Override // p000.nze
     /* renamed from: b */
-    public static synchronized dye m21353b(swe sweVar) {
-        dye dyeVar;
-        synchronized (oze.class) {
-            ize izeVar = f55822a;
-            if (izeVar == null) {
-                izeVar = new ize((byte) 0);
-                f55822a = izeVar;
+    public final void mo18193b() {
+        this.f48934b.unregisterDisplayListener(this);
+        this.f48933a.removeFrameCallback(this);
+        this.f48935c = -9223372036854775807L;
+        this.f48936d = -9223372036854775807L;
+    }
+
+    @Override // android.view.Choreographer.FrameCallback
+    public final void doFrame(long j) {
+        this.f48935c = j;
+        this.f48933a.removeFrameCallback(this);
+        this.f48933a.postFrameCallbackDelayed(this, 500L);
+    }
+
+    @Override // android.hardware.display.DisplayManager.DisplayListener
+    public final void onDisplayChanged(int i) {
+        long j;
+        if (i == 0) {
+            this.f48933a.removeFrameCallback(this);
+            this.f48933a.postFrameCallback(this);
+            if (this.f48934b.getDisplay(0) != null) {
+                j = (long) (1.0E9d / r5.getRefreshRate());
+            } else {
+                y0g.m32563g("VideoFrameReleaseHelper", "Unable to query display refresh rate");
+                j = -9223372036854775807L;
             }
-            dyeVar = (dye) izeVar.m29938c(sweVar);
+            this.f48936d = j;
         }
-        return dyeVar;
     }
 }

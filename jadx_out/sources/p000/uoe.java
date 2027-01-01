@@ -1,21 +1,32 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import java.util.ArrayList;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class uoe {
 
     /* renamed from: a */
-    public final xfe f73892a;
+    public dda f76107a;
+
+    /* renamed from: e */
+    public String f76111e;
+
+    /* renamed from: g */
+    public int f76113g;
 
     /* renamed from: b */
-    public final ahe f73893b;
+    public final ArrayList f76108b = new ArrayList();
 
     /* renamed from: c */
-    public final vne f73894c;
+    public final ArrayList f76109c = new ArrayList();
 
-    public /* synthetic */ uoe(nfe nfeVar) {
-        this.f73892a = (xfe) nfeVar.f45592a;
-        this.f73893b = (ahe) nfeVar.f45593b;
-        this.f73894c = (vne) nfeVar.f45594c;
-    }
+    /* renamed from: d */
+    public final ArrayList f76110d = new ArrayList();
+
+    /* renamed from: f */
+    public int f76112f = 80;
+
+    /* renamed from: h */
+    public int f76114h = -1;
 }

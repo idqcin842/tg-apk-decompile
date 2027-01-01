@@ -1,65 +1,31 @@
 package p000;
 
 import android.content.Context;
-import android.text.TextUtils;
-import android.widget.TextView;
-import java.util.HashSet;
+import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class w54 extends TextView implements zjb {
-
-    /* renamed from: a */
-    public final boolean f79421a;
+public final class w54 extends sre {
 
     /* renamed from: b */
-    public final /* synthetic */ x54 f79422b;
+    public static final /* synthetic */ int f80752b = 0;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public w54(x54 x54Var, Context context, boolean z) {
-        super(context);
-        this.f79422b = x54Var;
-        this.f79421a = z;
-        setTextSize(14.0f);
-        setTypeface(AbstractC1097nl.m16785o());
-        setIncludeFontPadding(false);
-        setGravity(17);
-        setSingleLine();
-        setEllipsize(TextUtils.TruncateAt.END);
-        setPadding(AbstractC1097nl.m16645M(14.0f), 0, AbstractC1097nl.m16645M(14.0f), 0);
-        setMinWidth(AbstractC1097nl.m16645M(72.0f));
-        cte.m4608b(this, 0.04f, 1.2f);
-        updateColors();
+    static {
+        sre.m27314h(new w54());
     }
 
-    @Override // android.widget.TextView, android.view.View
-    public void setEnabled(boolean z) {
-        super.setEnabled(z);
-        updateColors();
+    @Override // p000.sre
+    /* renamed from: b */
+    public final void mo181b(View view, tre treVar, boolean z, dte dteVar, ite iteVar) {
+        x54 x54Var = (x54) view;
+        x54Var.m31602a((kgc) treVar.f73107H, z, treVar.f73128u, false);
+        x54Var.f84904f.m33258a(treVar.f73128u, false);
+        x54Var.setAddOnClickListener(treVar.f73104E);
     }
 
-    @Override // p000.zjb
-    public final void updateColors() {
-        float f;
-        ckb ckbVar = this.f79422b.f82595a;
-        boolean z = this.f79421a;
-        int m9653w0 = gkb.m9653w0(z ? gkb.f23147Di : gkb.f23980n6, ckbVar);
-        int m9653w02 = gkb.m9653w0(z ? gkb.f23243Hi : gkb.f23980n6, ckbVar);
-        setTextColor(isEnabled() ? m9653w02 : gkb.m9639r1(0.6f, m9653w02));
-        setBackground(gkb.m9590b0(AbstractC1097nl.m16645M(15.0f), z ? m9653w0 : gkb.m9639r1(0.1f, m9653w0)));
-        int m16645M = AbstractC1097nl.m16645M(15.0f);
-        if (z) {
-            f = 0.18f;
-            m9653w0 = m9653w02;
-        } else {
-            f = 0.25f;
-        }
-        int m9639r1 = gkb.m9639r1(f, m9653w0);
-        setForeground(gkb.m9611i0(m16645M, m16645M, m16645M, m16645M, 0, m9639r1, m9639r1));
-        invalidate();
-    }
-
-    @Override // p000.zjb
-    public final void addColorKeys(HashSet hashSet) {
+    @Override // p000.sre
+    /* renamed from: d */
+    public final View mo182d(Context context, o59 o59Var, int i, s7e s7eVar) {
+        return new x54(context, s7eVar);
     }
 }

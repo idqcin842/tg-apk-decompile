@@ -1,93 +1,76 @@
 package p000;
 
-import android.text.TextUtils;
-import android.util.LongSparseArray;
-import java.util.ArrayList;
-import java.util.HashMap;
-import org.telegram.messenger.Utilities;
+import android.content.Context;
+import android.view.View;
+import android.widget.FrameLayout;
+import java.util.HashSet;
+import org.telegram.messenger.web.R;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class rx3 implements Runnable {
+public final class rx3 extends FrameLayout implements p7e {
 
     /* renamed from: a */
-    public String f64753a;
+    public int f67378a;
 
     /* renamed from: b */
-    public int f64754b;
+    public boolean f67379b;
 
     /* renamed from: c */
-    public final ArrayList f64755c = new ArrayList();
+    public final FrameLayout f67380c;
 
     /* renamed from: d */
-    public final HashMap f64756d = new HashMap();
+    public final /* synthetic */ bz3 f67381d;
 
-    /* renamed from: e */
-    public final HashMap f64757e = new HashMap();
-
-    /* renamed from: f */
-    public final HashMap f64758f = new HashMap();
-
-    /* renamed from: h */
-    public final ArrayList f64759h = new ArrayList();
-
-    /* renamed from: n */
-    public final ArrayList f64760n = new ArrayList();
-
-    /* renamed from: r */
-    public final ArrayList f64761r = new ArrayList(0);
-
-    /* renamed from: s */
-    public final ArrayList f64762s = new ArrayList(0);
-
-    /* renamed from: w */
-    public final LongSparseArray f64763w = new LongSparseArray(0);
-
-    /* renamed from: x */
-    public final /* synthetic */ sx3 f64764x;
-
-    public rx3(sx3 sx3Var) {
-        this.f64764x = sx3Var;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public rx3(bz3 bz3Var, Context context) {
+        super(context);
+        this.f67381d = bz3Var;
+        y8e y8eVar = z8e.f92797a;
+        C1137oo c1137oo = new C1137oo(getContext(), false, false, false);
+        c1137oo.m18761b(0.3f, 250L, b03.f3708h);
+        c1137oo.setTextSize(AbstractC0361gm.m8796M(14.0f));
+        c1137oo.setTypeface(AbstractC0361gm.m8940o());
+        int i = w7e.f80973Bi;
+        s7e s7eVar = bz3Var.f6978d2;
+        z8e.m33884T(c1137oo, i, s7eVar);
+        c1137oo.setGravity(17);
+        FrameLayout frameLayout = new FrameLayout(getContext());
+        this.f67380c = frameLayout;
+        frameLayout.setBackground(o7e.m18389e(bz3Var.m3017x(w7e.f82100xi), 8.0f));
+        frameLayout.addView(c1137oo, zch.m33989e(-1, -2, 17));
+        addView(frameLayout, zch.m33987c(-1.0f, -1));
+        ak8 ak8Var = new ak8(s7eVar, getContext(), false);
+        ak8Var.setIcon(R.raw.unlock_icon);
+        addView(ak8Var, zch.m33987c(-1.0f, -1));
     }
 
-    /* renamed from: a */
-    public final void m23962a(Runnable runnable, boolean z) {
-        String[] m16616G0 = AbstractC1097nl.m16616G0();
-        ho6.m10857d0(this.f64764x.f67903R.f85169d1).m10955c2(false, m16616G0.length == 0 ? "" : m16616G0[0], this.f64753a, new i22((Object) this, z, (Object) runnable, (byte) 1), z);
+    @Override // android.widget.FrameLayout, android.view.View
+    public final void onMeasure(int i, int i2) {
+        setPadding(AbstractC0361gm.m8796M(6.0f), AbstractC0361gm.m8796M(11.0f), AbstractC0361gm.m8796M(6.0f), AbstractC0361gm.m8796M(11.0f));
+        super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(getPaddingBottom() + getPaddingTop() + AbstractC0361gm.m8796M(44.0f), TLObject.FLAG_30));
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        sx3 sx3Var = this.f64764x;
-        xx3 xx3Var = sx3Var.f67903R;
-        if (TextUtils.isEmpty(sx3Var.f67900O)) {
-            m49 adapter = xx3Var.f85077E0.getAdapter();
-            px3 px3Var = xx3Var.f85243z0;
-            if (adapter != px3Var) {
-                xx3Var.f85077E0.setAdapter(px3Var);
+    @Override // p000.p7e
+    public final void updateColors() {
+        try {
+            int m3017x = this.f67381d.m3017x(w7e.f82100xi);
+            FrameLayout frameLayout = this.f67380c;
+            if (frameLayout != null && (m3017x != this.f67378a || this.f67379b != w7e.f81116I.m29867o())) {
+                this.f67379b = w7e.f81116I.m29867o();
+                this.f67378a = m3017x;
+                w7e.m30787G1(frameLayout.getBackground(), m3017x, false);
+                w7e.m30787G1(frameLayout.getBackground(), o7e.m18386b(m3017x), true);
+                frameLayout.invalidate();
             }
-            sx3Var.mo2207f();
-            return;
+            invalidate();
+        } catch (Exception e) {
+            u94.m28732g(e);
         }
-        byte b = 1;
-        int i = sx3Var.f67899N + 1;
-        sx3Var.f67899N = i;
-        this.f64754b = i;
-        this.f64753a = sx3Var.f67900O;
-        sx3Var.f67890E = false;
-        this.f64755c.clear();
-        this.f64756d.clear();
-        this.f64757e.clear();
-        this.f64758f.clear();
-        this.f64759h.clear();
-        this.f64761r.clear();
-        this.f64762s.clear();
-        this.f64763w.clear();
-        xx3Var.f85089H0.m15200d(true);
-        if ("premium".equalsIgnoreCase(this.f64753a)) {
-            Utilities.m18142B(new ev3(this, b), new qx3(this, b));
-        } else {
-            Utilities.m18142B(new ev3(this, b), new qx3(this, (byte) 2), new qx3(this, (byte) 3), new qx3(this, (byte) 4), new qx3(this, (byte) 5), new qx3(this, (byte) 6), new qx3(this, (byte) 7));
-        }
+    }
+
+    @Override // p000.p7e
+    public final void addColorKeys(HashSet hashSet) {
     }
 }

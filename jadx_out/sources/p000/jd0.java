@@ -1,118 +1,94 @@
 package p000;
 
-import p003j$.util.Objects;
+import android.graphics.Bitmap;
+import android.os.Parcel;
+import android.os.RemoteException;
+import android.util.Log;
+import android.util.SparseArray;
+import java.nio.ByteBuffer;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public class jd0 {
+public final class jd0 extends ux2 {
 
+    /* renamed from: b */
+    public final r1g f33905b;
+
+    public jd0(r1g r1gVar) {
+        super((byte) 2);
+        this.f33905b = r1gVar;
+    }
+
+    @Override // p000.ux2
     /* renamed from: d */
-    public static final hd0 f33791d;
-
-    /* renamed from: a */
-    public final gd0 f33792a;
-
-    /* renamed from: b */
-    public final Character f33793b;
-
-    /* renamed from: c */
-    public volatile jd0 f33794c;
-
-    static {
-        new id0("base64()", "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/");
-        new id0("base64Url()", "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_");
-        new jd0("base32()", "ABCDEFGHIJKLMNOPQRSTUVWXYZ234567");
-        new jd0("base32Hex()", "0123456789ABCDEFGHIJKLMNOPQRSTUV");
-        f33791d = new hd0(new gd0("base16()", new char[]{'0', '1', '2', '3', '4', '5', '6', '7', '8', '9', 'A', 'B', 'C', 'D', 'E', 'F'}));
+    public final void mo5774d() {
+        super.mo5774d();
+        this.f33905b.m28217l();
     }
 
-    public jd0(gd0 gd0Var, Character ch) {
-        boolean z;
-        gd0Var.getClass();
-        this.f33792a = gd0Var;
-        if (ch != null) {
-            char charValue = ch.charValue();
-            byte[] bArr = gd0Var.f22107g;
-            if (charValue < bArr.length && bArr[charValue] != -1) {
-                z = false;
-                yqe.m31866h(z, "Padding character %s was already in alphabet", ch);
-                this.f33793b = ch;
-            }
+    /* renamed from: h */
+    public final SparseArray m13067h(iq2 iq2Var) {
+        id0[] id0VarArr;
+        if (iq2Var == null) {
+            kp5.m14729j("No frame supplied.");
+            return null;
         }
-        z = true;
-        yqe.m31866h(z, "Padding character %s was already in alphabet", ch);
-        this.f33793b = ch;
-    }
-
-    /* renamed from: a */
-    public final void m13152a(int i, int i2, StringBuilder sb, byte[] bArr) {
-        yqe.m31872n(i, i + i2, bArr.length);
-        gd0 gd0Var = this.f33792a;
-        int i3 = gd0Var.f22106f;
-        int i4 = gd0Var.f22104d;
-        int i5 = 0;
-        yqe.m31864f(i2 <= i3);
-        long j = 0;
-        for (int i6 = 0; i6 < i2; i6++) {
-            j = (j | (bArr[i + i6] & 255)) << 8;
-        }
-        int i7 = ((i2 + 1) << 3) - i4;
-        while (i5 < (i2 << 3)) {
-            sb.append(gd0Var.f22102b[((int) (j >>> (i7 - i5))) & gd0Var.f22103c]);
-            i5 += i4;
-        }
-        Character ch = this.f33793b;
-        if (ch != null) {
-            while (i5 < (gd0Var.f22106f << 3)) {
-                sb.append(ch.charValue());
-                i5 += i4;
-            }
-        }
-    }
-
-    /* renamed from: b */
-    public void mo10457b(StringBuilder sb, byte[] bArr, int i) {
-        int i2 = 0;
-        yqe.m31872n(0, i, bArr.length);
-        while (i2 < i) {
-            gd0 gd0Var = this.f33792a;
-            m13152a(i2, Math.min(gd0Var.f22106f, i - i2), sb, bArr);
-            i2 += gd0Var.f22106f;
-        }
-    }
-
-    public final boolean equals(Object obj) {
-        if (obj instanceof jd0) {
-            jd0 jd0Var = (jd0) obj;
-            if (this.f33792a.equals(jd0Var.f33792a) && Objects.equals(this.f33793b, jd0Var.f33793b)) {
-                return true;
-            }
-        }
-        return false;
-    }
-
-    public final int hashCode() {
-        return this.f33792a.hashCode() ^ Objects.hashCode(this.f33793b);
-    }
-
-    public final String toString() {
-        StringBuilder sb = new StringBuilder("BaseEncoding.");
-        gd0 gd0Var = this.f33792a;
-        sb.append(gd0Var);
-        if (8 % gd0Var.f22104d != 0) {
-            Character ch = this.f33793b;
-            if (ch == null) {
-                sb.append(".omitPadding()");
+        b2i m1896b = b2i.m1896b(iq2Var);
+        Bitmap bitmap = (Bitmap) iq2Var.f31049d;
+        r1g r1gVar = this.f33905b;
+        if (bitmap != null) {
+            if (r1gVar.m28216k()) {
+                try {
+                    lq7 lq7Var = new lq7(bitmap);
+                    iuh iuhVar = (iuh) r1gVar.m28218m();
+                    chh.m3697h(iuhVar);
+                    Parcel m30278a = iuhVar.m30278a();
+                    int i = cdg.f8205a;
+                    m30278a.writeStrongBinder(lq7Var);
+                    cdg.m3393a(m30278a, m1896b);
+                    Parcel m30273S = iuhVar.m30273S(m30278a, 2);
+                    id0[] id0VarArr2 = (id0[]) m30273S.createTypedArray(id0.CREATOR);
+                    m30273S.recycle();
+                    id0VarArr = id0VarArr2;
+                } catch (RemoteException e) {
+                    Log.e("BarcodeNativeHandle", "Error calling native barcode detector", e);
+                    id0VarArr = new id0[0];
+                }
             } else {
-                sb.append(".withPadChar('");
-                sb.append(ch);
-                sb.append("')");
+                id0VarArr = new id0[0];
+            }
+            if (id0VarArr == null) {
+                kp5.m14729j("Internal barcode detector error; check logcat output.");
+                return null;
+            }
+        } else {
+            ByteBuffer m12033x = iq2Var.m12033x();
+            chh.m3697h(m12033x);
+            if (r1gVar.m28216k()) {
+                try {
+                    lq7 lq7Var2 = new lq7(m12033x);
+                    iuh iuhVar2 = (iuh) r1gVar.m28218m();
+                    chh.m3697h(iuhVar2);
+                    Parcel m30278a2 = iuhVar2.m30278a();
+                    int i2 = cdg.f8205a;
+                    m30278a2.writeStrongBinder(lq7Var2);
+                    cdg.m3393a(m30278a2, m1896b);
+                    Parcel m30273S2 = iuhVar2.m30273S(m30278a2, 1);
+                    id0[] id0VarArr3 = (id0[]) m30273S2.createTypedArray(id0.CREATOR);
+                    m30273S2.recycle();
+                    id0VarArr = id0VarArr3;
+                } catch (RemoteException e2) {
+                    Log.e("BarcodeNativeHandle", "Error calling native barcode detector", e2);
+                    id0VarArr = new id0[0];
+                }
+            } else {
+                id0VarArr = new id0[0];
             }
         }
-        return sb.toString();
-    }
-
-    public jd0(String str, String str2) {
-        this(new gd0(str, str2.toCharArray()), (Character) '=');
+        SparseArray sparseArray = new SparseArray(id0VarArr.length);
+        for (id0 id0Var : id0VarArr) {
+            sparseArray.append(id0Var.f30057b.hashCode(), id0Var);
+        }
+        return sparseArray;
     }
 }

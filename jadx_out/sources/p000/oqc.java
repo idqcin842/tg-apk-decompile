@@ -1,42 +1,55 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class oqc {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
 
-    /* renamed from: a */
-    public float f49721a;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public class oqc extends kqc {
+    public static final int constructor = -1539849235;
 
-    /* renamed from: b */
-    public float f49722b;
+    @Override // org.telegram.tgnet.TLObject
+    public String getName() {
+        return "wallPaper";
+    }
 
-    /* renamed from: c */
-    public float f49723c;
+    @Override // org.telegram.tgnet.TLObject
+    public void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.f38429id = inputSerializedData.readInt64(z);
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.creator = TLObject.hasFlag(readInt32, 1);
+        this.isDefault = TLObject.hasFlag(this.flags, 2);
+        this.pattern = TLObject.hasFlag(this.flags, 8);
+        this.dark = TLObject.hasFlag(this.flags, 16);
+        this.access_hash = inputSerializedData.readInt64(z);
+        this.slug = inputSerializedData.readString(z);
+        this.document = TLRPC.Document.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.settings = lqc.m15849a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+    }
 
-    /* renamed from: d */
-    public float f49724d;
-
-    /* renamed from: e */
-    public float f49725e;
-
-    /* renamed from: f */
-    public float f49726f;
-
-    /* renamed from: g */
-    public float f49727g;
-
-    /* renamed from: h */
-    public float f49728h;
-
-    /* renamed from: i */
-    public float f49729i;
-
-    /* renamed from: j */
-    public float f49730j;
-
-    /* renamed from: k */
-    public int f49731k;
-
-    /* renamed from: l */
-    public float f49732l;
+    @Override // org.telegram.tgnet.TLObject
+    public void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(constructor);
+        outputSerializedData.writeInt64(this.f38429id);
+        int flag = TLObject.setFlag(this.flags, 1, this.creator);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 2, this.isDefault);
+        this.flags = flag2;
+        int flag3 = TLObject.setFlag(flag2, 8, this.pattern);
+        this.flags = flag3;
+        int flag4 = TLObject.setFlag(flag3, 16, this.dark);
+        this.flags = flag4;
+        outputSerializedData.writeInt32(flag4);
+        outputSerializedData.writeInt64(this.access_hash);
+        outputSerializedData.writeString(this.slug);
+        this.document.serializeToStream(outputSerializedData);
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.settings.serializeToStream(outputSerializedData);
+        }
+    }
 }

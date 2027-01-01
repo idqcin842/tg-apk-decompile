@@ -1,6 +1,6 @@
 .class public Lorg/telegram/messenger/voip/VoipAudioManager;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -49,11 +49,11 @@
     return-void
 .end method
 
-.method public static synthetic b(Lorg/telegram/messenger/voip/VoipAudioManager;Lo8c;)V
+.method public static synthetic b(Lorg/telegram/messenger/voip/VoipAudioManager;Lmwe;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0, p1}, Lorg/telegram/messenger/voip/VoipAudioManager;->lambda$isBluetoothAndSpeakerOnAsync$4(Lo8c;)V
+    invoke-direct {p0, p1}, Lorg/telegram/messenger/voip/VoipAudioManager;->lambda$isBluetoothAndSpeakerOnAsync$4(Lmwe;)V
 
     .line 2
     .line 3
@@ -73,11 +73,11 @@
     return-void
 .end method
 
-.method public static synthetic d(Lo8c;ZZ)V
+.method public static synthetic d(Lmwe;ZZ)V
     .locals 0
 
     .line 1
-    invoke-static {p0, p1, p2}, Lorg/telegram/messenger/voip/VoipAudioManager;->lambda$isBluetoothAndSpeakerOnAsync$3(Lo8c;ZZ)V
+    invoke-static {p0, p1, p2}, Lorg/telegram/messenger/voip/VoipAudioManager;->lambda$isBluetoothAndSpeakerOnAsync$3(Lmwe;ZZ)V
 
     .line 2
     .line 3
@@ -228,7 +228,7 @@
     return v0
 .end method
 
-.method private static synthetic lambda$isBluetoothAndSpeakerOnAsync$3(Lo8c;ZZ)V
+.method private static synthetic lambda$isBluetoothAndSpeakerOnAsync$3(Lmwe;ZZ)V
     .locals 0
 
     .line 1
@@ -248,7 +248,7 @@
     move-result-object p2
 
     .line 9
-    invoke-interface {p0, p1, p2}, Lo8c;->a(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-interface {p0, p1, p2}, Lmwe;->a(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 10
     .line 11
@@ -256,7 +256,7 @@
     return-void
 .end method
 
-.method private synthetic lambda$isBluetoothAndSpeakerOnAsync$4(Lo8c;)V
+.method private synthetic lambda$isBluetoothAndSpeakerOnAsync$4(Lmwe;)V
     .locals 3
 
     .line 1
@@ -284,19 +284,19 @@
     move-result v0
 
     .line 13
-    new-instance v1, Lvu3;
+    new-instance v1, Lmw3;
 
     .line 14
     .line 15
     const/4 v2, 0x4
 
     .line 16
-    invoke-direct {v1, p1, p0, v0, v2}, Lvu3;-><init>(Ljava/lang/Object;ZZB)V
+    invoke-direct {v1, p1, p0, v0, v2}, Lmw3;-><init>(Ljava/lang/Object;ZZB)V
 
     .line 17
     .line 18
     .line 19
-    invoke-static {v1}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {v1}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 20
     .line 21
@@ -454,39 +454,38 @@
     return-object v2
 .end method
 
-.method public isBluetoothAndSpeakerOnAsync(Lo8c;)V
+.method public isBluetoothAndSpeakerOnAsync(Lmwe;)V
     .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lo8c;",
+            "Lmwe;",
             ")V"
         }
     .end annotation
 
     .line 1
-    sget-object v0, Lorg/telegram/messenger/Utilities;->e:Lhk3;
+    sget-object v0, Lorg/telegram/messenger/Utilities;->e:Lwl3;
 
     .line 2
     .line 3
-    new-instance v1, Lpbc;
+    new-instance v1, Lr9f;
 
     .line 4
     .line 5
-    const/16 v2, 0x15
+    const/4 v2, 0x0
 
     .line 6
-    .line 7
-    invoke-direct {v1, p0, p1, v2}, Lpbc;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v1, p0, p1, v2}, Lr9f;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
+    .line 7
     .line 8
     .line 9
-    .line 10
-    invoke-virtual {v0, v1}, Lhk3;->b(Ljava/lang/Runnable;)V
+    invoke-virtual {v0, v1}, Lwl3;->b(Ljava/lang/Runnable;)V
 
+    .line 10
     .line 11
     .line 12
-    .line 13
     return-void
 .end method
 
@@ -666,24 +665,24 @@
     move-result-object p0
 
     .line 11
-    sget-object v0, Lorg/telegram/messenger/Utilities;->e:Lhk3;
+    sget-object v0, Lorg/telegram/messenger/Utilities;->e:Lwl3;
 
     .line 12
     .line 13
-    new-instance v1, Li18;
+    new-instance v1, Lg38;
 
     .line 14
     .line 15
-    const/16 v2, 0x1a
+    const/16 v2, 0x19
 
     .line 16
     .line 17
-    invoke-direct {v1, v2, p0, p1}, Li18;-><init>(BLjava/lang/Object;Z)V
+    invoke-direct {v1, v2, p0, p1}, Lg38;-><init>(BLjava/lang/Object;Z)V
 
     .line 18
     .line 19
     .line 20
-    invoke-virtual {v0, v1}, Lhk3;->b(Ljava/lang/Runnable;)V
+    invoke-virtual {v0, v1}, Lwl3;->b(Ljava/lang/Runnable;)V
 
     .line 21
     .line 22
@@ -739,24 +738,24 @@
 
     .line 21
     .line 22
-    sget-object p0, Lorg/telegram/messenger/Utilities;->e:Lhk3;
+    sget-object p0, Lorg/telegram/messenger/Utilities;->e:Lwl3;
 
     .line 23
     .line 24
-    new-instance v2, Lpbc;
+    new-instance v2, Leye;
 
     .line 25
     .line 26
-    const/16 v3, 0x14
+    const/16 v3, 0x1d
 
     .line 27
     .line 28
-    invoke-direct {v2, v0, v1, v3}, Lpbc;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v2, v0, v1, v3}, Leye;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 29
     .line 30
     .line 31
-    invoke-virtual {p0, v2}, Lhk3;->b(Ljava/lang/Runnable;)V
+    invoke-virtual {p0, v2}, Lwl3;->b(Ljava/lang/Runnable;)V
 
     .line 32
     .line 33
@@ -797,23 +796,23 @@
 
     .line 10
     .line 11
-    sget-object v0, Lorg/telegram/messenger/Utilities;->e:Lhk3;
+    sget-object v0, Lorg/telegram/messenger/Utilities;->e:Lwl3;
 
     .line 12
     .line 13
-    new-instance v1, Leic;
+    new-instance v1, Lm7f;
 
     .line 14
     .line 15
     const/4 v2, 0x1
 
     .line 16
-    invoke-direct {v1, p0, v2}, Leic;-><init>(Landroid/media/AudioManager;B)V
+    invoke-direct {v1, p0, v2}, Lm7f;-><init>(Landroid/media/AudioManager;B)V
 
     .line 17
     .line 18
     .line 19
-    invoke-virtual {v0, v1}, Lhk3;->b(Ljava/lang/Runnable;)V
+    invoke-virtual {v0, v1}, Lwl3;->b(Ljava/lang/Runnable;)V
 
     .line 20
     .line 21

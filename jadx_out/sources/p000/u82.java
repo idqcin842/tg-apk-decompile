@@ -1,66 +1,69 @@
 package p000;
 
-import android.graphics.RectF;
-import android.text.Layout;
-import android.text.StaticLayout;
-import android.text.TextUtils;
+import org.telegram.messenger.ImageReceiver;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class u82 implements Runnable {
+public final class u82 extends ImageReceiver {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f72472a;
+    /* renamed from: Q1 */
+    public final /* synthetic */ byte f74763Q1 = 0;
 
-    /* renamed from: b */
-    public final /* synthetic */ g92 f72473b;
+    /* renamed from: R1 */
+    public final /* synthetic */ g92 f74764R1;
 
-    public /* synthetic */ u82(g92 g92Var, byte b) {
-        this.f72472a = b;
-        this.f72473b = g92Var;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public u82(g92 g92Var) {
+        super(null);
+        this.f74764R1 = g92Var;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        boolean m8761x2;
-        switch (this.f72472a) {
+    @Override // org.telegram.messenger.ImageReceiver, p000.InterfaceC0252dn
+    public final void invalidate() {
+        switch (this.f74763Q1) {
             case 0:
-                a92 a92Var = this.f72473b.f21497hb;
-                if (a92Var != null) {
-                    a92Var.mo566r();
+                super.invalidate();
+                g92 g92Var = this.f74764R1;
+                if (g92Var.f20771F9 || g92Var.f21156f7 || g92Var.m8018o2() || g92Var.m8012n2()) {
+                    g92Var.invalidate();
                     break;
                 }
                 break;
             default:
-                g92 g92Var = this.f72473b;
-                u82 u82Var = g92Var.f21190Lb;
-                w07 w07Var = g92Var.f21282S5;
-                if (w07Var != null && (m8761x2 = g92Var.m8761x2(w07Var)) != g92Var.f21517j3) {
-                    g92Var.f21517j3 = m8761x2;
-                    if (m8761x2) {
-                        w07 w07Var2 = g92Var.f21282S5;
-                        g92Var.f21282S5 = null;
-                        g92Var.mo8758w3(w07Var2, g92Var.f21164K, g92Var.f21089F, g92Var.f21074E, g92Var.f21104G, false);
-                    } else {
-                        AbstractC1097nl.m16744f3(u82Var, 1000L);
-                        g92Var.f21682ub = true;
-                        int m16645M = g92Var.f21434d7 - AbstractC1097nl.m16645M(91.0f);
-                        g92Var.f21474g3 = new StaticLayout(TextUtils.ellipsize(s76.m24195M0(2131753951, null), gkb.f23227H2, m16645M, TextUtils.TruncateAt.END), gkb.f23227H2, m16645M, Layout.Alignment.ALIGN_NORMAL, 1.0f, 0.0f, false);
-                    }
-                }
-                if (!g92Var.f21517j3) {
-                    RectF rectF = g92Var.f21446e4;
-                    g92Var.invalidate(((int) rectF.left) - 5, ((int) rectF.top) - 5, ((int) rectF.right) + 5, ((int) rectF.bottom) + 5);
-                    if (g92Var.f21682ub) {
-                        AbstractC1097nl.m16744f3(u82Var, 1000L);
-                        break;
-                    }
-                } else {
-                    g92Var.invalidate();
-                    g92Var.f21682ub = false;
+                super.invalidate();
+                break;
+        }
+    }
+
+    @Override // org.telegram.messenger.ImageReceiver
+    /* renamed from: q0 */
+    public final void mo18932q0(int[] iArr) {
+        xg8 xg8Var;
+        switch (this.f74763Q1) {
+            case 1:
+                super.mo18932q0(iArr);
+                g92 g92Var = this.f74764R1;
+                int[] iArr2 = g92Var.f21016W0;
+                iArr2[0] = iArr[0];
+                iArr2[1] = iArr[1];
+                int m8796M = AbstractC0361gm.m8796M(6.0f);
+                iArr2[3] = m8796M;
+                iArr2[2] = m8796M;
+                m92 m92Var = g92Var.f20690A2;
+                if (m92Var != null && (xg8Var = m92Var.f42887m) != null) {
+                    xg8Var.f85975b.mo18932q0(iArr2);
                     break;
                 }
                 break;
+            default:
+                super.mo18932q0(iArr);
+                break;
         }
+    }
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public u82(g92 g92Var, g92 g92Var2) {
+        super(g92Var2);
+        this.f74764R1 = g92Var;
     }
 }

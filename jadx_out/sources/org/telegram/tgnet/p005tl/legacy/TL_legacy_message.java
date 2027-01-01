@@ -6,14 +6,21 @@ import org.telegram.tgnet.OutputSerializedData;
 import org.telegram.tgnet.TLObject;
 import org.telegram.tgnet.TLRPC;
 import org.telegram.tgnet.Vector;
-import p000.nw6;
-import p000.y6b;
+import p000.ax6;
+import p000.i4c;
+import p000.l7c;
+import p000.n4c;
+import p000.u6c;
+import p000.wod;
+import p000.xob;
+import p000.z3c;
+import p000.zgc;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
 public class TL_legacy_message {
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     public static class TL_message_layer118 extends TLRPC.TL_message {
         public static final int constructor = -181507201;
 
@@ -29,15 +36,15 @@ public class TL_legacy_message {
             this.from_scheduled = TLObject.hasFlag(this.flags, 262144);
             this.legacy = TLObject.hasFlag(this.flags, TLObject.FLAG_19);
             this.edit_hide = TLObject.hasFlag(this.flags, TLObject.FLAG_21);
-            this.f50286id = inputSerializedData.readInt32(z);
+            this.f52123id = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, 256)) {
-                TLRPC.TL_peerUser tL_peerUser = new TLRPC.TL_peerUser();
-                this.from_id = tL_peerUser;
-                tL_peerUser.user_id = inputSerializedData.readInt32(z);
+                l7c l7cVar = new l7c();
+                this.from_id = l7cVar;
+                l7cVar.user_id = inputSerializedData.readInt32(z);
             }
-            this.peer_id = TLRPC.Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+            this.peer_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
             if (TLObject.hasFlag(this.flags, 4)) {
-                this.fwd_from = TLRPC.MessageFwdHeader.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.fwd_from = z3c.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 2048)) {
                 this.via_bot_id = inputSerializedData.readInt32(z);
@@ -64,7 +71,7 @@ public class TL_legacy_message {
                 this.reply_markup = TLRPC.ReplyMarkup.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 128)) {
-                this.entities = Vector.deserialize(inputSerializedData, new nw6((byte) 6), z);
+                this.entities = Vector.deserialize(inputSerializedData, new ax6((byte) 11), z);
             }
             if (TLObject.hasFlag(this.flags, 1024)) {
                 this.views = inputSerializedData.readInt32(z);
@@ -82,7 +89,7 @@ public class TL_legacy_message {
                 this.grouped_id = inputSerializedData.readInt64(z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_22)) {
-                this.restriction_reason = Vector.deserialize(inputSerializedData, new y6b((byte) 9), z);
+                this.restriction_reason = Vector.deserialize(inputSerializedData, new wod((byte) 15), z);
             }
         }
 
@@ -106,7 +113,7 @@ public class TL_legacy_message {
             int flag8 = TLObject.setFlag(flag7, TLObject.FLAG_21, this.edit_hide);
             this.flags = flag8;
             outputSerializedData.writeInt32(flag8);
-            outputSerializedData.writeInt32(this.f50286id);
+            outputSerializedData.writeInt32(this.f52123id);
             if (TLObject.hasFlag(this.flags, 256)) {
                 outputSerializedData.writeInt32((int) this.from_id.user_id);
             }
@@ -153,7 +160,7 @@ public class TL_legacy_message {
         }
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     public static class TL_message_layer123 extends TLRPC.TL_message {
         public static final int constructor = 1487813065;
 
@@ -170,13 +177,13 @@ public class TL_legacy_message {
             this.legacy = TLObject.hasFlag(this.flags, TLObject.FLAG_19);
             this.edit_hide = TLObject.hasFlag(this.flags, TLObject.FLAG_21);
             this.pinned = TLObject.hasFlag(this.flags, 16777216);
-            this.f50286id = inputSerializedData.readInt32(z);
+            this.f52123id = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, 256)) {
-                this.from_id = TLRPC.Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.from_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
-            this.peer_id = TLRPC.Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+            this.peer_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
             if (TLObject.hasFlag(this.flags, 4)) {
-                this.fwd_from = TLRPC.MessageFwdHeader.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.fwd_from = z3c.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 2048)) {
                 this.via_bot_id = inputSerializedData.readInt32(z);
@@ -200,7 +207,7 @@ public class TL_legacy_message {
                 this.reply_markup = TLRPC.ReplyMarkup.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 128)) {
-                this.entities = Vector.deserialize(inputSerializedData, new nw6((byte) 6), z);
+                this.entities = Vector.deserialize(inputSerializedData, new ax6((byte) 11), z);
             }
             if (TLObject.hasFlag(this.flags, 1024)) {
                 this.views = inputSerializedData.readInt32(z);
@@ -209,7 +216,7 @@ public class TL_legacy_message {
                 this.forwards = inputSerializedData.readInt32(z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_23)) {
-                this.replies = TLRPC.MessageReplies.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.replies = n4c.m17386a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 32768)) {
                 this.edit_date = inputSerializedData.readInt32(z);
@@ -221,7 +228,7 @@ public class TL_legacy_message {
                 this.grouped_id = inputSerializedData.readInt64(z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_22)) {
-                this.restriction_reason = Vector.deserialize(inputSerializedData, new y6b((byte) 9), z);
+                this.restriction_reason = Vector.deserialize(inputSerializedData, new wod((byte) 15), z);
             }
         }
 
@@ -247,7 +254,7 @@ public class TL_legacy_message {
             int flag9 = TLObject.setFlag(flag8, 16777216, this.pinned);
             this.flags = flag9;
             outputSerializedData.writeInt32(flag9);
-            outputSerializedData.writeInt32(this.f50286id);
+            outputSerializedData.writeInt32(this.f52123id);
             if (TLObject.hasFlag(this.flags, 256)) {
                 this.from_id.serializeToStream(outputSerializedData);
             }
@@ -297,7 +304,7 @@ public class TL_legacy_message {
         }
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     public static class TL_message_layer131 extends TLRPC.TL_message {
         public static final int constructor = -1125940270;
 
@@ -314,13 +321,13 @@ public class TL_legacy_message {
             this.legacy = TLObject.hasFlag(this.flags, TLObject.FLAG_19);
             this.edit_hide = TLObject.hasFlag(this.flags, TLObject.FLAG_21);
             this.pinned = TLObject.hasFlag(this.flags, 16777216);
-            this.f50286id = inputSerializedData.readInt32(z);
+            this.f52123id = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, 256)) {
-                this.from_id = TLRPC.Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.from_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
-            this.peer_id = TLRPC.Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+            this.peer_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
             if (TLObject.hasFlag(this.flags, 4)) {
-                this.fwd_from = TLRPC.MessageFwdHeader.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.fwd_from = z3c.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 2048)) {
                 this.via_bot_id = inputSerializedData.readInt32(z);
@@ -344,7 +351,7 @@ public class TL_legacy_message {
                 this.reply_markup = TLRPC.ReplyMarkup.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 128)) {
-                this.entities = Vector.deserialize(inputSerializedData, new nw6((byte) 6), z);
+                this.entities = Vector.deserialize(inputSerializedData, new ax6((byte) 11), z);
             }
             if (TLObject.hasFlag(this.flags, 1024)) {
                 this.views = inputSerializedData.readInt32(z);
@@ -353,7 +360,7 @@ public class TL_legacy_message {
                 this.forwards = inputSerializedData.readInt32(z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_23)) {
-                this.replies = TLRPC.MessageReplies.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.replies = n4c.m17386a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 32768)) {
                 this.edit_date = inputSerializedData.readInt32(z);
@@ -365,7 +372,7 @@ public class TL_legacy_message {
                 this.grouped_id = inputSerializedData.readInt64(z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_22)) {
-                this.restriction_reason = Vector.deserialize(inputSerializedData, new y6b((byte) 9), z);
+                this.restriction_reason = Vector.deserialize(inputSerializedData, new wod((byte) 15), z);
             }
             if (TLObject.hasFlag(this.flags, 33554432)) {
                 this.ttl_period = inputSerializedData.readInt32(z);
@@ -394,7 +401,7 @@ public class TL_legacy_message {
             int flag9 = TLObject.setFlag(flag8, 16777216, this.pinned);
             this.flags = flag9;
             outputSerializedData.writeInt32(flag9);
-            outputSerializedData.writeInt32(this.f50286id);
+            outputSerializedData.writeInt32(this.f52123id);
             if (TLObject.hasFlag(this.flags, 256)) {
                 this.from_id.serializeToStream(outputSerializedData);
             }
@@ -447,7 +454,7 @@ public class TL_legacy_message {
         }
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     public static class TL_message_layer135 extends TLRPC.TL_message {
         public static final int constructor = -2049520670;
 
@@ -465,13 +472,13 @@ public class TL_legacy_message {
             this.edit_hide = TLObject.hasFlag(this.flags, TLObject.FLAG_21);
             this.pinned = TLObject.hasFlag(this.flags, 16777216);
             this.noforwards = TLObject.hasFlag(this.flags, 67108864);
-            this.f50286id = inputSerializedData.readInt32(z);
+            this.f52123id = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, 256)) {
-                this.from_id = TLRPC.Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.from_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
-            this.peer_id = TLRPC.Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+            this.peer_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
             if (TLObject.hasFlag(this.flags, 4)) {
-                this.fwd_from = TLRPC.MessageFwdHeader.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.fwd_from = z3c.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 2048)) {
                 this.via_bot_id = inputSerializedData.readInt64(z);
@@ -495,7 +502,7 @@ public class TL_legacy_message {
                 this.reply_markup = TLRPC.ReplyMarkup.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 128)) {
-                this.entities = Vector.deserialize(inputSerializedData, new nw6((byte) 6), z);
+                this.entities = Vector.deserialize(inputSerializedData, new ax6((byte) 11), z);
             }
             if (TLObject.hasFlag(this.flags, 1024)) {
                 this.views = inputSerializedData.readInt32(z);
@@ -504,7 +511,7 @@ public class TL_legacy_message {
                 this.forwards = inputSerializedData.readInt32(z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_23)) {
-                this.replies = TLRPC.MessageReplies.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.replies = n4c.m17386a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 32768)) {
                 this.edit_date = inputSerializedData.readInt32(z);
@@ -516,7 +523,7 @@ public class TL_legacy_message {
                 this.grouped_id = inputSerializedData.readInt64(z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_22)) {
-                this.restriction_reason = Vector.deserialize(inputSerializedData, new y6b((byte) 9), z);
+                this.restriction_reason = Vector.deserialize(inputSerializedData, new wod((byte) 15), z);
             }
             if (TLObject.hasFlag(this.flags, 33554432)) {
                 this.ttl_period = inputSerializedData.readInt32(z);
@@ -547,7 +554,7 @@ public class TL_legacy_message {
             int flag10 = TLObject.setFlag(flag9, 67108864, this.noforwards);
             this.flags = flag10;
             outputSerializedData.writeInt32(flag10);
-            outputSerializedData.writeInt32(this.f50286id);
+            outputSerializedData.writeInt32(this.f52123id);
             if (TLObject.hasFlag(this.flags, 256)) {
                 this.from_id.serializeToStream(outputSerializedData);
             }
@@ -600,7 +607,7 @@ public class TL_legacy_message {
         }
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     public static class TL_message_layer169 extends TLRPC.TL_message {
         public static final int constructor = 940666592;
 
@@ -619,13 +626,13 @@ public class TL_legacy_message {
             this.pinned = TLObject.hasFlag(this.flags, 16777216);
             this.noforwards = TLObject.hasFlag(this.flags, 67108864);
             this.invert_media = TLObject.hasFlag(this.flags, TLObject.FLAG_27);
-            this.f50286id = inputSerializedData.readInt32(z);
+            this.f52123id = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, 256)) {
-                this.from_id = TLRPC.Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.from_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
-            this.peer_id = TLRPC.Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+            this.peer_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
             if (TLObject.hasFlag(this.flags, 4)) {
-                this.fwd_from = TLRPC.MessageFwdHeader.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.fwd_from = z3c.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 2048)) {
                 this.via_bot_id = inputSerializedData.readInt64(z);
@@ -649,7 +656,7 @@ public class TL_legacy_message {
                 this.reply_markup = TLRPC.ReplyMarkup.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 128)) {
-                this.entities = Vector.deserialize(inputSerializedData, new nw6((byte) 6), z);
+                this.entities = Vector.deserialize(inputSerializedData, new ax6((byte) 11), z);
             }
             if (TLObject.hasFlag(this.flags, 1024)) {
                 this.views = inputSerializedData.readInt32(z);
@@ -658,7 +665,7 @@ public class TL_legacy_message {
                 this.forwards = inputSerializedData.readInt32(z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_23)) {
-                this.replies = TLRPC.MessageReplies.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.replies = n4c.m17386a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 32768)) {
                 this.edit_date = inputSerializedData.readInt32(z);
@@ -670,10 +677,10 @@ public class TL_legacy_message {
                 this.grouped_id = inputSerializedData.readInt64(z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_20)) {
-                this.reactions = TLRPC.MessageReactions.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.reactions = i4c.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_22)) {
-                this.restriction_reason = Vector.deserialize(inputSerializedData, new y6b((byte) 9), z);
+                this.restriction_reason = Vector.deserialize(inputSerializedData, new wod((byte) 15), z);
             }
             if (TLObject.hasFlag(this.flags, 33554432)) {
                 this.ttl_period = inputSerializedData.readInt32(z);
@@ -706,7 +713,7 @@ public class TL_legacy_message {
             int flag11 = TLObject.setFlag(flag10, TLObject.FLAG_27, this.invert_media);
             this.flags = flag11;
             outputSerializedData.writeInt32(flag11);
-            outputSerializedData.writeInt32(this.f50286id);
+            outputSerializedData.writeInt32(this.f52123id);
             if (TLObject.hasFlag(this.flags, 256)) {
                 this.from_id.serializeToStream(outputSerializedData);
             }
@@ -762,7 +769,7 @@ public class TL_legacy_message {
         }
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     public static class TL_message_layer173 extends TLRPC.TL_message {
         public static final int constructor = 1992213009;
 
@@ -781,16 +788,16 @@ public class TL_legacy_message {
             this.pinned = TLObject.hasFlag(this.flags, 16777216);
             this.noforwards = TLObject.hasFlag(this.flags, 67108864);
             this.invert_media = TLObject.hasFlag(this.flags, TLObject.FLAG_27);
-            this.f50286id = inputSerializedData.readInt32(z);
+            this.f52123id = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, 256)) {
-                this.from_id = TLRPC.Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.from_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
-            this.peer_id = TLRPC.Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+            this.peer_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_28)) {
-                this.saved_peer_id = TLRPC.Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.saved_peer_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 4)) {
-                this.fwd_from = TLRPC.MessageFwdHeader.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.fwd_from = z3c.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 2048)) {
                 this.via_bot_id = inputSerializedData.readInt64(z);
@@ -814,7 +821,7 @@ public class TL_legacy_message {
                 this.reply_markup = TLRPC.ReplyMarkup.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 128)) {
-                this.entities = Vector.deserialize(inputSerializedData, new nw6((byte) 6), z);
+                this.entities = Vector.deserialize(inputSerializedData, new ax6((byte) 11), z);
             }
             if (TLObject.hasFlag(this.flags, 1024)) {
                 this.views = inputSerializedData.readInt32(z);
@@ -823,7 +830,7 @@ public class TL_legacy_message {
                 this.forwards = inputSerializedData.readInt32(z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_23)) {
-                this.replies = TLRPC.MessageReplies.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.replies = n4c.m17386a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 32768)) {
                 this.edit_date = inputSerializedData.readInt32(z);
@@ -835,10 +842,10 @@ public class TL_legacy_message {
                 this.grouped_id = inputSerializedData.readInt64(z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_20)) {
-                this.reactions = TLRPC.MessageReactions.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.reactions = i4c.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_22)) {
-                this.restriction_reason = Vector.deserialize(inputSerializedData, new y6b((byte) 9), z);
+                this.restriction_reason = Vector.deserialize(inputSerializedData, new wod((byte) 15), z);
             }
             if (TLObject.hasFlag(this.flags, 33554432)) {
                 this.ttl_period = inputSerializedData.readInt32(z);
@@ -871,7 +878,7 @@ public class TL_legacy_message {
             int flag11 = TLObject.setFlag(flag10, TLObject.FLAG_27, this.invert_media);
             this.flags = flag11;
             outputSerializedData.writeInt32(flag11);
-            outputSerializedData.writeInt32(this.f50286id);
+            outputSerializedData.writeInt32(this.f52123id);
             if (TLObject.hasFlag(this.flags, 256)) {
                 this.from_id.serializeToStream(outputSerializedData);
             }
@@ -930,7 +937,7 @@ public class TL_legacy_message {
         }
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     public static class TL_message_layer175 extends TLRPC.TL_message {
         public static final int constructor = 508332649;
 
@@ -949,19 +956,19 @@ public class TL_legacy_message {
             this.pinned = TLObject.hasFlag(this.flags, 16777216);
             this.noforwards = TLObject.hasFlag(this.flags, 67108864);
             this.invert_media = TLObject.hasFlag(this.flags, TLObject.FLAG_27);
-            this.f50286id = inputSerializedData.readInt32(z);
+            this.f52123id = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, 256)) {
-                this.from_id = TLRPC.Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.from_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_29)) {
                 this.from_boosts_applied = inputSerializedData.readInt32(z);
             }
-            this.peer_id = TLRPC.Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+            this.peer_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_28)) {
-                this.saved_peer_id = TLRPC.Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.saved_peer_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 4)) {
-                this.fwd_from = TLRPC.MessageFwdHeader.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.fwd_from = z3c.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 2048)) {
                 this.via_bot_id = inputSerializedData.readInt64(z);
@@ -985,7 +992,7 @@ public class TL_legacy_message {
                 this.reply_markup = TLRPC.ReplyMarkup.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 128)) {
-                this.entities = Vector.deserialize(inputSerializedData, new nw6((byte) 6), z);
+                this.entities = Vector.deserialize(inputSerializedData, new ax6((byte) 11), z);
             }
             if (TLObject.hasFlag(this.flags, 1024)) {
                 this.views = inputSerializedData.readInt32(z);
@@ -994,7 +1001,7 @@ public class TL_legacy_message {
                 this.forwards = inputSerializedData.readInt32(z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_23)) {
-                this.replies = TLRPC.MessageReplies.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.replies = n4c.m17386a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 32768)) {
                 this.edit_date = inputSerializedData.readInt32(z);
@@ -1006,10 +1013,10 @@ public class TL_legacy_message {
                 this.grouped_id = inputSerializedData.readInt64(z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_20)) {
-                this.reactions = TLRPC.MessageReactions.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.reactions = i4c.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_22)) {
-                this.restriction_reason = Vector.deserialize(inputSerializedData, new y6b((byte) 9), z);
+                this.restriction_reason = Vector.deserialize(inputSerializedData, new wod((byte) 15), z);
             }
             if (TLObject.hasFlag(this.flags, 33554432)) {
                 this.ttl_period = inputSerializedData.readInt32(z);
@@ -1042,7 +1049,7 @@ public class TL_legacy_message {
             int flag11 = TLObject.setFlag(flag10, TLObject.FLAG_27, this.invert_media);
             this.flags = flag11;
             outputSerializedData.writeInt32(flag11);
-            outputSerializedData.writeInt32(this.f50286id);
+            outputSerializedData.writeInt32(this.f52123id);
             if (TLObject.hasFlag(this.flags, 256)) {
                 this.from_id.serializeToStream(outputSerializedData);
             }
@@ -1104,7 +1111,7 @@ public class TL_legacy_message {
         }
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     public static class TL_message_layer176 extends TLRPC.TL_message {
         public static final int constructor = -1502839044;
 
@@ -1123,19 +1130,19 @@ public class TL_legacy_message {
             this.pinned = TLObject.hasFlag(this.flags, 16777216);
             this.noforwards = TLObject.hasFlag(this.flags, 67108864);
             this.invert_media = TLObject.hasFlag(this.flags, TLObject.FLAG_27);
-            this.f50286id = inputSerializedData.readInt32(z);
+            this.f52123id = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, 256)) {
-                this.from_id = TLRPC.Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.from_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_29)) {
                 this.from_boosts_applied = inputSerializedData.readInt32(z);
             }
-            this.peer_id = TLRPC.Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+            this.peer_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_28)) {
-                this.saved_peer_id = TLRPC.Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.saved_peer_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 4)) {
-                this.fwd_from = TLRPC.MessageFwdHeader.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.fwd_from = z3c.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 2048)) {
                 this.via_bot_id = inputSerializedData.readInt64(z);
@@ -1159,7 +1166,7 @@ public class TL_legacy_message {
                 this.reply_markup = TLRPC.ReplyMarkup.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 128)) {
-                this.entities = Vector.deserialize(inputSerializedData, new nw6((byte) 6), z);
+                this.entities = Vector.deserialize(inputSerializedData, new ax6((byte) 11), z);
             }
             if (TLObject.hasFlag(this.flags, 1024)) {
                 this.views = inputSerializedData.readInt32(z);
@@ -1168,7 +1175,7 @@ public class TL_legacy_message {
                 this.forwards = inputSerializedData.readInt32(z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_23)) {
-                this.replies = TLRPC.MessageReplies.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.replies = n4c.m17386a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 32768)) {
                 this.edit_date = inputSerializedData.readInt32(z);
@@ -1180,10 +1187,10 @@ public class TL_legacy_message {
                 this.grouped_id = inputSerializedData.readInt64(z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_20)) {
-                this.reactions = TLRPC.MessageReactions.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.reactions = i4c.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_22)) {
-                this.restriction_reason = Vector.deserialize(inputSerializedData, new y6b((byte) 9), z);
+                this.restriction_reason = Vector.deserialize(inputSerializedData, new wod((byte) 15), z);
             }
             if (TLObject.hasFlag(this.flags, 33554432)) {
                 this.ttl_period = inputSerializedData.readInt32(z);
@@ -1219,7 +1226,7 @@ public class TL_legacy_message {
             int flag11 = TLObject.setFlag(flag10, TLObject.FLAG_27, this.invert_media);
             this.flags = flag11;
             outputSerializedData.writeInt32(flag11);
-            outputSerializedData.writeInt32(this.f50286id);
+            outputSerializedData.writeInt32(this.f52123id);
             if (TLObject.hasFlag(this.flags, 256)) {
                 this.from_id.serializeToStream(outputSerializedData);
             }
@@ -1284,7 +1291,7 @@ public class TL_legacy_message {
         }
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     public static class TL_message_layer179 extends TLRPC.TL_message {
         public static final int constructor = 592953125;
 
@@ -1306,19 +1313,19 @@ public class TL_legacy_message {
             int readInt322 = inputSerializedData.readInt32(z);
             this.flags2 = readInt322;
             this.offline = TLObject.hasFlag(readInt322, 2);
-            this.f50286id = inputSerializedData.readInt32(z);
+            this.f52123id = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, 256)) {
-                this.from_id = TLRPC.Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.from_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_29)) {
                 this.from_boosts_applied = inputSerializedData.readInt32(z);
             }
-            this.peer_id = TLRPC.Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+            this.peer_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_28)) {
-                this.saved_peer_id = TLRPC.Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.saved_peer_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 4)) {
-                this.fwd_from = TLRPC.MessageFwdHeader.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.fwd_from = z3c.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 2048)) {
                 this.via_bot_id = inputSerializedData.readInt64(z);
@@ -1345,7 +1352,7 @@ public class TL_legacy_message {
                 this.reply_markup = TLRPC.ReplyMarkup.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 128)) {
-                this.entities = Vector.deserialize(inputSerializedData, new nw6((byte) 6), z);
+                this.entities = Vector.deserialize(inputSerializedData, new ax6((byte) 11), z);
             }
             if (TLObject.hasFlag(this.flags, 1024)) {
                 this.views = inputSerializedData.readInt32(z);
@@ -1354,7 +1361,7 @@ public class TL_legacy_message {
                 this.forwards = inputSerializedData.readInt32(z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_23)) {
-                this.replies = TLRPC.MessageReplies.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.replies = n4c.m17386a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 32768)) {
                 this.edit_date = inputSerializedData.readInt32(z);
@@ -1366,10 +1373,10 @@ public class TL_legacy_message {
                 this.grouped_id = inputSerializedData.readInt64(z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_20)) {
-                this.reactions = TLRPC.MessageReactions.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.reactions = i4c.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_22)) {
-                this.restriction_reason = Vector.deserialize(inputSerializedData, new y6b((byte) 9), z);
+                this.restriction_reason = Vector.deserialize(inputSerializedData, new wod((byte) 15), z);
             }
             if (TLObject.hasFlag(this.flags, 33554432)) {
                 this.ttl_period = inputSerializedData.readInt32(z);
@@ -1408,7 +1415,7 @@ public class TL_legacy_message {
             int flag12 = TLObject.setFlag(this.flags2, 2, this.offline);
             this.flags2 = flag12;
             outputSerializedData.writeInt32(flag12);
-            outputSerializedData.writeInt32(this.f50286id);
+            outputSerializedData.writeInt32(this.f52123id);
             if (TLObject.hasFlag(this.flags, 256)) {
                 this.from_id.serializeToStream(outputSerializedData);
             }
@@ -1476,7 +1483,7 @@ public class TL_legacy_message {
         }
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     public static class TL_message_layer180 extends TLRPC.TL_message {
         public static final int constructor = -1109353426;
 
@@ -1498,19 +1505,19 @@ public class TL_legacy_message {
             int readInt322 = inputSerializedData.readInt32(z);
             this.flags2 = readInt322;
             this.offline = TLObject.hasFlag(readInt322, 2);
-            this.f50286id = inputSerializedData.readInt32(z);
+            this.f52123id = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, 256)) {
-                this.from_id = TLRPC.Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.from_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_29)) {
                 this.from_boosts_applied = inputSerializedData.readInt32(z);
             }
-            this.peer_id = TLRPC.Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+            this.peer_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_28)) {
-                this.saved_peer_id = TLRPC.Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.saved_peer_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 4)) {
-                this.fwd_from = TLRPC.MessageFwdHeader.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.fwd_from = z3c.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 2048)) {
                 this.via_bot_id = inputSerializedData.readInt64(z);
@@ -1537,7 +1544,7 @@ public class TL_legacy_message {
                 this.reply_markup = TLRPC.ReplyMarkup.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 128)) {
-                this.entities = Vector.deserialize(inputSerializedData, new nw6((byte) 6), z);
+                this.entities = Vector.deserialize(inputSerializedData, new ax6((byte) 11), z);
             }
             if (TLObject.hasFlag(this.flags, 1024)) {
                 this.views = inputSerializedData.readInt32(z);
@@ -1546,7 +1553,7 @@ public class TL_legacy_message {
                 this.forwards = inputSerializedData.readInt32(z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_23)) {
-                this.replies = TLRPC.MessageReplies.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.replies = n4c.m17386a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 32768)) {
                 this.edit_date = inputSerializedData.readInt32(z);
@@ -1558,10 +1565,10 @@ public class TL_legacy_message {
                 this.grouped_id = inputSerializedData.readInt64(z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_20)) {
-                this.reactions = TLRPC.MessageReactions.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.reactions = i4c.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_22)) {
-                this.restriction_reason = Vector.deserialize(inputSerializedData, new y6b((byte) 9), z);
+                this.restriction_reason = Vector.deserialize(inputSerializedData, new wod((byte) 15), z);
             }
             if (TLObject.hasFlag(this.flags, 33554432)) {
                 this.ttl_period = inputSerializedData.readInt32(z);
@@ -1603,7 +1610,7 @@ public class TL_legacy_message {
             int flag12 = TLObject.setFlag(this.flags2, 2, this.offline);
             this.flags2 = flag12;
             outputSerializedData.writeInt32(flag12);
-            outputSerializedData.writeInt32(this.f50286id);
+            outputSerializedData.writeInt32(this.f52123id);
             if (TLObject.hasFlag(this.flags, 256)) {
                 this.from_id.serializeToStream(outputSerializedData);
             }
@@ -1674,7 +1681,7 @@ public class TL_legacy_message {
         }
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     public static class TL_message_layer195 extends TLRPC.TL_message {
         public static final int constructor = -1808510398;
 
@@ -1697,19 +1704,19 @@ public class TL_legacy_message {
             this.flags2 = readInt322;
             this.offline = TLObject.hasFlag(readInt322, 2);
             this.video_processing_pending = TLObject.hasFlag(this.flags2, 16);
-            this.f50286id = inputSerializedData.readInt32(z);
+            this.f52123id = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, 256)) {
-                this.from_id = TLRPC.Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.from_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_29)) {
                 this.from_boosts_applied = inputSerializedData.readInt32(z);
             }
-            this.peer_id = TLRPC.Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+            this.peer_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_28)) {
-                this.saved_peer_id = TLRPC.Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.saved_peer_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 4)) {
-                this.fwd_from = TLRPC.MessageFwdHeader.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.fwd_from = z3c.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 2048)) {
                 this.via_bot_id = inputSerializedData.readInt64(z);
@@ -1736,7 +1743,7 @@ public class TL_legacy_message {
                 this.reply_markup = TLRPC.ReplyMarkup.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 128)) {
-                this.entities = Vector.deserialize(inputSerializedData, new nw6((byte) 6), z);
+                this.entities = Vector.deserialize(inputSerializedData, new ax6((byte) 11), z);
             }
             if (TLObject.hasFlag(this.flags, 1024)) {
                 this.views = inputSerializedData.readInt32(z);
@@ -1745,7 +1752,7 @@ public class TL_legacy_message {
                 this.forwards = inputSerializedData.readInt32(z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_23)) {
-                this.replies = TLRPC.MessageReplies.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.replies = n4c.m17386a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 32768)) {
                 this.edit_date = inputSerializedData.readInt32(z);
@@ -1757,10 +1764,10 @@ public class TL_legacy_message {
                 this.grouped_id = inputSerializedData.readInt64(z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_20)) {
-                this.reactions = TLRPC.MessageReactions.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.reactions = i4c.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_22)) {
-                this.restriction_reason = Vector.deserialize(inputSerializedData, new y6b((byte) 9), z);
+                this.restriction_reason = Vector.deserialize(inputSerializedData, new wod((byte) 15), z);
             }
             if (TLObject.hasFlag(this.flags, 33554432)) {
                 this.ttl_period = inputSerializedData.readInt32(z);
@@ -1772,7 +1779,7 @@ public class TL_legacy_message {
                 this.effect = inputSerializedData.readInt64(z);
             }
             if (TLObject.hasFlag(this.flags2, 8)) {
-                this.factcheck = TLRPC.TL_factCheck.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.factcheck = xob.m32133a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
         }
 
@@ -1807,7 +1814,7 @@ public class TL_legacy_message {
             int flag13 = TLObject.setFlag(flag12, 16, this.video_processing_pending);
             this.flags2 = flag13;
             outputSerializedData.writeInt32(flag13);
-            outputSerializedData.writeInt32(this.f50286id);
+            outputSerializedData.writeInt32(this.f52123id);
             if (TLObject.hasFlag(this.flags, 256)) {
                 this.from_id.serializeToStream(outputSerializedData);
             }
@@ -1881,7 +1888,7 @@ public class TL_legacy_message {
         }
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     public static class TL_message_layer199 extends TLRPC.TL_message {
         public static final int constructor = -1761756183;
 
@@ -1904,19 +1911,19 @@ public class TL_legacy_message {
             this.flags2 = readInt322;
             this.offline = TLObject.hasFlag(readInt322, 2);
             this.video_processing_pending = TLObject.hasFlag(this.flags2, 16);
-            this.f50286id = inputSerializedData.readInt32(z);
+            this.f52123id = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, 256)) {
-                this.from_id = TLRPC.Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.from_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_29)) {
                 this.from_boosts_applied = inputSerializedData.readInt32(z);
             }
-            this.peer_id = TLRPC.Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+            this.peer_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_28)) {
-                this.saved_peer_id = TLRPC.Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.saved_peer_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 4)) {
-                this.fwd_from = TLRPC.MessageFwdHeader.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.fwd_from = z3c.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 2048)) {
                 this.via_bot_id = inputSerializedData.readInt64(z);
@@ -1943,7 +1950,7 @@ public class TL_legacy_message {
                 this.reply_markup = TLRPC.ReplyMarkup.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 128)) {
-                this.entities = Vector.deserialize(inputSerializedData, new nw6((byte) 6), z);
+                this.entities = Vector.deserialize(inputSerializedData, new ax6((byte) 11), z);
             }
             if (TLObject.hasFlag(this.flags, 1024)) {
                 this.views = inputSerializedData.readInt32(z);
@@ -1952,7 +1959,7 @@ public class TL_legacy_message {
                 this.forwards = inputSerializedData.readInt32(z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_23)) {
-                this.replies = TLRPC.MessageReplies.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.replies = n4c.m17386a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 32768)) {
                 this.edit_date = inputSerializedData.readInt32(z);
@@ -1964,10 +1971,10 @@ public class TL_legacy_message {
                 this.grouped_id = inputSerializedData.readInt64(z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_20)) {
-                this.reactions = TLRPC.MessageReactions.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.reactions = i4c.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_22)) {
-                this.restriction_reason = Vector.deserialize(inputSerializedData, new y6b((byte) 9), z);
+                this.restriction_reason = Vector.deserialize(inputSerializedData, new wod((byte) 15), z);
             }
             if (TLObject.hasFlag(this.flags, 33554432)) {
                 this.ttl_period = inputSerializedData.readInt32(z);
@@ -1979,7 +1986,7 @@ public class TL_legacy_message {
                 this.effect = inputSerializedData.readInt64(z);
             }
             if (TLObject.hasFlag(this.flags2, 8)) {
-                this.factcheck = TLRPC.TL_factCheck.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.factcheck = xob.m32133a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags2, 32)) {
                 this.report_delivery_until_date = inputSerializedData.readInt32(z);
@@ -2017,7 +2024,7 @@ public class TL_legacy_message {
             int flag13 = TLObject.setFlag(flag12, 16, this.video_processing_pending);
             this.flags2 = flag13;
             outputSerializedData.writeInt32(flag13);
-            outputSerializedData.writeInt32(this.f50286id);
+            outputSerializedData.writeInt32(this.f52123id);
             if (TLObject.hasFlag(this.flags, 256)) {
                 this.from_id.serializeToStream(outputSerializedData);
             }
@@ -2094,7 +2101,7 @@ public class TL_legacy_message {
         }
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     public static class TL_message_layer205 extends TLRPC.TL_message {
         public static final int constructor = -356721331;
 
@@ -2117,19 +2124,19 @@ public class TL_legacy_message {
             this.flags2 = readInt322;
             this.offline = TLObject.hasFlag(readInt322, 2);
             this.video_processing_pending = TLObject.hasFlag(this.flags2, 16);
-            this.f50286id = inputSerializedData.readInt32(z);
+            this.f52123id = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, 256)) {
-                this.from_id = TLRPC.Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.from_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_29)) {
                 this.from_boosts_applied = inputSerializedData.readInt32(z);
             }
-            this.peer_id = TLRPC.Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+            this.peer_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_28)) {
-                this.saved_peer_id = TLRPC.Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.saved_peer_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 4)) {
-                this.fwd_from = TLRPC.MessageFwdHeader.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.fwd_from = z3c.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 2048)) {
                 this.via_bot_id = inputSerializedData.readInt64(z);
@@ -2156,7 +2163,7 @@ public class TL_legacy_message {
                 this.reply_markup = TLRPC.ReplyMarkup.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 128)) {
-                this.entities = Vector.deserialize(inputSerializedData, new nw6((byte) 6), z);
+                this.entities = Vector.deserialize(inputSerializedData, new ax6((byte) 11), z);
             }
             if (TLObject.hasFlag(this.flags, 1024)) {
                 this.views = inputSerializedData.readInt32(z);
@@ -2165,7 +2172,7 @@ public class TL_legacy_message {
                 this.forwards = inputSerializedData.readInt32(z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_23)) {
-                this.replies = TLRPC.MessageReplies.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.replies = n4c.m17386a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 32768)) {
                 this.edit_date = inputSerializedData.readInt32(z);
@@ -2177,10 +2184,10 @@ public class TL_legacy_message {
                 this.grouped_id = inputSerializedData.readInt64(z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_20)) {
-                this.reactions = TLRPC.MessageReactions.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.reactions = i4c.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_22)) {
-                this.restriction_reason = Vector.deserialize(inputSerializedData, new y6b((byte) 9), z);
+                this.restriction_reason = Vector.deserialize(inputSerializedData, new wod((byte) 15), z);
             }
             if (TLObject.hasFlag(this.flags, 33554432)) {
                 this.ttl_period = inputSerializedData.readInt32(z);
@@ -2192,7 +2199,7 @@ public class TL_legacy_message {
                 this.effect = inputSerializedData.readInt64(z);
             }
             if (TLObject.hasFlag(this.flags2, 8)) {
-                this.factcheck = TLRPC.TL_factCheck.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.factcheck = xob.m32133a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags2, 32)) {
                 this.report_delivery_until_date = inputSerializedData.readInt32(z);
@@ -2233,7 +2240,7 @@ public class TL_legacy_message {
             int flag13 = TLObject.setFlag(flag12, 16, this.video_processing_pending);
             this.flags2 = flag13;
             outputSerializedData.writeInt32(flag13);
-            outputSerializedData.writeInt32(this.f50286id);
+            outputSerializedData.writeInt32(this.f52123id);
             if (TLObject.hasFlag(this.flags, 256)) {
                 this.from_id.serializeToStream(outputSerializedData);
             }
@@ -2313,7 +2320,7 @@ public class TL_legacy_message {
         }
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     public static class TL_message_layer216 extends TLRPC.TL_message {
         public static final int constructor = -1743401272;
 
@@ -2338,19 +2345,19 @@ public class TL_legacy_message {
             this.video_processing_pending = TLObject.hasFlag(this.flags2, 16);
             this.paid_suggested_post_stars = TLObject.hasFlag(this.flags2, 256);
             this.paid_suggested_post_ton = TLObject.hasFlag(this.flags2, 512);
-            this.f50286id = inputSerializedData.readInt32(z);
+            this.f52123id = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, 256)) {
-                this.from_id = TLRPC.Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.from_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_29)) {
                 this.from_boosts_applied = inputSerializedData.readInt32(z);
             }
-            this.peer_id = TLRPC.Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+            this.peer_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_28)) {
-                this.saved_peer_id = TLRPC.Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.saved_peer_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 4)) {
-                this.fwd_from = TLRPC.MessageFwdHeader.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.fwd_from = z3c.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 2048)) {
                 this.via_bot_id = inputSerializedData.readInt64(z);
@@ -2377,7 +2384,7 @@ public class TL_legacy_message {
                 this.reply_markup = TLRPC.ReplyMarkup.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 128)) {
-                this.entities = Vector.deserialize(inputSerializedData, new nw6((byte) 6), z);
+                this.entities = Vector.deserialize(inputSerializedData, new ax6((byte) 11), z);
             }
             if (TLObject.hasFlag(this.flags, 1024)) {
                 this.views = inputSerializedData.readInt32(z);
@@ -2386,7 +2393,7 @@ public class TL_legacy_message {
                 this.forwards = inputSerializedData.readInt32(z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_23)) {
-                this.replies = TLRPC.MessageReplies.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.replies = n4c.m17386a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 32768)) {
                 this.edit_date = inputSerializedData.readInt32(z);
@@ -2398,10 +2405,10 @@ public class TL_legacy_message {
                 this.grouped_id = inputSerializedData.readInt64(z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_20)) {
-                this.reactions = TLRPC.MessageReactions.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.reactions = i4c.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_22)) {
-                this.restriction_reason = Vector.deserialize(inputSerializedData, new y6b((byte) 9), z);
+                this.restriction_reason = Vector.deserialize(inputSerializedData, new wod((byte) 15), z);
             }
             if (TLObject.hasFlag(this.flags, 33554432)) {
                 this.ttl_period = inputSerializedData.readInt32(z);
@@ -2413,7 +2420,7 @@ public class TL_legacy_message {
                 this.effect = inputSerializedData.readInt64(z);
             }
             if (TLObject.hasFlag(this.flags2, 8)) {
-                this.factcheck = TLRPC.TL_factCheck.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.factcheck = xob.m32133a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags2, 32)) {
                 this.report_delivery_until_date = inputSerializedData.readInt32(z);
@@ -2422,7 +2429,7 @@ public class TL_legacy_message {
                 this.paid_message_stars = inputSerializedData.readInt64(z);
             }
             if (TLObject.hasFlag(this.flags2, 128)) {
-                this.suggested_post = TLRPC.SuggestedPost.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.suggested_post = zgc.m34075a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
         }
 
@@ -2463,7 +2470,7 @@ public class TL_legacy_message {
             int flag16 = TLObject.setFlag(flag15, 512, this.paid_suggested_post_ton);
             this.flags2 = flag16;
             outputSerializedData.writeInt32(flag16);
-            outputSerializedData.writeInt32(this.f50286id);
+            outputSerializedData.writeInt32(this.f52123id);
             if (TLObject.hasFlag(this.flags, 256)) {
                 this.from_id.serializeToStream(outputSerializedData);
             }
@@ -2546,7 +2553,7 @@ public class TL_legacy_message {
         }
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     public static class TL_message_layer220 extends TLRPC.TL_message {
         public static final int constructor = -1188071729;
 
@@ -2571,19 +2578,19 @@ public class TL_legacy_message {
             this.video_processing_pending = TLObject.hasFlag(this.flags2, 16);
             this.paid_suggested_post_stars = TLObject.hasFlag(this.flags2, 256);
             this.paid_suggested_post_ton = TLObject.hasFlag(this.flags2, 512);
-            this.f50286id = inputSerializedData.readInt32(z);
+            this.f52123id = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, 256)) {
-                this.from_id = TLRPC.Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.from_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_29)) {
                 this.from_boosts_applied = inputSerializedData.readInt32(z);
             }
-            this.peer_id = TLRPC.Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+            this.peer_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_28)) {
-                this.saved_peer_id = TLRPC.Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.saved_peer_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 4)) {
-                this.fwd_from = TLRPC.MessageFwdHeader.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.fwd_from = z3c.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 2048)) {
                 this.via_bot_id = inputSerializedData.readInt64(z);
@@ -2610,7 +2617,7 @@ public class TL_legacy_message {
                 this.reply_markup = TLRPC.ReplyMarkup.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 128)) {
-                this.entities = Vector.deserialize(inputSerializedData, new nw6((byte) 6), z);
+                this.entities = Vector.deserialize(inputSerializedData, new ax6((byte) 11), z);
             }
             if (TLObject.hasFlag(this.flags, 1024)) {
                 this.views = inputSerializedData.readInt32(z);
@@ -2619,7 +2626,7 @@ public class TL_legacy_message {
                 this.forwards = inputSerializedData.readInt32(z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_23)) {
-                this.replies = TLRPC.MessageReplies.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.replies = n4c.m17386a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 32768)) {
                 this.edit_date = inputSerializedData.readInt32(z);
@@ -2631,10 +2638,10 @@ public class TL_legacy_message {
                 this.grouped_id = inputSerializedData.readInt64(z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_20)) {
-                this.reactions = TLRPC.MessageReactions.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.reactions = i4c.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_22)) {
-                this.restriction_reason = Vector.deserialize(inputSerializedData, new y6b((byte) 9), z);
+                this.restriction_reason = Vector.deserialize(inputSerializedData, new wod((byte) 15), z);
             }
             if (TLObject.hasFlag(this.flags, 33554432)) {
                 this.ttl_period = inputSerializedData.readInt32(z);
@@ -2646,7 +2653,7 @@ public class TL_legacy_message {
                 this.effect = inputSerializedData.readInt64(z);
             }
             if (TLObject.hasFlag(this.flags2, 8)) {
-                this.factcheck = TLRPC.TL_factCheck.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.factcheck = xob.m32133a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags2, 32)) {
                 this.report_delivery_until_date = inputSerializedData.readInt32(z);
@@ -2655,7 +2662,7 @@ public class TL_legacy_message {
                 this.paid_message_stars = inputSerializedData.readInt64(z);
             }
             if (TLObject.hasFlag(this.flags2, 128)) {
-                this.suggested_post = TLRPC.SuggestedPost.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.suggested_post = zgc.m34075a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags2, 1024)) {
                 this.schedule_repeat_period = inputSerializedData.readInt32(z);
@@ -2699,7 +2706,7 @@ public class TL_legacy_message {
             int flag16 = TLObject.setFlag(flag15, 512, this.paid_suggested_post_ton);
             this.flags2 = flag16;
             outputSerializedData.writeInt32(flag16);
-            outputSerializedData.writeInt32(this.f50286id);
+            outputSerializedData.writeInt32(this.f52123id);
             if (TLObject.hasFlag(this.flags, 256)) {
                 this.from_id.serializeToStream(outputSerializedData);
             }
@@ -2785,7 +2792,7 @@ public class TL_legacy_message {
         }
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     public static class TL_message_layer222 extends TLRPC.TL_message {
         public static final int constructor = -1665888023;
 
@@ -2810,19 +2817,19 @@ public class TL_legacy_message {
             this.video_processing_pending = TLObject.hasFlag(this.flags2, 16);
             this.paid_suggested_post_stars = TLObject.hasFlag(this.flags2, 256);
             this.paid_suggested_post_ton = TLObject.hasFlag(this.flags2, 512);
-            this.f50286id = inputSerializedData.readInt32(z);
+            this.f52123id = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, 256)) {
-                this.from_id = TLRPC.Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.from_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_29)) {
                 this.from_boosts_applied = inputSerializedData.readInt32(z);
             }
-            this.peer_id = TLRPC.Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+            this.peer_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_28)) {
-                this.saved_peer_id = TLRPC.Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.saved_peer_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 4)) {
-                this.fwd_from = TLRPC.MessageFwdHeader.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.fwd_from = z3c.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 2048)) {
                 this.via_bot_id = inputSerializedData.readInt64(z);
@@ -2849,7 +2856,7 @@ public class TL_legacy_message {
                 this.reply_markup = TLRPC.ReplyMarkup.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 128)) {
-                this.entities = Vector.deserialize(inputSerializedData, new nw6((byte) 6), z);
+                this.entities = Vector.deserialize(inputSerializedData, new ax6((byte) 11), z);
             }
             if (TLObject.hasFlag(this.flags, 1024)) {
                 this.views = inputSerializedData.readInt32(z);
@@ -2858,7 +2865,7 @@ public class TL_legacy_message {
                 this.forwards = inputSerializedData.readInt32(z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_23)) {
-                this.replies = TLRPC.MessageReplies.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.replies = n4c.m17386a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 32768)) {
                 this.edit_date = inputSerializedData.readInt32(z);
@@ -2870,10 +2877,10 @@ public class TL_legacy_message {
                 this.grouped_id = inputSerializedData.readInt64(z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_20)) {
-                this.reactions = TLRPC.MessageReactions.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.reactions = i4c.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_22)) {
-                this.restriction_reason = Vector.deserialize(inputSerializedData, new y6b((byte) 9), z);
+                this.restriction_reason = Vector.deserialize(inputSerializedData, new wod((byte) 15), z);
             }
             if (TLObject.hasFlag(this.flags, 33554432)) {
                 this.ttl_period = inputSerializedData.readInt32(z);
@@ -2885,7 +2892,7 @@ public class TL_legacy_message {
                 this.effect = inputSerializedData.readInt64(z);
             }
             if (TLObject.hasFlag(this.flags2, 8)) {
-                this.factcheck = TLRPC.TL_factCheck.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.factcheck = xob.m32133a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags2, 32)) {
                 this.report_delivery_until_date = inputSerializedData.readInt32(z);
@@ -2894,7 +2901,7 @@ public class TL_legacy_message {
                 this.paid_message_stars = inputSerializedData.readInt64(z);
             }
             if (TLObject.hasFlag(this.flags2, 128)) {
-                this.suggested_post = TLRPC.SuggestedPost.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.suggested_post = zgc.m34075a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags2, 1024)) {
                 this.schedule_repeat_period = inputSerializedData.readInt32(z);
@@ -2941,7 +2948,7 @@ public class TL_legacy_message {
             int flag16 = TLObject.setFlag(flag15, 512, this.paid_suggested_post_ton);
             this.flags2 = flag16;
             outputSerializedData.writeInt32(flag16);
-            outputSerializedData.writeInt32(this.f50286id);
+            outputSerializedData.writeInt32(this.f52123id);
             if (TLObject.hasFlag(this.flags, 256)) {
                 this.from_id.serializeToStream(outputSerializedData);
             }
@@ -3030,7 +3037,7 @@ public class TL_legacy_message {
         }
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     public static class TL_message_layer224 extends TLRPC.TL_message {
         public static final int constructor = 988112002;
 
@@ -3055,9 +3062,9 @@ public class TL_legacy_message {
             this.video_processing_pending = TLObject.hasFlag(this.flags2, 16);
             this.paid_suggested_post_stars = TLObject.hasFlag(this.flags2, 256);
             this.paid_suggested_post_ton = TLObject.hasFlag(this.flags2, 512);
-            this.f50286id = inputSerializedData.readInt32(z);
+            this.f52123id = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, 256)) {
-                this.from_id = TLRPC.Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.from_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_29)) {
                 this.from_boosts_applied = inputSerializedData.readInt32(z);
@@ -3065,12 +3072,12 @@ public class TL_legacy_message {
             if (TLObject.hasFlag(this.flags2, TLObject.FLAG_12)) {
                 this.from_rank = inputSerializedData.readString(z);
             }
-            this.peer_id = TLRPC.Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+            this.peer_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_28)) {
-                this.saved_peer_id = TLRPC.Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.saved_peer_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 4)) {
-                this.fwd_from = TLRPC.MessageFwdHeader.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.fwd_from = z3c.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 2048)) {
                 this.via_bot_id = inputSerializedData.readInt64(z);
@@ -3097,7 +3104,7 @@ public class TL_legacy_message {
                 this.reply_markup = TLRPC.ReplyMarkup.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 128)) {
-                this.entities = Vector.deserialize(inputSerializedData, new nw6((byte) 6), z);
+                this.entities = Vector.deserialize(inputSerializedData, new ax6((byte) 11), z);
             }
             if (TLObject.hasFlag(this.flags, 1024)) {
                 this.views = inputSerializedData.readInt32(z);
@@ -3106,7 +3113,7 @@ public class TL_legacy_message {
                 this.forwards = inputSerializedData.readInt32(z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_23)) {
-                this.replies = TLRPC.MessageReplies.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.replies = n4c.m17386a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 32768)) {
                 this.edit_date = inputSerializedData.readInt32(z);
@@ -3118,10 +3125,10 @@ public class TL_legacy_message {
                 this.grouped_id = inputSerializedData.readInt64(z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_20)) {
-                this.reactions = TLRPC.MessageReactions.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.reactions = i4c.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_22)) {
-                this.restriction_reason = Vector.deserialize(inputSerializedData, new y6b((byte) 9), z);
+                this.restriction_reason = Vector.deserialize(inputSerializedData, new wod((byte) 15), z);
             }
             if (TLObject.hasFlag(this.flags, 33554432)) {
                 this.ttl_period = inputSerializedData.readInt32(z);
@@ -3133,7 +3140,7 @@ public class TL_legacy_message {
                 this.effect = inputSerializedData.readInt64(z);
             }
             if (TLObject.hasFlag(this.flags2, 8)) {
-                this.factcheck = TLRPC.TL_factCheck.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.factcheck = xob.m32133a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags2, 32)) {
                 this.report_delivery_until_date = inputSerializedData.readInt32(z);
@@ -3142,7 +3149,7 @@ public class TL_legacy_message {
                 this.paid_message_stars = inputSerializedData.readInt64(z);
             }
             if (TLObject.hasFlag(this.flags2, 128)) {
-                this.suggested_post = TLRPC.SuggestedPost.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.suggested_post = zgc.m34075a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags2, 1024)) {
                 this.schedule_repeat_period = inputSerializedData.readInt32(z);
@@ -3191,7 +3198,7 @@ public class TL_legacy_message {
             int flag17 = TLObject.setFlag(flag16, TLObject.FLAG_12, this.from_rank != null);
             this.flags2 = flag17;
             outputSerializedData.writeInt32(flag17);
-            outputSerializedData.writeInt32(this.f50286id);
+            outputSerializedData.writeInt32(this.f52123id);
             if (TLObject.hasFlag(this.flags, 256)) {
                 this.from_id.serializeToStream(outputSerializedData);
             }
@@ -3283,7 +3290,7 @@ public class TL_legacy_message {
         }
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     public static class TL_message_layer226 extends TLRPC.TL_message {
         public static final int constructor = -1779470549;
 
@@ -3308,9 +3315,9 @@ public class TL_legacy_message {
             this.video_processing_pending = TLObject.hasFlag(this.flags2, 16);
             this.paid_suggested_post_stars = TLObject.hasFlag(this.flags2, 256);
             this.paid_suggested_post_ton = TLObject.hasFlag(this.flags2, 512);
-            this.f50286id = inputSerializedData.readInt32(z);
+            this.f52123id = inputSerializedData.readInt32(z);
             if (TLObject.hasFlag(this.flags, 256)) {
-                this.from_id = TLRPC.Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.from_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_29)) {
                 this.from_boosts_applied = inputSerializedData.readInt32(z);
@@ -3318,12 +3325,12 @@ public class TL_legacy_message {
             if (TLObject.hasFlag(this.flags2, TLObject.FLAG_12)) {
                 this.from_rank = inputSerializedData.readString(z);
             }
-            this.peer_id = TLRPC.Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+            this.peer_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_28)) {
-                this.saved_peer_id = TLRPC.Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.saved_peer_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 4)) {
-                this.fwd_from = TLRPC.MessageFwdHeader.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.fwd_from = z3c.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 2048)) {
                 this.via_bot_id = inputSerializedData.readInt64(z);
@@ -3332,7 +3339,7 @@ public class TL_legacy_message {
                 this.via_business_bot_id = inputSerializedData.readInt64(z);
             }
             if (TLObject.hasFlag(this.flags2, TLObject.FLAG_19)) {
-                this.guestchat_via_from = TLRPC.Peer.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.guestchat_via_from = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 8)) {
                 this.reply_to = TLRPC.MessageReplyHeader.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
@@ -3353,7 +3360,7 @@ public class TL_legacy_message {
                 this.reply_markup = TLRPC.ReplyMarkup.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 128)) {
-                this.entities = Vector.deserialize(inputSerializedData, new nw6((byte) 6), z);
+                this.entities = Vector.deserialize(inputSerializedData, new ax6((byte) 11), z);
             }
             if (TLObject.hasFlag(this.flags, 1024)) {
                 this.views = inputSerializedData.readInt32(z);
@@ -3362,7 +3369,7 @@ public class TL_legacy_message {
                 this.forwards = inputSerializedData.readInt32(z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_23)) {
-                this.replies = TLRPC.MessageReplies.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.replies = n4c.m17386a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, 32768)) {
                 this.edit_date = inputSerializedData.readInt32(z);
@@ -3374,10 +3381,10 @@ public class TL_legacy_message {
                 this.grouped_id = inputSerializedData.readInt64(z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_20)) {
-                this.reactions = TLRPC.MessageReactions.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.reactions = i4c.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags, TLObject.FLAG_22)) {
-                this.restriction_reason = Vector.deserialize(inputSerializedData, new y6b((byte) 9), z);
+                this.restriction_reason = Vector.deserialize(inputSerializedData, new wod((byte) 15), z);
             }
             if (TLObject.hasFlag(this.flags, 33554432)) {
                 this.ttl_period = inputSerializedData.readInt32(z);
@@ -3389,7 +3396,7 @@ public class TL_legacy_message {
                 this.effect = inputSerializedData.readInt64(z);
             }
             if (TLObject.hasFlag(this.flags2, 8)) {
-                this.factcheck = TLRPC.TL_factCheck.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.factcheck = xob.m32133a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags2, 32)) {
                 this.report_delivery_until_date = inputSerializedData.readInt32(z);
@@ -3398,7 +3405,7 @@ public class TL_legacy_message {
                 this.paid_message_stars = inputSerializedData.readInt64(z);
             }
             if (TLObject.hasFlag(this.flags2, 128)) {
-                this.suggested_post = TLRPC.SuggestedPost.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+                this.suggested_post = zgc.m34075a(inputSerializedData, inputSerializedData.readInt32(z), z);
             }
             if (TLObject.hasFlag(this.flags2, 1024)) {
                 this.schedule_repeat_period = inputSerializedData.readInt32(z);
@@ -3449,7 +3456,7 @@ public class TL_legacy_message {
             int flag18 = TLObject.setFlag(flag17, TLObject.FLAG_19, this.guestchat_via_from != null);
             this.flags2 = flag18;
             outputSerializedData.writeInt32(flag18);
-            outputSerializedData.writeInt32(this.f50286id);
+            outputSerializedData.writeInt32(this.f52123id);
             if (TLObject.hasFlag(this.flags, 256)) {
                 this.from_id.serializeToStream(outputSerializedData);
             }

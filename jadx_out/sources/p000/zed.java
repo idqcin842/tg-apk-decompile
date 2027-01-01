@@ -1,20 +1,28 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class zed {
+public final class zed extends TLMethod {
+    public yqb channel;
 
-    /* renamed from: a */
-    public static final a44 f90039a;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return wnc.m31181a(inputSerializedData, i, z);
+    }
 
-    /* renamed from: b */
-    public static final a44[] f90040b;
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "channels.deleteChannel";
+    }
 
-    static {
-        a44 a44Var = new a44("sms_code_autofill", 2L);
-        a44 a44Var2 = new a44("sms_code_browser", 2L);
-        a44 a44Var3 = new a44("sms_retrieve", 1L);
-        f90039a = a44Var3;
-        f90040b = new a44[]{a44Var, a44Var2, a44Var3, new a44("user_consent", 3L)};
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1072619549);
+        this.channel.serializeToStream(outputSerializedData);
     }
 }

@@ -1,14 +1,14 @@
 .class Lorg/telegram/ui/ArticleViewer$BlockEmbedCell$TelegramWebviewProxy;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:Lorg/telegram/ui/j;
+.field public final synthetic a:Lorg/telegram/ui/h;
 
 
 # direct methods
-.method public constructor <init>(Lorg/telegram/ui/j;)V
+.method public constructor <init>(Lorg/telegram/ui/h;)V
     .locals 0
 
     .line 1
@@ -17,7 +17,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lorg/telegram/ui/ArticleViewer$BlockEmbedCell$TelegramWebviewProxy;->a:Lorg/telegram/ui/j;
+    iput-object p1, p0, Lorg/telegram/ui/ArticleViewer$BlockEmbedCell$TelegramWebviewProxy;->a:Lorg/telegram/ui/h;
 
     .line 5
     .line 6
@@ -32,19 +32,19 @@
     .end annotation
 
     .line 1
-    new-instance v0, Lorg/telegram/ui/h;
+    new-instance v0, Lorg/telegram/ui/f;
 
     .line 2
     .line 3
     const/4 v1, 0x0
 
     .line 4
-    invoke-direct {v0, p0, p1, p2, v1}, Lorg/telegram/ui/h;-><init>(Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;B)V
+    invoke-direct {v0, p0, p1, p2, v1}, Lorg/telegram/ui/f;-><init>(Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;B)V
 
     .line 5
     .line 6
     .line 7
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {v0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 8
     .line 9

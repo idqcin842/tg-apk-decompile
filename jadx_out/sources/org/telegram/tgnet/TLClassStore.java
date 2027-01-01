@@ -2,15 +2,16 @@ package org.telegram.tgnet;
 
 import android.util.SparseArray;
 import org.telegram.tgnet.TLRPC;
+import p000.t5c;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class TLClassStore {
     static TLClassStore store;
     private final SparseArray<TLObjectFactory> classStore;
 
     /* JADX INFO: Access modifiers changed from: private */
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     interface TLObjectFactory {
         TLObject create();
     }
@@ -34,7 +35,7 @@ public class TLClassStore {
                     case 4:
                         return new TLRPC.TL_messageEncryptedAction();
                     case 5:
-                        return new TLRPC.TL_null();
+                        return new t5c();
                     case 6:
                         return new TLRPC.TL_decryptedMessageService();
                     case 7:
@@ -66,7 +67,7 @@ public class TLClassStore {
                     case 4:
                         return new TLRPC.TL_messageEncryptedAction();
                     case 5:
-                        return new TLRPC.TL_null();
+                        return new t5c();
                     case 6:
                         return new TLRPC.TL_decryptedMessageService();
                     case 7:
@@ -98,7 +99,7 @@ public class TLClassStore {
                     case 4:
                         return new TLRPC.TL_messageEncryptedAction();
                     case 5:
-                        return new TLRPC.TL_null();
+                        return new t5c();
                     case 6:
                         return new TLRPC.TL_decryptedMessageService();
                     case 7:
@@ -130,7 +131,7 @@ public class TLClassStore {
                     case 4:
                         return new TLRPC.TL_messageEncryptedAction();
                     case 5:
-                        return new TLRPC.TL_null();
+                        return new t5c();
                     case 6:
                         return new TLRPC.TL_decryptedMessageService();
                     case 7:
@@ -162,7 +163,7 @@ public class TLClassStore {
                     case 4:
                         return new TLRPC.TL_messageEncryptedAction();
                     case 5:
-                        return new TLRPC.TL_null();
+                        return new t5c();
                     case 6:
                         return new TLRPC.TL_decryptedMessageService();
                     case 7:
@@ -194,7 +195,7 @@ public class TLClassStore {
                     case 4:
                         return new TLRPC.TL_messageEncryptedAction();
                     case 5:
-                        return new TLRPC.TL_null();
+                        return new t5c();
                     case 6:
                         return new TLRPC.TL_decryptedMessageService();
                     case 7:
@@ -226,7 +227,7 @@ public class TLClassStore {
                     case 4:
                         return new TLRPC.TL_messageEncryptedAction();
                     case 5:
-                        return new TLRPC.TL_null();
+                        return new t5c();
                     case 6:
                         return new TLRPC.TL_decryptedMessageService();
                     case 7:
@@ -258,7 +259,7 @@ public class TLClassStore {
                     case 4:
                         return new TLRPC.TL_messageEncryptedAction();
                     case 5:
-                        return new TLRPC.TL_null();
+                        return new t5c();
                     case 6:
                         return new TLRPC.TL_decryptedMessageService();
                     case 7:
@@ -290,7 +291,7 @@ public class TLClassStore {
                     case 4:
                         return new TLRPC.TL_messageEncryptedAction();
                     case 5:
-                        return new TLRPC.TL_null();
+                        return new t5c();
                     case 6:
                         return new TLRPC.TL_decryptedMessageService();
                     case 7:
@@ -322,7 +323,7 @@ public class TLClassStore {
                     case 4:
                         return new TLRPC.TL_messageEncryptedAction();
                     case 5:
-                        return new TLRPC.TL_null();
+                        return new t5c();
                     case 6:
                         return new TLRPC.TL_decryptedMessageService();
                     case 7:
@@ -354,7 +355,7 @@ public class TLClassStore {
                     case 4:
                         return new TLRPC.TL_messageEncryptedAction();
                     case 5:
-                        return new TLRPC.TL_null();
+                        return new t5c();
                     case 6:
                         return new TLRPC.TL_decryptedMessageService();
                     case 7:
@@ -386,7 +387,7 @@ public class TLClassStore {
                     case 4:
                         return new TLRPC.TL_messageEncryptedAction();
                     case 5:
-                        return new TLRPC.TL_null();
+                        return new t5c();
                     case 6:
                         return new TLRPC.TL_decryptedMessageService();
                     case 7:
@@ -403,7 +404,7 @@ public class TLClassStore {
             }
         });
         final byte b13 = 5;
-        sparseArray.put(TLRPC.TL_null.constructor, new TLObjectFactory() { // from class: org.telegram.tgnet.c
+        sparseArray.put(1450380236, new TLObjectFactory() { // from class: org.telegram.tgnet.c
             @Override // org.telegram.tgnet.TLClassStore.TLObjectFactory
             public final TLObject create() {
                 switch (b13) {
@@ -418,7 +419,7 @@ public class TLClassStore {
                     case 4:
                         return new TLRPC.TL_messageEncryptedAction();
                     case 5:
-                        return new TLRPC.TL_null();
+                        return new t5c();
                     case 6:
                         return new TLRPC.TL_decryptedMessageService();
                     case 7:

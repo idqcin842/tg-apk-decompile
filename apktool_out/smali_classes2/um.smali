@@ -1,94 +1,58 @@
-.class public final Lum;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Lc36;
-.implements Lia3;
+.class public Lum;
+.super Landroid/graphics/drawable/Drawable;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final a:Landroid/view/View;
+.field public final a:Landroid/graphics/drawable/Drawable;
 
-.field public b:Z
+.field public final b:I
 
-.field public c:Z
+.field public final c:I
 
-.field public d:B
-
-.field public e:I
+.field public d:I
 
 
 # direct methods
-.method public constructor <init>(Landroid/view/View;)V
-    .locals 0
+.method public constructor <init>(IILandroid/graphics/drawable/Drawable;)V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0}, Landroid/graphics/drawable/Drawable;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lum;->a:Landroid/view/View;
+    const/16 v0, 0xff
 
     .line 5
     .line 6
+    iput v0, p0, Lum;->d:I
+
+    .line 7
+    .line 8
+    iput-object p3, p0, Lum;->a:Landroid/graphics/drawable/Drawable;
+
+    .line 9
+    .line 10
+    iput p1, p0, Lum;->b:I
+
+    .line 11
+    .line 12
+    iput p2, p0, Lum;->c:I
+
+    .line 13
+    .line 14
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()V
+.method public draw(Landroid/graphics/Canvas;)V
     .locals 2
 
     .line 1
-    iget-boolean v0, p0, Lum;->b:Z
-
-    .line 2
-    .line 3
-    if-nez v0, :cond_0
-
-    .line 4
-    .line 5
-    iget-object v0, p0, Lum;->a:Landroid/view/View;
-
-    .line 6
-    .line 7
-    const/16 v1, 0x8
-
-    .line 8
-    .line 9
-    invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
-
-    .line 10
-    .line 11
-    .line 12
-    :cond_0
-    const/4 v0, 0x0
-
-    .line 13
-    iput-boolean v0, p0, Lum;->c:Z
-
-    .line 14
-    .line 15
-    return-void
-.end method
-
-.method public final b(Z)I
-    .locals 0
-
-    .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    return p0
-.end method
-
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 1
-
-    .line 1
-    instance-of v0, p1, Lum;
+    iget-object v0, p0, Lum;->a:Landroid/graphics/drawable/Drawable;
 
     .line 2
     .line 3
@@ -96,89 +60,131 @@
 
     .line 4
     .line 5
-    check-cast p1, Lum;
+    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->getBounds()Landroid/graphics/Rect;
 
     .line 6
     .line 7
-    iget-object p1, p1, Lum;->a:Landroid/view/View;
-
     .line 8
+    move-result-object v1
+
     .line 9
-    iget-object p0, p0, Lum;->a:Landroid/view/View;
+    invoke-virtual {v0, v1}, Landroid/graphics/drawable/Drawable;->setBounds(Landroid/graphics/Rect;)V
 
     .line 10
     .line 11
-    invoke-virtual {p0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
-
     .line 12
+    iget p0, p0, Lum;->d:I
+
     .line 13
     .line 14
-    move-result p0
+    invoke-virtual {v0, p0}, Landroid/graphics/drawable/Drawable;->setAlpha(I)V
 
     .line 15
-    return p0
-
     .line 16
-    :cond_0
-    const/4 p0, 0x0
-
     .line 17
-    return p0
+    invoke-virtual {v0, p1}, Landroid/graphics/drawable/Drawable;->draw(Landroid/graphics/Canvas;)V
+
+    .line 18
+    .line 19
+    .line 20
+    :cond_0
+    return-void
 .end method
 
-.method public final getHeight()I
+.method public final getIntrinsicHeight()I
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lum;->a:Landroid/view/View;
+    iget p0, p0, Lum;->c:I
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Landroid/view/View;->getMeasuredHeight()I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result p0
-
-    .line 7
     return p0
 .end method
 
-.method public final getWidth()I
+.method public final getIntrinsicWidth()I
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lum;->a:Landroid/view/View;
+    iget p0, p0, Lum;->b:I
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Landroid/view/View;->getMeasuredWidth()I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result p0
-
-    .line 7
     return p0
 .end method
 
-.method public final hashCode()I
+.method public final getOpacity()I
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lum;->a:Landroid/view/View;
+    iget-object p0, p0, Lum;->a:Landroid/graphics/drawable/Drawable;
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
+    if-eqz p0, :cond_0
 
     .line 4
     .line 5
+    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->getOpacity()I
+
     .line 6
+    .line 7
+    .line 8
     move-result p0
 
-    .line 7
+    .line 9
     return p0
+
+    .line 10
+    :cond_0
+    const/4 p0, -0x2
+
+    .line 11
+    return p0
+.end method
+
+.method public final setAlpha(I)V
+    .locals 0
+
+    .line 1
+    iput p1, p0, Lum;->d:I
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Lum;->a:Landroid/graphics/drawable/Drawable;
+
+    .line 4
+    .line 5
+    if-eqz p0, :cond_0
+
+    .line 6
+    .line 7
+    invoke-virtual {p0, p1}, Landroid/graphics/drawable/Drawable;->setAlpha(I)V
+
+    .line 8
+    .line 9
+    .line 10
+    :cond_0
+    return-void
+.end method
+
+.method public final setColorFilter(Landroid/graphics/ColorFilter;)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lum;->a:Landroid/graphics/drawable/Drawable;
+
+    .line 2
+    .line 3
+    if-eqz p0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {p0, p1}, Landroid/graphics/drawable/Drawable;->setColorFilter(Landroid/graphics/ColorFilter;)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_0
+    return-void
 .end method

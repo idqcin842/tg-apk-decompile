@@ -1,159 +1,134 @@
 .class public final synthetic Lt47;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Lorg/telegram/tgnet/RequestDelegate;
 
 
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:Ld97;
+.field public final synthetic b:Lra7;
 
-.field public final synthetic c:Lorg/telegram/tgnet/TLObject;
-
-.field public final synthetic d:J
+.field public final synthetic c:J
 
 
 # direct methods
-.method public synthetic constructor <init>(Ld97;JLorg/telegram/tgnet/TLObject;)V
-    .locals 1
+.method public synthetic constructor <init>(Lra7;JB)V
+    .locals 0
 
     .line 1
-    const/4 v0, 0x0
+    iput-byte p4, p0, Lt47;->a:B
 
     .line 2
-    iput-byte v0, p0, Lt47;->a:B
-
     .line 3
-    .line 4
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lt47;->b:Lra7;
 
+    .line 4
     .line 5
+    iput-wide p2, p0, Lt47;->c:J
+
     .line 6
     .line 7
-    iput-object p1, p0, Lt47;->b:Ld97;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 8
     .line 9
-    iput-wide p2, p0, Lt47;->d:J
-
     .line 10
-    .line 11
-    iput-object p4, p0, Lt47;->c:Lorg/telegram/tgnet/TLObject;
-
-    .line 12
-    .line 13
-    return-void
-.end method
-
-.method public synthetic constructor <init>(Ld97;Lorg/telegram/tgnet/TLObject;J)V
-    .locals 1
-
-    .line 14
-    const/4 v0, 0x1
-
-    iput-byte v0, p0, Lt47;->a:B
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, Lt47;->b:Ld97;
-
-    iput-object p2, p0, Lt47;->c:Lorg/telegram/tgnet/TLObject;
-
-    iput-wide p3, p0, Lt47;->d:J
-
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 11
+.method public final run(Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/TLRPC$TL_error;)V
+    .locals 13
 
     .line 1
-    iget-byte v0, p0, Lt47;->a:B
+    iget-byte v3, p0, Lt47;->a:B
 
     .line 2
     .line 3
-    iget-wide v1, p0, Lt47;->d:J
+    const/4 v4, -0x1
 
     .line 4
-    .line 5
-    iget-object v3, p0, Lt47;->c:Lorg/telegram/tgnet/TLObject;
+    const-wide/16 v5, 0x3e8
 
+    .line 5
     .line 6
+    const/4 v7, 0x0
+
     .line 7
-    iget-object p0, p0, Lt47;->b:Ld97;
+    const-wide/16 v8, 0x0
 
     .line 8
     .line 9
-    const/4 v4, 0x0
+    iget-wide v10, p0, Lt47;->c:J
 
     .line 10
-    packed-switch v0, :pswitch_data_0
-
     .line 11
+    iget-object v12, p0, Lt47;->b:Lra7;
+
     .line 12
     .line 13
-    check-cast v3, Lorg/telegram/tgnet/TLRPC$TL_photos_photo;
+    packed-switch v3, :pswitch_data_0
 
     .line 14
     .line 15
-    invoke-virtual {p0}, Ldd0;->getUserConfig()Le7c;
-
     .line 16
+    new-instance v0, Ll67;
+
     .line 17
     .line 18
-    move-result-object v0
+    invoke-direct {v0, v12, v10, v11, p1}, Ll67;-><init>(Lra7;JLorg/telegram/tgnet/TLObject;)V
 
     .line 19
-    invoke-virtual {v0}, Le7c;->e()J
-
     .line 20
     .line 21
+    invoke-static {v0}, Lgm;->h3(Ljava/lang/Runnable;)V
+
     .line 22
-    move-result-wide v5
-
     .line 23
-    invoke-static {v5, v6}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
     .line 24
-    .line 25
-    .line 26
-    move-result-object v0
+    return-void
 
+    .line 25
+    :pswitch_0
+    sget-object v0, Lyeb;->b:Lyeb;
+
+    .line 26
     .line 27
-    invoke-virtual {p0, v0}, Ld97;->X1(Ljava/lang/Long;)Lorg/telegram/tgnet/TLRPC$User;
+    invoke-static {v0, p1}, Llbb;->d(Lorg/telegram/tgnet/TLEnum;Lorg/telegram/tgnet/TLObject;)Z
 
     .line 28
     .line 29
     .line 30
-    move-result-object v0
+    move-result v0
 
     .line 31
-    if-nez v0, :cond_0
+    const/4 v1, 0x1
 
     .line 32
+    if-eqz v0, :cond_0
+
     .line 33
-    invoke-virtual {p0}, Ldd0;->getUserConfig()Le7c;
-
     .line 34
+    neg-long v2, v10
+
     .line 35
+    invoke-virtual {v12, v2, v3}, Lra7;->P0(J)Lmjb;
+
     .line 36
-    move-result-object v0
-
     .line 37
-    invoke-virtual {v0}, Le7c;->f()Lorg/telegram/tgnet/TLRPC$User;
-
     .line 38
-    .line 39
-    .line 40
     move-result-object v0
 
+    .line 39
+    if-nez v0, :cond_1
+
+    .line 40
     .line 41
-    invoke-virtual {p0, v0, v4, v4}, Ld97;->j4(Lorg/telegram/tgnet/TLRPC$User;ZZ)Z
+    invoke-virtual {v12, v7, v2, v3, v1}, Lra7;->j3(IJZ)V
 
     .line 42
     .line 43
@@ -162,296 +137,312 @@
 
     .line 45
     :cond_0
-    invoke-virtual {p0}, Ldd0;->getUserConfig()Le7c;
+    if-eqz p2, :cond_1
 
     .line 46
     .line 47
-    .line 48
-    move-result-object v5
+    iget v0, p2, Lorg/telegram/tgnet/TLRPC$TL_error;->code:I
 
+    .line 48
     .line 49
-    invoke-virtual {v5, v0}, Le7c;->v(Lorg/telegram/tgnet/TLRPC$User;)V
+    const/16 v2, 0x190
 
     .line 50
     .line 51
-    .line 52
-    :goto_0
-    if-eqz v0, :cond_3
+    if-ne v0, v2, :cond_1
 
+    .line 52
     .line 53
+    neg-long v2, v10
+
     .line 54
-    new-instance v5, Ljava/util/ArrayList;
+    invoke-virtual {v12, v7, v2, v3, v1}, Lra7;->j3(IJZ)V
 
     .line 55
     .line 56
-    invoke-direct {v5}, Ljava/util/ArrayList;-><init>()V
-
     .line 57
-    .line 58
-    .line 59
-    invoke-virtual {v5, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    :cond_1
+    :goto_0
+    return-void
 
+    .line 58
+    :pswitch_1
+    if-nez p2, :cond_2
+
+    .line 59
     .line 60
+    invoke-virtual {v12}, Lyd0;->getMessagesController()Lra7;
+
     .line 61
     .line 62
-    invoke-virtual {p0}, Ldd0;->getMessagesStorage()Lsb7;
-
     .line 63
+    move-result-object v0
+
     .line 64
+    move-object v1, p1
+
     .line 65
-    move-result-object v6
+    check-cast v1, Lwnc;
 
     .line 66
-    const/4 v7, 0x0
-
     .line 67
-    const/4 v8, 0x1
+    invoke-virtual {v0, v1, v7}, Lra7;->f4(Lwnc;Z)V
 
     .line 68
-    invoke-virtual {v6, v5, v7, v4, v8}, Lsb7;->o1(Ljava/util/List;Ljava/util/List;ZZ)V
-
     .line 69
     .line 70
+    new-instance v0, Lp87;
+
     .line 71
-    iget-object v5, v3, Lorg/telegram/tgnet/TLRPC$TL_photos_photo;->photo:Lorg/telegram/tgnet/TLRPC$Photo;
-
     .line 72
+    const/16 v1, 0x13
+
     .line 73
-    instance-of v5, v5, Lorg/telegram/tgnet/TLRPC$TL_photo;
-
     .line 74
-    .line 75
-    if-eqz v5, :cond_1
+    invoke-direct {v0, v12, v10, v11, v1}, Lp87;-><init>(Lra7;JB)V
 
+    .line 75
     .line 76
     .line 77
-    new-instance v5, Lorg/telegram/tgnet/TLRPC$TL_userProfilePhoto;
+    invoke-static {v0, v5, v6}, Lgm;->i3(Ljava/lang/Runnable;J)V
 
     .line 78
     .line 79
-    invoke-direct {v5}, Lorg/telegram/tgnet/TLRPC$TL_userProfilePhoto;-><init>()V
-
     .line 80
-    .line 81
-    .line 82
-    iput-object v5, v0, Lorg/telegram/tgnet/TLRPC$User;->photo:Lorg/telegram/tgnet/TLRPC$UserProfilePhoto;
+    goto :goto_1
 
+    .line 81
+    :cond_2
+    invoke-virtual {v12}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 82
     .line 83
     .line 84
-    iget-object v6, v3, Lorg/telegram/tgnet/TLRPC$TL_photos_photo;->photo:Lorg/telegram/tgnet/TLRPC$Photo;
+    :goto_1
+    return-void
 
     .line 85
+    :pswitch_2
+    if-nez p2, :cond_3
+
     .line 86
-    iget-object v6, v6, Lorg/telegram/tgnet/TLRPC$Photo;->video_sizes:Ljava/util/ArrayList;
-
     .line 87
-    .line 88
-    invoke-virtual {v6}, Ljava/util/ArrayList;->isEmpty()Z
+    invoke-virtual {v12}, Lyd0;->getMessagesController()Lra7;
 
+    .line 88
     .line 89
     .line 90
+    move-result-object v0
+
     .line 91
-    move-result v6
+    move-object v1, p1
 
     .line 92
-    xor-int/2addr v6, v8
+    check-cast v1, Lwnc;
 
     .line 93
-    iput-boolean v6, v5, Lorg/telegram/tgnet/TLRPC$UserProfilePhoto;->has_video:Z
-
     .line 94
-    .line 95
-    iget-object v5, v0, Lorg/telegram/tgnet/TLRPC$User;->photo:Lorg/telegram/tgnet/TLRPC$UserProfilePhoto;
+    invoke-virtual {v0, v1, v7}, Lra7;->f4(Lwnc;Z)V
 
+    .line 95
     .line 96
     .line 97
-    iget-object v6, v3, Lorg/telegram/tgnet/TLRPC$TL_photos_photo;->photo:Lorg/telegram/tgnet/TLRPC$Photo;
+    new-instance v0, Lp87;
 
     .line 98
     .line 99
-    iget-wide v9, v6, Lorg/telegram/tgnet/TLRPC$Photo;->id:J
+    const/16 v1, 0x15
 
     .line 100
     .line 101
-    iput-wide v9, v5, Lorg/telegram/tgnet/TLRPC$UserProfilePhoto;->photo_id:J
+    invoke-direct {v0, v12, v10, v11, v1}, Lp87;-><init>(Lra7;JB)V
 
     .line 102
     .line 103
-    iget-object v6, v6, Lorg/telegram/tgnet/TLRPC$Photo;->sizes:Ljava/util/ArrayList;
-
     .line 104
-    .line 105
-    const/16 v9, 0x96
+    invoke-static {v0, v5, v6}, Lgm;->i3(Ljava/lang/Runnable;J)V
 
+    .line 105
     .line 106
     .line 107
-    invoke-static {v6, v9, v4, v7, v4}, Lb84;->x(Ljava/util/ArrayList;IZLorg/telegram/tgnet/TLRPC$PhotoSize;Z)Lorg/telegram/tgnet/TLRPC$PhotoSize;
+    :cond_3
+    return-void
 
     .line 108
+    :pswitch_3
+    cmp-long v0, v10, v8
+
     .line 109
     .line 110
-    move-result-object v6
+    if-eqz v0, :cond_4
 
     .line 111
-    iget-object v6, v6, Lorg/telegram/tgnet/TLRPC$PhotoSize;->location:Lorg/telegram/tgnet/TLRPC$FileLocation;
-
     .line 112
-    .line 113
-    iput-object v6, v5, Lorg/telegram/tgnet/TLRPC$UserProfilePhoto;->photo_small:Lorg/telegram/tgnet/TLRPC$FileLocation;
+    invoke-virtual {v12}, Lyd0;->getMessagesStorage()Lhd7;
 
+    .line 113
     .line 114
     .line 115
-    iget-object v5, v0, Lorg/telegram/tgnet/TLRPC$User;->photo:Lorg/telegram/tgnet/TLRPC$UserProfilePhoto;
+    move-result-object v0
 
     .line 116
-    .line 117
-    iget-object v6, v3, Lorg/telegram/tgnet/TLRPC$TL_photos_photo;->photo:Lorg/telegram/tgnet/TLRPC$Photo;
+    invoke-virtual {v0, v10, v11}, Lhd7;->v1(J)V
 
+    .line 117
     .line 118
     .line 119
-    iget-object v6, v6, Lorg/telegram/tgnet/TLRPC$Photo;->sizes:Ljava/util/ArrayList;
+    :cond_4
+    if-eqz p1, :cond_5
 
     .line 120
     .line 121
-    const/16 v9, 0x320
+    move-object v0, p1
 
     .line 122
-    .line 123
-    invoke-static {v6, v9, v4, v7, v4}, Lb84;->x(Ljava/util/ArrayList;IZLorg/telegram/tgnet/TLRPC$PhotoSize;Z)Lorg/telegram/tgnet/TLRPC$PhotoSize;
+    check-cast v0, Lwnc;
 
+    .line 123
     .line 124
+    invoke-virtual {v12, v0, v7}, Lra7;->f4(Lwnc;Z)V
+
     .line 125
     .line 126
-    move-result-object v6
-
     .line 127
-    iget-object v6, v6, Lorg/telegram/tgnet/TLRPC$PhotoSize;->location:Lorg/telegram/tgnet/TLRPC$FileLocation;
+    :cond_5
+    return-void
 
     .line 128
-    .line 129
-    iput-object v6, v5, Lorg/telegram/tgnet/TLRPC$UserProfilePhoto;->photo_big:Lorg/telegram/tgnet/TLRPC$FileLocation;
+    :pswitch_4
+    if-eqz p1, :cond_6
 
+    .line 129
     .line 130
+    move-object v5, p1
+
     .line 131
-    iget-object v5, v0, Lorg/telegram/tgnet/TLRPC$User;->photo:Lorg/telegram/tgnet/TLRPC$UserProfilePhoto;
+    check-cast v5, Lblb;
 
     .line 132
     .line 133
-    iget-object v6, v3, Lorg/telegram/tgnet/TLRPC$TL_photos_photo;->photo:Lorg/telegram/tgnet/TLRPC$Photo;
+    iget-object v2, p0, Lt47;->b:Lra7;
 
     .line 134
     .line 135
-    iget v6, v6, Lorg/telegram/tgnet/TLRPC$Photo;->dc_id:I
+    invoke-virtual {v2}, Lyd0;->getMessagesStorage()Lhd7;
 
     .line 136
     .line 137
-    iput v6, v5, Lorg/telegram/tgnet/TLRPC$UserProfilePhoto;->dc_id:I
-
     .line 138
+    move-result-object v7
+
     .line 139
-    goto :goto_1
+    iget v8, v5, Lblb;->onlines:I
 
     .line 140
-    :cond_1
-    new-instance v5, Lorg/telegram/tgnet/TLRPC$TL_userProfilePhotoEmpty;
-
     .line 141
-    .line 142
-    invoke-direct {v5}, Lorg/telegram/tgnet/TLRPC$TL_userProfilePhotoEmpty;-><init>()V
+    iget-object v1, v7, Lhd7;->a:Lwl3;
 
+    .line 142
     .line 143
+    new-instance v6, Lhb7;
+
     .line 144
     .line 145
-    iput-object v5, v0, Lorg/telegram/tgnet/TLRPC$User;->photo:Lorg/telegram/tgnet/TLRPC$UserProfilePhoto;
+    const/4 v11, 0x7
 
     .line 146
+    iget-wide v3, p0, Lt47;->c:J
+
     .line 147
-    :goto_1
-    invoke-virtual {p0, v1, v2}, Ld97;->Y1(J)Lorg/telegram/tgnet/TLRPC$UserFull;
-
     .line 148
+    move-wide v9, v3
+
     .line 149
+    invoke-direct/range {v6 .. v11}, Lhb7;-><init>(Lhd7;IJB)V
+
     .line 150
-    move-result-object v1
-
     .line 151
-    if-eqz v1, :cond_2
-
     .line 152
-    .line 153
-    iget-object v2, v3, Lorg/telegram/tgnet/TLRPC$TL_photos_photo;->photo:Lorg/telegram/tgnet/TLRPC$Photo;
+    invoke-virtual {v1, v6}, Lwl3;->b(Ljava/lang/Runnable;)V
 
+    .line 153
     .line 154
     .line 155
-    iput-object v2, v1, Lorg/telegram/tgnet/TLRPC$UserFull;->profile_photo:Lorg/telegram/tgnet/TLRPC$Photo;
+    new-instance v1, Lga6;
 
     .line 156
     .line 157
-    invoke-virtual {p0}, Ldd0;->getMessagesStorage()Lsb7;
+    const/16 v6, 0x9
 
     .line 158
     .line 159
+    invoke-direct/range {v1 .. v6}, Lga6;-><init>(Ljava/lang/Object;JLjava/lang/Object;B)V
+
     .line 160
-    move-result-object v2
-
     .line 161
-    invoke-virtual {v2, v1, v4}, Lsb7;->m2(Lorg/telegram/tgnet/TLRPC$UserFull;Z)V
-
     .line 162
+    invoke-static {v1}, Lgm;->h3(Ljava/lang/Runnable;)V
+
     .line 163
     .line 164
-    :cond_2
-    invoke-virtual {p0}, Ldd0;->getUserConfig()Le7c;
-
     .line 165
-    .line 166
-    .line 167
-    move-result-object v1
+    :cond_6
+    return-void
 
+    .line 166
+    :pswitch_5
+    if-nez p2, :cond_7
+
+    .line 167
     .line 168
-    invoke-virtual {v1}, Le7c;->f()Lorg/telegram/tgnet/TLRPC$User;
+    move-object v0, p1
 
     .line 169
+    check-cast v0, Lwnc;
+
     .line 170
     .line 171
-    move-result-object v1
+    invoke-virtual {v12, v0, v7}, Lra7;->f4(Lwnc;Z)V
 
     .line 172
-    iget-object v2, v0, Lorg/telegram/tgnet/TLRPC$User;->photo:Lorg/telegram/tgnet/TLRPC$UserProfilePhoto;
-
     .line 173
     .line 174
-    iput-object v2, v1, Lorg/telegram/tgnet/TLRPC$User;->photo:Lorg/telegram/tgnet/TLRPC$UserProfilePhoto;
+    :cond_7
+    cmp-long v0, v10, v8
 
     .line 175
     .line 176
-    invoke-virtual {p0, v0, v4, v4}, Ld97;->j4(Lorg/telegram/tgnet/TLRPC$User;ZZ)Z
+    if-eqz v0, :cond_8
 
     .line 177
     .line 178
-    .line 179
-    invoke-virtual {p0}, Ldd0;->getNotificationCenter()Lzk7;
+    invoke-virtual {v12}, Lyd0;->getMessagesStorage()Lhd7;
 
+    .line 179
     .line 180
     .line 181
-    .line 182
     move-result-object v0
 
-    .line 183
-    const/16 v1, 0x31
+    .line 182
+    invoke-virtual {v0, v10, v11}, Lhd7;->v1(J)V
 
+    .line 183
     .line 184
     .line 185
-    new-array v2, v4, [Ljava/lang/Object;
+    :cond_8
+    return-void
 
     .line 186
-    .line 187
-    invoke-virtual {v0, v1, v2}, Lzk7;->k(I[Ljava/lang/Object;)V
+    :pswitch_6
+    cmp-long v0, v10, v8
 
+    .line 187
     .line 188
+    if-eqz v0, :cond_9
+
     .line 189
     .line 190
-    invoke-virtual {p0}, Ldd0;->getNotificationCenter()Lzk7;
+    invoke-virtual {v12}, Lyd0;->getMessagesStorage()Lhd7;
 
     .line 191
     .line 192
@@ -459,136 +450,385 @@
     move-result-object v0
 
     .line 194
-    sget v1, Ld97;->w5:I
+    invoke-virtual {v0, v10, v11}, Lhd7;->v1(J)V
 
     .line 195
     .line 196
-    const v1, 0x1005ff
-
     .line 197
-    .line 198
-    .line 199
-    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    :cond_9
+    return-void
 
+    .line 198
+    :pswitch_7
+    invoke-virtual {v12}, Lyd0;->getMessagesStorage()Lhd7;
+
+    .line 199
     .line 200
     .line 201
+    move-result-object v0
+
     .line 202
-    move-result-object v1
+    invoke-virtual {v0, v10, v11}, Lhd7;->v1(J)V
 
     .line 203
-    new-array v2, v8, [Ljava/lang/Object;
-
     .line 204
     .line 205
-    aput-object v1, v2, v4
+    return-void
 
     .line 206
-    .line 207
-    const/4 v1, 0x2
+    :pswitch_8
+    cmp-long v0, v10, v8
 
+    .line 207
     .line 208
-    invoke-virtual {v0, v1, v2}, Lzk7;->k(I[Ljava/lang/Object;)V
+    if-eqz v0, :cond_a
 
     .line 209
     .line 210
-    .line 211
-    invoke-virtual {p0}, Ldd0;->getNotificationCenter()Lzk7;
+    invoke-virtual {v12}, Lyd0;->getMessagesStorage()Lhd7;
 
+    .line 211
     .line 212
     .line 213
-    .line 214
     move-result-object v0
 
-    .line 215
-    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    .line 214
+    invoke-virtual {v0, v10, v11}, Lhd7;->v1(J)V
 
+    .line 215
     .line 216
     .line 217
+    goto :goto_2
+
     .line 218
-    move-result-object v2
+    :cond_a
+    invoke-virtual {v12}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 219
-    new-array v3, v8, [Ljava/lang/Object;
-
     .line 220
     .line 221
-    aput-object v2, v3, v4
+    :goto_2
+    return-void
 
     .line 222
-    .line 223
-    invoke-virtual {v0, v1, v3}, Lzk7;->k(I[Ljava/lang/Object;)V
+    :pswitch_9
+    cmp-long v0, v10, v8
 
+    .line 223
     .line 224
+    if-eqz v0, :cond_b
+
     .line 225
     .line 226
-    invoke-virtual {p0}, Ldd0;->getUserConfig()Le7c;
+    invoke-virtual {v12}, Lyd0;->getMessagesStorage()Lhd7;
 
     .line 227
     .line 228
     .line 229
-    move-result-object p0
+    move-result-object v0
 
     .line 230
-    invoke-virtual {p0, v8}, Le7c;->u(Z)V
+    invoke-virtual {v0, v10, v11}, Lhd7;->v1(J)V
 
     .line 231
     .line 232
     .line 233
-    :cond_3
-    return-void
+    goto :goto_3
 
     .line 234
-    :pswitch_0
-    iget-object v0, p0, Ld97;->m0:Lzd6;
+    :cond_b
+    invoke-virtual {v12}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 235
     .line 236
-    invoke-virtual {v0, v1, v2}, Lzd6;->l(J)V
-
     .line 237
-    .line 238
-    .line 239
-    if-eqz v3, :cond_4
+    :goto_3
+    return-void
 
+    .line 238
+    :pswitch_a
+    if-nez p2, :cond_c
+
+    .line 239
     .line 240
+    move-object v0, p1
+
     .line 241
-    check-cast v3, Lorg/telegram/tgnet/TLRPC$TL_messages_peerSettings;
+    check-cast v0, Lpyc;
 
     .line 242
     .line 243
-    iget-object v0, v3, Lorg/telegram/tgnet/TLRPC$TL_messages_peerSettings;->settings:Lorg/telegram/tgnet/TLRPC$PeerSettings;
+    iget v1, v0, Lpyc;->pts:I
 
     .line 244
     .line 245
-    iget-object v5, v3, Lorg/telegram/tgnet/TLRPC$TL_messages_peerSettings;->users:Ljava/util/ArrayList;
+    iget v0, v0, Lpyc;->pts_count:I
 
     .line 246
     .line 247
-    invoke-virtual {p0, v5, v4}, Ld97;->k4(Ljava/util/ArrayList;Z)V
+    invoke-virtual {v12, v1, v4, v0}, Lra7;->d4(III)V
 
     .line 248
     .line 249
     .line 250
-    iget-object v3, v3, Lorg/telegram/tgnet/TLRPC$TL_messages_peerSettings;->chats:Ljava/util/ArrayList;
+    :cond_c
+    cmp-long v0, v10, v8
 
     .line 251
     .line 252
-    invoke-virtual {p0, v3, v4}, Ld97;->d4(Ljava/util/ArrayList;Z)V
+    if-eqz v0, :cond_d
 
     .line 253
     .line 254
-    .line 255
-    invoke-virtual {p0, v1, v2, v0}, Ld97;->H4(JLorg/telegram/tgnet/TLRPC$PeerSettings;)V
+    invoke-virtual {v12}, Lyd0;->getMessagesStorage()Lhd7;
 
+    .line 255
     .line 256
     .line 257
+    move-result-object v0
+
     .line 258
-    :cond_4
-    return-void
+    invoke-virtual {v0, v10, v11}, Lhd7;->v1(J)V
 
     .line 259
+    .line 260
+    .line 261
+    :cond_d
+    return-void
+
+    .line 262
+    :pswitch_b
+    cmp-long v0, v10, v8
+
+    .line 263
+    .line 264
+    if-eqz v0, :cond_e
+
+    .line 265
+    .line 266
+    invoke-virtual {v12}, Lyd0;->getMessagesStorage()Lhd7;
+
+    .line 267
+    .line 268
+    .line 269
+    move-result-object v0
+
+    .line 270
+    invoke-virtual {v0, v10, v11}, Lhd7;->v1(J)V
+
+    .line 271
+    .line 272
+    .line 273
+    :cond_e
+    return-void
+
+    .line 274
+    :pswitch_c
+    if-nez p2, :cond_f
+
+    .line 275
+    .line 276
+    new-instance v0, Ll67;
+
+    .line 277
+    .line 278
+    invoke-direct {v0, v12, p1, v10, v11}, Ll67;-><init>(Lra7;Lorg/telegram/tgnet/TLObject;J)V
+
+    .line 279
+    .line 280
+    .line 281
+    invoke-static {v0}, Lgm;->h3(Ljava/lang/Runnable;)V
+
+    .line 282
+    .line 283
+    .line 284
+    :cond_f
+    return-void
+
+    .line 285
+    :pswitch_d
+    if-nez p2, :cond_10
+
+    .line 286
+    .line 287
+    move-object v0, p1
+
+    .line 288
+    check-cast v0, Lpyc;
+
+    .line 289
+    .line 290
+    iget v1, v0, Lpyc;->pts:I
+
+    .line 291
+    .line 292
+    iget v0, v0, Lpyc;->pts_count:I
+
+    .line 293
+    .line 294
+    invoke-virtual {v12, v1, v4, v0}, Lra7;->d4(III)V
+
+    .line 295
+    .line 296
+    .line 297
+    :cond_10
+    cmp-long v0, v10, v8
+
+    .line 298
+    .line 299
+    if-eqz v0, :cond_11
+
+    .line 300
+    .line 301
+    invoke-virtual {v12}, Lyd0;->getMessagesStorage()Lhd7;
+
+    .line 302
+    .line 303
+    .line 304
+    move-result-object v0
+
+    .line 305
+    invoke-virtual {v0, v10, v11}, Lhd7;->v1(J)V
+
+    .line 306
+    .line 307
+    .line 308
+    :cond_11
+    return-void
+
+    .line 309
+    :pswitch_e
+    if-nez p2, :cond_12
+
+    .line 310
+    .line 311
+    move-object v0, p1
+
+    .line 312
+    check-cast v0, Lwnc;
+
+    .line 313
+    .line 314
+    invoke-virtual {v12, v0, v7}, Lra7;->f4(Lwnc;Z)V
+
+    .line 315
+    .line 316
+    .line 317
+    :cond_12
+    cmp-long v0, v10, v8
+
+    .line 318
+    .line 319
+    if-eqz v0, :cond_13
+
+    .line 320
+    .line 321
+    invoke-virtual {v12}, Lyd0;->getMessagesStorage()Lhd7;
+
+    .line 322
+    .line 323
+    .line 324
+    move-result-object v0
+
+    .line 325
+    invoke-virtual {v0, v10, v11}, Lhd7;->v1(J)V
+
+    .line 326
+    .line 327
+    .line 328
+    :cond_13
+    return-void
+
+    .line 329
+    :pswitch_f
+    if-nez p2, :cond_14
+
+    .line 330
+    .line 331
+    move-object v0, p1
+
+    .line 332
+    check-cast v0, Lwnc;
+
+    .line 333
+    .line 334
+    invoke-virtual {v12, v0, v7}, Lra7;->f4(Lwnc;Z)V
+
+    .line 335
+    .line 336
+    .line 337
+    :cond_14
+    cmp-long v0, v10, v8
+
+    .line 338
+    .line 339
+    if-eqz v0, :cond_15
+
+    .line 340
+    .line 341
+    invoke-virtual {v12}, Lyd0;->getMessagesStorage()Lhd7;
+
+    .line 342
+    .line 343
+    .line 344
+    move-result-object v0
+
+    .line 345
+    invoke-virtual {v0, v10, v11}, Lhd7;->v1(J)V
+
+    .line 346
+    .line 347
+    .line 348
+    :cond_15
+    return-void
+
+    .line 349
+    :pswitch_10
+    instance-of v0, p1, Lfvc;
+
+    .line 350
+    .line 351
+    if-eqz v0, :cond_16
+
+    .line 352
+    .line 353
+    move-object v0, p1
+
+    .line 354
+    check-cast v0, Lfvc;
+
+    .line 355
+    .line 356
+    invoke-virtual {v12, v10, v11, v0}, Lra7;->Z3(JLfvc;)V
+
+    .line 357
+    .line 358
+    .line 359
+    :cond_16
+    return-void
+
+    .line 360
+    nop
+
+    .line 361
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_10
+        :pswitch_f
+        :pswitch_e
+        :pswitch_d
+        :pswitch_c
+        :pswitch_b
+        :pswitch_a
+        :pswitch_9
+        :pswitch_8
+        :pswitch_7
+        :pswitch_6
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

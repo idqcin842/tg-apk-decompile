@@ -1,89 +1,190 @@
-.class public abstract Lhtb;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final Lhtb;
+.super Lctb;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# direct methods
-.method public static a(Landroid/view/View;)Landroid/window/OnBackInvokedDispatcher;
+# instance fields
+.field public flags:I
+
+.field public message:Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;
+
+.field public months:I
+
+.field public user_id:Lsxb;
+
+
+# virtual methods
+.method public final getName()Ljava/lang/String;
     .locals 0
 
     .line 1
-    invoke-virtual {p0}, Landroid/view/View;->findOnBackInvokedDispatcher()Landroid/window/OnBackInvokedDispatcher;
+    const-string p0, "inputInvoicePremiumGiftStars"
 
     .line 2
     .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
     return-object p0
 .end method
 
-.method public static b(Ljava/lang/Runnable;)Landroid/window/OnBackInvokedCallback;
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
     .locals 2
 
     .line 1
-    invoke-static {p0}, Lj$/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
     .line 2
     .line 3
     .line 4
-    new-instance v0, Lfp;
+    move-result v0
 
     .line 5
-    .line 6
-    const/4 v1, 0x5
+    iput v0, p0, Lhtb;->flags:I
 
+    .line 6
     .line 7
-    invoke-direct {v0, p0, v1}, Lfp;-><init>(Ljava/lang/Object;B)V
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
     .line 8
     .line 9
     .line 10
-    return-object v0
-.end method
+    move-result v0
 
-.method public static c(Ljava/lang/Object;Ljava/lang/Object;)V
-    .locals 1
-
-    .line 1
-    check-cast p0, Landroid/window/OnBackInvokedDispatcher;
-
-    .line 2
-    .line 3
-    const v0, 0xf4240
-
-    .line 4
-    .line 5
-    .line 6
-    check-cast p1, Landroid/window/OnBackInvokedCallback;
-
-    .line 7
-    .line 8
-    invoke-interface {p0, v0, p1}, Landroid/window/OnBackInvokedDispatcher;->registerOnBackInvokedCallback(ILandroid/window/OnBackInvokedCallback;)V
-
-    .line 9
-    .line 10
     .line 11
+    invoke-static {p1, v0, p2}, Lsxb;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lsxb;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object v0
+
+    .line 15
+    iput-object v0, p0, Lhtb;->user_id:Lsxb;
+
+    .line 16
+    .line 17
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
+    .line 18
+    .line 19
+    .line 20
+    move-result v0
+
+    .line 21
+    iput v0, p0, Lhtb;->months:I
+
+    .line 22
+    .line 23
+    iget v0, p0, Lhtb;->flags:I
+
+    .line 24
+    .line 25
+    const/4 v1, 0x1
+
+    .line 26
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 27
+    .line 28
+    .line 29
+    move-result v0
+
+    .line 30
+    if-eqz v0, :cond_0
+
+    .line 31
+    .line 32
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
+    .line 33
+    .line 34
+    .line 35
+    move-result v0
+
+    .line 36
+    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;
+
+    .line 37
+    .line 38
+    .line 39
+    move-result-object p1
+
+    .line 40
+    iput-object p1, p0, Lhtb;->message:Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;
+
+    .line 41
+    .line 42
+    :cond_0
     return-void
 .end method
 
-.method public static d(Ljava/lang/Object;Ljava/lang/Object;)V
-    .locals 0
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 2
 
     .line 1
-    check-cast p0, Landroid/window/OnBackInvokedDispatcher;
+    const v0, -0x25454d11
 
     .line 2
     .line 3
-    check-cast p1, Landroid/window/OnBackInvokedCallback;
-
     .line 4
-    .line 5
-    invoke-interface {p0, p1}, Landroid/window/OnBackInvokedDispatcher;->unregisterOnBackInvokedCallback(Landroid/window/OnBackInvokedCallback;)V
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
 
+    .line 5
     .line 6
     .line 7
+    iget v0, p0, Lhtb;->flags:I
+
     .line 8
+    .line 9
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 10
+    .line 11
+    .line 12
+    iget-object v0, p0, Lhtb;->user_id:Lsxb;
+
+    .line 13
+    .line 14
+    invoke-virtual {v0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+
+    .line 15
+    .line 16
+    .line 17
+    iget v0, p0, Lhtb;->months:I
+
+    .line 18
+    .line 19
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 20
+    .line 21
+    .line 22
+    iget v0, p0, Lhtb;->flags:I
+
+    .line 23
+    .line 24
+    const/4 v1, 0x1
+
+    .line 25
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 26
+    .line 27
+    .line 28
+    move-result v0
+
+    .line 29
+    if-eqz v0, :cond_0
+
+    .line 30
+    .line 31
+    iget-object p0, p0, Lhtb;->message:Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;
+
+    .line 32
+    .line 33
+    invoke-virtual {p0, p1}, Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+
+    .line 34
+    .line 35
+    .line 36
+    :cond_0
     return-void
 .end method

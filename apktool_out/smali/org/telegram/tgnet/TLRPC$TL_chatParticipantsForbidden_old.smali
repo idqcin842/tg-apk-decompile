@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_chatParticipantsForbidden_old;
-.super Lorg/telegram/tgnet/TLRPC$TL_chatParticipantsForbidden;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lelb;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -23,7 +23,7 @@
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_chatParticipantsForbidden;-><init>()V
+    invoke-direct {p0}, Lclb;-><init>()V
 
     .line 2
     .line 3
@@ -48,7 +48,7 @@
     int-to-long p1, p1
 
     .line 6
-    iput-wide p1, p0, Lorg/telegram/tgnet/TLRPC$ChatParticipants;->chat_id:J
+    iput-wide p1, p0, Lclb;->chat_id:J
 
     .line 7
     .line 8
@@ -69,7 +69,7 @@
     .line 5
     .line 6
     .line 7
-    iget-wide v0, p0, Lorg/telegram/tgnet/TLRPC$ChatParticipants;->chat_id:J
+    iget-wide v0, p0, Lclb;->chat_id:J
 
     .line 8
     .line 9

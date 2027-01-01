@@ -1,44 +1,75 @@
 package p000;
 
+import android.text.InputFilter;
+import android.text.Spanned;
+import java.math.BigDecimal;
 import org.telegram.p006ui.Components.ChatActivityEnterView;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class ts1 implements Runnable {
+public final /* synthetic */ class ts1 implements InputFilter {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f71374a;
+    public final /* synthetic */ byte f73142a;
 
-    /* renamed from: b */
-    public final /* synthetic */ ChatActivityEnterView f71375b;
-
-    /* renamed from: c */
-    public final /* synthetic */ xc5 f71376c;
-
-    public /* synthetic */ ts1(ChatActivityEnterView chatActivityEnterView, xc5 xc5Var, byte b) {
-        this.f71374a = b;
-        this.f71375b = chatActivityEnterView;
-        this.f71376c = xc5Var;
+    public /* synthetic */ ts1(byte b) {
+        this.f73142a = b;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f71374a;
-        xc5 xc5Var = this.f71376c;
-        ChatActivityEnterView chatActivityEnterView = this.f71375b;
-        switch (b) {
+    @Override // android.text.InputFilter
+    public final CharSequence filter(CharSequence charSequence, int i, int i2, Spanned spanned, int i3, int i4) {
+        StringBuilder sb = null;
+        switch (this.f73142a) {
             case 0:
-                int i = ChatActivityEnterView.f50903W7;
-                AbstractC1097nl.m16603D2(xc5Var);
-                if (chatActivityEnterView.f50952F6 == xc5Var) {
-                    chatActivityEnterView.f50952F6 = null;
-                    break;
+                float f = ChatActivityEnterView.f52557s9;
+                for (int i5 = i; i5 < i2; i5++) {
+                    char charAt = charSequence.charAt(i5);
+                    if (charAt == '\n' || charAt == '\r') {
+                        sb = new StringBuilder(i2 - i);
+                        while (i < i2) {
+                            char charAt2 = charSequence.charAt(i);
+                            if (charAt2 != '\n' && charAt2 != '\r') {
+                                sb.append(charAt2);
+                            }
+                            i++;
+                        }
+                        return sb;
+                    }
                 }
-                break;
+                return sb;
             default:
-                int i2 = ChatActivityEnterView.f50903W7;
-                chatActivityEnterView.removeView(xc5Var);
-                break;
+                StringBuilder sb2 = new StringBuilder();
+                sb2.append(spanned.subSequence(0, i3).toString());
+                sb2.append((Object) charSequence.subSequence(i, i2));
+                sb2.append((Object) spanned.subSequence(i4, spanned.length()));
+                String sb3 = sb2.toString();
+                int max = Math.max(sb3.indexOf(46), sb3.indexOf(44));
+                if (max >= 0 && (sb3.length() - max) - 1 > 9) {
+                    return spanned.subSequence(i3, i4);
+                }
+                if (ngf.m17603u0(sb3).compareTo(BigDecimal.valueOf(4611686018427387903L, 9)) > 0) {
+                    return spanned.subSequence(i3, i4);
+                }
+                if (i == i2) {
+                    return null;
+                }
+                boolean z = false;
+                for (int i6 = 0; i6 < sb3.length(); i6++) {
+                    char charAt3 = sb3.charAt(i6);
+                    if (charAt3 == '.' || charAt3 == ',') {
+                        if (z) {
+                            return spanned.subSequence(i3, i4);
+                        }
+                        z = true;
+                    }
+                }
+                if (i3 == 0 && (sb3.startsWith(".") || sb3.startsWith(","))) {
+                    return "0" + ((Object) charSequence.subSequence(i, i2));
+                }
+                if (sb3.startsWith("00")) {
+                    return spanned.subSequence(i3, i4);
+                }
+                return null;
         }
     }
 }

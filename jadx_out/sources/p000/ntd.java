@@ -1,29 +1,28 @@
 package p000;
 
-import android.os.IBinder;
-import android.os.IInterface;
-import android.os.Parcel;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class ntd extends s0d implements k6e {
-    /* renamed from: X */
-    public final nnd m17046X(no7 no7Var, ene eneVar) {
-        nnd nndVar;
-        Parcel m24014R = m24014R();
-        int i = shd.f66781a;
-        m24014R.writeStrongBinder(no7Var);
-        m24014R.writeInt(1);
-        eneVar.writeToParcel(m24014R, 0);
-        Parcel m24016T = m24016T(m24014R, 1);
-        IBinder readStrongBinder = m24016T.readStrongBinder();
-        if (readStrongBinder == null) {
-            nndVar = null;
-        } else {
-            IInterface queryLocalInterface = readStrongBinder.queryLocalInterface("com.google.android.gms.vision.label.internal.client.INativeImageLabeler");
-            nndVar = queryLocalInterface instanceof nnd ? (nnd) queryLocalInterface : new nnd(readStrongBinder, "com.google.android.gms.vision.label.internal.client.INativeImageLabeler", (byte) 7);
-        }
-        m24016T.recycle();
-        return nndVar;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class ntd extends TLMethod {
+    public String slug;
+
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return n4d.m17387a(inputSerializedData, i, z);
+    }
+
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "payments.cancelStarGiftOnchainSale";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1571862214);
+        outputSerializedData.writeString(this.slug);
     }
 }

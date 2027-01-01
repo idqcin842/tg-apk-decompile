@@ -1,8 +1,22 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class ls3 {
+import android.webkit.JavascriptInterface;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class ls3 {
+
     /* renamed from: a */
-    public abstract void mo13548a();
+    public final /* synthetic */ ms3 f41440a;
+
+    public ls3(ms3 ms3Var) {
+        this.f41440a = ms3Var;
+    }
+
+    @JavascriptInterface
+    public void postEvent(String str, String str2) {
+        if ("loaded".equals(str)) {
+            AbstractC0361gm.m8909h3(new ks3((Object) this, (byte) 0));
+        }
+    }
 }

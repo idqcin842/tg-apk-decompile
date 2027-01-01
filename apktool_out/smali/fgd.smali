@@ -1,162 +1,72 @@
 .class public final Lfgd;
-.super Lodd;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-
-# static fields
-.field public static final r:Lfgd;
+.super Lorg/telegram/tgnet/TLMethod;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final transient h:[Ljava/lang/Object;
+.field public boosts:I
 
-.field public final transient n:I
-
-
-# direct methods
-.method static constructor <clinit>()V
-    .locals 3
-
-    .line 1
-    new-instance v0, Lfgd;
-
-    .line 2
-    .line 3
-    const/4 v1, 0x0
-
-    .line 4
-    new-array v2, v1, [Ljava/lang/Object;
-
-    .line 5
-    .line 6
-    invoke-direct {v0, v1, v2}, Lfgd;-><init>(I[Ljava/lang/Object;)V
-
-    .line 7
-    .line 8
-    .line 9
-    sput-object v0, Lfgd;->r:Lfgd;
-
-    .line 10
-    .line 11
-    return-void
-.end method
-
-.method public constructor <init>(I[Ljava/lang/Object;)V
-    .locals 1
-
-    .line 1
-    const/4 v0, 0x1
-
-    .line 2
-    invoke-direct {p0, v0}, Lfad;-><init>(B)V
-
-    .line 3
-    .line 4
-    .line 5
-    iput-object p2, p0, Lfgd;->h:[Ljava/lang/Object;
-
-    .line 6
-    .line 7
-    iput p1, p0, Lfgd;->n:I
-
-    .line 8
-    .line 9
-    return-void
-.end method
+.field public channel:Lyqb;
 
 
 # virtual methods
-.method public final get(I)Ljava/lang/Object;
+.method public final deserializeResponseT(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
+    .locals 0
+
+    .line 1
+    invoke-static {p1, p2, p3}, Lwnc;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lwnc;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public final getName()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    const-string p0, "channels.setBoostsToUnblockRestrictions"
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
     .locals 1
 
     .line 1
-    iget v0, p0, Lfgd;->n:I
+    const v0, -0x52c66312
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, Lp2f;->a(II)V
-
     .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
     .line 5
     .line 6
-    iget-object p0, p0, Lfgd;->h:[Ljava/lang/Object;
-
     .line 7
+    iget-object v0, p0, Lfgd;->channel:Lyqb;
+
     .line 8
-    aget-object p0, p0, p1
-
     .line 9
-    .line 10
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {v0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
 
+    .line 10
     .line 11
     .line 12
+    iget p0, p0, Lfgd;->boosts:I
+
     .line 13
-    return-object p0
-.end method
+    .line 14
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
 
-.method public final h([Ljava/lang/Object;)I
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, Lfgd;->h:[Ljava/lang/Object;
-
-    .line 2
-    .line 3
-    const/4 v1, 0x0
-
-    .line 4
-    iget p0, p0, Lfgd;->n:I
-
-    .line 5
-    .line 6
-    invoke-static {v0, v1, p1, v1, p0}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
-
-    .line 7
-    .line 8
-    .line 9
-    return p0
-.end method
-
-.method public final i()I
-    .locals 0
-
-    .line 1
-    iget p0, p0, Lfgd;->n:I
-
-    .line 2
-    .line 3
-    return p0
-.end method
-
-.method public final j()I
-    .locals 0
-
-    .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    return p0
-.end method
-
-.method public final k()[Ljava/lang/Object;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lfgd;->h:[Ljava/lang/Object;
-
-    .line 2
-    .line 3
-    return-object p0
-.end method
-
-.method public final size()I
-    .locals 0
-
-    .line 1
-    iget p0, p0, Lfgd;->n:I
-
-    .line 2
-    .line 3
-    return p0
+    .line 15
+    .line 16
+    .line 17
+    return-void
 .end method

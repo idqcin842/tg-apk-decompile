@@ -1,107 +1,111 @@
 package p000;
 
-import android.graphics.Point;
-import android.graphics.RectF;
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
-import org.telegram.p006ui.LaunchActivity;
+import android.graphics.Canvas;
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.FrameLayout;
+import android.widget.TextView;
+import org.telegram.p006ui.Components.RadioButton;
 import org.telegram.tgnet.TLObject;
-import org.telegram.tgnet.TLRPC;
-import org.telegram.tgnet.p005tl.TL_stories;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class ad3 implements Runnable {
+public final class ad3 extends FrameLayout {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f1480a = 1;
+    public int f1239a;
 
     /* renamed from: b */
-    public final /* synthetic */ boolean f1481b;
+    public TextView f1240b;
 
     /* renamed from: c */
-    public final /* synthetic */ long f1482c;
+    public TextView f1241c;
 
     /* renamed from: d */
-    public final /* synthetic */ boolean f1483d;
+    public RadioButton f1242d;
 
     /* renamed from: e */
-    public final /* synthetic */ vk7 f1484e;
+    public boolean f1243e;
 
     /* renamed from: f */
-    public final /* synthetic */ TLObject f1485f;
+    public int f1244f;
 
-    /* renamed from: h */
-    public final /* synthetic */ TLObject f1486h;
-
-    public /* synthetic */ ad3(gf3 gf3Var, TLRPC.Chat chat, long j, boolean z, TLRPC.User user, boolean z2) {
-        this.f1484e = gf3Var;
-        this.f1485f = chat;
-        this.f1482c = j;
-        this.f1481b = z;
-        this.f1486h = user;
-        this.f1483d = z2;
-    }
-
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f1480a;
-        TLObject tLObject = this.f1486h;
-        TLObject tLObject2 = this.f1485f;
-        vk7 vk7Var = this.f1484e;
-        switch (b) {
-            case 0:
-                gf3 gf3Var = (gf3) vk7Var;
-                TLRPC.Chat chat = (TLRPC.Chat) tLObject2;
-                TLRPC.User user = (TLRPC.User) tLObject;
-                long j = this.f1482c;
-                boolean z = this.f1481b;
-                if (chat == null) {
-                    gf3Var.getMessagesController().m5260V(0, j, z);
-                    if (user != null && user.bot && this.f1483d) {
-                        gf3Var.getMessagesController().m5409u(user.f50426id);
-                    }
-                } else if (ha2.m10389r0(chat)) {
-                    gf3Var.getMessagesController().m5260V(0, j, z);
-                } else {
-                    gf3Var.getMessagesController().m5313e0(-j, gf3Var.getMessagesController().m5272X1(Long.valueOf(gf3Var.getUserConfig().m6219e())), null, z, z);
-                }
-                gf3Var.getMessagesController().m5177H(gf3Var.f22488Y2);
-                break;
-            default:
-                g8b g8bVar = (g8b) vk7Var;
-                TL_stories.StoryItem storyItem = (TL_stories.StoryItem) tLObject2;
-                TLRPC.InputGroupCall inputGroupCall = (TLRPC.InputGroupCall) tLObject;
-                boolean z2 = this.f1481b;
-                long j2 = this.f1482c;
-                if (!z2) {
-                    b66.f4682N = b66.m2307g(g8bVar.f20918b, g8bVar.f20922c, storyItem, j2, storyItem.f50486id, z2, inputGroupCall, true, this.f1483d);
-                }
-                b8b b8bVar = g8bVar.f20853G;
-                if (b8bVar != null) {
-                    b8bVar.mo483f(false);
-                }
-                g8bVar.f20853G = null;
-                g8bVar.f20866K = false;
-                RectF rectF = g8bVar.f20860I;
-                Point point = AbstractC1097nl.f46119q;
-                rectF.set(0.0f, 0.0f, point.x, point.y);
-                g8bVar.f20857H = AbstractC1097nl.m16645M(8.0f);
-                g8bVar.m8521p(true);
-                AbstractC1227e m19484R = LaunchActivity.m19484R();
-                storyItem.dialogId = j2;
-                storyItem.justUploaded = true;
-                m19484R.getOrCreateStoryViewer().m32169J(g8bVar.f20918b, storyItem, null);
-                zk7.m32464f(g8bVar.f20922c).m32473k(zk7.f90542G2, Long.valueOf(inputGroupCall.f50282id));
-                break;
+    /* renamed from: a */
+    public final void m603a(boolean z, boolean z2) {
+        RadioButton radioButton = this.f1242d;
+        TextView textView = this.f1241c;
+        setEnabled(z);
+        TextView textView2 = this.f1240b;
+        if (z2) {
+            textView2.animate().alpha(z ? 1.0f : 0.5f).start();
+            textView.animate().alpha(z ? 1.0f : 0.5f).start();
+            radioButton.animate().alpha(z ? 1.0f : 0.5f).start();
+        } else {
+            textView2.setAlpha(z ? 1.0f : 0.5f);
+            textView.setAlpha(z ? 1.0f : 0.5f);
+            radioButton.setAlpha(z ? 1.0f : 0.5f);
         }
     }
 
-    public /* synthetic */ ad3(g8b g8bVar, boolean z, TL_stories.StoryItem storyItem, long j, TLRPC.InputGroupCall inputGroupCall, boolean z2) {
-        this.f1484e = g8bVar;
-        this.f1481b = z;
-        this.f1485f = storyItem;
-        this.f1482c = j;
-        this.f1486h = inputGroupCall;
-        this.f1483d = z2;
+    /* renamed from: b */
+    public final void m604b() {
+        FrameLayout.LayoutParams m33988d;
+        FrameLayout.LayoutParams m33988d2;
+        TextView textView = this.f1240b;
+        TextView textView2 = this.f1241c;
+        int visibility = textView2.getVisibility();
+        boolean z = x96.f85302a0;
+        if (visibility == 0) {
+            m33988d = zch.m33988d(-1, -1.0f, (z ? 5 : 3) | 48, z ? this.f1244f : 61.0f, 0.0f, z ? 61.0f : this.f1244f, 0.0f);
+        } else {
+            m33988d = zch.m33988d(-1, -1.0f, (z ? 5 : 3) | 48, z ? 61.0f : this.f1244f, 0.0f, z ? this.f1244f : 61.0f, 0.0f);
+        }
+        textView.setLayoutParams(m33988d);
+        RadioButton radioButton = this.f1242d;
+        int visibility2 = textView2.getVisibility();
+        boolean z2 = x96.f85302a0;
+        if (visibility2 == 0) {
+            m33988d2 = zch.m33988d(22, 22.0f, (z2 ? 5 : 3) | 48, 20.0f, 15.0f, 20.0f, 0.0f);
+        } else {
+            m33988d2 = zch.m33988d(22, 22.0f, (z2 ? 3 : 5) | 48, 20.0f, 15.0f, 20.0f, 0.0f);
+        }
+        radioButton.setLayoutParams(m33988d2);
+    }
+
+    @Override // android.view.View
+    public final void onDraw(Canvas canvas) {
+        if (this.f1243e) {
+            canvas.drawLine(AbstractC0361gm.m8796M(x96.f85302a0 ? 0.0f : this.f1244f), getHeight() - 1, getMeasuredWidth() - AbstractC0361gm.m8796M(x96.f85302a0 ? this.f1244f : 0.0f), getHeight() - 1, w7e.f81699h0);
+        }
+    }
+
+    @Override // android.widget.FrameLayout, android.view.View
+    public final void onMeasure(int i, int i2) {
+        setMeasuredDimension(View.MeasureSpec.getSize(i), AbstractC0361gm.m8796M(50.0f) + (this.f1243e ? 1 : 0));
+        int measuredWidth = (getMeasuredWidth() - getPaddingLeft()) - getPaddingRight();
+        int i3 = this.f1244f + 61;
+        TextView textView = this.f1241c;
+        int m8796M = measuredWidth - AbstractC0361gm.m8796M(i3 + (textView.getVisibility() == 0 ? 12 : 0));
+        this.f1242d.measure(View.MeasureSpec.makeMeasureSpec(AbstractC0361gm.m8796M(22.0f), TLObject.FLAG_31), View.MeasureSpec.makeMeasureSpec(AbstractC0361gm.m8796M(22.0f), TLObject.FLAG_30));
+        if (textView.getVisibility() == 0) {
+            textView.measure(View.MeasureSpec.makeMeasureSpec(m8796M, TLObject.FLAG_31), View.MeasureSpec.makeMeasureSpec(getMeasuredHeight(), TLObject.FLAG_30));
+            m8796M = tj8.m27879B(12.0f, textView.getMeasuredWidth(), m8796M);
+        }
+        this.f1240b.measure(View.MeasureSpec.makeMeasureSpec(m8796M, TLObject.FLAG_30), View.MeasureSpec.makeMeasureSpec(getMeasuredHeight(), TLObject.FLAG_30));
+    }
+
+    public void setHorizontalPadding(int i) {
+        TextView textView = this.f1241c;
+        if (this.f1244f != i) {
+            this.f1244f = i;
+            float f = i;
+            ((ViewGroup.MarginLayoutParams) textView.getLayoutParams()).leftMargin = AbstractC0361gm.m8796M(f);
+            ((ViewGroup.MarginLayoutParams) textView.getLayoutParams()).rightMargin = AbstractC0361gm.m8796M(f);
+            m604b();
+        }
+    }
+
+    public void setTextColor(int i) {
+        this.f1240b.setTextColor(i);
     }
 }

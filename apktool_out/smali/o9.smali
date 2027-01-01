@@ -1,289 +1,407 @@
-.class public final Lo9;
+.class public abstract Lo9;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Landroid/app/Application$ActivityLifecycleCallbacks;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# instance fields
-.field public a:Ljava/lang/Object;
+# static fields
+.field public static final a:Ljava/lang/Class;
 
-.field public b:Landroid/app/Activity;
+.field public static final b:Ljava/lang/reflect/Field;
 
-.field public final c:I
+.field public static final c:Ljava/lang/reflect/Field;
 
-.field public d:Z
+.field public static final d:Ljava/lang/reflect/Method;
 
-.field public e:Z
+.field public static final e:Ljava/lang/reflect/Method;
 
-.field public f:Z
+.field public static final f:Ljava/lang/reflect/Method;
+
+.field public static final g:Landroid/os/Handler;
 
 
 # direct methods
-.method public constructor <init>(Landroid/app/Activity;)V
-    .locals 1
+.method static constructor <clinit>()V
+    .locals 11
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const-class v0, Landroid/app/Activity;
 
     .line 2
     .line 3
-    .line 4
-    const/4 v0, 0x0
+    new-instance v1, Landroid/os/Handler;
 
+    .line 4
     .line 5
-    iput-boolean v0, p0, Lo9;->d:Z
+    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
 
     .line 6
     .line 7
-    iput-boolean v0, p0, Lo9;->e:Z
-
     .line 8
+    move-result-object v2
+
     .line 9
-    iput-boolean v0, p0, Lo9;->f:Z
+    invoke-direct {v1, v2}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
 
     .line 10
     .line 11
-    iput-object p1, p0, Lo9;->b:Landroid/app/Activity;
-
     .line 12
+    sput-object v1, Lo9;->g:Landroid/os/Handler;
+
     .line 13
-    invoke-virtual {p1}, Ljava/lang/Object;->hashCode()I
-
     .line 14
-    .line 15
-    .line 16
-    move-result p1
+    const/4 v1, 0x0
 
-    .line 17
-    iput p1, p0, Lo9;->c:I
-
-    .line 18
-    .line 19
-    return-void
-.end method
-
-
-# virtual methods
-.method public final onActivityCreated(Landroid/app/Activity;Landroid/os/Bundle;)V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method public final onActivityDestroyed(Landroid/app/Activity;)V
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lo9;->b:Landroid/app/Activity;
-
-    .line 2
-    .line 3
-    if-ne v0, p1, :cond_0
-
-    .line 4
-    .line 5
-    const/4 p1, 0x0
-
-    .line 6
-    iput-object p1, p0, Lo9;->b:Landroid/app/Activity;
-
-    .line 7
-    .line 8
-    const/4 p1, 0x1
-
-    .line 9
-    iput-boolean p1, p0, Lo9;->e:Z
-
-    .line 10
-    .line 11
-    :cond_0
-    return-void
-.end method
-
-.method public final onActivityPaused(Landroid/app/Activity;)V
-    .locals 4
-
-    .line 1
-    iget-boolean v0, p0, Lo9;->e:Z
-
-    .line 2
-    .line 3
-    if-eqz v0, :cond_0
-
-    .line 4
-    .line 5
-    iget-boolean v0, p0, Lo9;->f:Z
-
-    .line 6
-    .line 7
-    if-nez v0, :cond_0
-
-    .line 8
-    .line 9
-    iget-boolean v0, p0, Lo9;->d:Z
-
-    .line 10
-    .line 11
-    if-nez v0, :cond_0
-
-    .line 12
-    .line 13
-    iget-object v0, p0, Lo9;->a:Ljava/lang/Object;
-
-    .line 14
     .line 15
     :try_start_0
-    sget-object v1, Lp9;->c:Ljava/lang/reflect/Field;
+    const-string v2, "android.app.ActivityThread"
 
     .line 16
     .line 17
-    invoke-virtual {v1, p1}, Ljava/lang/reflect/Field;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-static {v2}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
 
     .line 18
     .line 19
     .line 20
-    move-result-object v1
-
-    .line 21
-    if-ne v1, v0, :cond_0
-
-    .line 22
-    .line 23
-    invoke-virtual {p1}, Ljava/lang/Object;->hashCode()I
-
-    .line 24
-    .line 25
-    .line 26
-    move-result v0
+    move-result-object v2
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    .line 21
+    goto :goto_0
+
+    .line 22
+    :catchall_0
+    move-object v2, v1
+
+    .line 23
+    :goto_0
+    sput-object v2, Lo9;->a:Ljava/lang/Class;
+
+    .line 24
+    .line 25
+    const/4 v2, 0x1
+
+    .line 26
+    :try_start_1
+    const-string v3, "mMainThread"
+
     .line 27
-    iget v2, p0, Lo9;->c:I
-
     .line 28
-    .line 29
-    if-ne v0, v2, :cond_0
+    invoke-virtual {v0, v3}, Ljava/lang/Class;->getDeclaredField(Ljava/lang/String;)Ljava/lang/reflect/Field;
 
+    .line 29
     .line 30
     .line 31
-    :try_start_1
-    sget-object v0, Lp9;->b:Ljava/lang/reflect/Field;
+    move-result-object v3
 
     .line 32
-    .line 33
-    invoke-virtual {v0, p1}, Ljava/lang/reflect/Field;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v3, v2}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
+    .line 33
     .line 34
     .line 35
+    goto :goto_1
+
     .line 36
-    move-result-object p1
+    :catchall_1
+    move-object v3, v1
 
     .line 37
-    sget-object v0, Lp9;->g:Landroid/os/Handler;
+    :goto_1
+    sput-object v3, Lo9;->b:Ljava/lang/reflect/Field;
 
     .line 38
     .line 39
-    new-instance v2, Ldmd;
+    :try_start_2
+    const-string v3, "mToken"
 
     .line 40
     .line 41
-    const/4 v3, 0x2
+    invoke-virtual {v0, v3}, Ljava/lang/Class;->getDeclaredField(Ljava/lang/String;)Ljava/lang/reflect/Field;
 
     .line 42
-    invoke-direct {v2, p1, v1, v3}, Ldmd;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
-
     .line 43
     .line 44
+    move-result-object v0
+
     .line 45
-    invoke-virtual {v0, v2}, Landroid/os/Handler;->postAtFrontOfQueue(Ljava/lang/Runnable;)Z
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    invoke-virtual {v0, v2}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_2
 
     .line 46
     .line 47
     .line 48
-    const/4 p1, 0x1
+    goto :goto_2
 
     .line 49
-    iput-boolean p1, p0, Lo9;->f:Z
+    :catchall_2
+    move-object v0, v1
 
     .line 50
-    .line 51
-    const/4 p1, 0x0
+    :goto_2
+    sput-object v0, Lo9;->c:Ljava/lang/reflect/Field;
 
+    .line 51
     .line 52
-    iput-object p1, p0, Lo9;->a:Ljava/lang/Object;
+    sget-object v0, Lo9;->a:Ljava/lang/Class;
 
     .line 53
     .line 54
-    return-void
+    const/4 v3, 0x3
 
     .line 55
-    :catchall_0
-    move-exception p0
+    const/4 v4, 0x2
 
     .line 56
-    const-string p1, "ActivityRecreator"
+    const/4 v5, 0x0
 
     .line 57
+    sget-object v6, Ljava/lang/Boolean;->TYPE:Ljava/lang/Class;
+
     .line 58
-    const-string v0, "Exception while fetching field values"
-
     .line 59
-    .line 60
-    invoke-static {p1, v0, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+    const-class v7, Landroid/os/IBinder;
 
+    .line 60
     .line 61
+    const-string v8, "performStopActivity"
+
     .line 62
     .line 63
+    if-eqz v0, :cond_0
+
+    .line 64
+    .line 65
+    :try_start_3
+    new-array v9, v3, [Ljava/lang/Class;
+
+    .line 66
+    .line 67
+    aput-object v7, v9, v5
+
+    .line 68
+    .line 69
+    aput-object v6, v9, v2
+
+    .line 70
+    .line 71
+    const-class v10, Ljava/lang/String;
+
+    .line 72
+    .line 73
+    aput-object v10, v9, v4
+
+    .line 74
+    .line 75
+    invoke-virtual {v0, v8, v9}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
+    .line 76
+    .line 77
+    .line 78
+    move-result-object v0
+
+    .line 79
+    invoke-virtual {v0, v2}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_3
+
+    .line 80
+    .line 81
+    .line 82
+    goto :goto_3
+
+    .line 83
+    :catchall_3
     :cond_0
-    return-void
-.end method
+    move-object v0, v1
 
-.method public final onActivityResumed(Landroid/app/Activity;)V
-    .locals 0
+    .line 84
+    :goto_3
+    sput-object v0, Lo9;->d:Ljava/lang/reflect/Method;
 
-    .line 1
-    return-void
-.end method
+    .line 85
+    .line 86
+    sget-object v0, Lo9;->a:Ljava/lang/Class;
 
-.method public final onActivitySaveInstanceState(Landroid/app/Activity;Landroid/os/Bundle;)V
-    .locals 0
+    .line 87
+    .line 88
+    if-eqz v0, :cond_1
 
-    .line 1
-    return-void
-.end method
+    .line 89
+    .line 90
+    :try_start_4
+    new-array v9, v4, [Ljava/lang/Class;
 
-.method public final onActivityStarted(Landroid/app/Activity;)V
-    .locals 1
+    .line 91
+    .line 92
+    aput-object v7, v9, v5
 
-    .line 1
-    iget-object v0, p0, Lo9;->b:Landroid/app/Activity;
+    .line 93
+    .line 94
+    aput-object v6, v9, v2
 
-    .line 2
-    .line 3
-    if-ne v0, p1, :cond_0
+    .line 95
+    .line 96
+    invoke-virtual {v0, v8, v9}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
-    .line 4
-    .line 5
-    const/4 p1, 0x1
+    .line 97
+    .line 98
+    .line 99
+    move-result-object v0
 
-    .line 6
-    iput-boolean p1, p0, Lo9;->d:Z
+    .line 100
+    invoke-virtual {v0, v2}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
+    :try_end_4
+    .catchall {:try_start_4 .. :try_end_4} :catchall_4
 
-    .line 7
-    .line 8
-    :cond_0
-    return-void
-.end method
+    .line 101
+    .line 102
+    .line 103
+    goto :goto_4
 
-.method public final onActivityStopped(Landroid/app/Activity;)V
-    .locals 0
+    .line 104
+    :catchall_4
+    :cond_1
+    move-object v0, v1
 
-    .line 1
+    .line 105
+    :goto_4
+    sput-object v0, Lo9;->e:Ljava/lang/reflect/Method;
+
+    .line 106
+    .line 107
+    sget-object v0, Lo9;->a:Ljava/lang/Class;
+
+    .line 108
+    .line 109
+    sget v8, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    .line 110
+    .line 111
+    const/16 v9, 0x1a
+
+    .line 112
+    .line 113
+    if-eq v8, v9, :cond_2
+
+    .line 114
+    .line 115
+    const/16 v9, 0x1b
+
+    .line 116
+    .line 117
+    if-ne v8, v9, :cond_3
+
+    .line 118
+    .line 119
+    :cond_2
+    if-eqz v0, :cond_3
+
+    .line 120
+    .line 121
+    :try_start_5
+    const-string v8, "requestRelaunchActivity"
+
+    .line 122
+    .line 123
+    const/16 v9, 0x9
+
+    .line 124
+    .line 125
+    new-array v9, v9, [Ljava/lang/Class;
+
+    .line 126
+    .line 127
+    aput-object v7, v9, v5
+
+    .line 128
+    .line 129
+    const-class v5, Ljava/util/List;
+
+    .line 130
+    .line 131
+    aput-object v5, v9, v2
+
+    .line 132
+    .line 133
+    aput-object v5, v9, v4
+
+    .line 134
+    .line 135
+    sget-object v4, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
+
+    .line 136
+    .line 137
+    aput-object v4, v9, v3
+
+    .line 138
+    .line 139
+    const/4 v3, 0x4
+
+    .line 140
+    aput-object v6, v9, v3
+
+    .line 141
+    .line 142
+    const-class v3, Landroid/content/res/Configuration;
+
+    .line 143
+    .line 144
+    const/4 v4, 0x5
+
+    .line 145
+    aput-object v3, v9, v4
+
+    .line 146
+    .line 147
+    const/4 v4, 0x6
+
+    .line 148
+    aput-object v3, v9, v4
+
+    .line 149
+    .line 150
+    const/4 v3, 0x7
+
+    .line 151
+    aput-object v6, v9, v3
+
+    .line 152
+    .line 153
+    const/16 v3, 0x8
+
+    .line 154
+    .line 155
+    aput-object v6, v9, v3
+
+    .line 156
+    .line 157
+    invoke-virtual {v0, v8, v9}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
+    .line 158
+    .line 159
+    .line 160
+    move-result-object v0
+
+    .line 161
+    invoke-virtual {v0, v2}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
+    :try_end_5
+    .catchall {:try_start_5 .. :try_end_5} :catchall_5
+
+    .line 162
+    .line 163
+    .line 164
+    move-object v1, v0
+
+    .line 165
+    :catchall_5
+    :cond_3
+    sput-object v1, Lo9;->f:Ljava/lang/reflect/Method;
+
+    .line 166
+    .line 167
     return-void
 .end method

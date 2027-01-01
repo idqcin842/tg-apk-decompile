@@ -1,13 +1,27 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class b79 {
+public abstract class b79 {
 
     /* renamed from: a */
-    public final iu8 f4775a;
+    public static final c79 f4369a;
 
-    public b79(iu8 iu8Var) {
-        this.f4775a = iu8Var;
+    static {
+        c79 c79Var = null;
+        try {
+            c79Var = (c79) Class.forName("kotlin.reflect.jvm.internal.ReflectionFactoryImpl").newInstance();
+        } catch (ClassCastException | ClassNotFoundException | IllegalAccessException | InstantiationException unused) {
+        }
+        if (c79Var == null) {
+            c79Var = new c79();
+        }
+        f4369a = c79Var;
+    }
+
+    /* renamed from: a */
+    public static wf2 m1995a(Class cls) {
+        f4369a.getClass();
+        return new wf2(cls);
     }
 }

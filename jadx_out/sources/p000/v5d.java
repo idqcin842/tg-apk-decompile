@@ -1,58 +1,30 @@
 package p000;
 
-import p003j$.util.Objects;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class v5d extends t5d {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class v5d extends TLObject {
+    public int monthly_sent_sms;
+    public String terms_url;
 
-    /* renamed from: w */
-    public static final v5d f75290w = new v5d(0, new Object[0]);
-
-    /* renamed from: r */
-    public final transient Object[] f75291r;
-
-    /* renamed from: s */
-    public final transient boolean f75292s;
-
-    /* JADX WARN: Multi-variable type inference failed */
-    public v5d(int i, Object[] objArr) {
-        super((byte) 1);
-        this.f75291r = objArr;
-        this.f75292s = i;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "smsjobs.eligibleToJoin";
     }
 
-    @Override // java.util.List
-    public final Object get(int i) {
-        iye.m12277a(i, this.f75292s ? 1 : 0);
-        Object obj = this.f75291r[i];
-        Objects.requireNonNull(obj);
-        return obj;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.terms_url = inputSerializedData.readString(z);
+        this.monthly_sent_sms = inputSerializedData.readInt32(z);
     }
 
-    @Override // p000.t5d, p000.y0d
-    /* renamed from: l */
-    public final int mo25550l(Object[] objArr) {
-        Object[] objArr2 = this.f75291r;
-        boolean z = this.f75292s;
-        System.arraycopy(objArr2, 0, objArr, 0, z ? 1 : 0);
-        return z ? 1 : 0;
-    }
-
-    @Override // p000.y0d
-    /* renamed from: m */
-    public final int mo24142m() {
-        return this.f75292s ? 1 : 0;
-    }
-
-    @Override // p000.y0d
-    /* renamed from: o */
-    public final Object[] mo24144o() {
-        return this.f75291r;
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
-    public final int size() {
-        return this.f75292s ? 1 : 0;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-594852657);
+        outputSerializedData.writeString(this.terms_url);
+        outputSerializedData.writeInt32(this.monthly_sent_sms);
     }
 }

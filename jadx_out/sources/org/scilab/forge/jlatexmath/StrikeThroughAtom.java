@@ -1,14 +1,14 @@
 package org.scilab.forge.jlatexmath;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class StrikeThroughAtom extends Atom {
 
     /* renamed from: at */
-    private Atom f49810at;
+    private Atom f51671at;
 
     public StrikeThroughAtom(Atom atom) {
-        this.f49810at = atom;
+        this.f51671at = atom;
     }
 
     @Override // org.scilab.forge.jlatexmath.Atom
@@ -17,7 +17,7 @@ public class StrikeThroughAtom extends Atom {
         int style = teXEnvironment.getStyle();
         float axisHeight = teXFont.getAxisHeight(style);
         float defaultRuleThickness = teXFont.getDefaultRuleThickness(style);
-        Box createBox = this.f49810at.createBox(teXEnvironment);
+        Box createBox = this.f51671at.createBox(teXEnvironment);
         HorizontalRule horizontalRule = new HorizontalRule(defaultRuleThickness, createBox.getWidth(), (-axisHeight) + defaultRuleThickness, false);
         HorizontalBox horizontalBox = new HorizontalBox();
         horizontalBox.add(createBox);

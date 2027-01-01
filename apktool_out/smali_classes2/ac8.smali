@@ -1,19 +1,19 @@
 .class public final synthetic Lac8;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:Lcc8;
+.field public final synthetic b:Ldb;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcc8;B)V
+.method public synthetic constructor <init>(Ldb;B)V
     .locals 0
 
     .line 1
@@ -21,7 +21,7 @@
 
     .line 2
     .line 3
-    iput-object p1, p0, Lac8;->b:Lcc8;
+    iput-object p1, p0, Lac8;->b:Ldb;
 
     .line 4
     .line 5
@@ -35,15 +35,15 @@
 
 
 # virtual methods
-.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
-    .locals 1
+.method public final run()V
+    .locals 2
 
     .line 1
     iget-byte v0, p0, Lac8;->a:B
 
     .line 2
     .line 3
-    iget-object p0, p0, Lac8;->b:Lcc8;
+    iget-object p0, p0, Lac8;->b:Ldb;
 
     .line 4
     .line 5
@@ -52,76 +52,88 @@
     .line 6
     .line 7
     .line 8
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+    iget-object p0, p0, Ldb;->b:Ljava/lang/Object;
 
     .line 9
     .line 10
-    .line 11
-    move-result-object p1
+    check-cast p0, Lorg/telegram/ui/PhotoViewer;
 
+    .line 11
     .line 12
-    check-cast p1, Ljava/lang/Float;
+    iget-boolean v0, p0, Lorg/telegram/ui/PhotoViewer;->M3:Z
 
     .line 13
     .line 14
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+    if-eqz v0, :cond_0
 
     .line 15
     .line 16
+    invoke-virtual {p0}, Lorg/telegram/ui/PhotoViewer;->O()V
+
     .line 17
-    move-result p1
-
     .line 18
-    iput p1, p0, Lcc8;->E:F
-
     .line 19
+    :cond_0
+    return-void
+
     .line 20
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+    :pswitch_0
+    iget-object p0, p0, Ldb;->b:Ljava/lang/Object;
 
     .line 21
     .line 22
-    .line 23
-    return-void
+    check-cast p0, Lorg/telegram/ui/PhotoViewer;
 
+    .line 23
     .line 24
-    :pswitch_0
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iget-object v0, p0, Lorg/telegram/ui/PhotoViewer;->A3:Landroid/widget/ImageView;
 
     .line 25
     .line 26
+    const/4 v1, 0x4
+
     .line 27
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Landroid/widget/ImageView;->setVisibility(I)V
 
     .line 28
     .line 29
     .line 30
-    move-result-object p1
+    iget-object v0, p0, Lorg/telegram/ui/PhotoViewer;->A3:Landroid/widget/ImageView;
 
     .line 31
-    check-cast p1, Ljava/lang/Float;
-
     .line 32
+    const/4 v1, 0x0
+
     .line 33
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+    invoke-virtual {v0, v1}, Landroid/widget/ImageView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
 
     .line 34
     .line 35
     .line 36
-    move-result p1
+    iget-object v0, p0, Lorg/telegram/ui/PhotoViewer;->F3:Landroid/graphics/Bitmap;
 
     .line 37
-    iput p1, p0, Lcc8;->E:F
-
     .line 38
-    .line 39
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+    if-eqz v0, :cond_1
 
+    .line 39
     .line 40
+    invoke-virtual {v0}, Landroid/graphics/Bitmap;->recycle()V
+
     .line 41
     .line 42
+    .line 43
+    iput-object v1, p0, Lorg/telegram/ui/PhotoViewer;->F3:Landroid/graphics/Bitmap;
+
+    .line 44
+    .line 45
+    :cond_1
     return-void
 
-    .line 43
+    .line 46
+    nop
+
+    .line 47
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_0

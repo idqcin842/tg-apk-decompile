@@ -3,13 +3,13 @@ package androidx.media3.decoder;
 import java.nio.ByteBuffer;
 import org.telegram.tgnet.ConnectionsManager;
 import org.telegram.tgnet.TLObject;
-import p000.j53;
-import p000.k53;
-import p000.uj4;
+import p000.nl4;
+import p000.o53;
+import p000.p53;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public class VideoDecoderOutputBuffer extends k53 {
+public class VideoDecoderOutputBuffer extends p53 {
     public static final int COLORSPACE_BT2020 = 3;
     public static final int COLORSPACE_BT601 = 1;
     public static final int COLORSPACE_BT709 = 2;
@@ -17,10 +17,10 @@ public class VideoDecoderOutputBuffer extends k53 {
     public int colorspace;
     public ByteBuffer data;
     public long decoderPrivate;
-    public uj4 format;
+    public nl4 format;
     public int height;
     public int mode;
-    private final j53 owner;
+    private final o53 owner;
     public ByteBuffer supplementalData;
     public int uvStride;
     public int width;
@@ -28,8 +28,8 @@ public class VideoDecoderOutputBuffer extends k53 {
     public ByteBuffer[] yuvPlanes;
     public int[] yuvStrides;
 
-    public VideoDecoderOutputBuffer(j53 j53Var) {
-        this.owner = j53Var;
+    public VideoDecoderOutputBuffer(o53 o53Var) {
+        this.owner = o53Var;
     }
 
     private static boolean isSafeToMultiply(int i, int i2) {
@@ -153,8 +153,8 @@ public class VideoDecoderOutputBuffer extends k53 {
         return false;
     }
 
-    @Override // p000.k53
+    @Override // p000.p53
     public void release() {
-        this.owner.mo1512b(this);
+        this.owner.mo1248a(this);
     }
 }

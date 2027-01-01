@@ -1,32 +1,39 @@
-.class public final Lsx1;
-.super Lvv1;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final synthetic Lsx1;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Lnp3;
 
 
 # instance fields
-.field public final synthetic z0:Lqy1;
+.field public final synthetic a:Lux1;
+
+.field public final synthetic b:Luz;
+
+.field public final synthetic c:F
 
 
 # direct methods
-.method public constructor <init>(Lqy1;Lckb;Landroid/content/Context;)V
-    .locals 1
+.method public synthetic constructor <init>(Lux1;Luz;F)V
+    .locals 0
 
     .line 1
-    iput-object p1, p0, Lsx1;->z0:Lqy1;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    const/4 p1, 0x0
-
     .line 4
-    const v0, 0x7f0807d4
+    iput-object p1, p0, Lsx1;->a:Lux1;
 
     .line 5
     .line 6
-    .line 7
-    invoke-direct {p0, v0, p2, p3, p1}, Lvv1;-><init>(ILckb;Landroid/content/Context;Z)V
+    iput-object p2, p0, Lsx1;->b:Luz;
 
+    .line 7
     .line 8
+    iput p3, p0, Lsx1;->c:F
+
     .line 9
     .line 10
     return-void
@@ -34,58 +41,45 @@
 
 
 # virtual methods
-.method public final b()Z
+.method public final a(Ltma;FF)V
     .locals 0
 
     .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    return p0
-.end method
-
-.method public final c()Z
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lsx1;->z0:Lqy1;
+    iget p1, p0, Lsx1;->c:F
 
     .line 2
     .line 3
-    iget-boolean p0, p0, Lqy1;->d2:Z
+    div-float/2addr p2, p1
 
     .line 4
+    iget-object p1, p0, Lsx1;->b:Luz;
+
     .line 5
-    xor-int/lit8 p0, p0, 0x1
-
     .line 6
+    iput p2, p1, Luz;->o:F
+
     .line 7
-    return p0
-.end method
-
-.method public final getFillColor()I
-    .locals 1
-
-    .line 1
-    sget v0, Lgkb;->S5:I
-
-    .line 2
-    .line 3
-    iget-object p0, p0, Lsx1;->z0:Lqy1;
-
-    .line 4
-    .line 5
-    iget-object p0, p0, Lzy;->a:Lckb;
-
-    .line 6
-    .line 7
-    invoke-static {v0, p0}, Lgkb;->w0(ILckb;)I
-
     .line 8
+    iget-object p0, p0, Lsx1;->a:Lux1;
+
     .line 9
     .line 10
-    move-result p0
+    iget-object p0, p0, Lux1;->e:Ljava/lang/Object;
 
     .line 11
-    return p0
+    .line 12
+    check-cast p0, Lny1;
+
+    .line 13
+    .line 14
+    iget-object p0, p0, Ltz;->d:Lxx1;
+
+    .line 15
+    .line 16
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+
+    .line 17
+    .line 18
+    .line 19
+    return-void
 .end method

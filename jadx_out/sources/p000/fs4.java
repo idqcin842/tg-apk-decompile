@@ -1,299 +1,185 @@
 package p000;
 
-import android.view.View;
-import org.telegram.tgnet.TLRPC;
-import org.telegram.tgnet.p005tl.TL_stars;
-import org.telegram.tgnet.p005tl.TL_stories;
+import android.os.Trace;
+import androidx.recyclerview.widget.RecyclerView;
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.concurrent.TimeUnit;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class fs4 implements sv1 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class fs4 implements Runnable {
+
+    /* renamed from: e */
+    public static final ThreadLocal f19146e = new ThreadLocal();
+
+    /* renamed from: f */
+    public static final hs6 f19147f = new hs6((byte) 7);
 
     /* renamed from: a */
-    public final /* synthetic */ TL_stars.TL_starGiftUnique f19537a;
+    public ArrayList f19148a;
 
     /* renamed from: b */
-    public final /* synthetic */ is4 f19538b;
+    public long f19149b;
 
-    public fs4(is4 is4Var, TL_stars.TL_starGiftUnique tL_starGiftUnique) {
-        this.f19538b = is4Var;
-        this.f19537a = tL_starGiftUnique;
-    }
-
-    @Override // p000.sv1
-    /* renamed from: G0 */
-    public final void mo7891G0(CharSequence charSequence) {
-        m7908b(charSequence);
-    }
-
-    @Override // p000.sv1
-    /* renamed from: H0 */
-    public final boolean mo7892H0() {
-        return false;
-    }
-
-    @Override // p000.sv1
-    /* renamed from: I */
-    public final kr1 mo7893I() {
-        return null;
-    }
-
-    @Override // p000.sv1
-    /* renamed from: L */
-    public final boolean mo7896L() {
-        return true;
-    }
-
-    /* renamed from: b */
-    public final void m7908b(CharSequence charSequence) {
-        int i;
-        is4 is4Var = this.f19538b;
-        C1583tn c1583tn = is4Var.f31132r1;
-        is4Var.f31122h1.m12117a(this.f19537a, e7c.m6212h(is4Var.f40343a).m6219e(), is4Var.f31128n1.getTextWithEntities(), s76.m24195M0(2131749683, null), true);
-        int codePointCount = Character.codePointCount(charSequence, 0, charSequence.length());
-        is4Var.f31136v1 = codePointCount;
-        int i2 = is4Var.f31135u1;
-        byte b = 1;
-        if (i2 <= 0 || (i = i2 - codePointCount) > 15) {
-            c1583tn.animate().alpha(0.0f).scaleX(0.5f).scaleY(0.5f).setDuration(100L).setListener(new cp4(this, b));
-            return;
-        }
-        if (i < -9999) {
-            i = -9999;
-        }
-        c1583tn.m25975c(s76.m24180E(i, ','), c1583tn.getVisibility() == 0, true);
-        if (c1583tn.getVisibility() != 0) {
-            c1583tn.setVisibility(0);
-            c1583tn.setAlpha(0.0f);
-            c1583tn.setScaleX(0.5f);
-            c1583tn.setScaleY(0.5f);
-        }
-        c1583tn.animate().setListener(null).cancel();
-        c1583tn.animate().alpha(1.0f).scaleX(1.0f).scaleY(1.0f).setDuration(100L).start();
-        if (i < 0) {
-            elb.m6691T(c1583tn, gkb.f24029p7, is4Var.f40306H0);
-        } else {
-            elb.m6691T(c1583tn, gkb.f24244y6, is4Var.f40306H0);
-        }
-    }
-
-    @Override // p000.sv1
-    /* renamed from: c0 */
-    public final int mo7910c0() {
-        return 0;
-    }
-
-    @Override // p000.sv1
-    /* renamed from: d */
-    public final boolean mo7911d() {
-        return false;
-    }
-
-    @Override // p000.sv1
-    /* renamed from: g0 */
-    public final TL_stories.StoryItem mo7913g0() {
-        return null;
-    }
-
-    @Override // p000.sv1
-    /* renamed from: h */
-    public final int mo7914h() {
-        return 0;
-    }
-
-    @Override // p000.sv1
-    /* renamed from: j */
-    public final TLRPC.Peer mo7916j() {
-        return null;
-    }
-
-    @Override // p000.sv1
-    /* renamed from: m0 */
-    public final boolean mo7919m0(long j) {
-        return false;
-    }
-
-    @Override // p000.sv1
-    /* renamed from: p0 */
-    public final boolean mo7922p0() {
-        return false;
-    }
-
-    @Override // p000.sv1
-    /* renamed from: t0 */
-    public final void mo7925t0(CharSequence charSequence, boolean z, boolean z2) {
-        m7908b(charSequence);
-    }
-
-    @Override // p000.sv1
-    /* renamed from: v */
-    public final TLRPC.TL_channels_sendAsPeers mo7928v() {
-        return null;
-    }
-
-    @Override // p000.sv1
-    /* renamed from: x0 */
-    public final boolean mo7930x0() {
-        return false;
-    }
-
-    @Override // p000.sv1
-    /* renamed from: C */
-    public final void mo7886C(boolean z) {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: C0 */
-    public final void mo7887C0() {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: D */
-    public final void mo7888D() {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: D0 */
-    public final void mo7889D0() {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: J0 */
-    public final void mo7894J0() {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: K */
-    public final void mo7895K() {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: L0 */
-    public final void mo7897L0() {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: N */
-    public final void mo7898N() {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: P0 */
-    public final void mo7899P0() {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: Q */
-    public final void mo7900Q() {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: Q0 */
-    public final void mo7901Q0(int i) {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: V0 */
-    public final void mo7902V0() {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: W */
-    public final void mo7903W() {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: Y0 */
-    public final void mo7904Y0(boolean z) {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: Z0 */
-    public final void mo7905Z0() {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: a */
-    public final void mo7906a() {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: a0 */
-    public final void mo7907a0(int i) {
-    }
-
-    @Override // p000.sv1
     /* renamed from: c */
-    public final void mo7909c() {
+    public long f19150c;
+
+    /* renamed from: d */
+    public ArrayList f19151d;
+
+    /* renamed from: c */
+    public static o69 m7404c(RecyclerView recyclerView, int i, long j) {
+        int m12114S = recyclerView.f2705e.m12114S();
+        for (int i2 = 0; i2 < m12114S; i2++) {
+            o69 m1269X = RecyclerView.m1269X(recyclerView.f2705e.m12113Q(i2));
+            if (m1269X.f49579c == i && !m1269X.m18328h()) {
+                return null;
+            }
+        }
+        bf2 bf2Var = recyclerView.f2699b;
+        try {
+            recyclerView.m1324m0();
+            o69 m2245k = bf2Var.m2245k(i, j);
+            if (m2245k != null) {
+                if (!m2245k.m18327g() || m2245k.m18328h()) {
+                    bf2Var.m2235a(m2245k, false);
+                } else {
+                    bf2Var.m2242h(m2245k.f49577a);
+                }
+            }
+            return m2245k;
+        } catch (Exception e) {
+            u94.m28732g(e);
+            AbstractC0361gm.m8909h3(new he4(recyclerView, (byte) 19));
+            return null;
+        } finally {
+            recyclerView.m1326n0(false);
+        }
     }
 
-    @Override // p000.sv1
-    /* renamed from: f1 */
-    public final void mo7912f1() {
+    /* renamed from: a */
+    public final void m7405a(RecyclerView recyclerView, int i, int i2) {
+        if (recyclerView.f2674K && this.f19149b == 0) {
+            this.f19149b = recyclerView.getNanoTime();
+            recyclerView.post(this);
+        }
+        C1653vo c1653vo = recyclerView.f2732x0;
+        c1653vo.f79507c = i;
+        c1653vo.f79508d = i2;
     }
 
-    @Override // p000.sv1
-    /* renamed from: i1 */
-    public final void mo7915i1() {
+    /* renamed from: b */
+    public final void m7406b(long j) {
+        es4 es4Var;
+        RecyclerView recyclerView;
+        RecyclerView recyclerView2;
+        es4 es4Var2;
+        ArrayList arrayList = this.f19151d;
+        ArrayList arrayList2 = this.f19148a;
+        int size = arrayList2.size();
+        int i = 0;
+        for (int i2 = 0; i2 < size; i2++) {
+            RecyclerView recyclerView3 = (RecyclerView) arrayList2.get(i2);
+            int windowVisibility = recyclerView3.getWindowVisibility();
+            C1653vo c1653vo = recyclerView3.f2732x0;
+            if (windowVisibility == 0) {
+                c1653vo.m30255c(recyclerView3, false);
+                i += c1653vo.f79509e;
+            }
+        }
+        arrayList.ensureCapacity(i);
+        int i3 = 0;
+        for (int i4 = 0; i4 < size; i4++) {
+            RecyclerView recyclerView4 = (RecyclerView) arrayList2.get(i4);
+            if (recyclerView4.getWindowVisibility() == 0) {
+                C1653vo c1653vo2 = recyclerView4.f2732x0;
+                int abs = Math.abs(c1653vo2.f79508d) + Math.abs(c1653vo2.f79507c);
+                for (int i5 = 0; i5 < (c1653vo2.f79509e << 1); i5 += 2) {
+                    if (i3 >= arrayList.size()) {
+                        es4Var2 = new es4();
+                        arrayList.add(es4Var2);
+                    } else {
+                        es4Var2 = (es4) arrayList.get(i3);
+                    }
+                    int[] iArr = c1653vo2.f79506b;
+                    int i6 = iArr[i5 + 1];
+                    es4Var2.f16179a = i6 <= abs;
+                    es4Var2.f16180b = abs;
+                    es4Var2.f16181c = i6;
+                    es4Var2.f16182d = recyclerView4;
+                    es4Var2.f16183e = iArr[i5];
+                    i3++;
+                }
+            }
+        }
+        Collections.sort(arrayList, f19147f);
+        for (int i7 = 0; i7 < arrayList.size() && (recyclerView = (es4Var = (es4) arrayList.get(i7)).f16182d) != null; i7++) {
+            o69 m7404c = m7404c(recyclerView, es4Var.f16183e, es4Var.f16179a ? Long.MAX_VALUE : j);
+            if (m7404c != null && m7404c.f49578b != null && m7404c.m18327g() && !m7404c.m18328h() && (recyclerView2 = (RecyclerView) m7404c.f49578b.get()) != null) {
+                if (recyclerView2.f2694U && recyclerView2.f2705e.m12114S() != 0) {
+                    recyclerView2.m1339u0();
+                }
+                C1653vo c1653vo3 = recyclerView2.f2732x0;
+                c1653vo3.m30255c(recyclerView2, true);
+                if (c1653vo3.f79509e != 0) {
+                    try {
+                        int i8 = hle.f27499a;
+                        Trace.beginSection("RV Nested Prefetch");
+                        l69 l69Var = recyclerView2.f2734y0;
+                        s59 s59Var = recyclerView2.f2731x;
+                        l69Var.f39788d = (byte) 1;
+                        l69Var.f39789e = s59Var.mo91b();
+                        l69Var.f39791g = false;
+                        l69Var.f39792h = false;
+                        l69Var.f39793i = false;
+                        for (int i9 = 0; i9 < (c1653vo3.f79509e << 1); i9 += 2) {
+                            m7404c(recyclerView2, c1653vo3.f79506b[i9], j);
+                        }
+                        Trace.endSection();
+                    } catch (Throwable th) {
+                        int i10 = hle.f27499a;
+                        Trace.endSection();
+                        throw th;
+                    }
+                } else {
+                    continue;
+                }
+            }
+            es4Var.f16179a = false;
+            es4Var.f16180b = 0;
+            es4Var.f16181c = 0;
+            es4Var.f16182d = null;
+            es4Var.f16183e = 0;
+        }
     }
 
-    @Override // p000.sv1
-    /* renamed from: k */
-    public final void mo7917k() {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: l */
-    public final void mo7918l(float f) {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: n */
-    public final void mo7920n(boolean z) {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: q */
-    public final void mo7923q() {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: s */
-    public final void mo7924s() {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: u0 */
-    public final void mo7927u0() {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: z */
-    public final void mo7931z() {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: z0 */
-    public final void mo7932z0() {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: x */
-    public final void mo7929x(float f, int i) {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: E0 */
-    public final void mo7890E0(View view, CharSequence charSequence, boolean z) {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: u */
-    public final void mo7926u(CharSequence charSequence, boolean z, int i, int i2, long j) {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: o */
-    public final void mo7921o(int i, boolean z, int i2, int i3, long j, long j2) {
+    @Override // java.lang.Runnable
+    public final void run() {
+        ArrayList arrayList = this.f19148a;
+        try {
+            int i = hle.f27499a;
+            Trace.beginSection("RV Prefetch");
+            if (!arrayList.isEmpty()) {
+                int size = arrayList.size();
+                long j = 0;
+                for (int i2 = 0; i2 < size; i2++) {
+                    RecyclerView recyclerView = (RecyclerView) arrayList.get(i2);
+                    if (recyclerView.getWindowVisibility() == 0) {
+                        j = Math.max(recyclerView.getDrawingTime(), j);
+                    }
+                }
+                if (j != 0) {
+                    m7406b(TimeUnit.MILLISECONDS.toNanos(j) + this.f19150c);
+                }
+            }
+            this.f19149b = 0L;
+            Trace.endSection();
+        } catch (Throwable th) {
+            this.f19149b = 0L;
+            int i3 = hle.f27499a;
+            Trace.endSection();
+            throw th;
+        }
     }
 }

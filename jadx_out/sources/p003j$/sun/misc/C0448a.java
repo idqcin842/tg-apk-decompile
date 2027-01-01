@@ -4,16 +4,16 @@ import java.lang.reflect.Field;
 import java.lang.reflect.Modifier;
 import sun.misc.Unsafe;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: j$.sun.misc.a */
 /* loaded from: classes4.dex */
 public final class C0448a {
 
     /* renamed from: b */
-    public static final C0448a f31790b;
+    public static final C0448a f31812b;
 
     /* renamed from: a */
-    public final Unsafe f31791a;
+    public final Unsafe f31813a;
 
     static {
         Field field;
@@ -29,20 +29,20 @@ public final class C0448a {
         }
         field.setAccessible(true);
         try {
-            f31790b = new C0448a((Unsafe) field.get(null));
+            f31812b = new C0448a((Unsafe) field.get(null));
         } catch (IllegalAccessException e2) {
             throw new AssertionError("Couldn't get the Unsafe", e2);
         }
     }
 
     public C0448a(Unsafe unsafe) {
-        this.f31791a = unsafe;
+        this.f31813a = unsafe;
     }
 
     /* renamed from: a */
-    public final long m12288a(Class cls, String str) {
+    public final long m12236a(Class cls, String str) {
         try {
-            return this.f31791a.objectFieldOffset(cls.getDeclaredField(str));
+            return this.f31813a.objectFieldOffset(cls.getDeclaredField(str));
         } catch (NoSuchFieldException e) {
             throw new AssertionError("Cannot find field:", e);
         }

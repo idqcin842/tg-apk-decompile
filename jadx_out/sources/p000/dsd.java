@@ -1,31 +1,54 @@
 package p000;
 
-import android.os.Parcel;
-import android.os.ParcelFileDescriptor;
-import android.os.Parcelable;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class dsd extends AbstractC0005a4 {
-    public static final Parcelable.Creator<dsd> CREATOR = new ypd((byte) 8);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class dsd extends TLMethod {
+    public int flags;
+    public boolean for_both;
 
-    /* renamed from: a */
-    public final int f13557a;
+    /* renamed from: id */
+    public int f13208id;
+    public gub peer;
+    public boolean revert;
+    public lqc settings;
+    public zxb wallpaper;
 
-    /* renamed from: b */
-    public final ParcelFileDescriptor f13558b;
-
-    public dsd(int i, ParcelFileDescriptor parcelFileDescriptor) {
-        this.f13557a = i;
-        this.f13558b = parcelFileDescriptor;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return wnc.m31181a(inputSerializedData, i, z);
     }
 
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        int m29788r = wse.m29788r(parcel, 20293);
-        wse.m29787q(parcel, 2, 4);
-        parcel.writeInt(this.f13557a);
-        wse.m29781k(parcel, 3, this.f13558b, i);
-        wse.m29789s(parcel, m29788r);
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.setChatWallPaper";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1879389471);
+        int flag = TLObject.setFlag(this.flags, 8, this.for_both);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 16, this.revert);
+        this.flags = flag2;
+        int flag3 = TLObject.setFlag(flag2, 1, this.wallpaper != null);
+        this.flags = flag3;
+        int flag4 = TLObject.setFlag(flag3, 4, this.settings != null);
+        this.flags = flag4;
+        outputSerializedData.writeInt32(flag4);
+        this.peer.serializeToStream(outputSerializedData);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.wallpaper.serializeToStream(outputSerializedData);
+        }
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.settings.serializeToStream(outputSerializedData);
+        }
+        if (TLObject.hasFlag(this.flags, 2)) {
+            outputSerializedData.writeInt32(this.f13208id);
+        }
     }
 }

@@ -1,697 +1,338 @@
 .class public final Loda;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Landroid/view/ViewTreeObserver$OnPreDrawListener;
+.super Lsea;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:Lrca;
-
-.field public final synthetic b:Landroid/util/SparseBooleanArray;
-
-.field public final synthetic c:Lfg4;
-
-.field public final synthetic d:I
-
-.field public final synthetic e:Lnfa;
+.field public final synthetic U:Lufa;
 
 
 # direct methods
-.method public constructor <init>(Lnfa;Lrca;Landroid/util/SparseBooleanArray;Lfg4;I)V
+.method public constructor <init>(Lufa;Landroid/content/Context;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Loda;->U:Lufa;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Loda;->e:Lnfa;
+    invoke-direct {p0, p2}, Lsea;-><init>(Landroid/content/Context;)V
 
+    .line 4
     .line 5
     .line 6
-    iput-object p2, p0, Loda;->a:Lrca;
-
-    .line 7
-    .line 8
-    iput-object p3, p0, Loda;->b:Landroid/util/SparseBooleanArray;
-
-    .line 9
-    .line 10
-    iput-object p4, p0, Loda;->c:Lfg4;
-
-    .line 11
-    .line 12
-    iput p5, p0, Loda;->d:I
-
-    .line 13
-    .line 14
     return-void
 .end method
 
 
 # virtual methods
-.method public final onPreDraw()Z
-    .locals 15
+.method public final setTranslationX(F)V
+    .locals 6
 
     .line 1
-    iget-object v0, p0, Loda;->e:Lnfa;
+    invoke-virtual {p0}, Landroid/view/View;->getTranslationX()F
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Landroid/view/View;->getViewTreeObserver()Landroid/view/ViewTreeObserver;
-
     .line 4
+    move-result v0
+
     .line 5
+    invoke-super {p0, p1}, Landroid/widget/FrameLayout;->setTranslationX(F)V
+
     .line 6
-    move-result-object v1
-
     .line 7
-    invoke-virtual {v1, p0}, Landroid/view/ViewTreeObserver;->removeOnPreDrawListener(Landroid/view/ViewTreeObserver$OnPreDrawListener;)V
-
     .line 8
+    iget-object v1, p0, Loda;->U:Lufa;
+
     .line 9
     .line 10
-    iget-object v1, p0, Loda;->a:Lrca;
+    iget-object v2, v1, Lufa;->b0:[Lsea;
 
     .line 11
     .line 12
-    invoke-virtual {v1}, Landroidx/recyclerview/widget/RecyclerView;->getAdapter()Lm49;
+    const/4 v3, 0x0
 
     .line 13
+    aget-object v4, v2, v3
+
     .line 14
     .line 15
-    move-result-object v2
+    if-ne v4, p0, :cond_0
 
     .line 16
-    iget-object v3, v0, Lnfa;->K:Ltda;
-
     .line 17
+    sub-float/2addr v0, p1
+
     .line 18
-    const/4 v4, 0x2
+    iget-object p1, v1, Lufa;->W1:Lky4;
 
     .line 19
-    const/high16 v5, 0x42c80000    # 100.0f
-
     .line 20
-    .line 21
-    const/4 v6, 0x1
+    if-eqz p1, :cond_0
 
+    .line 21
     .line 22
-    const/4 v7, 0x0
+    iget v4, v1, Lufa;->X1:F
 
     .line 23
-    const/4 v8, 0x0
-
     .line 24
-    if-eq v2, v3, :cond_3
+    add-float/2addr v4, v0
 
     .line 25
-    .line 26
-    iget-object v3, v0, Lnfa;->N:Lafa;
+    iput v4, v1, Lufa;->X1:F
 
+    .line 26
     .line 27
+    float-to-int v0, v4
+
     .line 28
-    if-eq v2, v3, :cond_3
+    if-eqz v0, :cond_0
 
     .line 29
     .line 30
-    iget-object v3, v0, Lnfa;->P:Lafa;
+    int-to-float v5, v0
 
     .line 31
+    sub-float/2addr v4, v5
+
     .line 32
-    if-eq v2, v3, :cond_3
+    iput v4, v1, Lufa;->X1:F
 
     .line 33
     .line 34
-    iget-object v3, v0, Lnfa;->O:Lafa;
+    invoke-virtual {p1, v0, v3}, Lky4;->h(II)V
 
     .line 35
     .line 36
-    if-eq v2, v3, :cond_3
-
     .line 37
-    .line 38
-    invoke-virtual {v1}, Landroid/view/ViewGroup;->getChildCount()I
+    :cond_0
+    iget-boolean p1, v1, Lufa;->Z0:Z
 
+    .line 38
     .line 39
+    if-eqz p1, :cond_5
+
     .line 40
     .line 41
-    move-result v0
+    aget-object p1, v2, v3
 
     .line 42
-    new-instance v2, Landroid/animation/AnimatorSet;
-
     .line 43
-    .line 44
-    invoke-direct {v2}, Landroid/animation/AnimatorSet;-><init>()V
+    if-ne p1, p0, :cond_5
 
+    .line 44
     .line 45
+    invoke-virtual {p1}, Landroid/view/View;->getTranslationX()F
+
     .line 46
     .line 47
-    move v3, v8
-
     .line 48
-    :goto_0
-    if-ge v3, v0, :cond_2
+    move-result p0
 
     .line 49
-    .line 50
-    invoke-virtual {v1, v3}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+    invoke-static {p0}, Ljava/lang/Math;->abs(F)F
 
+    .line 50
     .line 51
     .line 52
+    move-result p0
+
     .line 53
-    move-result-object v9
+    aget-object p1, v2, v3
 
     .line 54
-    iget-object v10, p0, Loda;->c:Lfg4;
-
     .line 55
-    .line 56
-    if-eq v9, v10, :cond_0
+    invoke-virtual {p1}, Landroid/view/View;->getMeasuredWidth()I
 
+    .line 56
     .line 57
     .line 58
-    invoke-static {v9}, Landroidx/recyclerview/widget/RecyclerView;->S(Landroid/view/View;)I
+    move-result p1
 
     .line 59
+    int-to-float p1, p1
+
     .line 60
+    div-float/2addr p0, p1
+
     .line 61
-    move-result v11
+    const/4 p1, 0x1
 
     .line 62
-    iget v12, p0, Loda;->d:I
+    aget-object v0, v2, p1
 
     .line 63
     .line 64
-    sub-int/2addr v12, v6
+    iget v0, v0, Lsea;->y:I
 
     .line 65
-    if-lt v11, v12, :cond_0
-
     .line 66
-    .line 67
-    invoke-virtual {v9, v7}, Landroid/view/View;->setAlpha(F)V
+    invoke-virtual {v1, p0, v0}, Lufa;->n1(FI)V
 
+    .line 67
     .line 68
     .line 69
-    .line 70
-    invoke-virtual {v1}, Landroid/view/View;->getMeasuredHeight()I
+    invoke-virtual {v1}, Lufa;->q()Z
 
+    .line 70
     .line 71
     .line 72
+    move-result v0
+
     .line 73
-    move-result v11
+    const/4 v2, 0x0
 
     .line 74
-    invoke-virtual {v9}, Landroid/view/View;->getTop()I
+    if-eqz v0, :cond_4
 
     .line 75
     .line 76
-    .line 77
-    move-result v12
+    iget-byte v0, v1, Lufa;->o0:B
 
+    .line 77
     .line 78
-    invoke-static {v8, v12}, Ljava/lang/Math;->max(II)I
+    const/4 v4, 0x2
 
     .line 79
+    if-ne v0, v4, :cond_1
+
     .line 80
     .line 81
-    move-result v12
+    const/high16 p1, 0x3f800000    # 1.0f
 
     .line 82
-    invoke-static {v11, v12}, Ljava/lang/Math;->min(II)I
-
     .line 83
-    .line 84
-    .line 85
-    move-result v11
+    sub-float/2addr p1, p0
 
+    .line 84
+    iput p1, v1, Lufa;->f0:F
+
+    .line 85
     .line 86
-    int-to-float v11, v11
+    goto :goto_0
 
     .line 87
-    invoke-virtual {v1}, Landroid/view/View;->getMeasuredHeight()I
+    :cond_1
+    if-ne v0, p1, :cond_2
 
     .line 88
     .line 89
-    .line 90
-    move-result v12
+    iput p0, v1, Lufa;->f0:F
 
+    .line 90
     .line 91
-    int-to-float v12, v12
+    :cond_2
+    :goto_0
+    invoke-virtual {v1, p0}, Lufa;->Q1(F)V
 
     .line 92
-    div-float/2addr v11, v12
-
     .line 93
-    mul-float/2addr v11, v5
-
     .line 94
-    float-to-int v11, v11
+    invoke-virtual {v1, p0}, Lufa;->W(F)F
 
     .line 95
-    sget-object v12, Landroid/view/View;->ALPHA:Landroid/util/Property;
-
     .line 96
     .line 97
-    new-array v13, v4, [F
+    move-result p0
 
     .line 98
-    .line 99
-    fill-array-data v13, :array_0
+    iput p0, v1, Lufa;->g0:F
 
+    .line 99
     .line 100
+    iget-object p1, v1, Lufa;->i0:Landroid/widget/ImageView;
+
     .line 101
     .line 102
-    invoke-static {v9, v12, v13}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
+    cmpl-float p0, p0, v2
 
     .line 103
     .line 104
-    .line 105
-    move-result-object v9
+    if-eqz p0, :cond_3
 
+    .line 105
     .line 106
-    int-to-long v11, v11
+    invoke-virtual {v1}, Lufa;->q()Z
 
     .line 107
-    invoke-virtual {v9, v11, v12}, Landroid/animation/Animator;->setStartDelay(J)V
-
     .line 108
     .line 109
+    move-result p0
+
     .line 110
-    const-wide/16 v11, 0xc8
+    if-eqz p0, :cond_3
 
     .line 111
     .line 112
-    invoke-virtual {v9, v11, v12}, Landroid/animation/ObjectAnimator;->setDuration(J)Landroid/animation/ObjectAnimator;
+    invoke-virtual {v1}, Lufa;->o0()Z
 
     .line 113
     .line 114
     .line 115
-    new-instance v11, Lnda;
+    move-result p0
 
     .line 116
-    .line 117
-    invoke-direct {v11, v1, v6}, Lnda;-><init>(Lrca;B)V
+    if-nez p0, :cond_3
 
+    .line 117
     .line 118
+    move p0, v3
+
     .line 119
+    goto :goto_1
+
     .line 120
-    invoke-virtual {v9, v11}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
+    :cond_3
+    const/4 p0, 0x4
 
     .line 121
+    :goto_1
+    invoke-virtual {p1, p0}, Landroid/widget/ImageView;->setVisibility(I)V
+
     .line 122
     .line 123
-    new-array v11, v6, [Landroid/animation/Animator;
-
     .line 124
+    goto :goto_2
+
     .line 125
-    aput-object v9, v11, v8
+    :cond_4
+    iput v2, v1, Lufa;->f0:F
 
     .line 126
     .line 127
-    invoke-virtual {v2, v11}, Landroid/animation/AnimatorSet;->playTogether([Landroid/animation/Animator;)V
+    :goto_2
+    invoke-virtual {v1, v3}, Lufa;->M1(Z)V
 
     .line 128
     .line 129
     .line 130
-    :cond_0
-    if-eqz v10, :cond_1
+    :cond_5
+    invoke-virtual {v1}, Lufa;->C()V
 
     .line 131
     .line 132
-    invoke-virtual {v10}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
-
     .line 133
+    iget-object p0, v1, Lufa;->G0:Lsg3;
+
     .line 134
     .line 135
-    move-result-object v9
+    if-eqz p0, :cond_6
 
     .line 136
-    if-nez v9, :cond_1
-
     .line 137
+    iget p1, v1, Lufa;->B1:I
+
     .line 138
-    invoke-virtual {v1, v10}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
-
     .line 139
-    .line 140
-    .line 141
-    invoke-virtual {v1}, Landroidx/recyclerview/widget/RecyclerView;->getLayoutManager()Lu49;
+    int-to-float p1, p1
 
+    .line 140
+    invoke-virtual {p0, p1}, Landroid/view/View;->setTranslationY(F)V
+
+    .line 141
     .line 142
     .line 143
-    .line 144
-    move-result-object v9
-
-    .line 145
-    if-eqz v9, :cond_1
-
-    .line 146
-    .line 147
-    invoke-virtual {v9, v10}, Lu49;->L(Landroid/view/View;)V
-
-    .line 148
-    .line 149
-    .line 150
-    sget-object v11, Landroid/view/View;->ALPHA:Landroid/util/Property;
-
-    .line 151
-    .line 152
-    invoke-virtual {v10}, Landroid/view/View;->getAlpha()F
-
-    .line 153
-    .line 154
-    .line 155
-    move-result v12
-
-    .line 156
-    new-array v13, v4, [F
-
-    .line 157
-    .line 158
-    aput v12, v13, v8
-
-    .line 159
-    .line 160
-    aput v7, v13, v6
-
-    .line 161
-    .line 162
-    invoke-static {v10, v11, v13}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
-
-    .line 163
-    .line 164
-    .line 165
-    move-result-object v10
-
-    .line 166
-    new-instance v11, Lsv8;
-
-    .line 167
-    .line 168
-    invoke-direct {v11, p0, v9}, Lsv8;-><init>(Loda;Lu49;)V
-
-    .line 169
-    .line 170
-    .line 171
-    invoke-virtual {v10, v11}, Landroid/animation/Animator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
-
-    .line 172
-    .line 173
-    .line 174
-    new-instance v9, Lnda;
-
-    .line 175
-    .line 176
-    invoke-direct {v9, v1, v4}, Lnda;-><init>(Lrca;B)V
-
-    .line 177
-    .line 178
-    .line 179
-    invoke-virtual {v10, v9}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
-
-    .line 180
-    .line 181
-    .line 182
-    invoke-virtual {v10}, Landroid/animation/ObjectAnimator;->start()V
-
-    .line 183
-    .line 184
-    .line 185
-    :cond_1
-    add-int/lit8 v3, v3, 0x1
-
-    .line 186
-    .line 187
-    goto/16 :goto_0
-
-    .line 188
-    .line 189
-    :cond_2
-    invoke-virtual {v2}, Landroid/animation/AnimatorSet;->start()V
-
-    .line 190
-    .line 191
-    .line 192
-    return v6
-
-    .line 193
-    :cond_3
-    iget-object v2, p0, Loda;->b:Landroid/util/SparseBooleanArray;
-
-    .line 194
-    .line 195
-    if-eqz v2, :cond_5
-
-    .line 196
-    .line 197
-    invoke-virtual {v1}, Landroid/view/ViewGroup;->getChildCount()I
-
-    .line 198
-    .line 199
-    .line 200
-    move-result v3
-
-    .line 201
-    move v9, v8
-
-    .line 202
-    :goto_1
-    if-ge v9, v3, :cond_5
-
-    .line 203
-    .line 204
-    invoke-virtual {v1, v9}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
-
-    .line 205
-    .line 206
-    .line 207
-    move-result-object v10
-
-    .line 208
-    invoke-static {v10}, Lnfa;->S(Landroid/view/View;)I
-
-    .line 209
-    .line 210
-    .line 211
-    move-result v11
-
-    .line 212
-    if-eqz v11, :cond_4
-
-    .line 213
-    .line 214
-    invoke-virtual {v2, v11, v8}, Landroid/util/SparseBooleanArray;->get(IZ)Z
-
-    .line 215
-    .line 216
-    .line 217
-    move-result v12
-
-    .line 218
-    if-eqz v12, :cond_4
-
-    .line 219
-    .line 220
-    iget-object v12, v0, Lnfa;->U1:Landroid/util/SparseArray;
-
-    .line 221
-    .line 222
-    invoke-static {v7}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
-
-    .line 223
-    .line 224
-    .line 225
-    move-result-object v13
-
-    .line 226
-    invoke-virtual {v12, v11, v13}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
-
-    .line 227
-    .line 228
-    .line 229
-    new-array v12, v4, [F
-
-    .line 230
-    .line 231
-    fill-array-data v12, :array_1
-
-    .line 232
-    .line 233
-    .line 234
-    invoke-static {v12}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
-
-    .line 235
-    .line 236
-    .line 237
-    move-result-object v12
-
-    .line 238
-    new-instance v13, Lny3;
-
-    .line 239
-    .line 240
-    invoke-direct {v13, p0, v11, v1}, Lny3;-><init>(Loda;ILrca;)V
-
-    .line 241
-    .line 242
-    .line 243
-    invoke-virtual {v12, v13}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
-
-    .line 244
-    .line 245
-    .line 246
-    new-instance v13, Lon;
-
-    .line 247
-    .line 248
-    const/16 v14, 0xb
-
-    .line 249
-    .line 250
-    invoke-direct {v13, p0, v11, v14}, Lon;-><init>(Ljava/lang/Object;IB)V
-
-    .line 251
-    .line 252
-    .line 253
-    invoke-virtual {v12, v13}, Landroid/animation/Animator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
-
-    .line 254
-    .line 255
-    .line 256
-    invoke-virtual {v1}, Landroid/view/View;->getMeasuredHeight()I
-
-    .line 257
-    .line 258
-    .line 259
-    move-result v11
-
-    .line 260
-    invoke-virtual {v10}, Landroid/view/View;->getTop()I
-
-    .line 261
-    .line 262
-    .line 263
-    move-result v10
-
-    .line 264
-    invoke-static {v8, v10}, Ljava/lang/Math;->max(II)I
-
-    .line 265
-    .line 266
-    .line 267
-    move-result v10
-
-    .line 268
-    invoke-static {v11, v10}, Ljava/lang/Math;->min(II)I
-
-    .line 269
-    .line 270
-    .line 271
-    move-result v10
-
-    .line 272
-    int-to-float v10, v10
-
-    .line 273
-    invoke-virtual {v1}, Landroid/view/View;->getMeasuredHeight()I
-
-    .line 274
-    .line 275
-    .line 276
-    move-result v11
-
-    .line 277
-    int-to-float v11, v11
-
-    .line 278
-    div-float/2addr v10, v11
-
-    .line 279
-    mul-float/2addr v10, v5
-
-    .line 280
-    float-to-int v10, v10
-
-    .line 281
-    int-to-long v10, v10
-
-    .line 282
-    invoke-virtual {v12, v10, v11}, Landroid/animation/ValueAnimator;->setStartDelay(J)V
-
-    .line 283
-    .line 284
-    .line 285
-    const-wide/16 v10, 0xfa
-
-    .line 286
-    .line 287
-    invoke-virtual {v12, v10, v11}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
-
-    .line 288
-    .line 289
-    .line 290
-    new-instance v10, Lnda;
-
-    .line 291
-    .line 292
-    invoke-direct {v10, v1, v8}, Lnda;-><init>(Lrca;B)V
-
-    .line 293
-    .line 294
-    .line 295
-    invoke-virtual {v12, v10}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
-
-    .line 296
-    .line 297
-    .line 298
-    invoke-virtual {v12}, Landroid/animation/ValueAnimator;->start()V
-
-    .line 299
-    .line 300
-    .line 301
-    :cond_4
-    invoke-virtual {v1}, Landroid/view/View;->invalidate()V
-
-    .line 302
-    .line 303
-    .line 304
-    add-int/lit8 v9, v9, 0x1
-
-    .line 305
-    .line 306
-    goto :goto_1
-
-    .line 307
-    :cond_5
-    return v6
-
-    .line 308
-    nop
-
-    .line 309
-    :array_0
-    .array-data 4
-        0x0
-        0x3f800000    # 1.0f
-    .end array-data
-
-    .line 310
-    .line 311
-    .line 312
-    .line 313
-    .line 314
-    .line 315
-    .line 316
-    .line 317
-    :array_1
-    .array-data 4
-        0x0
-        0x3f800000    # 1.0f
-    .end array-data
+    :cond_6
+    return-void
 .end method

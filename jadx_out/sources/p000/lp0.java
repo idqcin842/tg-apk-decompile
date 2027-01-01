@@ -1,71 +1,84 @@
 package p000;
 
-import android.view.View;
-import androidx.recyclerview.widget.RecyclerView;
-import java.io.Serializable;
+import android.hardware.Sensor;
+import android.hardware.SensorEvent;
+import android.hardware.SensorEventListener;
+import android.hardware.SensorManager;
+import org.json.JSONObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class lp0 implements s34, vga, xga, InterfaceC1423pd, t8c {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class lp0 implements SensorEventListener {
 
     /* renamed from: a */
-    public final /* synthetic */ yp0 f39948a;
+    public long f41210a;
 
-    public /* synthetic */ lp0(yp0 yp0Var) {
-        this.f39948a = yp0Var;
-    }
-
-    @Override // p000.vga
     /* renamed from: b */
-    public final int mo3591b() {
-        return this.f39948a.f87900n;
+    public float[] f41211b;
+
+    /* renamed from: c */
+    public float[] f41212c;
+
+    /* renamed from: d */
+    public final /* synthetic */ op0 f41213d;
+
+    public lp0(op0 op0Var) {
+        this.f41213d = op0Var;
     }
 
-    @Override // p000.xga
-    /* renamed from: f */
-    public final float mo1171f(RecyclerView recyclerView) {
-        return zga.m32337j(recyclerView);
-    }
-
-    @Override // p000.xga
-    /* renamed from: g */
-    public final RecyclerView mo1172g(View view) {
-        yp0 yp0Var = this.f39948a;
-        if (yp0Var.f87880a) {
-            return ((xp0) view).f84527c;
+    /* renamed from: a */
+    public final void m15808a() {
+        if (this.f41211b == null || this.f41212c == null) {
+            return;
         }
-        yp0Var.f87865L.getClass();
-        return ((rva) view).f64617a;
+        op0 op0Var = this.f41213d;
+        if (op0Var.f51437k != null) {
+            this.f41210a = System.currentTimeMillis();
+            float[] fArr = new float[9];
+            if (SensorManager.getRotationMatrix(fArr, new float[9], this.f41211b, this.f41212c)) {
+                SensorManager.getOrientation(fArr, new float[3]);
+                try {
+                    JSONObject jSONObject = new JSONObject();
+                    jSONObject.put("absolute", true);
+                    jSONObject.put("alpha", -r7[0]);
+                    jSONObject.put("beta", -r7[1]);
+                    jSONObject.put("gamma", r7[2]);
+                    op0Var.f51437k.m1536c("window.Telegram.WebView.receiveEvent('device_orientation_changed', " + jSONObject + ");");
+                } catch (Exception unused) {
+                }
+            }
+        }
     }
 
-    @Override // p000.t8c
-    /* renamed from: k */
-    public final void mo1175k(Object obj, Object obj2, Number number, Serializable serializable, Serializable serializable2) {
-        this.f39948a.m31807v0((g4c) obj);
+    @Override // android.hardware.SensorEventListener
+    public final void onSensorChanged(SensorEvent sensorEvent) {
+        op0 op0Var = this.f41213d;
+        RunnableC1074mz runnableC1074mz = op0Var.f51443q;
+        if (runnableC1074mz != null) {
+            AbstractC0361gm.m8955r(runnableC1074mz);
+            op0Var.f51443q = null;
+        }
+        if (op0Var.f51438l || op0Var.f51437k == null) {
+            return;
+        }
+        long currentTimeMillis = System.currentTimeMillis() - this.f41210a;
+        if (sensorEvent.sensor.getType() == 1) {
+            this.f41211b = sensorEvent.values;
+        }
+        if (sensorEvent.sensor.getType() == 2) {
+            this.f41212c = sensorEvent.values;
+        }
+        long j = op0Var.f51434h;
+        if (currentTimeMillis >= j) {
+            m15808a();
+            return;
+        }
+        RunnableC1074mz runnableC1074mz2 = new RunnableC1074mz(this, (byte) 29);
+        op0Var.f51443q = runnableC1074mz2;
+        AbstractC0361gm.m8914i3(runnableC1074mz2, j - currentTimeMillis);
     }
 
-    @Override // p000.xga
-    /* renamed from: o */
-    public final /* synthetic */ void mo1176o(RecyclerView recyclerView) {
-        ug9.m26544d(recyclerView);
-    }
-
-    @Override // p000.InterfaceC1423pd
-    /* renamed from: p */
-    public final void mo879p(DialogC1536sd dialogC1536sd, int i) {
-        yp0 yp0Var = this.f39948a;
-        yp0Var.getClass();
-        yp0Var.presentFragment(new t3c(6, null));
-    }
-
-    @Override // p000.s34
-    /* renamed from: x */
-    public final void mo800x(int i, float f, float f2, t34 t34Var) {
-        this.f39948a.m31809y0();
-    }
-
-    @Override // p000.s34
-    /* renamed from: O */
-    public final void mo791O(float f, int i) {
+    @Override // android.hardware.SensorEventListener
+    public final void onAccuracyChanged(Sensor sensor, int i) {
     }
 }

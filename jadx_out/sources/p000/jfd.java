@@ -1,23 +1,30 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class jfd {
+public final class jfd extends TLMethod {
+    public yqb channel;
+    public String title;
 
-    /* renamed from: a */
-    public static final a44 f34048a;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return wnc.m31181a(inputSerializedData, i, z);
+    }
 
-    /* renamed from: b */
-    public static final a44 f34049b;
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "channels.editTitle";
+    }
 
-    /* renamed from: c */
-    public static final a44[] f34050c;
-
-    static {
-        a44 a44Var = new a44("EXECUTE", 1L);
-        f34048a = a44Var;
-        a44 a44Var2 = new a44("INIT", 1L);
-        f34049b = a44Var2;
-        f34050c = new a44[]{a44Var, a44Var2};
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1450044624);
+        this.channel.serializeToStream(outputSerializedData);
+        outputSerializedData.writeString(this.title);
     }
 }

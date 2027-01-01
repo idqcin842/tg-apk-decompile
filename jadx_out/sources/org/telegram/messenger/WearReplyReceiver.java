@@ -9,69 +9,70 @@ import android.text.TextUtils;
 import java.util.ArrayList;
 import org.telegram.messenger.WearReplyReceiver;
 import org.telegram.tgnet.TLRPC;
-import p000.C0418i5;
-import p000.ab7;
-import p000.d97;
-import p000.e7c;
-import p000.f5a;
-import p000.h5a;
-import p000.ib3;
-import p000.sb7;
-import p000.w07;
-import p000.xf4;
+import p000.C0381h5;
+import p000.f6a;
+import p000.fk6;
+import p000.h27;
+import p000.h6a;
+import p000.hd7;
+import p000.oc7;
+import p000.q3c;
+import p000.ra7;
+import p000.sue;
+import p000.uc3;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class WearReplyReceiver extends BroadcastReceiver {
 
     /* renamed from: a */
-    public static final /* synthetic */ int f50179a = 0;
+    public static final /* synthetic */ int f52035a = 0;
 
     /* renamed from: a */
-    public static void m18174a(C0418i5 c0418i5, CharSequence charSequence, long j, long j2, int i, int[] iArr) {
-        w07 w07Var;
-        int i2 = c0418i5.f28967a;
-        w07 w07Var2 = null;
+    public static void m19103a(C0381h5 c0381h5, CharSequence charSequence, long j, long j2, int i, int[] iArr) {
+        h27 h27Var;
+        int i2 = c0381h5.f25818a;
+        h27 h27Var2 = null;
         if (i != 0) {
             TLRPC.TL_message tL_message = new TLRPC.TL_message();
             tL_message.message = "";
-            tL_message.f50286id = i;
-            tL_message.peer_id = d97.m5125s1(i2).m5437y1(j);
-            w07Var = new w07(i2, tL_message, false, false);
+            tL_message.f52123id = i;
+            tL_message.peer_id = ra7.m25539w1(i2).m25555C1(j);
+            h27Var = new h27(i2, tL_message, false, false);
         } else {
-            w07Var = null;
+            h27Var = null;
         }
         if (j2 != 0) {
             TLRPC.TL_message tL_message2 = new TLRPC.TL_message();
             tL_message2.message = "";
-            tL_message2.f50286id = (int) j2;
-            tL_message2.peer_id = d97.m5125s1(i2).m5437y1(j);
-            TLRPC.TL_messageActionTopicCreate tL_messageActionTopicCreate = new TLRPC.TL_messageActionTopicCreate();
-            tL_message2.action = tL_messageActionTopicCreate;
-            tL_messageActionTopicCreate.title = "";
-            w07Var2 = new w07(i2, tL_message2, false, false);
+            tL_message2.f52123id = (int) j2;
+            tL_message2.peer_id = ra7.m25539w1(i2).m25555C1(j);
+            q3c q3cVar = new q3c();
+            tL_message2.action = q3cVar;
+            q3cVar.title = "";
+            h27Var2 = new h27(i2, tL_message2, false, false);
         }
-        h5a.m10147B(i2).m10212q0(f5a.m7210b(charSequence.toString(), j, w07Var, w07Var2, null, true, null, null, null, true, 0, 0, null, false));
+        h6a.m10107B(i2).m10172q0(f6a.m6786c(charSequence.toString(), j, h27Var, h27Var2, null, true, null, null, null, true, 0, 0, null, false));
         if (iArr != null && iArr.length > 0) {
             ArrayList arrayList = new ArrayList(iArr.length);
             int length = iArr.length;
             int i3 = 0;
             while (i3 < length) {
-                i3 = xf4.m30576g(iArr[i3], i3, 1, arrayList);
+                i3 = fk6.m7167g(iArr[i3], i3, 1, arrayList);
             }
-            sb7 m24352a0 = sb7.m24352a0(i2);
+            hd7 m10382b0 = hd7.m10382b0(i2);
             if (!arrayList.isEmpty()) {
-                m24352a0.f66098a.m10678b(new ab7(m24352a0, arrayList, j, (byte) 0));
+                m10382b0.f26607a.m31119b(new oc7(m10382b0, arrayList, j, (byte) 0));
             }
         }
         if (j2 == 0) {
-            d97.m5125s1(i2).m5395r3(j, i, i, 0, false, j2, 0, true, 0);
+            ra7.m25539w1(i2).m25840w3(j, i, i, 0, false, j2, 0, true, 0);
         }
     }
 
     @Override // android.content.BroadcastReceiver
     public final void onReceive(Context context, Intent intent) {
-        AbstractApplicationC1159a.m18191u();
+        AbstractApplicationC1159a.m19120u();
         Bundle resultsFromIntent = RemoteInput.getResultsFromIntent(intent);
         if (resultsFromIntent != null) {
             final CharSequence charSequence = resultsFromIntent.getCharSequence("extra_voice_reply");
@@ -83,78 +84,78 @@ public class WearReplyReceiver extends BroadcastReceiver {
             final long longExtra2 = intent.getLongExtra("topic_id", 0L);
             int intExtra2 = intent.getIntExtra("currentAccount", 0);
             final int[] intArrayExtra = intent.getIntArrayExtra("voice_msg_ids");
-            if (longExtra == 0 || intExtra == 0 || !e7c.m6215q(intExtra2)) {
+            if (longExtra == 0 || intExtra == 0 || !sue.m27340q(intExtra2)) {
                 return;
             }
-            final C0418i5 m11387a = C0418i5.m11387a(intExtra2);
-            if (ib3.m11588D(longExtra)) {
-                if (d97.m5125s1(m11387a.f28967a).m5272X1(Long.valueOf(longExtra)) == null) {
+            final C0381h5 m10088a = C0381h5.m10088a(intExtra2);
+            if (uc3.m28828D(longExtra)) {
+                if (ra7.m25539w1(m10088a.f25818a).m25713b2(Long.valueOf(longExtra)) == null) {
                     final byte b = 0;
-                    Utilities.f50155e.m10678b(new Runnable(this) { // from class: itc
+                    Utilities.f52011e.m31119b(new Runnable(this) { // from class: nif
 
                         /* renamed from: b */
-                        public final /* synthetic */ WearReplyReceiver f31231b;
+                        public final /* synthetic */ WearReplyReceiver f47151b;
 
                         {
-                            this.f31231b = this;
+                            this.f47151b = this;
                         }
 
                         @Override // java.lang.Runnable
                         public final void run() {
                             switch (b) {
                                 case 0:
-                                    int i = WearReplyReceiver.f50179a;
-                                    C0418i5 c0418i5 = m11387a;
-                                    sb7 m24352a0 = sb7.m24352a0(c0418i5.f28967a);
+                                    int i = WearReplyReceiver.f52035a;
+                                    C0381h5 c0381h5 = m10088a;
+                                    hd7 m10382b0 = hd7.m10382b0(c0381h5.f25818a);
                                     long j = longExtra;
-                                    AbstractC1097nl.m16739e3(new n67(this.f31231b, c0418i5, m24352a0.m24468j0(j), charSequence, j, longExtra2, intExtra, intArrayExtra));
+                                    AbstractC0361gm.m8909h3(new y77(this.f47151b, c0381h5, m10382b0.m10501k0(j), charSequence, j, longExtra2, intExtra, intArrayExtra));
                                     break;
                                 default:
-                                    int i2 = WearReplyReceiver.f50179a;
-                                    C0418i5 c0418i52 = m11387a;
-                                    sb7 m24352a02 = sb7.m24352a0(c0418i52.f28967a);
+                                    int i2 = WearReplyReceiver.f52035a;
+                                    C0381h5 c0381h52 = m10088a;
+                                    hd7 m10382b02 = hd7.m10382b0(c0381h52.f25818a);
                                     long j2 = longExtra;
-                                    AbstractC1097nl.m16739e3(new n67(this.f31231b, c0418i52, m24352a02.m24406Q(-j2), charSequence, j2, longExtra2, intExtra, intArrayExtra));
+                                    AbstractC0361gm.m8909h3(new y77(this.f47151b, c0381h52, m10382b02.m10439R(-j2), charSequence, j2, longExtra2, intExtra, intArrayExtra));
                                     break;
                             }
                         }
                     });
                     return;
                 }
-            } else if (ib3.m11617y(longExtra) && d97.m5125s1(m11387a.f28967a).m5212M0(Long.valueOf(-longExtra)) == null) {
+            } else if (uc3.m28857y(longExtra) && ra7.m25539w1(m10088a.f25818a).m25636O0(Long.valueOf(-longExtra)) == null) {
                 final byte b2 = 1;
-                Utilities.f50155e.m10678b(new Runnable(this) { // from class: itc
+                Utilities.f52011e.m31119b(new Runnable(this) { // from class: nif
 
                     /* renamed from: b */
-                    public final /* synthetic */ WearReplyReceiver f31231b;
+                    public final /* synthetic */ WearReplyReceiver f47151b;
 
                     {
-                        this.f31231b = this;
+                        this.f47151b = this;
                     }
 
                     @Override // java.lang.Runnable
                     public final void run() {
                         switch (b2) {
                             case 0:
-                                int i = WearReplyReceiver.f50179a;
-                                C0418i5 c0418i5 = m11387a;
-                                sb7 m24352a0 = sb7.m24352a0(c0418i5.f28967a);
+                                int i = WearReplyReceiver.f52035a;
+                                C0381h5 c0381h5 = m10088a;
+                                hd7 m10382b0 = hd7.m10382b0(c0381h5.f25818a);
                                 long j = longExtra;
-                                AbstractC1097nl.m16739e3(new n67(this.f31231b, c0418i5, m24352a0.m24468j0(j), charSequence, j, longExtra2, intExtra, intArrayExtra));
+                                AbstractC0361gm.m8909h3(new y77(this.f47151b, c0381h5, m10382b0.m10501k0(j), charSequence, j, longExtra2, intExtra, intArrayExtra));
                                 break;
                             default:
-                                int i2 = WearReplyReceiver.f50179a;
-                                C0418i5 c0418i52 = m11387a;
-                                sb7 m24352a02 = sb7.m24352a0(c0418i52.f28967a);
+                                int i2 = WearReplyReceiver.f52035a;
+                                C0381h5 c0381h52 = m10088a;
+                                hd7 m10382b02 = hd7.m10382b0(c0381h52.f25818a);
                                 long j2 = longExtra;
-                                AbstractC1097nl.m16739e3(new n67(this.f31231b, c0418i52, m24352a02.m24406Q(-j2), charSequence, j2, longExtra2, intExtra, intArrayExtra));
+                                AbstractC0361gm.m8909h3(new y77(this.f47151b, c0381h52, m10382b02.m10439R(-j2), charSequence, j2, longExtra2, intExtra, intArrayExtra));
                                 break;
                         }
                     }
                 });
                 return;
             }
-            m18174a(m11387a, charSequence, longExtra, longExtra2, intExtra, intArrayExtra);
+            m19103a(m10088a, charSequence, longExtra, longExtra2, intExtra, intArrayExtra);
         }
     }
 }

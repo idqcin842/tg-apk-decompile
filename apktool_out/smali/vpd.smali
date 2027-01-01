@@ -1,61 +1,61 @@
 .class public final Lvpd;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lorg/telegram/tgnet/TLMethod;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final a:Ljpd;
-
-.field public final b:Ljava/lang/Integer;
-
-.field public final c:Lgqe;
+.field public chat_id:J
 
 
-# direct methods
-.method public synthetic constructor <init>(Lefb;)V
-    .locals 1
+# virtual methods
+.method public final deserializeResponseT(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
+    .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-static {p1, p2, p3}, Lwnc;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lwnc;
 
     .line 2
     .line 3
     .line 4
-    iget-object v0, p1, Lefb;->b:Ljava/lang/Object;
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public final getName()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    const-string p0, "messages.migrateChat"
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 2
+
+    .line 1
+    const v0, -0x5d78ace7
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
 
     .line 5
     .line 6
-    check-cast v0, Ljpd;
-
     .line 7
+    iget-wide v0, p0, Lvpd;->chat_id:J
+
     .line 8
-    iput-object v0, p0, Lvpd;->a:Ljpd;
-
     .line 9
-    .line 10
-    iget-object v0, p1, Lefb;->c:Ljava/lang/Object;
+    invoke-interface {p1, v0, v1}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt64(J)V
 
+    .line 10
     .line 11
     .line 12
-    check-cast v0, Ljava/lang/Integer;
-
-    .line 13
-    .line 14
-    iput-object v0, p0, Lvpd;->b:Ljava/lang/Integer;
-
-    .line 15
-    .line 16
-    iget-object p1, p1, Lefb;->d:Ljava/lang/Object;
-
-    .line 17
-    .line 18
-    check-cast p1, Lgqe;
-
-    .line 19
-    .line 20
-    iput-object p1, p0, Lvpd;->c:Lgqe;
-
-    .line 21
-    .line 22
     return-void
 .end method

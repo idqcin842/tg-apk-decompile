@@ -1,103 +1,31 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class as5 extends gb9 implements tn4 {
+import android.content.Context;
+import android.widget.LinearLayout;
+import android.widget.TextView;
 
-    /* renamed from: a */
-    public gk7 f3360a;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class as5 extends pue {
 
-    /* renamed from: b */
-    public ie2 f3361b;
+    /* renamed from: f0 */
+    public final TextView f3082f0;
 
-    /* renamed from: c */
-    public byte f3362c;
+    /* renamed from: g0 */
+    public final TextView f3083g0;
 
-    /* renamed from: d */
-    public /* synthetic */ Object f3363d;
-
-    /* renamed from: e */
-    public final /* synthetic */ es5 f3364e;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public as5(ju2 ju2Var, es5 es5Var) {
-        super(ju2Var);
-        this.f3364e = es5Var;
-    }
-
-    @Override // p000.cd0
-    public final ju2 create(Object obj, ju2 ju2Var) {
-        as5 as5Var = new as5(ju2Var, this.f3364e);
-        as5Var.f3363d = obj;
-        return as5Var;
-    }
-
-    @Override // p000.tn4
-    public final Object invoke(Object obj, Object obj2) {
-        return ((as5) create((x5a) obj, (ju2) obj2)).invokeSuspend(k5c.f35904a);
-    }
-
-    /* JADX WARN: Removed duplicated region for block: B:9:0x005d  */
-    /* JADX WARN: Unsupported multi-entry loop pattern (BACK_EDGE: B:10:0x005f -> B:6:0x0071). Please report as a decompilation issue!!! */
-    @Override // p000.cd0
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public final Object invokeSuspend(Object obj) {
-        gk7 mo9514b;
-        gk7 gk7Var;
-        z96 z96Var;
-        x5a x5aVar;
-        byte b = this.f3362c;
-        fv2 fv2Var = fv2.f19799a;
-        if (b == 0) {
-            bse.m3238b(obj);
-            x5a x5aVar2 = (x5a) this.f3363d;
-            Object m6918v = this.f3364e.m6918v();
-            if (m6918v instanceof ie2) {
-                ke2 ke2Var = ((ie2) m6918v).f29779e;
-                this.f3362c = (byte) 1;
-                x5aVar2.m30106c(ke2Var, this);
-                return fv2Var;
-            }
-            if ((m6918v instanceof tl5) && (mo9514b = ((tl5) m6918v).mo9514b()) != null) {
-                Object m32225f = mo9514b.m32225f();
-                m32225f.getClass();
-                z96 z96Var2 = (z96) m32225f;
-                gk7Var = mo9514b;
-                z96Var = z96Var2;
-                x5aVar = x5aVar2;
-                if (!z96Var.equals(gk7Var)) {
-                }
-            }
-        } else if (b == 1) {
-            bse.m3238b(obj);
-        } else {
-            if (b != 2) {
-                wdb.m29485b("call to 'resume' before 'invoke' with coroutine");
-                return null;
-            }
-            z96Var = this.f3361b;
-            gk7Var = this.f3360a;
-            x5aVar = (x5a) this.f3363d;
-            bse.m3238b(obj);
-            z96Var = z96Var.m32226g();
-            if (!z96Var.equals(gk7Var)) {
-                if (z96Var instanceof ie2) {
-                    ie2 ie2Var = (ie2) z96Var;
-                    ke2 ke2Var2 = ie2Var.f29779e;
-                    this.f3363d = x5aVar;
-                    this.f3360a = gk7Var;
-                    this.f3361b = ie2Var;
-                    this.f3362c = (byte) 2;
-                    x5aVar.m30106c(ke2Var2, this);
-                    return fv2Var;
-                }
-                z96Var = z96Var.m32226g();
-                if (!z96Var.equals(gk7Var)) {
-                }
-            }
-        }
-        return k5c.f35904a;
+    public as5(Context context) {
+        super(context, 6, 0, true);
+        LinearLayout m14952j = kx8.m14952j(context, 1);
+        TextView textView = new TextView(context);
+        this.f3082f0 = textView;
+        hb4.m10341x(textView, w7e.f80937A6, null, 1, 16.0f);
+        m14952j.addView(textView, zch.m34002r(-2, -2, 5));
+        TextView textView2 = new TextView(context);
+        this.f3083g0 = textView2;
+        z8e.m33887W(textView2, w7e.f81992t6, null);
+        textView2.setTextSize(1, 13.0f);
+        m14952j.addView(textView2, zch.m34004t(-2, -2, 5, 0, 1, 0, 0));
+        addView(m14952j, zch.m33988d(-2, -2.0f, (x96.f85302a0 ? 3 : 5) | 16, 18.0f, 0.0f, 18.0f, 0.0f));
     }
 }

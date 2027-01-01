@@ -1,234 +1,430 @@
-.class public final Lmv8;
-.super La4;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public abstract Lmv8;
+.super Le71;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
-
-# static fields
-.field public static final CREATOR:Landroid/os/Parcelable$Creator;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Landroid/os/Parcelable$Creator<",
-            "Lmv8;",
-            ">;"
-        }
-    .end annotation
-.end field
+# interfaces
+.implements Lyv5;
 
 
 # instance fields
-.field public final a:Ljava/lang/String;
-
-.field public final b:Ljava/lang/String;
-
-.field public final c:Ljava/lang/String;
+.field public final a:Z
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public constructor <init>(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+    .locals 8
 
     .line 1
-    new-instance v0, Li6d;
+    const/4 v0, 0x1
 
     .line 2
+    and-int/2addr p5, v0
+
     .line 3
-    const/16 v1, 0x1d
+    const/4 v1, 0x0
 
     .line 4
-    .line 5
-    invoke-direct {v0, v1}, Li6d;-><init>(B)V
-
-    .line 6
-    .line 7
-    .line 8
-    sput-object v0, Lmv8;->CREATOR:Landroid/os/Parcelable$Creator;
-
-    .line 9
-    .line 10
-    return-void
-.end method
-
-.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    invoke-static {p1}, Lvqe;->h(Ljava/lang/Object;)V
+    if-ne p5, v0, :cond_0
 
     .line 5
     .line 6
+    move v7, v0
+
     .line 7
-    iput-object p1, p0, Lmv8;->a:Ljava/lang/String;
+    :goto_0
+    move-object v2, p0
 
     .line 8
+    move-object v3, p1
+
     .line 9
-    invoke-static {p2}, Lvqe;->h(Ljava/lang/Object;)V
+    move-object v4, p2
 
     .line 10
+    move-object v5, p3
+
     .line 11
+    move-object v6, p4
+
     .line 12
-    iput-object p2, p0, Lmv8;->b:Ljava/lang/String;
+    goto :goto_1
 
     .line 13
+    :cond_0
+    move v7, v1
+
     .line 14
-    iput-object p3, p0, Lmv8;->c:Ljava/lang/String;
+    goto :goto_0
 
     .line 15
+    :goto_1
+    invoke-direct/range {v2 .. v7}, Le71;-><init>(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;Z)V
+
     .line 16
+    .line 17
+    .line 18
+    iput-boolean v1, v2, Lmv8;->a:Z
+
+    .line 19
+    .line 20
     return-void
 .end method
 
 
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 3
+.method public final b()Lyv5;
+    .locals 1
 
     .line 1
-    instance-of v0, p1, Lmv8;
+    iget-boolean v0, p0, Lmv8;->a:Z
 
     .line 2
     .line 3
-    const/4 v1, 0x0
+    if-nez v0, :cond_1
 
     .line 4
-    if-nez v0, :cond_0
-
     .line 5
+    invoke-virtual {p0}, Lmv8;->compute()Lvv5;
+
     .line 6
-    return v1
-
     .line 7
-    :cond_0
-    check-cast p1, Lmv8;
-
     .line 8
+    move-result-object v0
+
     .line 9
-    iget-object v0, p0, Lmv8;->a:Ljava/lang/String;
+    if-eq v0, p0, :cond_0
 
     .line 10
     .line 11
-    iget-object v2, p1, Lmv8;->a:Ljava/lang/String;
+    check-cast v0, Lyv5;
 
     .line 12
     .line 13
-    invoke-static {v0, v2}, Laqe;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    return-object v0
 
     .line 14
+    :cond_0
+    new-instance p0, Liv2;
+
     .line 15
     .line 16
-    move-result v0
+    const-string v0, "Kotlin reflection implementation is not found at runtime. Make sure you have kotlin-reflect.jar in the classpath"
 
     .line 17
-    if-eqz v0, :cond_1
-
     .line 18
-    .line 19
-    iget-object v0, p0, Lmv8;->b:Ljava/lang/String;
+    invoke-direct {p0, v0}, Ljava/lang/Error;-><init>(Ljava/lang/String;)V
 
+    .line 19
     .line 20
     .line 21
-    iget-object v2, p1, Lmv8;->b:Ljava/lang/String;
+    throw p0
 
     .line 22
-    .line 23
-    invoke-static {v0, v2}, Laqe;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    :cond_1
+    const-string p0, "Kotlin reflection is not yet supported for synthetic Java properties. Please follow/upvote https://youtrack.jetbrains.com/issue/KT-55980"
 
+    .line 23
     .line 24
+    invoke-static {p0}, Lwye;->e(Ljava/lang/String;)V
+
     .line 25
     .line 26
-    move-result v0
-
     .line 27
-    if-eqz v0, :cond_1
+    const/4 p0, 0x0
 
     .line 28
+    return-object p0
+.end method
+
+.method public final compute()Lvv5;
+    .locals 1
+
+    .line 1
+    iget-boolean v0, p0, Lmv8;->a:Z
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    return-object p0
+
+    .line 6
+    :cond_0
+    invoke-super {p0}, Le71;->compute()Lvv5;
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object p0
+
+    .line 10
+    return-object p0
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 4
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    if-ne p1, p0, :cond_0
+
+    .line 3
+    .line 4
+    return v0
+
+    .line 5
+    :cond_0
+    instance-of v1, p1, Lmv8;
+
+    .line 6
+    .line 7
+    const/4 v2, 0x0
+
+    .line 8
+    if-eqz v1, :cond_2
+
+    .line 9
+    .line 10
+    check-cast p1, Lmv8;
+
+    .line 11
+    .line 12
+    invoke-virtual {p0}, Le71;->getOwner()Lwv5;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object v1
+
+    .line 16
+    invoke-virtual {p1}, Le71;->getOwner()Lwv5;
+
+    .line 17
+    .line 18
+    .line 19
+    move-result-object v3
+
+    .line 20
+    invoke-virtual {v1, v3}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    .line 21
+    .line 22
+    .line 23
+    move-result v1
+
+    .line 24
+    if-eqz v1, :cond_1
+
+    .line 25
+    .line 26
+    invoke-virtual {p0}, Le71;->getName()Ljava/lang/String;
+
+    .line 27
+    .line 28
     .line 29
-    iget-object p0, p0, Lmv8;->c:Ljava/lang/String;
+    move-result-object v1
 
     .line 30
-    .line 31
-    iget-object p1, p1, Lmv8;->c:Ljava/lang/String;
+    invoke-virtual {p1}, Le71;->getName()Ljava/lang/String;
 
+    .line 31
     .line 32
     .line 33
-    invoke-static {p0, p1}, Laqe;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    move-result-object v3
 
     .line 34
+    invoke-virtual {v1, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
     .line 35
     .line 36
-    move-result p0
-
     .line 37
-    if-eqz p0, :cond_1
+    move-result v1
 
     .line 38
-    .line 39
-    const/4 p0, 0x1
+    if-eqz v1, :cond_1
 
+    .line 39
     .line 40
-    return p0
+    invoke-virtual {p0}, Le71;->getSignature()Ljava/lang/String;
 
     .line 41
+    .line 42
+    .line 43
+    move-result-object v1
+
+    .line 44
+    invoke-virtual {p1}, Le71;->getSignature()Ljava/lang/String;
+
+    .line 45
+    .line 46
+    .line 47
+    move-result-object v3
+
+    .line 48
+    invoke-virtual {v1, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    .line 49
+    .line 50
+    .line 51
+    move-result v1
+
+    .line 52
+    if-eqz v1, :cond_1
+
+    .line 53
+    .line 54
+    invoke-virtual {p0}, Le71;->getBoundReceiver()Ljava/lang/Object;
+
+    .line 55
+    .line 56
+    .line 57
+    move-result-object p0
+
+    .line 58
+    invoke-virtual {p1}, Le71;->getBoundReceiver()Ljava/lang/Object;
+
+    .line 59
+    .line 60
+    .line 61
+    move-result-object p1
+
+    .line 62
+    invoke-static {p0, p1}, Lxq5;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 63
+    .line 64
+    .line 65
+    move-result p0
+
+    .line 66
+    if-eqz p0, :cond_1
+
+    .line 67
+    .line 68
+    return v0
+
+    .line 69
     :cond_1
-    return v1
+    return v2
+
+    .line 70
+    :cond_2
+    instance-of v0, p1, Lyv5;
+
+    .line 71
+    .line 72
+    if-eqz v0, :cond_3
+
+    .line 73
+    .line 74
+    invoke-virtual {p0}, Lmv8;->compute()Lvv5;
+
+    .line 75
+    .line 76
+    .line 77
+    move-result-object p0
+
+    .line 78
+    invoke-virtual {p1, p0}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    .line 79
+    .line 80
+    .line 81
+    move-result p0
+
+    .line 82
+    return p0
+
+    .line 83
+    :cond_3
+    return v2
+.end method
+
+.method public final bridge synthetic getReflected()Lvv5;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Lmv8;->b()Lyv5;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
 .end method
 
 .method public final hashCode()I
-    .locals 3
+    .locals 2
 
     .line 1
-    const/4 v0, 0x3
+    invoke-virtual {p0}, Le71;->getOwner()Lwv5;
 
     .line 2
-    new-array v0, v0, [Ljava/lang/Object;
-
     .line 3
     .line 4
-    const/4 v1, 0x0
+    move-result-object v0
 
     .line 5
-    iget-object v2, p0, Lmv8;->a:Ljava/lang/String;
+    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
 
     .line 6
     .line 7
-    aput-object v2, v0, v1
-
     .line 8
+    move-result v0
+
     .line 9
-    const/4 v1, 0x1
+    mul-int/lit8 v0, v0, 0x1f
 
     .line 10
-    iget-object v2, p0, Lmv8;->b:Ljava/lang/String;
-
     .line 11
-    .line 12
-    aput-object v2, v0, v1
+    invoke-virtual {p0}, Le71;->getName()Ljava/lang/String;
 
+    .line 12
     .line 13
     .line 14
-    const/4 v1, 0x2
+    move-result-object v1
 
     .line 15
-    iget-object p0, p0, Lmv8;->c:Ljava/lang/String;
+    invoke-virtual {v1}, Ljava/lang/String;->hashCode()I
 
     .line 16
     .line 17
-    aput-object p0, v0, v1
-
     .line 18
+    move-result v1
+
     .line 19
-    invoke-static {v0}, Ljava/util/Arrays;->hashCode([Ljava/lang/Object;)I
+    add-int/2addr v1, v0
 
     .line 20
+    mul-int/lit8 v1, v1, 0x1f
+
     .line 21
     .line 22
-    move-result p0
+    invoke-virtual {p0}, Le71;->getSignature()Ljava/lang/String;
 
     .line 23
+    .line 24
+    .line 25
+    move-result-object p0
+
+    .line 26
+    invoke-virtual {p0}, Ljava/lang/String;->hashCode()I
+
+    .line 27
+    .line 28
+    .line 29
+    move-result p0
+
+    .line 30
+    add-int/2addr p0, v1
+
+    .line 31
     return p0
 .end method
 
@@ -236,130 +432,72 @@
     .locals 2
 
     .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
+    invoke-virtual {p0}, Lmv8;->compute()Lvv5;
 
     .line 2
     .line 3
-    const-string v1, "PublicKeyCredentialRpEntity{\n id=\'"
-
     .line 4
+    move-result-object v0
+
     .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    if-eq v0, p0, :cond_0
 
     .line 6
     .line 7
-    .line 8
-    iget-object v1, p0, Lmv8;->a:Ljava/lang/String;
+    invoke-virtual {v0}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
+    .line 8
     .line 9
     .line 10
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    move-result-object p0
 
     .line 11
+    return-object p0
+
     .line 12
+    :cond_0
+    new-instance v0, Ljava/lang/StringBuilder;
+
     .line 13
-    const-string v1, "\', \n name=\'"
-
     .line 14
-    .line 15
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    const-string v1, "property "
 
+    .line 15
     .line 16
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
     .line 17
     .line 18
-    iget-object v1, p0, Lmv8;->b:Ljava/lang/String;
-
     .line 19
-    .line 20
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {p0}, Le71;->getName()Ljava/lang/String;
 
+    .line 20
     .line 21
     .line 22
+    move-result-object p0
+
     .line 23
-    const-string v1, "\', \n icon=\'"
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 24
     .line 25
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 26
+    const-string p0, " (Kotlin reflection is not available)"
+
     .line 27
     .line 28
-    iget-object p0, p0, Lmv8;->c:Ljava/lang/String;
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 29
     .line 30
-    const-string v1, "\'}"
-
     .line 31
-    .line 32
-    invoke-static {v0, p0, v1}, Lpw;->m(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
+    .line 32
     .line 33
     .line 34
-    .line 35
     move-result-object p0
 
-    .line 36
+    .line 35
     return-object p0
-.end method
-
-.method public final writeToParcel(Landroid/os/Parcel;I)V
-    .locals 2
-
-    .line 1
-    const/16 p2, 0x4f45
-
-    .line 2
-    .line 3
-    invoke-static {p1, p2}, Lwse;->r(Landroid/os/Parcel;I)I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result p2
-
-    .line 7
-    const/4 v0, 0x2
-
-    .line 8
-    iget-object v1, p0, Lmv8;->a:Ljava/lang/String;
-
-    .line 9
-    .line 10
-    invoke-static {p1, v0, v1}, Lwse;->l(Landroid/os/Parcel;ILjava/lang/String;)V
-
-    .line 11
-    .line 12
-    .line 13
-    const/4 v0, 0x3
-
-    .line 14
-    iget-object v1, p0, Lmv8;->b:Ljava/lang/String;
-
-    .line 15
-    .line 16
-    invoke-static {p1, v0, v1}, Lwse;->l(Landroid/os/Parcel;ILjava/lang/String;)V
-
-    .line 17
-    .line 18
-    .line 19
-    const/4 v0, 0x4
-
-    .line 20
-    iget-object p0, p0, Lmv8;->c:Ljava/lang/String;
-
-    .line 21
-    .line 22
-    invoke-static {p1, v0, p0}, Lwse;->l(Landroid/os/Parcel;ILjava/lang/String;)V
-
-    .line 23
-    .line 24
-    .line 25
-    invoke-static {p1, p2}, Lwse;->s(Landroid/os/Parcel;I)V
-
-    .line 26
-    .line 27
-    .line 28
-    return-void
 .end method

@@ -1,182 +1,52 @@
-.class public final Lf80;
+.class public abstract Lf80;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# instance fields
-.field public final a:Ljava/lang/String;
+# static fields
+.field public static final a:J
 
-.field public final b:J
-
-.field public final c:I
+.field public static final synthetic b:I
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;JI)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
 
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lf80;->a:Ljava/lang/String;
+    move-result-wide v0
 
     .line 5
+    sput-wide v0, Lf80;->a:J
+
     .line 6
-    iput-wide p2, p0, Lf80;->b:J
-
     .line 7
-    .line 8
-    iput p4, p0, Lf80;->c:I
-
-    .line 9
-    .line 10
     return-void
 .end method
 
-
-# virtual methods
-.method public final equals(Ljava/lang/Object;)Z
+.method public static a(Lcom/google/android/gms/tasks/Task;Landroid/app/Activity;)V
     .locals 4
 
     .line 1
-    if-eq p1, p0, :cond_2
+    new-instance v0, Lj7g;
 
     .line 2
     .line 3
-    instance-of v0, p1, Lf80;
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     .line 4
     .line 5
-    if-eqz v0, :cond_3
-
     .line 6
-    .line 7
-    check-cast p1, Lf80;
-
-    .line 8
-    .line 9
-    iget-object v0, p1, Lf80;->a:Ljava/lang/String;
-
-    .line 10
-    .line 11
-    iget-object v1, p0, Lf80;->a:Ljava/lang/String;
-
-    .line 12
-    .line 13
-    if-nez v1, :cond_0
-
-    .line 14
-    .line 15
-    if-nez v0, :cond_3
-
-    .line 16
-    .line 17
-    goto :goto_0
-
-    .line 18
-    :cond_0
-    invoke-virtual {v1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    .line 19
-    .line 20
-    .line 21
-    move-result v0
-
-    .line 22
-    if-eqz v0, :cond_3
-
-    .line 23
-    .line 24
-    :goto_0
-    iget-wide v0, p0, Lf80;->b:J
-
-    .line 25
-    .line 26
-    iget-wide v2, p1, Lf80;->b:J
-
-    .line 27
-    .line 28
-    cmp-long v0, v0, v2
-
-    .line 29
-    .line 30
-    if-nez v0, :cond_3
-
-    .line 31
-    .line 32
-    iget p1, p1, Lf80;->c:I
-
-    .line 33
-    .line 34
-    iget p0, p0, Lf80;->c:I
-
-    .line 35
-    .line 36
-    if-nez p0, :cond_1
-
-    .line 37
-    .line 38
-    if-nez p1, :cond_3
-
-    .line 39
-    .line 40
-    goto :goto_1
-
-    .line 41
-    :cond_1
-    invoke-static {p0, p1}, Lbi8;->b(II)Z
-
-    .line 42
-    .line 43
-    .line 44
-    move-result p0
-
-    .line 45
-    if-eqz p0, :cond_3
-
-    .line 46
-    .line 47
-    :cond_2
-    :goto_1
-    const/4 p0, 0x1
-
-    .line 48
-    return p0
-
-    .line 49
-    :cond_3
-    const/4 p0, 0x0
-
-    .line 50
-    return p0
-.end method
-
-.method public final hashCode()I
-    .locals 8
-
-    .line 1
-    const/4 v0, 0x0
-
-    .line 2
-    iget-object v1, p0, Lf80;->a:Ljava/lang/String;
-
-    .line 3
-    .line 4
-    if-nez v1, :cond_0
-
-    .line 5
-    .line 6
-    move v1, v0
+    sget-object v1, Lj7g;->f:Ljava/util/concurrent/atomic/AtomicInteger;
 
     .line 7
-    goto :goto_0
-
     .line 8
-    :cond_0
-    invoke-virtual {v1}, Ljava/lang/String;->hashCode()I
+    invoke-virtual {v1}, Ljava/util/concurrent/atomic/AtomicInteger;->incrementAndGet()I
 
     .line 9
     .line 10
@@ -184,193 +54,262 @@
     move-result v1
 
     .line 12
-    :goto_0
-    const v2, 0xf4243
+    iput v1, v0, Lj7g;->a:I
 
     .line 13
     .line 14
-    .line 15
-    xor-int/2addr v1, v2
+    sget-object v2, Lj7g;->e:Landroid/util/SparseArray;
 
+    .line 15
     .line 16
-    mul-int/2addr v1, v2
+    invoke-virtual {v2, v1, v0}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
 
     .line 17
-    const/16 v3, 0x20
-
     .line 18
     .line 19
-    iget-wide v4, p0, Lf80;->b:J
+    sget-object v1, Lj7g;->d:Lk79;
 
     .line 20
     .line 21
-    ushr-long v6, v4, v3
+    const-wide/32 v2, 0x927c0
 
     .line 22
     .line 23
-    xor-long/2addr v6, v4
-
     .line 24
-    long-to-int v3, v6
+    invoke-virtual {v1, v0, v2, v3}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
 
     .line 25
-    xor-int/2addr v1, v3
-
     .line 26
-    mul-int/2addr v1, v2
-
     .line 27
-    iget p0, p0, Lf80;->c:I
+    invoke-virtual {p0, v0}, Lcom/google/android/gms/tasks/Task;->addOnCompleteListener(Lcom/google/android/gms/tasks/OnCompleteListener;)Lcom/google/android/gms/tasks/Task;
 
     .line 28
     .line 29
-    if-eqz p0, :cond_1
-
     .line 30
-    .line 31
-    invoke-static {p0}, Lbi8;->F(I)I
+    invoke-virtual {p1}, Landroid/app/Activity;->getFragmentManager()Landroid/app/FragmentManager;
 
+    .line 31
     .line 32
     .line 33
-    .line 34
-    move-result v0
-
-    .line 35
-    :cond_1
-    xor-int/2addr v1, v0
-
-    .line 36
-    return v1
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 3
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    const-string v1, "TokenResult{token="
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    iget-object v1, p0, Lf80;->a:Ljava/lang/String;
-
-    .line 9
-    .line 10
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 11
-    .line 12
-    .line 13
-    const-string v1, ", tokenExpirationTimestamp="
-
-    .line 14
-    .line 15
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 16
-    .line 17
-    .line 18
-    iget-wide v1, p0, Lf80;->b:J
-
-    .line 19
-    .line 20
-    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    .line 21
-    .line 22
-    .line 23
-    const-string v1, ", responseCode="
-
-    .line 24
-    .line 25
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 26
-    .line 27
-    .line 28
-    const/4 v1, 0x1
-
-    .line 29
-    iget p0, p0, Lf80;->c:I
-
-    .line 30
-    .line 31
-    if-eq p0, v1, :cond_2
-
-    .line 32
-    .line 33
-    const/4 v1, 0x2
+    move-result-object p0
 
     .line 34
-    if-eq p0, v1, :cond_1
+    invoke-virtual {p0}, Landroid/app/FragmentManager;->beginTransaction()Landroid/app/FragmentTransaction;
 
     .line 35
     .line 36
-    const/4 v1, 0x3
-
     .line 37
-    if-eq p0, v1, :cond_0
+    move-result-object p0
 
     .line 38
+    iget p1, v0, Lj7g;->a:I
+
     .line 39
-    const-string p0, "null"
-
     .line 40
-    .line 41
-    goto :goto_0
+    new-instance v1, Landroid/os/Bundle;
 
+    .line 41
     .line 42
-    :cond_0
-    const-string p0, "AUTH_ERROR"
+    invoke-direct {v1}, Landroid/os/Bundle;-><init>()V
 
     .line 43
     .line 44
-    goto :goto_0
-
     .line 45
-    :cond_1
-    const-string p0, "BAD_CONFIG"
+    const-string v2, "resolveCallId"
 
     .line 46
     .line 47
-    goto :goto_0
+    invoke-virtual {v1, v2, p1}, Landroid/os/BaseBundle;->putInt(Ljava/lang/String;I)V
 
     .line 48
-    :cond_2
-    const-string p0, "OK"
-
     .line 49
     .line 50
-    :goto_0
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    const-string p1, "requestCode"
 
     .line 51
     .line 52
+    const/16 v2, 0x3df
+
     .line 53
-    const-string p0, "}"
-
     .line 54
-    .line 55
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, p1, v2}, Landroid/os/BaseBundle;->putInt(Ljava/lang/String;I)V
 
+    .line 55
     .line 56
     .line 57
-    .line 58
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    const-string p1, "initializationElapsedRealtime"
 
+    .line 58
     .line 59
+    sget-wide v2, Lf80;->a:J
+
     .line 60
     .line 61
-    move-result-object p0
+    invoke-virtual {v1, p1, v2, v3}, Landroid/os/BaseBundle;->putLong(Ljava/lang/String;J)V
 
     .line 62
-    return-object p0
+    .line 63
+    .line 64
+    new-instance p1, Lfdg;
+
+    .line 65
+    .line 66
+    invoke-direct {p1}, Landroid/app/Fragment;-><init>()V
+
+    .line 67
+    .line 68
+    .line 69
+    invoke-virtual {p1, v1}, Landroid/app/Fragment;->setArguments(Landroid/os/Bundle;)V
+
+    .line 70
+    .line 71
+    .line 72
+    iget v0, v0, Lj7g;->a:I
+
+    .line 73
+    .line 74
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    .line 75
+    .line 76
+    const/16 v2, 0x3a
+
+    .line 77
+    .line 78
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(I)V
+
+    .line 79
+    .line 80
+    .line 81
+    const-string v2, "com.google.android.gms.wallet.AutoResolveHelper"
+
+    .line 82
+    .line 83
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 84
+    .line 85
+    .line 86
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 87
+    .line 88
+    .line 89
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 90
+    .line 91
+    .line 92
+    move-result-object v0
+
+    .line 93
+    invoke-virtual {p0, p1, v0}, Landroid/app/FragmentTransaction;->add(Landroid/app/Fragment;Ljava/lang/String;)Landroid/app/FragmentTransaction;
+
+    .line 94
+    .line 95
+    .line 96
+    move-result-object p0
+
+    .line 97
+    invoke-virtual {p0}, Landroid/app/FragmentTransaction;->commit()I
+
+    .line 98
+    .line 99
+    .line 100
+    return-void
+.end method
+
+.method public static b(Landroid/app/Activity;IILandroid/content/Intent;)V
+    .locals 1
+
+    .line 1
+    const/high16 v0, 0x40000000    # 2.0f
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1, p3, v0}, Landroid/app/Activity;->createPendingResult(ILandroid/content/Intent;I)Landroid/app/PendingIntent;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    const-string p1, "AutoResolveHelper"
+
+    .line 8
+    .line 9
+    if-nez p0, :cond_0
+
+    .line 10
+    .line 11
+    const/4 p0, 0x5
+
+    .line 12
+    invoke-static {p1, p0}, Landroid/util/Log;->isLoggable(Ljava/lang/String;I)Z
+
+    .line 13
+    .line 14
+    .line 15
+    move-result p0
+
+    .line 16
+    if-eqz p0, :cond_1
+
+    .line 17
+    .line 18
+    const-string p0, "Null pending result returned when trying to deliver task result!"
+
+    .line 19
+    .line 20
+    invoke-static {p1, p0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 21
+    .line 22
+    .line 23
+    return-void
+
+    .line 24
+    :cond_0
+    :try_start_0
+    invoke-virtual {p0, p2}, Landroid/app/PendingIntent;->send(I)V
+    :try_end_0
+    .catch Landroid/app/PendingIntent$CanceledException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 25
+    .line 26
+    .line 27
+    return-void
+
+    .line 28
+    :catch_0
+    move-exception p0
+
+    .line 29
+    const/4 p2, 0x6
+
+    .line 30
+    invoke-static {p1, p2}, Landroid/util/Log;->isLoggable(Ljava/lang/String;I)Z
+
+    .line 31
+    .line 32
+    .line 33
+    move-result p2
+
+    .line 34
+    if-eqz p2, :cond_1
+
+    .line 35
+    .line 36
+    const-string p2, "Exception sending pending result"
+
+    .line 37
+    .line 38
+    invoke-static {p1, p2, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    .line 39
+    .line 40
+    .line 41
+    :cond_1
+    return-void
 .end method

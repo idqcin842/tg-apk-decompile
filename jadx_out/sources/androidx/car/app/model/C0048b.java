@@ -3,36 +3,36 @@ package androidx.car.app.model;
 import android.os.Binder;
 import androidx.car.app.model.AlertCallbackDelegateImpl;
 import androidx.car.app.model.OnSelectedDelegateImpl;
-import p000.d79;
+import p000.j89;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: androidx.car.app.model.b */
 /* loaded from: classes.dex */
-public final /* synthetic */ class C0048b implements d79 {
+public final /* synthetic */ class C0048b implements j89 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f2743a;
+    public final /* synthetic */ byte f2419a;
 
     /* renamed from: b */
-    public final /* synthetic */ int f2744b;
+    public final /* synthetic */ int f2420b;
 
     /* renamed from: c */
-    public final /* synthetic */ Binder f2745c;
+    public final /* synthetic */ Binder f2421c;
 
     public /* synthetic */ C0048b(Binder binder, int i, byte b) {
-        this.f2743a = b;
-        this.f2745c = binder;
-        this.f2744b = i;
+        this.f2419a = b;
+        this.f2421c = binder;
+        this.f2420b = i;
     }
 
-    @Override // p000.d79
+    @Override // p000.j89
     /* renamed from: a */
-    public final Object mo1388a() {
+    public final Object mo1123a() {
         Object lambda$onAlertCancelled$0;
         Object lambda$onSelected$0;
-        byte b = this.f2743a;
-        int i = this.f2744b;
-        Binder binder = this.f2745c;
+        byte b = this.f2419a;
+        int i = this.f2420b;
+        Binder binder = this.f2421c;
         switch (b) {
             case 0:
                 lambda$onAlertCancelled$0 = ((AlertCallbackDelegateImpl.AlertCallbackStub) binder).lambda$onAlertCancelled$0(i);

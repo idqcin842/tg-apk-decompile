@@ -2,45 +2,45 @@ package androidx.car.app.model;
 
 import java.util.Collections;
 import java.util.List;
-import p000.aq5;
-import p000.bq5;
-import p000.erd;
-import p000.lp7;
-import p000.qp7;
-import p000.ug9;
-import p000.up7;
+import p000.lbb;
+import p000.mjg;
+import p000.mr7;
+import p000.rr7;
+import p000.rs5;
+import p000.ss5;
+import p000.wr7;
 import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class ItemList {
-    private final List<aq5> mItems;
+    private final List<rs5> mItems;
     private final CarText mNoItemsMessage;
-    private final qp7 mOnItemVisibilityChangedDelegate;
-    private final up7 mOnSelectedDelegate;
+    private final rr7 mOnItemVisibilityChangedDelegate;
+    private final wr7 mOnSelectedDelegate;
     private final int mSelectedIndex;
 
-    public ItemList(bq5 bq5Var) {
-        this.mSelectedIndex = bq5Var.f6426b;
-        this.mItems = erd.m6886a(bq5Var.f6425a);
-        this.mNoItemsMessage = bq5Var.f6429e;
-        this.mOnSelectedDelegate = bq5Var.f6427c;
-        this.mOnItemVisibilityChangedDelegate = bq5Var.f6428d;
+    public ItemList(ss5 ss5Var) {
+        this.mSelectedIndex = ss5Var.f70369b;
+        this.mItems = mjg.m16777a(ss5Var.f70368a);
+        this.mNoItemsMessage = ss5Var.f70372e;
+        this.mOnSelectedDelegate = ss5Var.f70370c;
+        this.mOnItemVisibilityChangedDelegate = ss5Var.f70371d;
     }
 
-    public static lp7 getOnClickDelegate(aq5 aq5Var) {
-        if (aq5Var instanceof Row) {
-            return ((Row) aq5Var).getOnClickDelegate();
+    public static mr7 getOnClickDelegate(rs5 rs5Var) {
+        if (rs5Var instanceof Row) {
+            return ((Row) rs5Var).getOnClickDelegate();
         }
-        if (aq5Var instanceof GridItem) {
-            return ((GridItem) aq5Var).getOnClickDelegate();
+        if (rs5Var instanceof GridItem) {
+            return ((GridItem) rs5Var).getOnClickDelegate();
         }
         return null;
     }
 
-    public static Toggle getToggle(aq5 aq5Var) {
-        if (aq5Var instanceof Row) {
-            return ((Row) aq5Var).getToggle();
+    public static Toggle getToggle(rs5 rs5Var) {
+        if (rs5Var instanceof Row) {
+            return ((Row) rs5Var).getToggle();
         }
         return null;
     }
@@ -63,8 +63,8 @@ public final class ItemList {
         return false;
     }
 
-    public List<aq5> getItems() {
-        List<aq5> list = this.mItems;
+    public List<rs5> getItems() {
+        List<rs5> list = this.mItems;
         return list != null ? list : Collections.EMPTY_LIST;
     }
 
@@ -72,11 +72,11 @@ public final class ItemList {
         return this.mNoItemsMessage;
     }
 
-    public qp7 getOnItemVisibilityChangedDelegate() {
+    public rr7 getOnItemVisibilityChangedDelegate() {
         return this.mOnItemVisibilityChangedDelegate;
     }
 
-    public up7 getOnSelectedDelegate() {
+    public wr7 getOnSelectedDelegate() {
         return this.mOnSelectedDelegate;
     }
 
@@ -88,16 +88,16 @@ public final class ItemList {
         return Objects.hash(Integer.valueOf(this.mSelectedIndex), this.mItems, Boolean.valueOf(this.mOnSelectedDelegate == null), Boolean.valueOf(this.mOnItemVisibilityChangedDelegate == null), this.mNoItemsMessage);
     }
 
-    public bq5 toBuilder() {
-        return new bq5(this);
+    public ss5 toBuilder() {
+        return new ss5(this);
     }
 
     public String toString() {
         StringBuilder sb = new StringBuilder("[ items: ");
-        List<aq5> list = this.mItems;
+        List<rs5> list = this.mItems;
         sb.append(list != null ? list.toString() : null);
         sb.append(", selected: ");
-        return ug9.m26551k(sb, this.mSelectedIndex, "]");
+        return lbb.m15365j(sb, this.mSelectedIndex, "]");
     }
 
     private ItemList() {

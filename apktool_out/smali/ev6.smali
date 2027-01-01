@@ -1,60 +1,51 @@
-.class public final synthetic Lev6;
+.class public abstract Lev6;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Lyq2;
-
-
-# instance fields
-.field public final synthetic a:Z
-
-.field public final synthetic b:I
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # direct methods
-.method public synthetic constructor <init>(IZ)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-boolean p2, p0, Lev6;->a:Z
-
-    .line 5
-    .line 6
-    iput p1, p0, Lev6;->b:I
-
-    .line 7
-    .line 8
-    return-void
-.end method
-
-
-# virtual methods
-.method public final accept(Ljava/lang/Object;)V
+.method public static a(Landroid/media/MediaDescription;J)Landroid/media/session/MediaSession$QueueItem;
     .locals 1
 
     .line 1
-    iget v0, p0, Lev6;->b:I
+    new-instance v0, Landroid/media/session/MediaSession$QueueItem;
 
     .line 2
     .line 3
-    check-cast p1, Lke8;
+    invoke-direct {v0, p0, p1, p2}, Landroid/media/session/MediaSession$QueueItem;-><init>(Landroid/media/MediaDescription;J)V
 
     .line 4
     .line 5
-    iget-boolean p0, p0, Lev6;->a:Z
-
     .line 6
-    .line 7
-    invoke-virtual {p1, v0, p0}, Lke8;->G(IZ)V
+    return-object v0
+.end method
 
-    .line 8
-    .line 9
-    .line 10
-    return-void
+.method public static b(Landroid/media/session/MediaSession$QueueItem;)Landroid/media/MediaDescription;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/media/session/MediaSession$QueueItem;->getDescription()Landroid/media/MediaDescription;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static c(Landroid/media/session/MediaSession$QueueItem;)J
+    .locals 2
+
+    .line 1
+    invoke-virtual {p0}, Landroid/media/session/MediaSession$QueueItem;->getQueueId()J
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-wide v0
+
+    .line 5
+    return-wide v0
 .end method

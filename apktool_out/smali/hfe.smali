@@ -1,337 +1,83 @@
-.class public final Lhfe;
-.super Lgge;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-
-# instance fields
-.field public final a:J
+.class public final enum Lhfe;
+.super Lmge;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # direct methods
-.method public constructor <init>(J)V
-    .locals 0
+.method public constructor <init>()V
+    .locals 2
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const-string v0, "BogusComment"
 
     .line 2
     .line 3
-    .line 4
-    iput-wide p1, p0, Lhfe;->a:J
+    const/16 v1, 0x2a
 
+    .line 4
     .line 5
+    invoke-direct {p0, v0, v1}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
     .line 6
+    .line 7
+    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final bridge synthetic compareTo(Ljava/lang/Object;)I
-    .locals 2
+.method public final c(Lwde;Lqh1;)V
+    .locals 1
 
     .line 1
-    check-cast p1, Lgge;
+    invoke-virtual {p2}, Lqh1;->q()V
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Lhfe;->zza()I
-
     .line 4
+    new-instance p0, Lmde;
+
     .line 5
     .line 6
-    move-result v0
+    invoke-direct {p0}, Lmde;-><init>()V
 
     .line 7
-    invoke-virtual {p1}, Lgge;->zza()I
-
     .line 8
     .line 9
-    .line 10
-    move-result v1
+    const/16 v0, 0x3e
 
+    .line 10
     .line 11
-    if-eq v0, v1, :cond_0
+    invoke-virtual {p2, v0}, Lqh1;->f(C)Ljava/lang/String;
 
     .line 12
     .line 13
-    invoke-virtual {p0}, Lhfe;->zza()I
-
     .line 14
-    .line 15
-    .line 16
-    move-result p0
+    move-result-object p2
 
+    .line 15
+    iget-object v0, p0, Lmde;->e:Ljava/lang/StringBuilder;
+
+    .line 16
     .line 17
-    invoke-virtual {p1}, Lgge;->zza()I
+    invoke-virtual {v0, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 18
     .line 19
     .line 20
-    move-result p1
-
-    .line 21
-    sub-int/2addr p0, p1
-
-    .line 22
-    return p0
-
-    .line 23
-    :cond_0
-    check-cast p1, Lhfe;
-
-    .line 24
-    .line 25
-    iget-wide v0, p0, Lhfe;->a:J
-
-    .line 26
-    .line 27
-    invoke-static {v0, v1}, Ljava/lang/Math;->abs(J)J
-
-    .line 28
-    .line 29
-    .line 30
-    move-result-wide v0
-
-    .line 31
-    iget-wide p0, p1, Lhfe;->a:J
-
-    .line 32
-    .line 33
-    invoke-static {p0, p1}, Ljava/lang/Math;->abs(J)J
-
-    .line 34
-    .line 35
-    .line 36
-    move-result-wide p0
-
-    .line 37
-    cmp-long p0, v0, p0
-
-    .line 38
-    .line 39
-    if-gez p0, :cond_1
-
-    .line 40
-    .line 41
-    const/4 p0, -0x1
-
-    .line 42
-    return p0
-
-    .line 43
-    :cond_1
-    if-lez p0, :cond_2
-
-    .line 44
-    .line 45
-    const/4 p0, 0x1
-
-    .line 46
-    return p0
-
-    .line 47
-    :cond_2
-    const/4 p0, 0x0
-
-    .line 48
-    return p0
-.end method
-
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 4
-
-    .line 1
-    const/4 v0, 0x1
-
-    .line 2
-    if-ne p0, p1, :cond_0
-
-    .line 3
-    .line 4
-    return v0
-
-    .line 5
-    :cond_0
-    const/4 v1, 0x0
-
-    .line 6
-    if-nez p1, :cond_1
-
-    .line 7
-    .line 8
-    return v1
-
-    .line 9
-    :cond_1
-    const-class v2, Lhfe;
-
-    .line 10
-    .line 11
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object v3
-
-    .line 15
-    if-eq v2, v3, :cond_2
-
-    .line 16
-    .line 17
-    return v1
-
-    .line 18
-    :cond_2
-    check-cast p1, Lhfe;
-
-    .line 19
-    .line 20
-    iget-wide v2, p0, Lhfe;->a:J
+    invoke-virtual {p1, p0}, Lwde;->g(Lkt5;)V
 
     .line 21
     .line 22
-    iget-wide p0, p1, Lhfe;->a:J
-
     .line 23
+    sget-object p0, Lmge;->a:Lhee;
+
     .line 24
-    cmp-long p0, v2, p0
-
     .line 25
-    .line 26
-    if-nez p0, :cond_3
+    invoke-virtual {p1, p0}, Lwde;->a(Lmge;)V
 
-    .line 27
-    .line 28
-    return v0
-
-    .line 29
-    :cond_3
-    return v1
-.end method
-
-.method public final hashCode()I
-    .locals 3
-
-    .line 1
-    invoke-virtual {p0}, Lhfe;->zza()I
-
-    .line 2
-    .line 3
-    .line 4
-    move-result v0
-
-    .line 5
-    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object v0
-
-    .line 9
-    iget-wide v1, p0, Lhfe;->a:J
-
-    .line 10
-    .line 11
-    invoke-static {v1, v2}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object p0
-
-    .line 15
-    const/4 v1, 0x2
-
-    .line 16
-    new-array v1, v1, [Ljava/lang/Object;
-
-    .line 17
-    .line 18
-    const/4 v2, 0x0
-
-    .line 19
-    aput-object v0, v1, v2
-
-    .line 20
-    .line 21
-    const/4 v0, 0x1
-
-    .line 22
-    aput-object p0, v1, v0
-
-    .line 23
-    .line 24
-    invoke-static {v1}, Ljava/util/Arrays;->hashCode([Ljava/lang/Object;)I
-
-    .line 25
     .line 26
     .line 27
-    move-result p0
-
     .line 28
-    return p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 2
-
-    .line 1
-    iget-wide v0, p0, Lhfe;->a:J
-
-    .line 2
-    .line 3
-    invoke-static {v0, v1}, Ljava/lang/Long;->toString(J)Ljava/lang/String;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    return-object p0
-.end method
-
-.method public final zza()I
-    .locals 4
-
-    .line 1
-    iget-wide v0, p0, Lhfe;->a:J
-
-    .line 2
-    .line 3
-    const-wide/16 v2, 0x0
-
-    .line 4
-    .line 5
-    cmp-long p0, v0, v2
-
-    .line 6
-    .line 7
-    if-ltz p0, :cond_0
-
-    .line 8
-    .line 9
-    const/4 p0, 0x0
-
-    .line 10
-    goto :goto_0
-
-    .line 11
-    :cond_0
-    const/16 p0, 0x20
-
-    .line 12
-    .line 13
-    :goto_0
-    invoke-static {p0}, Lgge;->c(B)I
-
-    .line 14
-    .line 15
-    .line 16
-    move-result p0
-
-    .line 17
-    return p0
+    return-void
 .end method

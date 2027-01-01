@@ -1,22 +1,64 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class e0e implements lo7 {
+public final class e0e extends TLMethod {
+    public int date;
+    public int flags;
+    public int pts;
+    public int pts_limit;
+    public int pts_total_limit;
+    public int qts;
+    public int qts_limit;
 
-    /* renamed from: a */
-    public static final e0e f14163a = new e0e();
-
-    static {
-        eqb.m6874x(eqb.m6865o(r9d.class, eqb.m6869s(eqb.m6865o(r9d.class, new m8d(1)), 2)));
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        TLObject a7dVar;
+        switch (i) {
+            case -1215313344:
+                a7dVar = new a7d();
+                break;
+            case 130363219:
+                a7dVar = new c7d();
+                break;
+            case 1258196845:
+                a7dVar = new d7d();
+                break;
+            case 1567990072:
+                a7dVar = new b7d();
+                break;
+            default:
+                a7dVar = null;
+                break;
+        }
+        return (z6d) TLObject.TLdeserialize("updates.Difference", a7dVar, inputSerializedData, i, z);
     }
 
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "updates.getDifference";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(432207715);
+        outputSerializedData.writeInt32(this.flags);
+        outputSerializedData.writeInt32(this.pts);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            outputSerializedData.writeInt32(this.pts_limit);
         }
-        throw null;
+        if (TLObject.hasFlag(this.flags, 1)) {
+            outputSerializedData.writeInt32(this.pts_total_limit);
+        }
+        outputSerializedData.writeInt32(this.date);
+        outputSerializedData.writeInt32(this.qts);
+        if (TLObject.hasFlag(this.flags, 4)) {
+            outputSerializedData.writeInt32(this.qts_limit);
+        }
     }
 }

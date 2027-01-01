@@ -3,9 +3,9 @@ package com.google.android.gms.tasks;
 import android.app.Activity;
 import java.util.concurrent.CancellationException;
 import java.util.concurrent.Executor;
-import p000.vqe;
+import p000.chh;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 final class zzw<TResult> extends Task<TResult> {
     private final Object zza = new Object();
@@ -16,12 +16,12 @@ final class zzw<TResult> extends Task<TResult> {
     private Exception zzf;
 
     private final void zzf() {
-        vqe.m27776j("Task is not yet complete", this.zzc);
+        chh.m3699j("Task is not yet complete", this.zzc);
     }
 
     private final void zzg() {
         if (this.zzc) {
-            throw DuplicateTaskCompletionException.m4427of(this);
+            throw DuplicateTaskCompletionException.m3931of(this);
         }
     }
 
@@ -176,7 +176,7 @@ final class zzw<TResult> extends Task<TResult> {
     }
 
     public final void zzc(Exception exc) {
-        vqe.m27775i(exc, "Exception must not be null");
+        chh.m3698i(exc, "Exception must not be null");
         synchronized (this.zza) {
             zzg();
             this.zzc = true;
@@ -186,7 +186,7 @@ final class zzw<TResult> extends Task<TResult> {
     }
 
     public final boolean zzd(Exception exc) {
-        vqe.m27775i(exc, "Exception must not be null");
+        chh.m3698i(exc, "Exception must not be null");
         synchronized (this.zza) {
             if (this.zzc) {
                 return false;

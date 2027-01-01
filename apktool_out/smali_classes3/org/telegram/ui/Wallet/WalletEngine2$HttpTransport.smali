@@ -1,6 +1,6 @@
 .class public Lorg/telegram/ui/Wallet/WalletEngine2$HttpTransport;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -67,11 +67,11 @@
     return-void
 .end method
 
-.method public static synthetic a(Lorg/telegram/ui/Wallet/f;Lorg/telegram/tgnet/tl/TL_toncenter$apiResponse;Lorg/telegram/tgnet/TLRPC$TL_error;)V
+.method public static synthetic a(Lorg/telegram/ui/Wallet/f;Lt6d;Lorg/telegram/tgnet/TLRPC$TL_error;)V
     .locals 0
 
     .line 1
-    invoke-static {p0, p1, p2}, Lorg/telegram/ui/Wallet/WalletEngine2$HttpTransport;->lambda$execute$0(Lorg/telegram/ui/Wallet/f;Lorg/telegram/tgnet/tl/TL_toncenter$apiResponse;Lorg/telegram/tgnet/TLRPC$TL_error;)V
+    invoke-static {p0, p1, p2}, Lorg/telegram/ui/Wallet/WalletEngine2$HttpTransport;->lambda$execute$0(Lorg/telegram/ui/Wallet/f;Lt6d;Lorg/telegram/tgnet/TLRPC$TL_error;)V
 
     .line 2
     .line 3
@@ -98,7 +98,7 @@
     return-object p0
 .end method
 
-.method private static synthetic lambda$execute$0(Lorg/telegram/ui/Wallet/f;Lorg/telegram/tgnet/tl/TL_toncenter$apiResponse;Lorg/telegram/tgnet/TLRPC$TL_error;)V
+.method private static synthetic lambda$execute$0(Lorg/telegram/ui/Wallet/f;Lt6d;Lorg/telegram/tgnet/TLRPC$TL_error;)V
     .locals 1
 
     .line 1
@@ -134,7 +134,7 @@
 
     .line 15
     .line 16
-    iget-object p1, p1, Lorg/telegram/tgnet/tl/TL_toncenter$apiResponse;->response:Lorg/telegram/tgnet/TLRPC$TL_dataJSON;
+    iget-object p1, p1, Lt6d;->response:Lmmb;
 
     .line 17
     .line 18
@@ -142,7 +142,7 @@
 
     .line 19
     .line 20
-    iget-object p1, p1, Lorg/telegram/tgnet/TLRPC$TL_dataJSON;->data:Ljava/lang/String;
+    iget-object p1, p1, Lmmb;->data:Ljava/lang/String;
 
     .line 21
     .line 22
@@ -532,11 +532,11 @@
 
     .line 68
     .line 69
-    new-instance v10, Lorg/telegram/tgnet/tl/TL_toncenter$performApiRequest;
+    new-instance v10, Lc0e;
 
     .line 70
     .line 71
-    invoke-direct {v10}, Lorg/telegram/tgnet/tl/TL_toncenter$performApiRequest;-><init>()V
+    invoke-direct {v10}, Lorg/telegram/tgnet/TLMethod;-><init>()V
 
     .line 72
     .line 73
@@ -545,7 +545,7 @@
 
     .line 75
     .line 76
-    iput-boolean v4, v10, Lorg/telegram/tgnet/tl/TL_toncenter$performApiRequest;->post:Z
+    iput-boolean v4, v10, Lc0e;->post:Z
 
     .line 77
     .line 78
@@ -557,7 +557,7 @@
     move-result-object v4
 
     .line 82
-    iput-object v4, v10, Lorg/telegram/tgnet/tl/TL_toncenter$performApiRequest;->endpoint:Ljava/lang/String;
+    iput-object v4, v10, Lc0e;->endpoint:Ljava/lang/String;
 
     .line 83
     .line 84
@@ -569,7 +569,7 @@
     move-result-object v4
 
     .line 88
-    iput-object v4, v10, Lorg/telegram/tgnet/tl/TL_toncenter$performApiRequest;->query:Ljava/lang/String;
+    iput-object v4, v10, Lc0e;->query:Ljava/lang/String;
 
     .line 89
     .line 90
@@ -604,7 +604,7 @@
     .line 102
     .line 103
     :goto_0
-    iput-object v4, v10, Lorg/telegram/tgnet/tl/TL_toncenter$performApiRequest;->payload:Ljava/lang/String;
+    iput-object v4, v10, Lc0e;->payload:Ljava/lang/String;
 
     .line 104
     .line 105
@@ -685,24 +685,24 @@
 
     .line 137
     :try_start_4
-    new-instance v11, Loc;
+    new-instance v11, Lhc;
 
     .line 138
     .line 139
-    invoke-direct {v11, v8}, Loc;-><init>(B)V
+    invoke-direct {v11, v8}, Lhc;-><init>(B)V
 
     .line 140
     .line 141
     .line 142
-    new-instance v12, Lpva;
+    new-instance v12, Lgwa;
 
     .line 143
     .line 144
-    const/16 v0, 0xe
+    const/16 v0, 0x10
 
     .line 145
     .line 146
-    invoke-direct {v12, v4, v0}, Lpva;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v12, v4, v0}, Lgwa;-><init>(Ljava/lang/Object;B)V
 
     .line 147
     .line 148
@@ -711,7 +711,7 @@
 
     .line 150
     .line 151
-    invoke-static {v0}, Ld97;->s1(I)Ld97;
+    invoke-static {v0}, Lra7;->w1(I)Lra7;
 
     .line 152
     .line 153
@@ -719,7 +719,7 @@
     move-result-object v0
 
     .line 155
-    iget v0, v0, Ld97;->u3:I
+    iget v0, v0, Lra7;->x3:I
     :try_end_4
     .catchall {:try_start_4 .. :try_end_4} :catchall_1
 
@@ -736,7 +736,7 @@
 
     .line 161
     :try_start_5
-    invoke-virtual/range {v9 .. v14}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequestTyped(Lorg/telegram/tgnet/TLMethod;Ljava/util/concurrent/Executor;Lo8c;II)I
+    invoke-virtual/range {v9 .. v14}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequestTyped(Lorg/telegram/tgnet/TLMethod;Ljava/util/concurrent/Executor;Lmwe;II)I
 
     .line 162
     .line 163

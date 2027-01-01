@@ -1,59 +1,32 @@
 .class public abstract Lo2f;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # direct methods
-.method public static synthetic a(Lsun/misc/Unsafe;Lbcf;JLjava/lang/Object;Ljava/lang/Object;)Z
-    .locals 1
+.method public static a(Landroid/view/View;)I
+    .locals 0
 
     .line 1
-    :cond_0
-    invoke-virtual/range {p0 .. p5}, Lsun/misc/Unsafe;->compareAndSwapObject(Ljava/lang/Object;JLjava/lang/Object;Ljava/lang/Object;)Z
+    invoke-virtual {p0}, Landroid/view/View;->getImportantForAutofill()I
 
     .line 2
     .line 3
     .line 4
-    move-result v0
+    move-result p0
 
     .line 5
-    if-eqz v0, :cond_1
-
-    .line 6
-    .line 7
-    const/4 p0, 0x1
-
-    .line 8
     return p0
+.end method
 
-    .line 9
-    :cond_1
-    invoke-virtual {p0, p1, p2, p3}, Lsun/misc/Unsafe;->getObject(Ljava/lang/Object;J)Ljava/lang/Object;
+.method public static b(Landroid/view/View;I)V
+    .locals 0
 
-    .line 10
-    .line 11
-    .line 12
-    move-result-object v0
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/view/View;->setImportantForAutofill(I)V
 
-    .line 13
-    if-eq v0, p4, :cond_0
-
-    .line 14
-    .line 15
-    invoke-virtual {p0, p1, p2, p3}, Lsun/misc/Unsafe;->getObject(Ljava/lang/Object;J)Ljava/lang/Object;
-
-    .line 16
-    .line 17
-    .line 18
-    move-result-object v0
-
-    .line 19
-    if-eq v0, p4, :cond_0
-
-    .line 20
-    .line 21
-    const/4 p0, 0x0
-
-    .line 22
-    return p0
+    .line 2
+    .line 3
+    .line 4
+    return-void
 .end method

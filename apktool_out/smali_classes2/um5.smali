@@ -1,23 +1,29 @@
 .class public interface abstract Lum5;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # virtual methods
-.method public abstract e()Landroid/net/Uri;
+.method public abstract C()Z
 .end method
 
-.method public abstract g()V
+.method public abstract N(F)V
 .end method
 
-.method public abstract getDescription()Landroid/content/ClipDescription;
+.method public abstract V(ZZ)V
 .end method
 
-.method public abstract i()Landroid/net/Uri;
+.method public abstract b0()V
 .end method
 
-.method public abstract l()Ljava/lang/Object;
+.method public abstract c()Z
 .end method
 
-.method public abstract n()V
+.method public abstract getCloseIntoObject()Lqc8;
+.end method
+
+.method public abstract getInitialSearchString()Ljava/lang/String;
+.end method
+
+.method public abstract p(Lgsb;Lgsb;DLjava/lang/String;Lorg/telegram/tgnet/TLRPC$PhotoSize;Lorg/telegram/tgnet/TLRPC$PhotoSize;ZLorg/telegram/tgnet/TLRPC$VideoSize;)V
 .end method

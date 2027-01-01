@@ -1,19 +1,17 @@
-.class public final synthetic Lqf9;
+.class public final Lqf9;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Landroid/view/View$OnClickListener;
+.implements Lij9;
 
 
 # instance fields
-.field public final synthetic a:Ltf9;
-
-.field public final synthetic b:C
+.field public final synthetic a:Ljg9;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ltf9;I)V
+.method public constructor <init>(Ljg9;)V
     .locals 0
 
     .line 1
@@ -22,47 +20,9 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lqf9;->a:Ltf9;
+    iput-object p1, p0, Lqf9;->a:Ljg9;
 
     .line 5
     .line 6
-    iput-char p2, p0, Lqf9;->b:C
-
-    .line 7
-    .line 8
-    return-void
-.end method
-
-
-# virtual methods
-.method public final onClick(Landroid/view/View;)V
-    .locals 0
-
-    .line 1
-    iget-object p1, p0, Lqf9;->a:Ltf9;
-
-    .line 2
-    .line 3
-    iget-object p1, p1, Ltf9;->a:Lz42;
-
-    .line 4
-    .line 5
-    iget-object p1, p1, Lz42;->a:Ld52;
-
-    .line 6
-    .line 7
-    iget-object p1, p1, Ld52;->K:Lof9;
-
-    .line 8
-    .line 9
-    iget-char p0, p0, Lqf9;->b:C
-
-    .line 10
-    .line 11
-    invoke-virtual {p1, p0}, Lof9;->f4(I)V
-
-    .line 12
-    .line 13
-    .line 14
     return-void
 .end method

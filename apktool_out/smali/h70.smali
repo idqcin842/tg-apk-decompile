@@ -1,150 +1,277 @@
 .class public final Lh70;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Ljq7;
 
 
-# instance fields
-.field public a:S
+# static fields
+.field public static final a:Lh70;
 
-.field public b:S
+.field public static final b:Lm84;
 
-.field public c:F
+.field public static final c:Lm84;
 
-.field public d:J
+.field public static final d:Lm84;
 
-.field public e:J
+.field public static final e:Lm84;
 
-.field public f:J
+.field public static final f:Lm84;
 
-.field public g:F
+.field public static final g:Lm84;
 
-.field public h:I
+.field public static final h:Lm84;
 
 
-# virtual methods
-.method public final a(J)F
-    .locals 8
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
 
     .line 1
-    iget-wide v0, p0, Lh70;->d:J
+    new-instance v0, Lh70;
 
     .line 2
     .line 3
-    cmp-long v2, p1, v0
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     .line 4
     .line 5
-    const/4 v3, 0x0
-
     .line 6
-    if-gez v2, :cond_0
+    sput-object v0, Lh70;->a:Lh70;
 
     .line 7
     .line 8
-    return v3
+    const-string v0, "eventTimeMs"
 
     .line 9
-    :cond_0
-    iget-wide v4, p0, Lh70;->f:J
-
     .line 10
-    .line 11
-    const-wide/16 v6, 0x0
+    invoke-static {v0}, Lm84;->c(Ljava/lang/String;)Lm84;
 
+    .line 11
     .line 12
     .line 13
-    cmp-long v2, v4, v6
+    move-result-object v0
 
     .line 14
+    sput-object v0, Lh70;->b:Lm84;
+
     .line 15
-    const/high16 v6, 0x3f800000    # 1.0f
-
     .line 16
+    const-string v0, "eventCode"
+
     .line 17
-    if-ltz v2, :cond_1
-
     .line 18
-    .line 19
-    cmp-long v2, p1, v4
+    invoke-static {v0}, Lm84;->c(Ljava/lang/String;)Lm84;
 
+    .line 19
     .line 20
     .line 21
-    if-ltz v2, :cond_1
+    move-result-object v0
 
     .line 22
-    .line 23
-    sub-long/2addr p1, v4
+    sput-object v0, Lh70;->c:Lm84;
 
+    .line 23
     .line 24
-    iget v0, p0, Lh70;->g:F
+    const-string v0, "eventUptimeMs"
 
     .line 25
     .line 26
-    sub-float v1, v6, v0
+    invoke-static {v0}, Lm84;->c(Ljava/lang/String;)Lm84;
 
     .line 27
     .line 28
-    long-to-float p1, p1
-
     .line 29
-    iget p0, p0, Lh70;->h:I
+    move-result-object v0
 
     .line 30
-    .line 31
-    int-to-float p0, p0
+    sput-object v0, Lh70;->d:Lm84;
 
+    .line 31
     .line 32
-    div-float/2addr p1, p0
+    const-string v0, "sourceExtension"
 
     .line 33
-    invoke-static {p1, v3, v6}, Lz36;->b(FFF)F
-
     .line 34
+    invoke-static {v0}, Lm84;->c(Ljava/lang/String;)Lm84;
+
     .line 35
     .line 36
-    move-result p0
-
     .line 37
-    mul-float/2addr p0, v0
+    move-result-object v0
 
     .line 38
-    add-float/2addr p0, v1
+    sput-object v0, Lh70;->e:Lm84;
 
     .line 39
-    return p0
-
     .line 40
-    :cond_1
-    sub-long/2addr p1, v0
+    const-string v0, "sourceExtensionJsonProto3"
 
     .line 41
-    long-to-float p1, p1
-
     .line 42
-    iget-short p0, p0, Lh70;->a:S
+    invoke-static {v0}, Lm84;->c(Ljava/lang/String;)Lm84;
 
     .line 43
     .line 44
-    int-to-float p0, p0
-
     .line 45
-    div-float/2addr p1, p0
+    move-result-object v0
 
     .line 46
-    invoke-static {p1, v3, v6}, Lz36;->b(FFF)F
+    sput-object v0, Lh70;->f:Lm84;
 
     .line 47
     .line 48
-    .line 49
-    move-result p0
+    const-string v0, "timezoneOffsetSeconds"
 
+    .line 49
     .line 50
-    const/high16 p1, 0x3f000000    # 0.5f
+    invoke-static {v0}, Lm84;->c(Ljava/lang/String;)Lm84;
 
     .line 51
     .line 52
-    mul-float/2addr p0, p1
+    .line 53
+    move-result-object v0
+
+    .line 54
+    sput-object v0, Lh70;->g:Lm84;
+
+    .line 55
+    .line 56
+    const-string v0, "networkConnectionInfo"
+
+    .line 57
+    .line 58
+    invoke-static {v0}, Lm84;->c(Ljava/lang/String;)Lm84;
+
+    .line 59
+    .line 60
+    .line 61
+    move-result-object v0
+
+    .line 62
+    sput-object v0, Lh70;->h:Lm84;
+
+    .line 63
+    .line 64
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Ljava/lang/Object;Ljava/lang/Object;)V
+    .locals 2
+
+    .line 1
+    check-cast p1, Ljc6;
+
+    .line 2
+    .line 3
+    check-cast p2, Lkq7;
+
+    .line 4
+    .line 5
+    move-object p0, p1
+
+    .line 6
+    check-cast p0, Lt80;
+
+    .line 7
+    .line 8
+    iget-wide v0, p0, Lt80;->a:J
+
+    .line 9
+    .line 10
+    sget-object p0, Lh70;->b:Lm84;
+
+    .line 11
+    .line 12
+    invoke-interface {p2, p0, v0, v1}, Lkq7;->e(Lm84;J)Lkq7;
+
+    .line 13
+    .line 14
+    .line 15
+    check-cast p1, Lt80;
+
+    .line 16
+    .line 17
+    iget-object p0, p1, Lt80;->b:Ljava/lang/Integer;
+
+    .line 18
+    .line 19
+    sget-object v0, Lh70;->c:Lm84;
+
+    .line 20
+    .line 21
+    invoke-interface {p2, v0, p0}, Lkq7;->a(Lm84;Ljava/lang/Object;)Lkq7;
+
+    .line 22
+    .line 23
+    .line 24
+    sget-object p0, Lh70;->d:Lm84;
+
+    .line 25
+    .line 26
+    iget-wide v0, p1, Lt80;->c:J
+
+    .line 27
+    .line 28
+    invoke-interface {p2, p0, v0, v1}, Lkq7;->e(Lm84;J)Lkq7;
+
+    .line 29
+    .line 30
+    .line 31
+    sget-object p0, Lh70;->e:Lm84;
+
+    .line 32
+    .line 33
+    iget-object v0, p1, Lt80;->d:[B
+
+    .line 34
+    .line 35
+    invoke-interface {p2, p0, v0}, Lkq7;->a(Lm84;Ljava/lang/Object;)Lkq7;
+
+    .line 36
+    .line 37
+    .line 38
+    sget-object p0, Lh70;->f:Lm84;
+
+    .line 39
+    .line 40
+    iget-object v0, p1, Lt80;->e:Ljava/lang/String;
+
+    .line 41
+    .line 42
+    invoke-interface {p2, p0, v0}, Lkq7;->a(Lm84;Ljava/lang/Object;)Lkq7;
+
+    .line 43
+    .line 44
+    .line 45
+    sget-object p0, Lh70;->g:Lm84;
+
+    .line 46
+    .line 47
+    iget-wide v0, p1, Lt80;->f:J
+
+    .line 48
+    .line 49
+    invoke-interface {p2, p0, v0, v1}, Lkq7;->e(Lm84;J)Lkq7;
+
+    .line 50
+    .line 51
+    .line 52
+    sget-object p0, Lh70;->h:Lm84;
 
     .line 53
-    return p0
+    .line 54
+    iget-object p1, p1, Lt80;->g:Lw80;
+
+    .line 55
+    .line 56
+    invoke-interface {p2, p0, p1}, Lkq7;->a(Lm84;Ljava/lang/Object;)Lkq7;
+
+    .line 57
+    .line 58
+    .line 59
+    return-void
 .end method

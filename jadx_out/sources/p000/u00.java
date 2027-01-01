@@ -1,30 +1,40 @@
 package p000;
 
-import android.media.AudioDeviceCallback;
-import android.media.AudioDeviceInfo;
+import android.content.Context;
+import org.telegram.tgnet.p005tl.TL_stars;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class u00 extends AudioDeviceCallback {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class u00 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ w00 f71902a;
+    public final /* synthetic */ byte f73843a;
 
-    public u00(w00 w00Var) {
-        this.f71902a = w00Var;
+    /* renamed from: b */
+    public final /* synthetic */ Context f73844b;
+
+    /* renamed from: c */
+    public final /* synthetic */ s7e f73845c;
+
+    /* renamed from: d */
+    public final /* synthetic */ TL_stars.StarGift f73846d;
+
+    public /* synthetic */ u00(Context context, s7e s7eVar, TL_stars.StarGift starGift, byte b) {
+        this.f73843a = b;
+        this.f73844b = context;
+        this.f73845c = s7eVar;
+        this.f73846d = starGift;
     }
 
-    @Override // android.media.AudioDeviceCallback
-    public final void onAudioDevicesAdded(AudioDeviceInfo[] audioDeviceInfoArr) {
-        this.f71902a.m28768o();
-    }
-
-    @Override // android.media.AudioDeviceCallback
-    public final void onAudioDevicesRemoved(AudioDeviceInfo[] audioDeviceInfoArr) {
-        w00 w00Var = this.f71902a;
-        if (m8c.m15431l(audioDeviceInfoArr, (AudioDeviceInfo) w00Var.f78542s)) {
-            w00Var.f78542s = null;
+    @Override // java.lang.Runnable
+    public final void run() {
+        switch (this.f73843a) {
+            case 0:
+                b10.m1846X0(this.f73845c, this.f73844b, this.f73846d);
+                break;
+            default:
+                b10.m1846X0(this.f73845c, this.f73844b, this.f73846d);
+                break;
         }
-        w00Var.m28768o();
     }
 }

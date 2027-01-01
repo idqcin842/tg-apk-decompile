@@ -1,10 +1,10 @@
 package androidx.car.app.model;
 
-import p000.AbstractC1442pw;
-import p000.xc8;
+import p000.AbstractC0409hx;
+import p000.oe8;
 import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class PlaceMarker {
     private static final int MAX_LABEL_LENGTH = 3;
@@ -63,10 +63,10 @@ public final class PlaceMarker {
             CarText carText = this.mLabel;
             shortString = carText != null ? CarText.toShortString(carText) : super.toString();
         }
-        return AbstractC1442pw.m22210m(sb, shortString, "]");
+        return AbstractC0409hx.m11231l(sb, shortString, "]");
     }
 
-    public PlaceMarker(xc8 xc8Var) {
+    public PlaceMarker(oe8 oe8Var) {
         throw null;
     }
 }

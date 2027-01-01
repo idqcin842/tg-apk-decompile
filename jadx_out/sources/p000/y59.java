@@ -1,24 +1,24 @@
 package p000;
 
-import java.io.Serializable;
-import java.util.regex.Pattern;
+import android.graphics.Canvas;
+import android.graphics.Rect;
+import android.view.View;
+import androidx.recyclerview.widget.RecyclerView;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class y59 implements Serializable {
-
-    /* renamed from: a */
-    public final Pattern f85852a;
-
-    public y59() {
-        Pattern compile = Pattern.compile("^[a-zA-Z0-9/_]{1,100}$");
-        compile.getClass();
-        this.f85852a = compile;
+public abstract class y59 {
+    /* renamed from: d */
+    public void mo232d(Rect rect, View view, RecyclerView recyclerView, l69 l69Var) {
+        ((a69) view.getLayoutParams()).m271a();
+        rect.set(0, 0, 0, 0);
     }
 
-    public final String toString() {
-        String pattern = this.f85852a.toString();
-        pattern.getClass();
-        return pattern;
+    /* renamed from: f */
+    public void mo234f(Canvas canvas, RecyclerView recyclerView) {
+    }
+
+    /* renamed from: g */
+    public void mo818g(Canvas canvas, RecyclerView recyclerView) {
     }
 }

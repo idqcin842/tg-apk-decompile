@@ -1,46 +1,39 @@
 package p000;
 
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
-import org.telegram.p006ui.ProfileActivity;
+import android.os.Bundle;
+import org.json.JSONObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class ht4 implements v8c {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class ht4 extends zx2 {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f28119a;
+    /* renamed from: e */
+    public final String f28014e;
 
-    /* renamed from: b */
-    public final /* synthetic */ AbstractC1227e f28120b;
-
-    public /* synthetic */ ht4(AbstractC1227e abstractC1227e, byte b) {
-        this.f28119a = b;
-        this.f28120b = abstractC1227e;
-    }
-
-    @Override // p000.v8c
-    /* renamed from: a */
-    public final void mo82a(Object obj) {
-        byte b = this.f28119a;
-        AbstractC1227e abstractC1227e = this.f28120b;
-        switch (b) {
-            case 0:
-                nd0 nd0Var = new nd0();
-                nd0Var.f45225a = true;
-                abstractC1227e.showAsSheet((AbstractC1227e) obj, nd0Var);
-                break;
-            default:
-                Long l = (Long) obj;
-                if (!abstractC1227e.isFinished) {
-                    if (l != null && l.longValue() != Long.MAX_VALUE) {
-                        abstractC1227e.presentFragment(ProfileActivity.m19996a3(l.longValue()), true);
-                        break;
-                    } else {
-                        AbstractC1097nl.m16739e3(new wb6((byte) 19));
-                        break;
-                    }
-                }
-                break;
+    /* JADX WARN: Illegal instructions before constructor call */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public ht4(String str) {
+        super("androidx.credentials.TYPE_PUBLIC_KEY_CREDENTIAL", r2, r3, true, nz3.f48869a);
+        str.getClass();
+        Bundle bundle = new Bundle();
+        bundle.putString("androidx.credentials.BUNDLE_KEY_SUBTYPE", "androidx.credentials.BUNDLE_VALUE_SUBTYPE_GET_PUBLIC_KEY_CREDENTIAL_OPTION");
+        bundle.putString("androidx.credentials.BUNDLE_KEY_REQUEST_JSON", str);
+        bundle.putByteArray("androidx.credentials.BUNDLE_KEY_CLIENT_DATA_HASH", null);
+        Bundle bundle2 = new Bundle();
+        bundle2.putString("androidx.credentials.BUNDLE_KEY_SUBTYPE", "androidx.credentials.BUNDLE_VALUE_SUBTYPE_GET_PUBLIC_KEY_CREDENTIAL_OPTION");
+        bundle2.putString("androidx.credentials.BUNDLE_KEY_REQUEST_JSON", str);
+        bundle2.putByteArray("androidx.credentials.BUNDLE_KEY_CLIENT_DATA_HASH", null);
+        this.f28014e = str;
+        if (str.length() != 0) {
+            try {
+                new JSONObject(str);
+                return;
+            } catch (Exception unused) {
+            }
         }
+        kp5.m14729j("requestJson must not be empty, and must be a valid JSON");
+        throw null;
     }
 }

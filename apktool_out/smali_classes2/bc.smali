@@ -1,88 +1,864 @@
-.class public abstract synthetic Lbc;
+.class public abstract Lbc;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Ld07;
+
+
+# instance fields
+.field public final a:I
+
+.field public final b:Landroid/view/View;
+
+.field public final c:Lpia;
+
+.field public final d:Ls7e;
+
+.field public final e:Lmj2;
+
+.field public final f:Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;
+
+.field public h:Z
+
+.field public n:Landroid/graphics/drawable/Drawable;
+
+.field public final r:[I
+
+.field public s:I
+
+.field public final w:Lac;
+
+.field public x:Landroid/view/ViewTreeObserver;
 
 
 # direct methods
-.method public static synthetic a()Landroid/graphics/RuntimeShader;
+.method public constructor <init>(ILandroid/view/View;Lmj2;Ls7e;)V
     .locals 2
 
     .line 1
-    new-instance v0, Landroid/graphics/RuntimeShader;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    const-string v1, "uniform float2 uSize;\nuniform float2 uOrigin;\nuniform float uRadius;\nuniform float uTime;\nuniform float uIntensity;\nuniform float uSweep;\nuniform float uDark;\nuniform float uHalo;\nuniform float uDp;\nuniform float uLevel;\nuniform float uPulse;  // speech pulse: \u22121 = none, else 0..1 progress of a bright wave along the outline\nuniform float uPulseAng;\nuniform float3 uL0;  // light palette anchors (sea glass by default, derived from the chat theme)\nuniform float3 uL1;\nuniform float3 uL2;\nuniform float3 uLHi;\nuniform float uHaloW;  // Day constructor: halo width \u00d7, halo strength \u00d7, white lift, rim width \u00d7, rim brightness \u00d7\nuniform float uHaloS;\nuniform float uLift;\nuniform float uRimW;\nuniform float uRimB;\nuniform float3 uRim;\nuniform float uThin;  // [DICT-NIGHT-THIN] 1 = a one-line field, 0 = two lines and taller (eased with the height)\nuniform float uNStroke;  // [VOICE-FIELD-GLOW-TUNE] Night only: rim stroke \u00d7, glow (halo + inner band) \u00d7, saturation \u00d7\nuniform float uNGlow;\nuniform float uNSat;\nuniform float uHue;  // [DICT-NIGHT-HUE] Night: the theme\'s hue offset from the stock blue, in turns (0 = stock)\nfloat3 hueShift(float3 c, float h) {  // [DICT-NIGHT-HUE] rotate the hue, keep saturation / value (HSV)\n    float mx = max(c.r, max(c.g, c.b)), mn = min(c.r, min(c.g, c.b)), d = mx - mn;\n    if (d < 0.0001) return c;\n    float hh = mx == c.r ? (c.g - c.b) / d : (mx == c.g ? 2.0 + (c.b - c.r) / d : 4.0 + (c.r - c.g) / d);\n    hh = fract(hh / 6.0 + h);\n    float3 k = clamp(abs(fract(hh + float3(1.0, 2.0 / 3.0, 1.0 / 3.0)) * 6.0 - 3.0) - 1.0, 0.0, 1.0);\n    return mx * mix(float3(1.0), k, d / mx);\n}\nfloat sdRound(float2 p, float2 b, float r) {\n    float2 q = abs(p) - b + r;\n    return length(max(q, 0.0)) + min(max(q.x, q.y), 0.0) - r;\n}\n// [DICT-NIGHT-SEAM] the rim hot spots / hue at an angle (the same formulas as below, reusable for blending)\nfloat hotAt(float a, float t) {\n    float h = 0.5 + 0.5 * sin(a * 2.0 + t * 1.15) * sin(a * 3.0 - t * 0.73 + 1.7);\n    h = smoothstep(0.15, 1.0, h);\n    return clamp(h * (0.75 + 0.6 * uLevel) + 0.12 * uLevel, 0.0, 1.0);\n}\nhalf4 main(float2 fc) {\n    float2 hs = uSize * 0.5;\n    float2 c = uOrigin + hs;\n    float2 p = fc - c;\n    float d = sdRound(p, hs, uRadius);\n    float t = uTime;  // (wave speed is applied to uTime on the CPU)\n    float2 uv = (fc - uOrigin) / max(uSize.y, 1.0);\n    float ang = atan(p.y / max(hs.y, 1.0), p.x / max(hs.x, 1.0));\n    // hot spots travelling around the rim\n    float hot = 0.5 + 0.5 * sin(ang * 2.0 + t * 1.15) * sin(ang * 3.0 - t * 0.73 + 1.7);\n    hot = smoothstep(0.15, 1.0, hot);\n    hot = clamp(hot * (0.75 + 0.6 * uLevel) + 0.12 * uLevel, 0.0, 1.0);\n    // palette\n    float3 cA = mix(uL0, float3(0.12, 0.40, 1.0), uDark);\n    float3 cB = mix(uL1, float3(0.22, 0.86, 1.0), uDark);\n    float3 cC = mix(uL2, float3(0.43, 0.33, 1.0), uDark);\n    // [DICT-DAY-STILL] user 11-11, Day: the hues don\'t travel around the field \u2014 each side keeps its own wallpaper tone\n    // (the colour clock runs in Night only; the halo\'s wave / pulse still move)\n    float tc = t * uDark;\n    float3 col = mix(cA, cB, 0.5 + 0.5 * sin(ang * 1.0 + tc * 0.9));\n    col = mix(col, cC, 0.5 + 0.5 * sin(ang * 2.0 - tc * 0.6 + uv.x * 1.3));\n    float dO = max(d, 0.0), dI = min(d, 0.0);\n    // [DICT-DAY-OUTSIDE] user 11-11, Day: the glow lives outside the field (a stronger, cleaner halo, half the white\n    // lift), the inside is clean white with only a thin light rim. [DICT-AA] user 11-11: both sides are computed and blended over ~1.4 dp across the edge (was a hard\n    // if/else at d = 0: jagged, unsmoothed pixels along the field border in Day)\n    float aO = 0.0; float3 cO = col;\n    {\n        // Light: a tighter, richer halo (no milky haze over the page); Dark unchanged\n        float hw = mix(uHaloW, 1.0, uDark), hsx = mix(uHaloS, 1.0, uDark);\n        float wav = 1.0 + (1.0 - uDark) * 0.40 * sin(ang * 3.0 + t * 1.3) * sin(ang * 2.0 - t * 0.8 + 1.1);  // [DICT-DAY-WAVE] Day: the halo\'s reach waves along the outline\n        float halo = exp(-dO / (uHalo * mix(0.22, 0.36, uDark) * hw * wav)) * (mix(0.58, 0.22, uDark) + mix(0.42, 0.78, uDark) * hot);  // Light: emits outward\n        halo *= 1.0 - smoothstep(uHalo * 0.7 * hw, uHalo * hw, dO);\n        aO = clamp(halo * mix(1.0 + 0.35 * uLevel, 0.85, uDark) * hsx, 0.0, 1.0);  // [DICT-DAY-VOICE] Day: calmer at rest, brighter with the voice\n        // Day: a soft white LIFT halo underneath the coloured one (separates the field from busy wallpaper)\n        float lift = (1.0 - uDark) * 0.5 * uLift * exp(-dO / (uHalo * 0.32 * hw)) * (1.0 - smoothstep(uHalo * 0.8 * hw, uHalo * 1.1 * hw, dO));\n        cO = (cO * aO + float3(1.0) * lift * (1.0 - aO)) / max(aO + lift * (1.0 - aO), 0.0001);\n        aO = aO + lift * (1.0 - aO);\n        // [DICT-DAY-BORDER] user 11-11, Day: one gradient glow around the field with a small neat DARKENED border right on\n        // the edge (the glow\'s own hue, deeper) \u2014 the field keeps its full size, the boundary still reads crisp\n        float qb = dO / (0.6 * uDp);\n        float bline = (1.0 - uDark) * exp(-qb * qb) * 0.26;\n        float3 bc = mix(col, uRim, 0.5) * 0.72;\n        cO = (cO * aO + bc * bline) / max(aO + bline, 0.0001);\n        aO = min(1.0, aO + bline);\n        aO *= mix(1.0, uNGlow, uDark);  // [VOICE-FIELD-GLOW-TUNE]\n    }\n    float aI = 0.0; float3 cI = col;\n    // [DICT-NIGHT-SEAM] user 11-12, Night: the angle from the field\'s centre flips from the top edge\'s to the bottom\n    // edge\'s across its middle line, so the hues / hot spots met there in a hard seam. Away from the rim the inside now\n    // blends the top and bottom edges\' values smoothly across the middle (right at the rim: the true angle, so it still\n    // meets the outer halo exactly). Day unchanged.\n    {\n        float mI = smoothstep(0.0, 9.0 * uDp, -dI) * uDark * 0.55;  // user 11-12: a middle ground \u2014 keep most of the original aurora, only soften the seam\n        if (mI > 0.0) {\n            float wy = smoothstep(-0.35 * hs.y, 0.35 * hs.y, p.y);\n            float aN = atan(-1.0, p.x / max(hs.x, 1.0)), aS = atan(1.0, p.x / max(hs.x, 1.0));\n            float hb = mix(hotAt(aN, t), hotAt(aS, t), wy);\n            float3 cN = mix(mix(cA, cB, 0.5 + 0.5 * sin(aN + tc * 0.9)), cC, 0.5 + 0.5 * sin(aN * 2.0 - tc * 0.6 + uv.x * 1.3));\n            float3 cS = mix(mix(cA, cB, 0.5 + 0.5 * sin(aS + tc * 0.9)), cC, 0.5 + 0.5 * sin(aS * 2.0 - tc * 0.6 + uv.x * 1.3));\n            hot = mix(hot, hb, mI);\n            col = mix(col, mix(cN, cS, wy), mI);\n        }\n    }\n    {\n        float rim = exp(dI / (mix(0.9 * uRimW, 1.4, uDark) * uDp)) * (mix(0.62, 0.45, uDark) + mix(0.38, 0.55, uDark) * hot) * mix(uRimB, 1.0, uDark);\n        // [DICT-NIGHT-THIN] user 11-12: the inner band also counts the OPPOSITE edge (top + bottom bands add up smoothly) \u2014 with\n        // the nearest edge only, the two bands met in a hard crease along the middle of a short field\n        float band = (exp(dI / (11.0 * uDp)) + exp(-(2.0 * hs.y + dI) / (11.0 * uDp))) * (0.25 + 0.75 * hot);\n        float n = sin(uv.x * 3.1 + t * 0.8 + sin(uv.y * 4.0 - t * 0.5) * 1.2) * sin(uv.y * 5.0 - t * 0.6 + sin(uv.x * 2.3 + t * 0.4) * 1.4);\n        n = 0.5 + 0.5 * n; n = n * n;\n        // Light is RIM-LED: a crisp luminous rim + a second, slightly wider rim glow; the interior stays clean white\n        // glass (only a \u2264 5.5 % tint that fades inward from the rim \u2014 no flowing blobs over the text). Dark unchanged.\n        float inner = n * mix(0.0, 0.20, uDark) * (0.7 + 0.5 * uLevel);  // Light: a clean inside, no flows\n        float rim2 = exp(dI / (mix(1.8, 2.2, uDark) * uDp)) * (0.5 + 0.5 * hot);\n        // [DICT-NIGHT-THIN] Night, one-line field: the inside glow + the clouds calmer (they crowd its middle); back to full\n        // as the field grows to two lines, following its height (no step)\n        float thinK = 1.0 - 0.45 * uThin * uDark;\n        aI = rim * mix(0.22, 0.95, uDark) * mix(1.0, uNStroke, uDark) + rim2 * mix(0.02, 0.0, uDark) + (band * mix(0.0, 0.42, uDark) * mix(1.0, uNGlow, uDark) + inner) * thinK;  // [VOICE-FIELD-GLOW-TUNE] \u00d7 // Light: no inward smear\n        cI = mix(col, mix(uLHi, float3(0.86, 0.95, 1.0), uDark), clamp(rim, 0.0, 1.0) * mix(0.12, 0.55, uDark));\n        cI = mix(cI, uRim, (1.0 - uDark) * clamp(rim * 1.2, 0.0, 1.0) * 0.85);  // Day: the rim in its own, deeper colour\n        // Light: a brighter, cleaner field \u2014 a luminous white fill under the vivid flows (away from the rim)\n        float wf = (1.0 - uDark) * 0.55 * (1.0 - clamp(rim * 1.3 + rim2 * 0.6, 0.0, 1.0));\n        cI = (cI * aI + float3(1.0) * wf) / max(aI + wf, 0.0001);\n        aI += wf;\n        // Light: a crisp, bright inner rim line ~1.7 dp inside the edge (pale tint) \u2014 the boundary reads clearly\n        float ql = (dI + 1.4 * uDp) / (0.6 * uDp);\n        float hl = (1.0 - uDark) * exp(-ql * ql) * 0.6;\n        float3 hlc = mix(uLHi, float3(1.0), 0.35);\n        cI = (cI * aI + hlc * hl) / max(aI + hl, 0.0001);\n        aI = min(1.0, aI + hl);\n    }\n    float kx = smoothstep(-0.7 * uDp, 0.7 * uDp, d);\n    float a = mix(aI, aO, kx);\n    float3 outc = (cI * aI * (1.0 - kx) + cO * aO * kx) / max(a, 0.0001);\n    if (uPulse >= 0.0) {\n        // a lighter wave (~30 % of the perimeter, soft falloff) travels ~0.6 turn along the border, blooming, then fades\n        float head = uPulseAng + uPulse * 3.77;\n        float da = abs(mod(ang - head + 3.14159, 6.28318) - 3.14159);\n        float seg = exp(-da * da / 0.8) * sin(uPulse * 3.14159);\n        // confined to the rim stroke: a gentle brightening along the outline, no bloom outside it\n        float edge = exp(-abs(d) / (1.6 * uDp));\n        float pa = seg * edge * 0.38;\n        outc = mix(outc, mix(uLHi, float3(0.80, 0.93, 1.0), uDark), clamp(pa / max(a + pa, 0.0001), 0.0, 1.0));\n        a += pa;\n    }\n    if (uSweep >= 0.0) {\n        // the iPhone \"Enhancing\u2026\" band: slanted (top leads), cyan-white core, blue edges, a purple haze trailing behind\n        float x = (fc.x - uOrigin.x) / max(uSize.x, 1.0);\n        float pos = mix(-0.35, 1.35, uSweep);\n        float k = (x - pos + (fc.y - c.y) / max(uSize.x, 1.0) * 0.9) / 0.15;\n        float core = exp(-k * k * 1.6);\n        float body = exp(-k * k * 0.22);\n        float trail = k < 0.0 ? exp(k * 0.32) * (1.0 - exp(-k * k * 0.5)) : 0.0;\n        float inside = 1.0 - smoothstep(-1.0, 1.0, d);\n        float near = exp(-max(d, 0.0) / (uHalo * 0.3));\n        float m = inside * mix(0.22, 1.0, uDark) + 0.6 * near * (1.0 - inside);\n        float3 cBand = mix(uL0, float3(0.18, 0.55, 1.0), uDark);\n        float3 cCore = mix(uLHi, float3(0.62, 0.95, 1.0), uDark);\n        float3 cTrail = mix(uL2, float3(0.42, 0.30, 0.95), uDark);\n        float aB = body * 0.30 * m, aC = core * mix(0.30, 0.34, uDark) * m, aT = trail * mix(0.20, 0.26, uDark) * m;\n        float sa = aB + aC + aT;\n        float3 sc = (cBand * aB + cCore * aC + cTrail * aT) / max(sa, 0.0001);\n        outc = mix(outc, sc, clamp(sa / max(a + sa, 0.0001), 0.0, 1.0));\n        a += sa;\n    }\n    if (uDark > 0.5 && uHue != 0.0) outc = hueShift(clamp(outc, 0.0, 1.0), uHue);  // [DICT-NIGHT-HUE]\n    if (uDark > 0.5 && uNSat != 1.0) { float lu = dot(outc, float3(0.299, 0.587, 0.114)); outc = clamp(mix(float3(lu), outc, uNSat), 0.0, 1.0); }  // [VOICE-FIELD-GLOW-TUNE]\n    a = clamp(a * uIntensity, 0.0, 1.0);\n    return half4(half3(outc * a), half(a));\n}\n"
-
     .line 4
+    const/4 v0, 0x2
+
     .line 5
-    invoke-direct {v0, v1}, Landroid/graphics/RuntimeShader;-><init>(Ljava/lang/String;)V
+    new-array v0, v0, [I
 
     .line 6
     .line 7
+    iput-object v0, p0, Lbc;->r:[I
+
     .line 8
-    return-object v0
-.end method
+    .line 9
+    const/high16 v0, -0x80000000
 
-.method public static synthetic b(Ljava/lang/String;)Landroid/graphics/RuntimeShader;
-    .locals 1
+    .line 10
+    .line 11
+    iput v0, p0, Lbc;->s:I
 
-    .line 1
-    new-instance v0, Landroid/graphics/RuntimeShader;
+    .line 12
+    .line 13
+    new-instance v0, Lac;
 
-    .line 2
-    .line 3
-    invoke-direct {v0, p0}, Landroid/graphics/RuntimeShader;-><init>(Ljava/lang/String;)V
+    .line 14
+    .line 15
+    const/4 v1, 0x0
 
-    .line 4
-    .line 5
-    .line 6
-    return-object v0
-.end method
+    .line 16
+    invoke-direct {v0, p0, v1}, Lac;-><init>(Ljava/lang/Object;B)V
 
-.method public static synthetic c()V
-    .locals 1
+    .line 17
+    .line 18
+    .line 19
+    iput-object v0, p0, Lbc;->w:Lac;
 
-    .line 1
-    new-instance v0, Landroid/graphics/RuntimeShader;
+    .line 20
+    .line 21
+    iput p1, p0, Lbc;->a:I
 
-    .line 2
-    .line 3
+    .line 22
+    .line 23
+    iput-object p2, p0, Lbc;->b:Landroid/view/View;
+
+    .line 24
+    .line 25
+    iput-object p3, p0, Lbc;->e:Lmj2;
+
+    .line 26
+    .line 27
+    iget-object p1, p3, Lmj2;->a:Ljava/lang/Object;
+
+    .line 28
+    .line 29
+    check-cast p1, Lpia;
+
+    .line 30
+    .line 31
+    iput-object p1, p0, Lbc;->c:Lpia;
+
+    .line 32
+    .line 33
+    iput-object p4, p0, Lbc;->d:Ls7e;
+
+    .line 34
+    .line 35
+    new-instance p1, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;
+
+    .line 36
+    .line 37
+    invoke-virtual {p2}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    .line 38
+    .line 39
+    .line 40
+    move-result-object p2
+
+    .line 41
+    const/4 p3, 0x4
+
+    .line 42
+    invoke-direct {p1, v1, p3, p4, p2}, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;-><init>(IILs7e;Landroid/content/Context;)V
+
+    .line 43
+    .line 44
+    .line 45
+    iput-object p1, p0, Lbc;->f:Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;
+
+    .line 46
+    .line 47
     return-void
 .end method
 
-.method public static synthetic d()Landroid/graphics/RuntimeShader;
-    .locals 2
+
+# virtual methods
+.method public final a()Z
+    .locals 0
 
     .line 1
-    new-instance v0, Landroid/graphics/RuntimeShader;
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final b(Lpia;Lp7;)V
+    .locals 4
+
+    .line 1
+    iget-boolean p2, p0, Lbc;->h:Z
 
     .line 2
     .line 3
-    const-string v1, "uniform shader content;\nuniform shader alphaMask;\nuniform shader overlay;\nuniform float4 background_color_premultiplied;\nuniform float2 shader_offset;\nhalf4 main(float2 coord) {\n    half4 source = content.eval(coord);\n    half4 background = half4(background_color_premultiplied);\n    half4 base = source + background * (1.0 - source.a);\n    float2 shaderCoord = coord + shader_offset;\n    base *= alphaMask.eval(shaderCoord).a;\n    half4 top = overlay.eval(shaderCoord);\n    return top + base * (1.0 - top.a);\n}"
+    const/4 v0, 0x1
 
     .line 4
-    .line 5
-    invoke-direct {v0, v1}, Landroid/graphics/RuntimeShader;-><init>(Ljava/lang/String;)V
+    if-eqz p1, :cond_0
 
+    .line 5
     .line 6
+    move p1, v0
+
     .line 7
+    goto :goto_0
+
     .line 8
-    return-object v0
+    :cond_0
+    const/4 p1, 0x0
+
+    .line 9
+    :goto_0
+    iput-boolean p1, p0, Lbc;->h:Z
+
+    .line 10
+    .line 11
+    if-eqz p1, :cond_1
+
+    .line 12
+    .line 13
+    const/4 p1, 0x0
+
+    .line 14
+    goto :goto_1
+
+    .line 15
+    :cond_1
+    const/high16 p1, 0x3f800000    # 1.0f
+
+    .line 16
+    .line 17
+    :goto_1
+    iget-object v1, p0, Lbc;->b:Landroid/view/View;
+
+    .line 18
+    .line 19
+    invoke-virtual {v1, p1}, Landroid/view/View;->setAlpha(F)V
+
+    .line 20
+    .line 21
+    .line 22
+    move-object p1, p0
+
+    .line 23
+    check-cast p1, Lxc;
+
+    .line 24
+    .line 25
+    sget v2, Lqc;->h:I
+
+    .line 26
+    .line 27
+    sget v2, Lw7e;->Fe:I
+
+    .line 28
+    .line 29
+    iget-object v3, p1, Lbc;->d:Ls7e;
+
+    .line 30
+    .line 31
+    invoke-static {v2, v3}, Lw7e;->u0(ILs7e;)I
+
+    .line 32
+    .line 33
+    .line 34
+    move-result v2
+
+    .line 35
+    const v3, 0x3d75c28f    # 0.06f
+
+    .line 36
+    .line 37
+    .line 38
+    invoke-static {v3, v2}, Lw7e;->q1(FI)I
+
+    .line 39
+    .line 40
+    .line 41
+    move-result v2
+
+    .line 42
+    const/4 v3, 0x0
+
+    .line 43
+    if-eqz v2, :cond_3
+
+    .line 44
+    .line 45
+    iget-boolean v2, p0, Lbc;->h:Z
+
+    .line 46
+    .line 47
+    if-eq v2, p2, :cond_3
+
+    .line 48
+    .line 49
+    if-eqz v2, :cond_2
+
+    .line 50
+    .line 51
+    invoke-virtual {v1}, Landroid/view/View;->getBackground()Landroid/graphics/drawable/Drawable;
+
+    .line 52
+    .line 53
+    .line 54
+    move-result-object p2
+
+    .line 55
+    iput-object p2, p0, Lbc;->n:Landroid/graphics/drawable/Drawable;
+
+    .line 56
+    .line 57
+    invoke-virtual {v1, v3}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
+
+    .line 58
+    .line 59
+    .line 60
+    goto :goto_2
+
+    .line 61
+    :cond_2
+    iget-object p2, p0, Lbc;->n:Landroid/graphics/drawable/Drawable;
+
+    .line 62
+    .line 63
+    if-eqz p2, :cond_3
+
+    .line 64
+    .line 65
+    invoke-virtual {v1, p2}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
+
+    .line 66
+    .line 67
+    .line 68
+    iput-object v3, p0, Lbc;->n:Landroid/graphics/drawable/Drawable;
+
+    .line 69
+    .line 70
+    :cond_3
+    :goto_2
+    iget-object p2, p0, Lbc;->x:Landroid/view/ViewTreeObserver;
+
+    .line 71
+    .line 72
+    iget-object v2, p0, Lbc;->w:Lac;
+
+    .line 73
+    .line 74
+    if-eqz p2, :cond_5
+
+    .line 75
+    .line 76
+    invoke-virtual {p2}, Landroid/view/ViewTreeObserver;->isAlive()Z
+
+    .line 77
+    .line 78
+    .line 79
+    move-result p2
+
+    .line 80
+    if-eqz p2, :cond_4
+
+    .line 81
+    .line 82
+    iget-object p2, p0, Lbc;->x:Landroid/view/ViewTreeObserver;
+
+    .line 83
+    .line 84
+    invoke-virtual {p2, v2}, Landroid/view/ViewTreeObserver;->removeOnPreDrawListener(Landroid/view/ViewTreeObserver$OnPreDrawListener;)V
+
+    .line 85
+    .line 86
+    .line 87
+    :cond_4
+    iput-object v3, p0, Lbc;->x:Landroid/view/ViewTreeObserver;
+
+    .line 88
+    .line 89
+    :cond_5
+    iget-boolean p2, p0, Lbc;->h:Z
+
+    .line 90
+    .line 91
+    if-eqz p2, :cond_6
+
+    .line 92
+    .line 93
+    iget-object p2, p0, Lbc;->r:[I
+
+    .line 94
+    .line 95
+    invoke-virtual {v1, p2}, Landroid/view/View;->getLocationInWindow([I)V
+
+    .line 96
+    .line 97
+    .line 98
+    aget p2, p2, v0
+
+    .line 99
+    .line 100
+    iput p2, p0, Lbc;->s:I
+
+    .line 101
+    .line 102
+    invoke-virtual {v1}, Landroid/view/View;->getViewTreeObserver()Landroid/view/ViewTreeObserver;
+
+    .line 103
+    .line 104
+    .line 105
+    move-result-object p2
+
+    .line 106
+    iput-object p2, p0, Lbc;->x:Landroid/view/ViewTreeObserver;
+
+    .line 107
+    .line 108
+    invoke-virtual {p2, v2}, Landroid/view/ViewTreeObserver;->addOnPreDrawListener(Landroid/view/ViewTreeObserver$OnPreDrawListener;)V
+
+    .line 109
+    .line 110
+    .line 111
+    :cond_6
+    iget-boolean p0, p0, Lbc;->h:Z
+
+    .line 112
+    .line 113
+    if-nez p0, :cond_8
+
+    .line 114
+    .line 115
+    iget-object p0, p1, Lxc;->H:Ltc;
+
+    .line 116
+    .line 117
+    iget-object p1, p0, Ltc;->a:Lsc;
+
+    .line 118
+    .line 119
+    invoke-virtual {p1}, Landroid/view/View;->isFocused()Z
+
+    .line 120
+    .line 121
+    .line 122
+    move-result p1
+
+    .line 123
+    if-eqz p1, :cond_7
+
+    .line 124
+    .line 125
+    iget-object p1, p0, Ltc;->a:Lsc;
+
+    .line 126
+    .line 127
+    invoke-static {p1}, Lgm;->x1(Landroid/view/View;)V
+
+    .line 128
+    .line 129
+    .line 130
+    :cond_7
+    iget-object p0, p0, Ltc;->a:Lsc;
+
+    .line 131
+    .line 132
+    invoke-virtual {p0}, Landroid/view/View;->clearFocus()V
+
+    .line 133
+    .line 134
+    .line 135
+    :cond_8
+    return-void
 .end method
 
-.method public static synthetic e(Ljava/lang/String;)Landroid/graphics/RuntimeShader;
+.method public final c(Lp7;Landroid/graphics/RectF;)Z
     .locals 1
 
     .line 1
-    new-instance v0, Landroid/graphics/RuntimeShader;
+    iget-object p0, p0, Lbc;->b:Landroid/view/View;
 
     .line 2
     .line 3
-    invoke-direct {v0, p0}, Landroid/graphics/RuntimeShader;-><init>(Ljava/lang/String;)V
+    invoke-virtual {p0}, Landroid/view/View;->getWidth()I
 
     .line 4
     .line 5
     .line 6
-    return-object v0
+    move-result p1
+
+    .line 7
+    int-to-float p1, p1
+
+    .line 8
+    invoke-virtual {p0}, Landroid/view/View;->getHeight()I
+
+    .line 9
+    .line 10
+    .line 11
+    move-result p0
+
+    .line 12
+    int-to-float p0, p0
+
+    .line 13
+    const/4 v0, 0x0
+
+    .line 14
+    invoke-virtual {p2, v0, v0, p1, p0}, Landroid/graphics/RectF;->set(FFFF)V
+
+    .line 15
+    .line 16
+    .line 17
+    const/4 p0, 0x1
+
+    .line 18
+    return p0
+.end method
+
+.method public final d()Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x1
+
+    .line 2
+    return p0
+.end method
+
+.method public final f()Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final g(Lp7;)Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final getButtonsGlassBackgroundColor()I
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lbc;->e:Lmj2;
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Lmj2;->e:Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    check-cast p0, Lkn1;
+
+    .line 6
+    .line 7
+    invoke-virtual {p0}, Lkn1;->k()I
+
+    .line 8
+    .line 9
+    .line 10
+    move-result p0
+
+    .line 11
+    return p0
+.end method
+
+.method public final getButtonsGlassColorProvider()Lfj0;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lbc;->e:Lmj2;
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Lmj2;->e:Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    check-cast p0, Lkn1;
+
+    .line 6
+    .line 7
+    return-object p0
+.end method
+
+.method public final getMenuExtraBelow()I
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final getMenuGlassColorProvider()Lfj0;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lbc;->e:Lmj2;
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Lmj2;->d:Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    check-cast p0, Lfj0;
+
+    .line 6
+    .line 7
+    return-object p0
+.end method
+
+.method public final getMenuHostView()Landroid/view/View;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lbc;->b:Landroid/view/View;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final getMenuLiftedClipTop()I
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final getMenuLiftedView()Landroid/view/View;
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return-object p0
+.end method
+
+.method public final getMenuMaxHeight()I
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final getMenuResourcesProvider()Ls7e;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lbc;->d:Ls7e;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final getMenuRise()I
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final getMenuShiftX()I
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final getMenuShiftY()I
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final getMenuView()Landroid/view/View;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lbc;->b:Landroid/view/View;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final getOpenMenuOverlay()Lpia;
+    .locals 1
+
+    .line 1
+    iget-boolean v0, p0, Lbc;->h:Z
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    iget-object p0, p0, Lbc;->c:Lpia;
+
+    .line 6
+    .line 7
+    return-object p0
+
+    .line 8
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 9
+    return-object p0
+.end method
+
+.method public final h()Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x1
+
+    .line 2
+    return p0
+.end method
+
+.method public final i()Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final synthetic j(Landroid/graphics/RectF;)F
+    .locals 0
+
+    .line 1
+    invoke-static {p0, p1}, Lfk6;->a(Ld07;Landroid/graphics/RectF;)V
+
+    .line 2
+    .line 3
+    .line 4
+    const/4 p0, 0x0
+
+    .line 5
+    return p0
+.end method
+
+.method public final k()Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x1
+
+    .line 2
+    return p0
+.end method
+
+.method public final l(Lp7;)Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x1
+
+    .line 2
+    return p0
+.end method
+
+.method public final m(Lpia;)Lnj0;
+    .locals 3
+
+    .line 1
+    iget-object p0, p0, Lbc;->e:Lmj2;
+
+    .line 2
+    .line 3
+    iget-object v0, p0, Lmj2;->b:Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    check-cast v0, Lpj0;
+
+    .line 6
+    .line 7
+    const/4 v1, 0x0
+
+    .line 8
+    const/4 v2, 0x0
+
+    .line 9
+    invoke-virtual {v0, p1, v1, v2}, Lpj0;->c(Landroid/view/View;Lfj0;Z)Lnj0;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object p1
+
+    .line 13
+    iget-object p0, p0, Lmj2;->d:Ljava/lang/Object;
+
+    .line 14
+    .line 15
+    check-cast p0, Lfj0;
+
+    .line 16
+    .line 17
+    invoke-virtual {p1, p0}, Lnj0;->q(Lfj0;)V
+
+    .line 18
+    .line 19
+    .line 20
+    const/high16 p0, 0x41b00000    # 22.0f
+
+    .line 21
+    .line 22
+    invoke-static {p0}, Lgm;->M(F)I
+
+    .line 23
+    .line 24
+    .line 25
+    move-result p0
+
+    .line 26
+    int-to-float p0, p0
+
+    .line 27
+    const/high16 v0, 0x40c00000    # 6.0f
+
+    .line 28
+    .line 29
+    invoke-static {p1, p0, v0}, Ltj8;->q(Lnj0;FF)V
+
+    .line 30
+    .line 31
+    .line 32
+    return-object p1
+.end method
+
+.method public final n()Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final setMenuGlassFrostedProgress(F)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lbc;->e:Lmj2;
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Lmj2;->c:Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    check-cast p0, Liz4;
+
+    .line 6
+    .line 7
+    if-eqz p0, :cond_0
+
+    .line 8
+    .line 9
+    invoke-virtual {p0, p1}, Liz4;->l(F)V
+
+    .line 10
+    .line 11
+    .line 12
+    :cond_0
+    return-void
 .end method

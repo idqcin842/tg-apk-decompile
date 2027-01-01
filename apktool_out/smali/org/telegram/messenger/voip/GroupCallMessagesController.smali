@@ -1,6 +1,6 @@
 .class public Lorg/telegram/messenger/voip/GroupCallMessagesController;
-.super Ldd0;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lyd0;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -72,7 +72,7 @@
     .locals 0
 
     .line 1
-    invoke-direct {p0, p1}, Ldd0;-><init>(I)V
+    invoke-direct {p0, p1}, Lyd0;-><init>(I)V
 
     .line 2
     .line 3
@@ -312,7 +312,7 @@
     move-result v2
 
     .line 12
-    iget p0, p0, Ldd0;->currentAccount:I
+    iget p0, p0, Lyd0;->currentAccount:I
 
     .line 13
     .line 14
@@ -328,7 +328,7 @@
 
     .line 19
     .line 20
-    iget-object v0, p0, Lorg/telegram/messenger/voip/ConferenceCall;->groupCall:Lorg/telegram/tgnet/TLRPC$GroupCall;
+    iget-object v0, p0, Lorg/telegram/messenger/voip/ConferenceCall;->groupCall:Lrpb;
 
     .line 21
     .line 22
@@ -336,7 +336,7 @@
 
     .line 23
     .line 24
-    iget-wide v2, v0, Lorg/telegram/tgnet/TLRPC$GroupCall;->id:J
+    iget-wide v2, v0, Lrpb;->id:J
 
     .line 25
     .line 26
@@ -397,7 +397,7 @@
 .method private static native groupCallMessageEncryptImpl(J[B)[B
 .end method
 
-.method public static synthetic h(Lorg/telegram/messenger/voip/GroupCallMessagesController;Ll65;Lorg/telegram/messenger/voip/GroupCallMessage;JJLorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/TLRPC$TL_error;)V
+.method public static synthetic h(Lorg/telegram/messenger/voip/GroupCallMessagesController;Li95;Lorg/telegram/messenger/voip/GroupCallMessage;JJLorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/TLRPC$TL_error;)V
     .locals 0
 
     .line 1
@@ -516,7 +516,7 @@
     .line 29
     .line 30
     .line 31
-    invoke-static {p0}, Lorg/telegram/tgnet/TLRPC$TL_groupCallMessage;->TLJsonDeserialize(Lorg/telegram/tgnet/json/TLJsonParser;)Lorg/telegram/tgnet/TLRPC$TL_groupCallMessage;
+    invoke-static {p0}, Lorg/telegram/tgnet/TLRPC$TL_groupCallMessage_layer216;->TLJsonDeserialize(Lorg/telegram/tgnet/json/TLJsonParser;)Lorg/telegram/tgnet/TLRPC$TL_groupCallMessage_layer216;
 
     .line 32
     .line 33
@@ -573,7 +573,7 @@
 
     .line 48
     :goto_2
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 49
     .line 50
@@ -591,15 +591,15 @@
 
     .line 55
     .line 56
-    iget v3, p1, Ldd0;->currentAccount:I
+    iget v3, p1, Lyd0;->currentAccount:I
 
     .line 57
     .line 58
-    iget-wide v6, p0, Lorg/telegram/tgnet/TLRPC$TL_groupCallMessage;->random_id:J
+    iget-wide v6, p0, Lorg/telegram/tgnet/TLRPC$TL_groupCallMessage_layer216;->random_id:J
 
     .line 59
     .line 60
-    iget-object v8, p0, Lorg/telegram/tgnet/TLRPC$TL_groupCallMessage;->message:Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;
+    iget-object v8, p0, Lspb;->message:Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;
 
     .line 61
     .line 62
@@ -611,19 +611,19 @@
     .line 64
     .line 65
     .line 66
-    new-instance p0, Lk65;
+    new-instance p0, Lk95;
 
     .line 67
     .line 68
-    const/4 p5, 0x1
+    const/4 p5, 0x0
 
     .line 69
-    invoke-direct/range {p0 .. p5}, Lk65;-><init>(Lorg/telegram/messenger/voip/GroupCallMessagesController;JLorg/telegram/messenger/voip/GroupCallMessage;B)V
+    invoke-direct/range {p0 .. p5}, Lk95;-><init>(Lorg/telegram/messenger/voip/GroupCallMessagesController;JLorg/telegram/messenger/voip/GroupCallMessage;B)V
 
     .line 70
     .line 71
     .line 72
-    invoke-static {p0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {p0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 73
     .line 74
@@ -632,11 +632,11 @@
 
     .line 76
     :cond_1
-    new-instance p0, Lorg/telegram/tgnet/TLRPC$TL_groupCallMessage;
+    new-instance p0, Lorg/telegram/tgnet/TLRPC$TL_groupCallMessage_layer216;
 
     .line 77
     .line 78
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_groupCallMessage;-><init>()V
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_groupCallMessage_layer216;-><init>()V
 
     .line 79
     .line 80
@@ -650,16 +650,16 @@
     .line 84
     .line 85
     .line 86
-    iput-object p4, p0, Lorg/telegram/tgnet/TLRPC$TL_groupCallMessage;->message:Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;
+    iput-object p4, p0, Lspb;->message:Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;
 
     .line 87
     .line 88
-    const p5, 0x7f0fe976
+    const p5, 0x7f0fe90d
 
     .line 89
     .line 90
     .line 91
-    invoke-static {p5, v1}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p5, v1}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 92
     .line 93
@@ -675,7 +675,7 @@
 
     .line 98
     .line 99
-    iget v3, p1, Ldd0;->currentAccount:I
+    iget v3, p1, Lyd0;->currentAccount:I
 
     .line 100
     .line 101
@@ -683,7 +683,7 @@
 
     .line 102
     .line 103
-    iget-object v8, p0, Lorg/telegram/tgnet/TLRPC$TL_groupCallMessage;->message:Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;
+    iget-object v8, p0, Lspb;->message:Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;
 
     .line 104
     .line 105
@@ -695,19 +695,19 @@
     .line 107
     .line 108
     .line 109
-    new-instance p0, Lk65;
+    new-instance p0, Lk95;
 
     .line 110
     .line 111
-    const/4 p5, 0x2
+    const/4 p5, 0x1
 
     .line 112
-    invoke-direct/range {p0 .. p5}, Lk65;-><init>(Lorg/telegram/messenger/voip/GroupCallMessagesController;JLorg/telegram/messenger/voip/GroupCallMessage;B)V
+    invoke-direct/range {p0 .. p5}, Lk95;-><init>(Lorg/telegram/messenger/voip/GroupCallMessagesController;JLorg/telegram/messenger/voip/GroupCallMessage;B)V
 
     .line 113
     .line 114
     .line 115
-    invoke-static {p0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {p0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 116
     .line 117
@@ -765,10 +765,10 @@
 .end method
 
 .method private synthetic lambda$sendCallMessage$6(Ljava/lang/Runnable;Lorg/telegram/messenger/voip/GroupCallMessage;JJLorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/TLRPC$TL_error;)V
-    .locals 6
+    .locals 7
 
     .line 1
-    invoke-static {p1}, Lnl;->r(Ljava/lang/Runnable;)V
+    invoke-static {p1}, Lgm;->r(Ljava/lang/Runnable;)V
 
     .line 2
     .line 3
@@ -781,22 +781,22 @@
     .line 6
     .line 7
     .line 8
-    instance-of p8, p7, Lorg/telegram/tgnet/TLRPC$Bool;
+    sget-object p8, Lyeb;->b:Lyeb;
 
     .line 9
     .line 10
-    const/4 v0, 0x1
+    invoke-static {p8, p7}, Llbb;->d(Lorg/telegram/tgnet/TLEnum;Lorg/telegram/tgnet/TLObject;)Z
 
     .line 11
-    if-eqz p8, :cond_1
-
     .line 12
     .line 13
-    instance-of p0, p7, Lorg/telegram/tgnet/TLRPC$TL_boolTrue;
+    move-result p8
 
     .line 14
+    const/4 v0, 0x1
+
     .line 15
-    if-eqz p0, :cond_0
+    if-eqz p8, :cond_0
 
     .line 16
     .line 17
@@ -810,269 +810,284 @@
     .line 21
     .line 22
     :cond_0
-    invoke-virtual {p2, v0}, Lorg/telegram/messenger/voip/GroupCallMessage;->setIsSendError(Z)V
+    sget-object p8, Lyeb;->a:Lyeb;
 
     .line 23
     .line 24
-    .line 25
-    goto/16 :goto_1
+    invoke-static {p8, p7}, Llbb;->d(Lorg/telegram/tgnet/TLEnum;Lorg/telegram/tgnet/TLObject;)Z
 
+    .line 25
     .line 26
     .line 27
-    :cond_1
-    instance-of p8, p7, Lorg/telegram/tgnet/TLRPC$Updates;
+    move-result p8
 
     .line 28
+    if-eqz p8, :cond_1
+
     .line 29
-    if-eqz p8, :cond_5
-
     .line 30
-    .line 31
-    invoke-virtual {p2, v0}, Lorg/telegram/messenger/voip/GroupCallMessage;->setIsSendConfirmed(Z)V
+    invoke-virtual {p2, v0}, Lorg/telegram/messenger/voip/GroupCallMessage;->setIsSendError(Z)V
 
+    .line 31
     .line 32
     .line 33
+    goto/16 :goto_1
+
     .line 34
-    check-cast p7, Lorg/telegram/tgnet/TLRPC$Updates;
-
     .line 35
+    :cond_1
+    instance-of p8, p7, Lwnc;
+
     .line 36
-    new-instance p8, Ljava/util/ArrayList;
-
     .line 37
+    if-eqz p8, :cond_5
+
     .line 38
-    iget-object v0, p7, Lorg/telegram/tgnet/TLRPC$Updates;->updates:Ljava/util/ArrayList;
-
     .line 39
-    .line 40
-    invoke-direct {p8, v0}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
+    invoke-virtual {p2, v0}, Lorg/telegram/messenger/voip/GroupCallMessage;->setIsSendConfirmed(Z)V
 
+    .line 40
     .line 41
     .line 42
+    check-cast p7, Lwnc;
+
     .line 43
-    iget-object v0, p7, Lorg/telegram/tgnet/TLRPC$Updates;->update:Lorg/telegram/tgnet/TLRPC$Update;
-
     .line 44
+    new-instance p8, Ljava/util/ArrayList;
+
     .line 45
-    if-eqz v0, :cond_2
-
     .line 46
-    .line 47
-    invoke-virtual {p8, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    iget-object v1, p7, Lwnc;->updates:Ljava/util/ArrayList;
 
+    .line 47
     .line 48
+    invoke-direct {p8, v1}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
+
     .line 49
     .line 50
-    :cond_2
-    invoke-virtual {p8}, Ljava/util/ArrayList;->size()I
-
     .line 51
+    iget-object v1, p7, Lwnc;->update:Lrhc;
+
     .line 52
     .line 53
-    move-result v0
+    if-eqz v1, :cond_2
 
     .line 54
-    move v1, p1
-
     .line 55
-    :cond_3
-    :goto_0
-    if-ge v1, v0, :cond_4
+    invoke-virtual {p8, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     .line 56
     .line 57
-    invoke-virtual {p8, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
     .line 58
+    :cond_2
+    invoke-virtual {p8}, Ljava/util/ArrayList;->size()I
+
     .line 59
     .line 60
-    move-result-object v2
-
     .line 61
-    add-int/lit8 v1, v1, 0x1
+    move-result v1
 
     .line 62
+    move v2, p1
+
     .line 63
-    check-cast v2, Lorg/telegram/tgnet/TLRPC$Update;
+    :cond_3
+    :goto_0
+    if-ge v2, v1, :cond_4
 
     .line 64
     .line 65
-    instance-of v3, v2, Lorg/telegram/tgnet/tl/TL_update$TL_updateGroupCallMessage;
+    invoke-virtual {p8, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     .line 66
     .line 67
-    if-eqz v3, :cond_3
-
     .line 68
+    move-result-object v3
+
     .line 69
-    check-cast v2, Lorg/telegram/tgnet/tl/TL_update$TL_updateGroupCallMessage;
+    add-int/lit8 v2, v2, 0x1
 
     .line 70
     .line 71
-    iget-object v3, v2, Lorg/telegram/tgnet/tl/TL_update$TL_updateGroupCallMessage;->call:Lorg/telegram/tgnet/TLRPC$InputGroupCall;
+    check-cast v3, Lrhc;
 
     .line 72
     .line 73
-    if-eqz v3, :cond_3
+    instance-of v4, v3, Ldkc;
 
     .line 74
     .line 75
-    iget-wide v3, v3, Lorg/telegram/tgnet/TLRPC$InputGroupCall;->id:J
+    if-eqz v4, :cond_3
 
     .line 76
     .line 77
-    cmp-long v3, v3, p3
+    check-cast v3, Ldkc;
 
     .line 78
     .line 79
-    if-nez v3, :cond_3
+    iget-object v4, v3, Ldkc;->call:Lysb;
 
     .line 80
     .line 81
-    iget-object v3, v2, Lorg/telegram/tgnet/tl/TL_update$TL_updateGroupCallMessage;->message:Lorg/telegram/tgnet/TLRPC$GroupCallMessage;
+    if-eqz v4, :cond_3
 
     .line 82
     .line 83
-    if-eqz v3, :cond_3
+    iget-wide v4, v4, Lysb;->id:J
 
     .line 84
     .line 85
-    iget-object v3, v3, Lorg/telegram/tgnet/TLRPC$GroupCallMessage;->from_id:Lorg/telegram/tgnet/TLRPC$Peer;
+    cmp-long v4, v4, p3
 
     .line 86
     .line 87
-    invoke-static {v3}, Lib3;->n(Lorg/telegram/tgnet/TLRPC$Peer;)J
+    if-nez v4, :cond_3
 
     .line 88
     .line 89
-    .line 90
-    move-result-wide v3
+    iget-object v4, v3, Ldkc;->message:Lspb;
 
+    .line 90
     .line 91
-    cmp-long v3, v3, p5
+    if-eqz v4, :cond_3
 
     .line 92
     .line 93
-    if-nez v3, :cond_3
+    iget-object v4, v4, Lspb;->from_id:Lu6c;
 
     .line 94
     .line 95
-    new-instance v3, Ljava/lang/StringBuilder;
+    invoke-static {v4}, Luc3;->n(Lu6c;)J
 
     .line 96
     .line 97
-    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
-
     .line 98
-    .line 99
-    .line 100
-    invoke-virtual {v3, p3, p4}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    move-result-wide v4
 
+    .line 99
+    cmp-long v4, v4, p5
+
+    .line 100
     .line 101
+    if-nez v4, :cond_3
+
     .line 102
     .line 103
-    const-string v4, "_"
+    new-instance v4, Ljava/lang/StringBuilder;
 
     .line 104
     .line 105
-    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
 
     .line 106
     .line 107
     .line 108
-    iget-object v2, v2, Lorg/telegram/tgnet/tl/TL_update$TL_updateGroupCallMessage;->message:Lorg/telegram/tgnet/TLRPC$GroupCallMessage;
+    invoke-virtual {v4, p3, p4}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
     .line 109
     .line 110
-    iget v2, v2, Lorg/telegram/tgnet/TLRPC$GroupCallMessage;->id:I
-
     .line 111
-    .line 112
-    invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    const-string v5, "_"
 
+    .line 112
     .line 113
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 114
     .line 115
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
     .line 116
+    iget-object v3, v3, Ldkc;->message:Lspb;
+
     .line 117
     .line 118
-    move-result-object v2
+    iget v3, v3, Lspb;->id:I
 
     .line 119
-    iget-object v3, p0, Lorg/telegram/messenger/voip/GroupCallMessagesController;->sentMessageIds:Ljava/util/Set;
-
     .line 120
-    .line 121
-    invoke-interface {v3, v2}, Ljava/util/Set;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v4, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
+    .line 121
     .line 122
     .line 123
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
     .line 124
-    move-result v3
-
     .line 125
-    if-eqz v3, :cond_3
-
     .line 126
+    move-result-object v3
+
     .line 127
-    new-instance v3, Lqb4;
+    iget-object v4, p0, Lorg/telegram/messenger/voip/GroupCallMessagesController;->sentMessageIds:Ljava/util/Set;
 
     .line 128
     .line 129
-    const/16 v4, 0x16
+    invoke-interface {v4, v3}, Ljava/util/Set;->add(Ljava/lang/Object;)Z
 
     .line 130
     .line 131
-    invoke-direct {v3, p0, v2, v4}, Lqb4;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
-
     .line 132
-    .line 133
-    .line 134
-    const-wide/32 v4, 0xea60
+    move-result v4
 
+    .line 133
+    if-eqz v4, :cond_3
+
+    .line 134
     .line 135
+    new-instance v4, Lg55;
+
     .line 136
     .line 137
-    invoke-static {v3, v4, v5}, Lnl;->f3(Ljava/lang/Runnable;J)V
+    const/4 v5, 0x3
 
     .line 138
+    invoke-direct {v4, p0, v3, v5}, Lg55;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+
     .line 139
     .line 140
-    goto :goto_0
-
     .line 141
-    :cond_4
-    invoke-virtual {p0}, Ldd0;->getMessagesController()Ld97;
+    const-wide/32 v5, 0xea60
 
     .line 142
     .line 143
     .line 144
-    move-result-object p0
+    invoke-static {v4, v5, v6}, Lgm;->i3(Ljava/lang/Runnable;J)V
 
     .line 145
-    invoke-virtual {p0, p7, p1}, Ld97;->Z3(Lorg/telegram/tgnet/TLRPC$Updates;Z)V
-
     .line 146
     .line 147
+    goto :goto_0
+
     .line 148
-    :cond_5
-    :goto_1
-    new-instance p0, Ll65;
+    :cond_4
+    invoke-virtual {p0}, Lyd0;->getMessagesController()Lra7;
 
     .line 149
     .line 150
-    invoke-direct {p0, p2, p1}, Ll65;-><init>(Lorg/telegram/messenger/voip/GroupCallMessage;B)V
-
     .line 151
-    .line 152
-    .line 153
-    invoke-static {p0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    move-result-object p0
 
+    .line 152
+    invoke-virtual {p0, p7, p1}, Lra7;->f4(Lwnc;Z)V
+
+    .line 153
     .line 154
     .line 155
+    :cond_5
+    :goto_1
+    new-instance p0, Li95;
+
     .line 156
+    .line 157
+    invoke-direct {p0, p2, v0}, Li95;-><init>(Lorg/telegram/messenger/voip/GroupCallMessage;B)V
+
+    .line 158
+    .line 159
+    .line 160
+    invoke-static {p0}, Lgm;->h3(Ljava/lang/Runnable;)V
+
+    .line 161
+    .line 162
+    .line 163
     return-void
 .end method
 
@@ -1448,7 +1463,7 @@
 
     .line 91
     :cond_3
-    new-instance p3, Lwt;
+    new-instance p3, Lou;
 
     .line 92
     .line 93
@@ -1456,12 +1471,12 @@
 
     .line 94
     .line 95
-    invoke-direct {p3, p0, p1, p2, v0}, Lwt;-><init>(Ljava/lang/Object;JB)V
+    invoke-direct {p3, p0, p1, p2, v0}, Lou;-><init>(Ljava/lang/Object;JB)V
 
     .line 96
     .line 97
     .line 98
-    invoke-virtual {p0}, Ldd0;->getAppGlobalConfig()Lqr;
+    invoke-virtual {p0}, Lyd0;->getAppGlobalConfig()Lks;
 
     .line 99
     .line 100
@@ -1469,7 +1484,7 @@
     move-result-object p0
 
     .line 102
-    iget-object p0, p0, Lqr;->E:Lzp2;
+    iget-object p0, p0, Lks;->I:Lbq2;
 
     .line 103
     .line 104
@@ -1477,7 +1492,7 @@
 
     .line 105
     .line 106
-    invoke-virtual {p0, p1}, Lzp2;->g(Ljava/util/concurrent/TimeUnit;)J
+    invoke-virtual {p0, p1}, Lbq2;->g(Ljava/util/concurrent/TimeUnit;)J
 
     .line 107
     .line 108
@@ -1485,7 +1500,7 @@
     move-result-wide p0
 
     .line 110
-    invoke-static {p3, p0, p1}, Lnl;->f3(Ljava/lang/Runnable;J)V
+    invoke-static {p3, p0, p1}, Lgm;->i3(Ljava/lang/Runnable;J)V
 
     .line 111
     .line 112
@@ -1560,30 +1575,30 @@
     return-object p0
 .end method
 
-.method public processUpdate(Lorg/telegram/tgnet/tl/TL_update$TL_updateGroupCallEncryptedMessage;)V
+.method public processUpdate(Lckc;)V
     .locals 9
 
     .line 99
-    iget-object v0, p1, Lorg/telegram/tgnet/tl/TL_update$TL_updateGroupCallEncryptedMessage;->call:Lorg/telegram/tgnet/TLRPC$InputGroupCall;
+    iget-object v0, p1, Lckc;->call:Lysb;
 
-    iget-wide v3, v0, Lorg/telegram/tgnet/TLRPC$InputGroupCall;->id:J
+    iget-wide v3, v0, Lysb;->id:J
 
     .line 100
-    iget-object v0, p1, Lorg/telegram/tgnet/tl/TL_update$TL_updateGroupCallEncryptedMessage;->from_id:Lorg/telegram/tgnet/TLRPC$Peer;
+    iget-object v0, p1, Lckc;->from_id:Lu6c;
 
-    invoke-static {v0}, Lib3;->n(Lorg/telegram/tgnet/TLRPC$Peer;)J
+    invoke-static {v0}, Luc3;->n(Lu6c;)J
 
     move-result-wide v5
 
     .line 101
-    iget-object v7, p1, Lorg/telegram/tgnet/tl/TL_update$TL_updateGroupCallEncryptedMessage;->encrypted_message:[B
+    iget-object v7, p1, Lckc;->encrypted_message:[B
 
     .line 102
-    invoke-virtual {p0}, Ldd0;->getUserConfig()Le7c;
+    invoke-virtual {p0}, Lyd0;->getUserConfig()Lsue;
 
     move-result-object p1
 
-    iget-wide v0, p1, Le7c;->n:J
+    iget-wide v0, p1, Lsue;->n:J
 
     cmp-long p1, v0, v5
 
@@ -1593,42 +1608,42 @@
 
     .line 103
     :cond_0
-    sget-object p1, Lorg/telegram/messenger/Utilities;->e:Lhk3;
+    sget-object p1, Lorg/telegram/messenger/Utilities;->e:Lwl3;
 
-    new-instance v1, Lm40;
+    new-instance v1, Ll50;
 
     const/4 v8, 0x4
 
     move-object v2, p0
 
-    invoke-direct/range {v1 .. v8}, Lm40;-><init>(Ljava/lang/Object;JJLjava/lang/Object;B)V
+    invoke-direct/range {v1 .. v8}, Ll50;-><init>(Ljava/lang/Object;JJLjava/lang/Object;B)V
 
-    invoke-virtual {p1, v1}, Lhk3;->b(Ljava/lang/Runnable;)V
+    invoke-virtual {p1, v1}, Lwl3;->b(Ljava/lang/Runnable;)V
 
     return-void
 .end method
 
-.method public processUpdate(Lorg/telegram/tgnet/tl/TL_update$TL_updateGroupCallMessage;)V
+.method public processUpdate(Ldkc;)V
     .locals 12
 
     .line 1
-    iget-object v0, p1, Lorg/telegram/tgnet/tl/TL_update$TL_updateGroupCallMessage;->call:Lorg/telegram/tgnet/TLRPC$InputGroupCall;
+    iget-object v0, p1, Ldkc;->call:Lysb;
 
     .line 2
     .line 3
-    iget-wide v3, v0, Lorg/telegram/tgnet/TLRPC$InputGroupCall;->id:J
+    iget-wide v3, v0, Lysb;->id:J
 
     .line 4
     .line 5
-    iget-object v0, p1, Lorg/telegram/tgnet/tl/TL_update$TL_updateGroupCallMessage;->message:Lorg/telegram/tgnet/TLRPC$GroupCallMessage;
+    iget-object v0, p1, Ldkc;->message:Lspb;
 
     .line 6
     .line 7
-    iget-object v0, v0, Lorg/telegram/tgnet/TLRPC$GroupCallMessage;->from_id:Lorg/telegram/tgnet/TLRPC$Peer;
+    iget-object v0, v0, Lspb;->from_id:Lu6c;
 
     .line 8
     .line 9
-    invoke-static {v0}, Lib3;->n(Lorg/telegram/tgnet/TLRPC$Peer;)J
+    invoke-static {v0}, Luc3;->n(Lu6c;)J
 
     .line 10
     .line 11
@@ -1636,11 +1651,11 @@
     move-result-wide v7
 
     .line 13
-    iget-object v0, p1, Lorg/telegram/tgnet/tl/TL_update$TL_updateGroupCallMessage;->message:Lorg/telegram/tgnet/TLRPC$GroupCallMessage;
+    iget-object v0, p1, Ldkc;->message:Lspb;
 
     .line 14
     .line 15
-    iget v0, v0, Lorg/telegram/tgnet/TLRPC$GroupCallMessage;->id:I
+    iget v0, v0, Lspb;->id:I
 
     .line 16
     .line 17
@@ -1667,7 +1682,7 @@
     move-result v1
 
     .line 28
-    iget v2, p0, Ldd0;->currentAccount:I
+    iget v2, p0, Lyd0;->currentAccount:I
 
     .line 29
     .line 30
@@ -1688,7 +1703,7 @@
     .line 37
     .line 38
     :cond_0
-    invoke-virtual {p0}, Ldd0;->getUserConfig()Le7c;
+    invoke-virtual {p0}, Lyd0;->getUserConfig()Lsue;
 
     .line 39
     .line 40
@@ -1696,7 +1711,7 @@
     move-result-object v0
 
     .line 42
-    iget-wide v0, v0, Le7c;->n:J
+    iget-wide v0, v0, Lsue;->n:J
 
     .line 43
     .line 44
@@ -1769,15 +1784,15 @@
 
     .line 78
     .line 79
-    iget v6, p0, Ldd0;->currentAccount:I
+    iget v6, p0, Lyd0;->currentAccount:I
 
     .line 80
     .line 81
-    iget-object p1, p1, Lorg/telegram/tgnet/tl/TL_update$TL_updateGroupCallMessage;->message:Lorg/telegram/tgnet/TLRPC$GroupCallMessage;
+    iget-object p1, p1, Ldkc;->message:Lspb;
 
     .line 82
     .line 83
-    iget-object v11, p1, Lorg/telegram/tgnet/TLRPC$GroupCallMessage;->message:Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;
+    iget-object v11, p1, Lspb;->message:Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;
 
     .line 84
     .line 85
@@ -1786,22 +1801,22 @@
     .line 86
     .line 87
     .line 88
-    new-instance v1, Lk65;
+    new-instance v1, Lk95;
 
     .line 89
     .line 90
-    const/4 v6, 0x0
+    const/4 v6, 0x2
 
     .line 91
     move-object v2, p0
 
     .line 92
-    invoke-direct/range {v1 .. v6}, Lk65;-><init>(Lorg/telegram/messenger/voip/GroupCallMessagesController;JLorg/telegram/messenger/voip/GroupCallMessage;B)V
+    invoke-direct/range {v1 .. v6}, Lk95;-><init>(Lorg/telegram/messenger/voip/GroupCallMessagesController;JLorg/telegram/messenger/voip/GroupCallMessage;B)V
 
     .line 93
     .line 94
     .line 95
-    invoke-static {v1}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {v1}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 96
     .line 97
@@ -1809,7 +1824,7 @@
     return-void
 .end method
 
-.method public sendCallMessage(JLorg/telegram/tgnet/TLRPC$TL_textWithEntities;JLorg/telegram/tgnet/TLRPC$InputGroupCall;)Z
+.method public sendCallMessage(JLorg/telegram/tgnet/TLRPC$TL_textWithEntities;JLysb;)Z
     .locals 12
 
     .line 1
@@ -1829,310 +1844,310 @@
     move-result-object v1
 
     .line 9
-    if-eqz v1, :cond_1
+    const/4 v9, 0x0
 
     .line 10
+    if-eqz v1, :cond_1
+
     .line 11
+    .line 12
     invoke-virtual {v1}, Lorg/telegram/messenger/voip/VoIPService;->getAccount()I
 
-    .line 12
     .line 13
     .line 14
-    move-result v2
-
     .line 15
-    iget v3, p0, Ldd0;->currentAccount:I
+    move-result v2
 
     .line 16
+    iget v3, p0, Lyd0;->currentAccount:I
+
     .line 17
+    .line 18
     if-ne v2, v3, :cond_1
 
-    .line 18
     .line 19
-    invoke-virtual {p0}, Ldd0;->getSendMessagesHelper()Lh5a;
-
     .line 20
+    invoke-virtual {p0}, Lyd0;->getSendMessagesHelper()Lh6a;
+
     .line 21
     .line 22
+    .line 23
     move-result-object v2
 
-    .line 23
+    .line 24
     invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    .line 24
     .line 25
     .line 26
-    invoke-static {}, Lh5a;->D()J
-
     .line 27
+    invoke-static {}, Lh6a;->D()J
+
     .line 28
     .line 29
+    .line 30
     move-result-wide v4
 
-    .line 30
+    .line 31
     invoke-virtual {v1}, Lorg/telegram/messenger/voip/VoIPService;->isConference()Z
 
-    .line 31
     .line 32
     .line 33
+    .line 34
     move-result v2
 
-    .line 34
+    .line 35
     if-eqz v2, :cond_0
 
-    .line 35
     .line 36
+    .line 37
     iget-object v1, v1, Lorg/telegram/messenger/voip/VoIPService;->conference:Lorg/telegram/messenger/voip/ConferenceCall;
 
-    .line 37
     .line 38
+    .line 39
     if-eqz v1, :cond_1
 
-    .line 39
     .line 40
-    iget-object v2, v1, Lorg/telegram/messenger/voip/ConferenceCall;->groupCall:Lorg/telegram/tgnet/TLRPC$GroupCall;
-
     .line 41
+    iget-object v2, v1, Lorg/telegram/messenger/voip/ConferenceCall;->groupCall:Lrpb;
+
     .line 42
+    .line 43
     if-eqz v2, :cond_1
 
-    .line 43
     .line 44
-    iget-wide v2, v2, Lorg/telegram/tgnet/TLRPC$GroupCall;->id:J
-
     .line 45
+    iget-wide v2, v2, Lrpb;->id:J
+
     .line 46
+    .line 47
     cmp-long v2, v2, v7
 
-    .line 47
     .line 48
+    .line 49
     if-nez v2, :cond_1
 
-    .line 49
     .line 50
+    .line 51
     invoke-virtual {v1}, Lorg/telegram/messenger/voip/ConferenceCall;->getCallId()J
 
-    .line 51
     .line 52
     .line 53
+    .line 54
     move-result-wide v1
 
-    .line 54
-    const-wide/16 v9, -0x1
-
     .line 55
-    .line 56
-    cmp-long v3, v1, v9
+    const-wide/16 v10, -0x1
 
+    .line 56
     .line 57
+    cmp-long v3, v1, v10
+
     .line 58
+    .line 59
     if-eqz v3, :cond_1
 
-    .line 59
     .line 60
-    new-instance v3, Lorg/telegram/tgnet/TLRPC$TL_groupCallMessage;
-
     .line 61
-    .line 62
-    invoke-direct {v3}, Lorg/telegram/tgnet/TLRPC$TL_groupCallMessage;-><init>()V
+    new-instance v3, Lorg/telegram/tgnet/TLRPC$TL_groupCallMessage_layer216;
 
+    .line 62
     .line 63
+    invoke-direct {v3}, Lorg/telegram/tgnet/TLRPC$TL_groupCallMessage_layer216;-><init>()V
+
     .line 64
     .line 65
-    iput-object p3, v3, Lorg/telegram/tgnet/TLRPC$TL_groupCallMessage;->message:Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;
-
     .line 66
-    .line 67
-    iput-wide v4, v3, Lorg/telegram/tgnet/TLRPC$TL_groupCallMessage;->random_id:J
+    iput-object p3, v3, Lspb;->message:Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;
 
+    .line 67
     .line 68
+    iput-wide v4, v3, Lorg/telegram/tgnet/TLRPC$TL_groupCallMessage_layer216;->random_id:J
+
     .line 69
+    .line 70
     invoke-static {v3}, Lorg/telegram/tgnet/json/TLJsonBuilder;->serialize(Lorg/telegram/tgnet/json/TLJsonBuilder$Serializable;)Lorg/json/JSONObject;
 
-    .line 70
     .line 71
     .line 72
-    move-result-object v3
-
     .line 73
-    if-eqz v3, :cond_1
+    move-result-object v3
 
     .line 74
+    if-eqz v3, :cond_1
+
     .line 75
+    .line 76
     invoke-virtual {v3}, Lorg/json/JSONObject;->toString()Ljava/lang/String;
 
-    .line 76
     .line 77
     .line 78
-    move-result-object v3
-
     .line 79
-    sget-object v9, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
+    move-result-object v3
 
     .line 80
-    .line 81
-    invoke-virtual {v3, v9}, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
+    sget-object v10, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
 
+    .line 81
     .line 82
+    invoke-virtual {v3, v10}, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
+
     .line 83
     .line 84
+    .line 85
     move-result-object v3
 
-    .line 85
+    .line 86
     invoke-static {v1, v2, v3}, Lorg/telegram/messenger/voip/GroupCallMessagesController;->groupCallMessageEncryptImpl(J[B)[B
 
-    .line 86
     .line 87
     .line 88
+    .line 89
     move-result-object v1
 
-    .line 89
+    .line 90
     if-eqz v1, :cond_1
 
-    .line 90
     .line 91
-    new-instance v2, Lorg/telegram/tgnet/tl/TL_phone$sendGroupCallEncryptedMessage;
-
     .line 92
-    .line 93
-    invoke-direct {v2}, Lorg/telegram/tgnet/tl/TL_phone$sendGroupCallEncryptedMessage;-><init>()V
+    new-instance v2, Lmxd;
 
+    .line 93
     .line 94
+    invoke-direct {v2}, Lorg/telegram/tgnet/TLMethod;-><init>()V
+
     .line 95
     .line 96
-    iput-object v0, v2, Lorg/telegram/tgnet/tl/TL_phone$sendGroupCallEncryptedMessage;->call:Lorg/telegram/tgnet/TLRPC$InputGroupCall;
-
     .line 97
+    iput-object v0, v2, Lmxd;->call:Lysb;
+
     .line 98
-    iput-object v1, v2, Lorg/telegram/tgnet/tl/TL_phone$sendGroupCallEncryptedMessage;->encrypted_message:[B
-
     .line 99
-    .line 100
-    :goto_0
-    move-object v9, v2
+    iput-object v1, v2, Lmxd;->encrypted_message:[B
 
+    .line 100
     .line 101
-    goto :goto_1
+    :goto_0
+    move-object v10, v2
 
     .line 102
-    :cond_0
-    new-instance v2, Lorg/telegram/tgnet/tl/TL_phone$sendGroupCallMessage;
+    goto :goto_1
 
     .line 103
-    .line 104
-    invoke-direct {v2}, Lorg/telegram/tgnet/tl/TL_phone$sendGroupCallMessage;-><init>()V
+    :cond_0
+    new-instance v2, Lnxd;
 
+    .line 104
     .line 105
+    invoke-direct {v2}, Lorg/telegram/tgnet/TLMethod;-><init>()V
+
     .line 106
     .line 107
-    iput-object v0, v2, Lorg/telegram/tgnet/tl/TL_phone$sendGroupCallMessage;->call:Lorg/telegram/tgnet/TLRPC$InputGroupCall;
-
     .line 108
+    iput-object v0, v2, Lnxd;->call:Lysb;
+
     .line 109
-    iput-object p3, v2, Lorg/telegram/tgnet/tl/TL_phone$sendGroupCallMessage;->message:Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;
-
     .line 110
-    .line 111
-    iput-wide v4, v2, Lorg/telegram/tgnet/tl/TL_phone$sendGroupCallMessage;->random_id:J
+    iput-object p3, v2, Lnxd;->message:Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;
 
+    .line 111
     .line 112
+    iput-wide v4, v2, Lnxd;->random_id:J
+
     .line 113
+    .line 114
     goto :goto_0
 
-    .line 114
+    .line 115
     :goto_1
     new-instance v0, Lorg/telegram/messenger/voip/GroupCallMessage;
 
-    .line 115
     .line 116
-    iget v1, p0, Ldd0;->currentAccount:I
-
     .line 117
+    iget v1, p0, Lyd0;->currentAccount:I
+
     .line 118
+    .line 119
     move-wide v2, p1
 
-    .line 119
+    .line 120
     move-object v6, p3
 
-    .line 120
+    .line 121
     invoke-direct/range {v0 .. v6}, Lorg/telegram/messenger/voip/GroupCallMessage;-><init>(IJJLorg/telegram/tgnet/TLRPC$TL_textWithEntities;)V
 
-    .line 121
     .line 122
     .line 123
-    const/4 v10, 0x1
-
     .line 124
-    invoke-virtual {v0, v10}, Lorg/telegram/messenger/voip/GroupCallMessage;->setIsOut(Z)V
+    const/4 v11, 0x1
 
     .line 125
+    invoke-virtual {v0, v11}, Lorg/telegram/messenger/voip/GroupCallMessage;->setIsOut(Z)V
+
     .line 126
     .line 127
+    .line 128
     invoke-direct {p0, v7, v8, v0}, Lorg/telegram/messenger/voip/GroupCallMessagesController;->pushMessageToList(JLorg/telegram/messenger/voip/GroupCallMessage;)V
 
-    .line 128
     .line 129
     .line 130
-    new-instance v2, Ll65;
-
     .line 131
-    .line 132
-    invoke-direct {v2, v0, v10}, Ll65;-><init>(Lorg/telegram/messenger/voip/GroupCallMessage;B)V
+    new-instance v2, Li95;
 
+    .line 132
     .line 133
+    invoke-direct {v2, v0, v9}, Li95;-><init>(Lorg/telegram/messenger/voip/GroupCallMessage;B)V
+
     .line 134
     .line 135
+    .line 136
     const-wide/16 v3, 0x3e8
 
-    .line 136
     .line 137
-    invoke-static {v2, v3, v4}, Lnl;->f3(Ljava/lang/Runnable;J)V
-
     .line 138
+    invoke-static {v2, v3, v4}, Lgm;->i3(Ljava/lang/Runnable;J)V
+
     .line 139
     .line 140
-    invoke-virtual {p0}, Ldd0;->getConnectionsManager()Lorg/telegram/tgnet/ConnectionsManager;
-
     .line 141
+    invoke-virtual {p0}, Lyd0;->getConnectionsManager()Lorg/telegram/tgnet/ConnectionsManager;
+
     .line 142
     .line 143
-    move-result-object v11
-
     .line 144
-    move-object v3, v0
+    move-result-object v9
 
     .line 145
-    new-instance v0, Lm65;
+    move-object v3, v0
 
     .line 146
+    new-instance v0, Lj95;
+
     .line 147
+    .line 148
     move-object v1, p0
 
-    .line 148
+    .line 149
     move-wide v4, v7
 
-    .line 149
+    .line 150
     move-wide v6, p1
 
-    .line 150
-    invoke-direct/range {v0 .. v7}, Lm65;-><init>(Lorg/telegram/messenger/voip/GroupCallMessagesController;Ll65;Lorg/telegram/messenger/voip/GroupCallMessage;JJ)V
-
     .line 151
+    invoke-direct/range {v0 .. v7}, Lj95;-><init>(Lorg/telegram/messenger/voip/GroupCallMessagesController;Li95;Lorg/telegram/messenger/voip/GroupCallMessage;JJ)V
+
     .line 152
     .line 153
-    invoke-virtual {v11, v9, v0}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequest(Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/RequestDelegate;)I
-
     .line 154
+    invoke-virtual {v9, v10, v0}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequest(Lorg/telegram/tgnet/TLMethod;Lorg/telegram/tgnet/RequestDelegate;)I
+
     .line 155
     .line 156
-    return v10
-
     .line 157
-    :cond_1
-    const/4 p0, 0x0
+    return v11
 
     .line 158
-    return p0
+    :cond_1
+    return v9
 .end method
 
 .method public subscribeToCallMessages(JLorg/telegram/messenger/voip/GroupCallMessagesController$CallMessageListener;)V

@@ -1,154 +1,141 @@
 package p000;
 
-import android.content.SharedPreferences;
-import java.util.ArrayList;
-import java.util.Calendar;
-import java.util.HashSet;
-import java.util.Set;
-import org.telegram.messenger.Utilities;
-import org.telegram.tgnet.SerializedData;
-import org.telegram.tgnet.TLObject;
-import org.telegram.tgnet.TLRPC;
-import org.telegram.tgnet.p005tl.TL_account;
+import android.app.KeyguardManager;
+import android.content.Context;
+import android.os.Build;
+import android.os.Handler;
+import org.telegram.messenger.web.R;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class wg0 {
-
-    /* renamed from: f */
-    public static volatile wg0[] f80467f = new wg0[4];
-
-    /* renamed from: g */
-    public static final Object[] f80468g = new Object[4];
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class wg0 implements mq7 {
 
     /* renamed from: a */
-    public final int f80469a;
+    public final /* synthetic */ byte f82819a;
 
     /* renamed from: b */
-    public long f80470b;
+    public final /* synthetic */ dh0 f82820b;
 
-    /* renamed from: c */
-    public ug0 f80471c;
-
-    /* renamed from: d */
-    public final Set f80472d;
-
-    /* renamed from: e */
-    public boolean f80473e;
-
-    static {
-        for (int i = 0; i < 4; i++) {
-            f80468g[i] = new Object();
-        }
+    public /* synthetic */ wg0(dh0 dh0Var, byte b) {
+        this.f82819a = b;
+        this.f82820b = dh0Var;
     }
 
-    public wg0(int i) {
-        wg0 wg0Var;
-        Exception exc;
-        vg0 vg0Var;
-        this.f80469a = i;
-        SharedPreferences sharedPreferences = d97.m5125s1(i).f11894a4;
-        this.f80470b = sharedPreferences.getLong("bday_check", 0L);
-        vg0 vg0Var2 = null;
-        String string = sharedPreferences.getString("bday_contacts", null);
-        if (string != null) {
-            try {
-                SerializedData serializedData = new SerializedData(Utilities.m18167v(string));
-                int readInt32 = serializedData.readInt32(true);
-                if (readInt32 != 290452237) {
-                    try {
-                        int i2 = vg0.f75949b;
-                    } catch (Exception e) {
-                        exc = e;
-                        wg0Var = this;
-                        f84.m7252g(exc);
-                        wg0Var.f80472d = sharedPreferences.getStringSet("bday_hidden", new HashSet());
+    /* JADX WARN: Removed duplicated region for block: B:33:0x00f7  */
+    @Override // p000.mq7
+    /* renamed from: R0 */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public final void mo57R0(Object obj) {
+        gh7 gh7Var;
+        byte b = this.f82819a;
+        dh0 dh0Var = this.f82820b;
+        switch (b) {
+            case 0:
+                sg0 sg0Var = (sg0) obj;
+                if (sg0Var != null) {
+                    int i = sg0Var.f69336a;
+                    CharSequence charSequence = sg0Var.f69337b;
+                    switch (i) {
+                        case 1:
+                        case 2:
+                        case 3:
+                        case 4:
+                        case 5:
+                        case 7:
+                        case 8:
+                        case 9:
+                        case 10:
+                        case 11:
+                        case 12:
+                        case 13:
+                        case 14:
+                        case 15:
+                            break;
+                        case 6:
+                        default:
+                            i = 8;
+                            break;
                     }
-                } else {
-                    try {
-                        vg0Var2 = new vg0();
-                    } catch (Exception e2) {
-                        wg0Var = this;
-                        exc = e2;
-                        f84.m7252g(exc);
-                        wg0Var.f80472d = sharedPreferences.getStringSet("bday_hidden", new HashSet());
+                    Context m13553n = dh0Var.m13553n();
+                    int i2 = Build.VERSION.SDK_INT;
+                    int i3 = 0;
+                    if (i2 < 29 && ((i == 7 || i == 9) && m13553n != null)) {
+                        KeyguardManager m14888a = kw5.m14888a(m13553n);
+                        if ((m14888a == null ? false : kw5.m14889b(m14888a)) && zdg.m34051b(dh0Var.f12082p0.m18617c())) {
+                            dh0Var.m4890T();
+                            oh0 oh0Var = dh0Var.f12082p0;
+                            gh7Var = oh0Var.f50864q;
+                            if (gh7Var == null) {
+                                gh7Var = new gh7();
+                                oh0Var.f50864q = gh7Var;
+                            }
+                            oh0.m18616f(gh7Var, null);
+                            break;
+                        }
                     }
+                    if (dh0Var.m4889S()) {
+                        if (charSequence == null) {
+                            charSequence = o5h.m18305a(dh0Var.m13553n(), i);
+                        }
+                        oh0 oh0Var2 = dh0Var.f12082p0;
+                        if (i == 5) {
+                            byte b2 = oh0Var2.f50857j;
+                            if (b2 == 0 || b2 == 3) {
+                                dh0Var.m4892V(i, charSequence);
+                            }
+                            dh0Var.m4886P();
+                        } else {
+                            if (oh0Var2.f50868u) {
+                                dh0Var.m4891U(i, charSequence);
+                            } else {
+                                dh0Var.m4894X(charSequence);
+                                Handler handler = dh0Var.f12081o0;
+                                tg0 tg0Var = new tg0(dh0Var, i, charSequence, (byte) 1);
+                                Context m13553n2 = dh0Var.m13553n();
+                                if (m13553n2 != null) {
+                                    String str = Build.MODEL;
+                                    if (i2 == 28 && str != null) {
+                                        for (String str2 : m13553n2.getResources().getStringArray(R.array.hide_fingerprint_instantly_prefixes)) {
+                                            if (str.startsWith(str2)) {
+                                                handler.postDelayed(tg0Var, i3);
+                                            }
+                                        }
+                                    }
+                                }
+                                i3 = 2000;
+                                handler.postDelayed(tg0Var, i3);
+                            }
+                            dh0Var.f12082p0.f50868u = true;
+                        }
+                    } else {
+                        if (charSequence == null) {
+                            charSequence = dh0Var.m13556q(R.string.default_error_msg) + " " + i;
+                        }
+                        dh0Var.m4891U(i, charSequence);
+                    }
+                    oh0 oh0Var3 = dh0Var.f12082p0;
+                    gh7Var = oh0Var3.f50864q;
+                    if (gh7Var == null) {
+                    }
+                    oh0.m18616f(gh7Var, null);
                 }
-                vg0Var = (vg0) TLObject.TLdeserialize(vg0.class, vg0Var2, serializedData, readInt32, true);
-            } catch (Exception e3) {
-                e = e3;
-                wg0Var = this;
-            }
-            if (vg0Var != null && !vg0Var.f75950a.isEmpty()) {
-                ArrayList arrayList = new ArrayList();
-                for (int i3 = 0; i3 < vg0Var.f75950a.size(); i3++) {
-                    arrayList.add(Long.valueOf(((TL_account.TL_contactBirthday) vg0Var.f75950a.get(i3)).contact_id));
+                break;
+            default:
+                if (((Boolean) obj).booleanValue()) {
+                    dh0Var.m4885O(1);
+                    dh0Var.m4886P();
+                    oh0 oh0Var4 = dh0Var.f12082p0;
+                    gh7 gh7Var2 = oh0Var4.f50869v;
+                    if (gh7Var2 == null) {
+                        gh7Var2 = new gh7();
+                        oh0Var4.f50869v = gh7Var2;
+                    }
+                    oh0.m18616f(gh7Var2, Boolean.FALSE);
+                    break;
                 }
-                wg0Var = this;
-                try {
-                    sb7.m24352a0(i).f66098a.m10678b(new dl6((Object) wg0Var, i, (Object) arrayList, (Object) vg0Var, (byte) 6));
-                } catch (Exception e4) {
-                    e = e4;
-                    exc = e;
-                    f84.m7252g(exc);
-                    wg0Var.f80472d = sharedPreferences.getStringSet("bday_hidden", new HashSet());
-                }
-                wg0Var.f80472d = sharedPreferences.getStringSet("bday_hidden", new HashSet());
-            }
+                break;
         }
-        wg0Var = this;
-        wg0Var.f80472d = sharedPreferences.getStringSet("bday_hidden", new HashSet());
-    }
-
-    /* renamed from: a */
-    public static wg0 m29505a(int i) {
-        wg0 wg0Var;
-        wg0 wg0Var2 = f80467f[i];
-        if (wg0Var2 != null) {
-            return wg0Var2;
-        }
-        synchronized (f80468g[i]) {
-            wg0Var = f80467f[i];
-            if (wg0Var == null) {
-                wg0[] wg0VarArr = f80467f;
-                wg0 wg0Var3 = new wg0(i);
-                wg0VarArr[i] = wg0Var3;
-                wg0Var = wg0Var3;
-            }
-        }
-        return wg0Var;
-    }
-
-    /* renamed from: d */
-    public static boolean m29506d(TLRPC.UserFull userFull) {
-        return (userFull == null || !m29507e(userFull.birthday) || r7c.m23378c(userFull)) ? false : true;
-    }
-
-    /* renamed from: e */
-    public static boolean m29507e(TL_account.TL_birthday tL_birthday) {
-        if (tL_birthday == null) {
-            return false;
-        }
-        Calendar calendar = Calendar.getInstance();
-        return tL_birthday.day == calendar.get(5) && tL_birthday.month == calendar.get(2) + 1;
-    }
-
-    /* renamed from: b */
-    public final ug0 m29508b() {
-        ug0 ug0Var = this.f80471c;
-        if (ug0Var == null || this.f80472d.contains(ug0Var.f72941a)) {
-            return null;
-        }
-        return this.f80471c;
-    }
-
-    /* renamed from: c */
-    public final boolean m29509c(long j) {
-        ug0 ug0Var = this.f80471c;
-        if (ug0Var != null && ug0Var.m26538a(j)) {
-            return true;
-        }
-        TLRPC.UserFull m5277Y1 = d97.m5125s1(this.f80469a).m5277Y1(j);
-        return (m5277Y1 == null || !m29507e(m5277Y1.birthday) || r7c.m23378c(m5277Y1)) ? false : true;
     }
 }

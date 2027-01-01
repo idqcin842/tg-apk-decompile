@@ -1,46 +1,25 @@
 package p000;
 
-import android.window.BackEvent;
-import android.window.OnBackAnimationCallback;
+import android.widget.ImageView;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class dp7 implements OnBackAnimationCallback {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class dp7 extends p4e {
 
-    /* renamed from: a */
-    public final /* synthetic */ fn4 f13330a;
+    /* renamed from: e0 */
+    public ImageView f12842e0;
 
-    /* renamed from: b */
-    public final /* synthetic */ fn4 f13331b;
-
-    /* renamed from: c */
-    public final /* synthetic */ dn4 f13332c;
-
-    /* renamed from: d */
-    public final /* synthetic */ dn4 f13333d;
-
-    public dp7(fn4 fn4Var, fn4 fn4Var2, dn4 dn4Var, dn4 dn4Var2) {
-        this.f13330a = fn4Var;
-        this.f13331b = fn4Var2;
-        this.f13332c = dn4Var;
-        this.f13333d = dn4Var2;
+    @Override // p000.p4e, android.widget.FrameLayout, android.view.ViewGroup, android.view.View
+    public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
+        super.onLayout(z, i, i2, i3, i4);
+        int m8796M = x96.f85302a0 ? AbstractC0361gm.m8796M(17.0f) : (i3 - i) - AbstractC0361gm.m8796M(41.0f);
+        int m27882E = tj8.m27882E(24.0f, i4 - i2, 2);
+        this.f12842e0.layout(m8796M, m27882E, AbstractC0361gm.m8796M(24.0f) + m8796M, AbstractC0361gm.m8796M(24.0f) + m27882E);
     }
 
-    public final void onBackCancelled() {
-        this.f13333d.invoke();
-    }
-
-    public final void onBackInvoked() {
-        this.f13332c.invoke();
-    }
-
-    public final void onBackProgressed(BackEvent backEvent) {
-        backEvent.getClass();
-        this.f13331b.invoke(new ua0(backEvent));
-    }
-
-    public final void onBackStarted(BackEvent backEvent) {
-        backEvent.getClass();
-        this.f13330a.invoke(new ua0(backEvent));
+    @Override // p000.p4e, android.widget.FrameLayout, android.view.View
+    public final void onMeasure(int i, int i2) {
+        super.onMeasure(i, i2);
+        this.f12842e0.measure(i, i2);
     }
 }

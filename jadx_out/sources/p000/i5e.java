@@ -1,22 +1,24 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.os.Parcel;
+import android.os.Parcelable;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class i5e implements lo7 {
+public final class i5e extends AbstractC0005a4 {
+    public static final Parcelable.Creator<i5e> CREATOR = new h7h((byte) 16);
 
     /* renamed from: a */
-    public static final i5e f29139a = new i5e();
+    public String f29260a;
 
-    static {
-        eqb.m6874x(eqb.m6864n(r8d.class, new q7d(1)));
-    }
+    /* renamed from: b */
+    public String f29261b;
 
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
-        }
-        throw null;
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        int m14530r = kjh.m14530r(parcel, 20293);
+        kjh.m14524l(parcel, 2, this.f29260a);
+        kjh.m14524l(parcel, 3, this.f29261b);
+        kjh.m14531s(parcel, m14530r);
     }
 }

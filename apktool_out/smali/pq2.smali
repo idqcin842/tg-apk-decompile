@@ -1,146 +1,146 @@
 .class public final synthetic Lpq2;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic a:Lorg/telegram/tgnet/ConnectionsManager;
+.field public final synthetic a:B
 
-.field public final synthetic b:Lorg/telegram/tgnet/TLObject;
-
-.field public final synthetic c:Lorg/telegram/tgnet/RequestDelegate;
-
-.field public final synthetic d:Lorg/telegram/tgnet/RequestDelegateTimestamp;
-
-.field public final synthetic e:Lorg/telegram/tgnet/QuickAckDelegate;
-
-.field public final synthetic f:Lorg/telegram/tgnet/WriteToSocketDelegate;
-
-.field public final synthetic h:I
-
-.field public final synthetic n:I
-
-.field public final synthetic r:I
-
-.field public final synthetic s:Z
-
-.field public final synthetic w:I
+.field public final synthetic b:Ljava/lang/Runnable;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lorg/telegram/tgnet/ConnectionsManager;Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/RequestDelegate;Lorg/telegram/tgnet/RequestDelegateTimestamp;Lorg/telegram/tgnet/QuickAckDelegate;Lorg/telegram/tgnet/WriteToSocketDelegate;IIIZI)V
+.method public synthetic constructor <init>(Ljava/lang/Runnable;B)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p2, p0, Lpq2;->a:B
 
     .line 2
     .line 3
+    iput-object p1, p0, Lpq2;->b:Ljava/lang/Runnable;
+
     .line 4
-    iput-object p1, p0, Lpq2;->a:Lorg/telegram/tgnet/ConnectionsManager;
-
     .line 5
-    .line 6
-    iput-object p2, p0, Lpq2;->b:Lorg/telegram/tgnet/TLObject;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 6
     .line 7
     .line 8
-    iput-object p3, p0, Lpq2;->c:Lorg/telegram/tgnet/RequestDelegate;
-
-    .line 9
-    .line 10
-    iput-object p4, p0, Lpq2;->d:Lorg/telegram/tgnet/RequestDelegateTimestamp;
-
-    .line 11
-    .line 12
-    iput-object p5, p0, Lpq2;->e:Lorg/telegram/tgnet/QuickAckDelegate;
-
-    .line 13
-    .line 14
-    iput-object p6, p0, Lpq2;->f:Lorg/telegram/tgnet/WriteToSocketDelegate;
-
-    .line 15
-    .line 16
-    iput p7, p0, Lpq2;->h:I
-
-    .line 17
-    .line 18
-    iput p8, p0, Lpq2;->n:I
-
-    .line 19
-    .line 20
-    iput p9, p0, Lpq2;->r:I
-
-    .line 21
-    .line 22
-    iput-boolean p10, p0, Lpq2;->s:Z
-
-    .line 23
-    .line 24
-    iput p11, p0, Lpq2;->w:I
-
-    .line 25
-    .line 26
     return-void
 .end method
 
 
 # virtual methods
 .method public final run()V
-    .locals 11
+    .locals 1
 
     .line 1
-    iget-boolean v9, p0, Lpq2;->s:Z
+    iget-byte v0, p0, Lpq2;->a:B
 
     .line 2
     .line 3
-    iget v10, p0, Lpq2;->w:I
+    iget-object p0, p0, Lpq2;->b:Ljava/lang/Runnable;
 
     .line 4
     .line 5
-    iget-object v0, p0, Lpq2;->a:Lorg/telegram/tgnet/ConnectionsManager;
+    packed-switch v0, :pswitch_data_0
 
     .line 6
     .line 7
-    iget-object v1, p0, Lpq2;->b:Lorg/telegram/tgnet/TLObject;
-
     .line 8
-    .line 9
-    iget-object v2, p0, Lpq2;->c:Lorg/telegram/tgnet/RequestDelegate;
+    invoke-static {p0}, Lgm;->r(Ljava/lang/Runnable;)V
 
+    .line 9
     .line 10
     .line 11
-    iget-object v3, p0, Lpq2;->d:Lorg/telegram/tgnet/RequestDelegateTimestamp;
+    invoke-static {p0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 12
     .line 13
-    iget-object v4, p0, Lpq2;->e:Lorg/telegram/tgnet/QuickAckDelegate;
-
     .line 14
+    return-void
+
     .line 15
-    iget-object v5, p0, Lpq2;->f:Lorg/telegram/tgnet/WriteToSocketDelegate;
+    :pswitch_0
+    invoke-static {p0}, Lgm;->r(Ljava/lang/Runnable;)V
 
     .line 16
     .line 17
-    iget v6, p0, Lpq2;->h:I
-
     .line 18
-    .line 19
-    iget v7, p0, Lpq2;->n:I
+    invoke-static {p0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
+    .line 19
     .line 20
     .line 21
-    iget v8, p0, Lpq2;->r:I
+    return-void
 
     .line 22
-    .line 23
-    invoke-static/range {v0 .. v10}, Lorg/telegram/tgnet/ConnectionsManager;->j(Lorg/telegram/tgnet/ConnectionsManager;Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/RequestDelegate;Lorg/telegram/tgnet/RequestDelegateTimestamp;Lorg/telegram/tgnet/QuickAckDelegate;Lorg/telegram/tgnet/WriteToSocketDelegate;IIIZI)V
+    :pswitch_1
+    invoke-static {p0}, Lgm;->r(Ljava/lang/Runnable;)V
 
+    .line 23
     .line 24
     .line 25
+    invoke-static {p0}, Lgm;->h3(Ljava/lang/Runnable;)V
+
     .line 26
+    .line 27
+    .line 28
     return-void
+
+    .line 29
+    :pswitch_2
+    invoke-static {p0}, Lorg/telegram/messenger/voip/OpusDred;->n(Ljava/lang/Runnable;)V
+
+    .line 30
+    .line 31
+    .line 32
+    return-void
+
+    .line 33
+    :pswitch_3
+    if-eqz p0, :cond_0
+
+    .line 34
+    .line 35
+    invoke-interface {p0}, Ljava/lang/Runnable;->run()V
+
+    .line 36
+    .line 37
+    .line 38
+    :cond_0
+    return-void
+
+    .line 39
+    :pswitch_4
+    invoke-interface {p0}, Ljava/lang/Runnable;->run()V
+
+    .line 40
+    .line 41
+    .line 42
+    return-void
+
+    .line 43
+    :pswitch_5
+    invoke-static {p0}, Lorg/telegram/tgnet/ConnectionsManager;->u(Ljava/lang/Runnable;)V
+
+    .line 44
+    .line 45
+    .line 46
+    return-void
+
+    .line 47
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

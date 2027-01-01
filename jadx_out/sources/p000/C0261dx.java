@@ -1,48 +1,36 @@
 package p000;
 
-import android.animation.ValueAnimator;
+import android.text.TextUtils;
+import org.telegram.p006ui.C1288j;
+import org.telegram.p006ui.C1289k;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: dx */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class C0261dx implements ValueAnimator.AnimatorUpdateListener {
-
-    /* renamed from: a */
-    public final /* synthetic */ byte f13827a;
-
+public final class C0261dx extends lv0 {
+    @Override // p000.lv0
     /* renamed from: b */
-    public final /* synthetic */ C0372gx f13828b;
-
-    public /* synthetic */ C0261dx(C0372gx c0372gx, byte b) {
-        this.f13827a = b;
-        this.f13828b = c0372gx;
+    public final String mo5543b() {
+        at0 at0Var = this.f41736b;
+        return (at0Var == null || TextUtils.isEmpty(at0Var.getTitle())) ? super.mo5543b() : this.f41736b.getTitle();
     }
 
-    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
-    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
-        byte b = this.f13827a;
-        C0372gx c0372gx = this.f13828b;
-        switch (b) {
-            case 0:
-                c0372gx.f25182J = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                c0372gx.f25187c.invalidate();
-                c0372gx.m9905u();
-                c0372gx.m9903r();
-                break;
-            case 1:
-                c0372gx.f25196x = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                c0372gx.m9893A();
-                c0372gx.m9905u();
-                c0372gx.m9903r();
-                break;
-            default:
-                c0372gx.f25197y = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                if (!c0372gx.f25192n) {
-                    c0372gx.m9893A();
-                }
-                c0372gx.m9905u();
-                c0372gx.m9903r();
-                break;
+    /* renamed from: c */
+    public final void m5544c(C1289k c1289k) {
+        if (c1289k != null) {
+            C1288j c1288j = c1289k.f56451f;
+            c1288j.m6430J();
+            this.f41736b = c1288j.getWebView();
+            this.f41738d = c1288j.getProxy();
+            at0 at0Var = this.f41736b;
+            if (at0Var != null) {
+                at0Var.onPause();
+                this.f41727E = this.f41736b.getTitle();
+                this.f41728F = this.f41736b.getFavicon();
+                this.f41758x = this.f41736b.getUrl();
+                this.f41751q = c1289k.f56457x;
+                this.f41752r = c1289k.f56458y;
+            }
         }
     }
 }

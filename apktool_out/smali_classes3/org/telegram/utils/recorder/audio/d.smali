@@ -1,6 +1,6 @@
 .class public final Lorg/telegram/utils/recorder/audio/d;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
@@ -16,11 +16,11 @@
 
 .field public final d:J
 
-.field public final e:Ld40;
+.field public final e:Lc50;
 
-.field public final f:Lp30;
+.field public final f:Lo40;
 
-.field public final g:Ll30;
+.field public final g:Lk40;
 
 .field public final h:Landroid/os/HandlerThread;
 
@@ -62,7 +62,7 @@
 
 
 # direct methods
-.method public constructor <init>(Ljava/io/File;Ljava/io/File;JJLd40;Lp30;Ll30;)V
+.method public constructor <init>(Ljava/io/File;Ljava/io/File;JJLc50;Lo40;Lk40;)V
     .locals 2
 
     .line 1
@@ -145,15 +145,15 @@
 
     .line 41
     .line 42
-    iput-object p7, p0, Lorg/telegram/utils/recorder/audio/d;->e:Ld40;
+    iput-object p7, p0, Lorg/telegram/utils/recorder/audio/d;->e:Lc50;
 
     .line 43
     .line 44
-    iput-object p8, p0, Lorg/telegram/utils/recorder/audio/d;->f:Lp30;
+    iput-object p8, p0, Lorg/telegram/utils/recorder/audio/d;->f:Lo40;
 
     .line 45
     .line 46
-    iput-object p9, p0, Lorg/telegram/utils/recorder/audio/d;->g:Ll30;
+    iput-object p9, p0, Lorg/telegram/utils/recorder/audio/d;->g:Lk40;
 
     .line 47
     .line 48
@@ -393,7 +393,7 @@
 
     .line 50
     .line 51
-    iget-object v2, p0, Lorg/telegram/utils/recorder/audio/d;->f:Lp30;
+    iget-object v2, p0, Lorg/telegram/utils/recorder/audio/d;->f:Lo40;
 
     .line 52
     .line 53
@@ -405,7 +405,7 @@
 
     .line 56
     .line 57
-    invoke-virtual {v2, v3}, Lp30;->b(Ljava/lang/String;)V
+    invoke-virtual {v2, v3}, Lo40;->b(Ljava/lang/String;)V
 
     .line 58
     .line 59
@@ -527,7 +527,7 @@
     move-result-object v3
 
     .line 118
-    invoke-virtual {v2, v3}, Lp30;->b(Ljava/lang/String;)V
+    invoke-virtual {v2, v3}, Lo40;->b(Ljava/lang/String;)V
 
     .line 119
     .line 120
@@ -553,7 +553,7 @@
 
     .line 130
     .line 131
-    invoke-virtual {p0, v0, p1}, Lorg/telegram/utils/recorder/audio/AudioRecorderNative;->g(Ljava/nio/ByteBuffer;I)I
+    invoke-virtual {p0, p1, v0}, Lorg/telegram/utils/recorder/audio/AudioRecorderNative;->g(ILjava/nio/ByteBuffer;)I
 
     .line 132
     .line 133
@@ -573,7 +573,7 @@
 
     .line 139
     .line 140
-    invoke-static {p0}, Lwdb;->b(Ljava/lang/String;)V
+    invoke-static {p0}, Lt1e;->h(Ljava/lang/String;)V
 
     .line 141
     .line 142
@@ -597,461 +597,451 @@
 
     .line 6
     .line 7
-    if-eqz v2, :cond_0
+    if-nez v2, :cond_9
 
     .line 8
     .line 9
-    return-void
-
-    .line 10
-    :cond_0
     iget-boolean v2, v1, Lorg/telegram/utils/recorder/audio/d;->n:Z
 
+    .line 10
     .line 11
-    .line 12
     const/4 v3, 0x0
 
-    .line 13
-    if-eqz v2, :cond_1
+    .line 12
+    if-eqz v2, :cond_0
 
+    .line 13
     .line 14
-    .line 15
     invoke-virtual {v1, v3}, Lorg/telegram/utils/recorder/audio/d;->f(Ljava/lang/Exception;)V
 
+    .line 15
     .line 16
     .line 17
-    .line 18
     return-void
 
-    .line 19
-    :cond_1
+    .line 18
+    :cond_0
     iget-object v2, v1, Lorg/telegram/utils/recorder/audio/d;->l:Ljava/util/concurrent/ConcurrentLinkedQueue;
 
+    .line 19
     .line 20
-    .line 21
     invoke-virtual {v2}, Ljava/util/concurrent/ConcurrentLinkedQueue;->poll()Ljava/lang/Object;
 
+    .line 21
     .line 22
     .line 23
-    .line 24
     move-result-object v2
 
-    .line 25
+    .line 24
     check-cast v2, Ljava/nio/ByteBuffer;
 
+    .line 25
     .line 26
-    .line 27
-    if-nez v2, :cond_2
+    if-nez v2, :cond_1
 
+    .line 27
     .line 28
-    .line 29
     const/16 v2, 0x780
 
+    .line 29
     .line 30
-    .line 31
     invoke-static {v2}, Ljava/nio/ByteBuffer;->allocateDirect(I)Ljava/nio/ByteBuffer;
 
+    .line 31
     .line 32
     .line 33
-    .line 34
     move-result-object v2
 
-    .line 35
+    .line 34
     invoke-static {}, Ljava/nio/ByteOrder;->nativeOrder()Ljava/nio/ByteOrder;
 
+    .line 35
     .line 36
     .line 37
-    .line 38
     move-result-object v4
 
-    .line 39
+    .line 38
     invoke-virtual {v2, v4}, Ljava/nio/ByteBuffer;->order(Ljava/nio/ByteOrder;)Ljava/nio/ByteBuffer;
 
+    .line 39
     .line 40
     .line 41
-    .line 42
     move-result-object v2
 
-    .line 43
-    :cond_2
+    .line 42
+    :cond_1
     invoke-virtual {v2}, Ljava/nio/ByteBuffer;->clear()Ljava/nio/Buffer;
 
+    .line 43
     .line 44
     .line 45
-    .line 46
     const/4 v4, 0x0
 
-    .line 47
+    .line 46
     :try_start_0
     iget-object v5, v1, Lorg/telegram/utils/recorder/audio/d;->p:Landroid/media/AudioRecord;
 
+    .line 47
     .line 48
-    .line 49
     invoke-virtual {v2}, Ljava/nio/Buffer;->capacity()I
 
+    .line 49
     .line 50
     .line 51
-    .line 52
     move-result v6
 
-    .line 53
+    .line 52
     invoke-virtual {v5, v2, v6}, Landroid/media/AudioRecord;->read(Ljava/nio/ByteBuffer;I)I
 
+    .line 53
     .line 54
     .line 55
-    .line 56
     move-result v5
 
-    .line 57
-    if-lez v5, :cond_7
+    .line 56
+    if-lez v5, :cond_6
 
+    .line 57
     .line 58
-    .line 59
     invoke-virtual {v2, v5}, Ljava/nio/ByteBuffer;->limit(I)Ljava/nio/Buffer;
 
+    .line 59
     .line 60
     .line 61
-    .line 62
-    sget-object v0, Lmwe;->a:Lzjc;
+    sget-object v0, Lboh;->a:Lh9f;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_1
 
+    .line 62
     .line 63
+    if-eqz v0, :cond_2
+
     .line 64
-    if-eqz v0, :cond_3
-
     .line 65
+    if-lez v5, :cond_2
+
     .line 66
-    if-lez v5, :cond_3
-
     .line 67
-    .line 68
-    const/4 v6, 0x2
-
-    .line 69
-    const v7, 0xbb80
-
-    .line 70
-    .line 71
-    .line 72
     :try_start_1
-    invoke-virtual {v0, v2, v5, v7, v6}, Lzjc;->n(Ljava/nio/ByteBuffer;III)V
+    invoke-virtual {v0, v5, v2}, Lh9f;->n(ILjava/nio/ByteBuffer;)V
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 68
+    .line 69
+    .line 70
+    goto :goto_0
+
+    .line 71
+    :catchall_0
+    move-exception v0
+
+    .line 72
+    :try_start_2
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 73
     .line 74
     .line 75
-    goto :goto_0
-
-    .line 76
-    :catchall_0
-    move-exception v0
-
-    .line 77
-    :try_start_2
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
-
-    .line 78
-    .line 79
-    .line 80
-    :cond_3
+    :cond_2
     :goto_0
     div-int/lit8 v0, v5, 0x2
 
-    .line 81
-    .line 82
+    .line 76
+    .line 77
     const-wide/16 v6, 0x0
 
-    .line 83
-    .line 84
+    .line 78
+    .line 79
     move v8, v4
 
-    .line 85
+    .line 80
     :goto_1
     add-int/lit8 v9, v8, 0x1
 
-    .line 86
-    .line 87
-    if-ge v9, v5, :cond_4
+    .line 81
+    .line 82
+    if-ge v9, v5, :cond_3
 
-    .line 88
-    .line 89
+    .line 83
+    .line 84
     invoke-virtual {v2, v8}, Ljava/nio/ByteBuffer;->getShort(I)S
 
-    .line 90
-    .line 91
-    .line 92
+    .line 85
+    .line 86
+    .line 87
     move-result v9
 
-    .line 93
+    .line 88
     int-to-long v9, v9
 
-    .line 94
+    .line 89
     mul-long/2addr v9, v9
 
-    .line 95
+    .line 90
     add-long/2addr v6, v9
 
-    .line 96
+    .line 91
     add-int/lit8 v8, v8, 0x2
 
-    .line 97
-    .line 98
+    .line 92
+    .line 93
     goto :goto_1
 
-    .line 99
-    :cond_4
+    .line 94
+    :cond_3
     iget-wide v8, v1, Lorg/telegram/utils/recorder/audio/d;->q:J
 
-    .line 100
-    .line 101
+    .line 95
+    .line 96
     int-to-long v10, v0
 
-    .line 102
+    .line 97
     add-long/2addr v8, v10
 
-    .line 103
+    .line 98
     iput-wide v8, v1, Lorg/telegram/utils/recorder/audio/d;->q:J
 
+    .line 99
+    .line 100
+    iget-object v5, v1, Lorg/telegram/utils/recorder/audio/d;->m:Ljava/util/concurrent/atomic/AtomicInteger;
+
+    .line 101
+    .line 102
+    invoke-virtual {v5}, Ljava/util/concurrent/atomic/AtomicInteger;->incrementAndGet()I
+
+    .line 103
     .line 104
     .line 105
-    iget-object v5, v1, Lorg/telegram/utils/recorder/audio/d;->m:Ljava/util/concurrent/atomic/AtomicInteger;
+    iget-object v5, v1, Lorg/telegram/utils/recorder/audio/d;->k:Landroid/os/Handler;
 
     .line 106
     .line 107
-    invoke-virtual {v5}, Ljava/util/concurrent/atomic/AtomicInteger;->incrementAndGet()I
+    new-instance v8, Lorg/telegram/utils/recorder/audio/c;
 
     .line 108
     .line 109
-    .line 110
-    iget-object v5, v1, Lorg/telegram/utils/recorder/audio/d;->k:Landroid/os/Handler;
+    invoke-direct {v8, v1, v2, v4}, Lorg/telegram/utils/recorder/audio/c;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
+    .line 110
     .line 111
     .line 112
-    new-instance v8, Lorg/telegram/utils/recorder/audio/c;
+    invoke-virtual {v5, v8}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
     .line 113
     .line 114
-    invoke-direct {v8, v1, v2, v4}, Lorg/telegram/utils/recorder/audio/c;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
-
     .line 115
-    .line 116
-    .line 117
-    invoke-virtual {v5, v8}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
-
-    .line 118
-    .line 119
-    .line 120
     const/4 v4, 0x1
 
-    .line 121
+    .line 116
     invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
 
-    .line 122
-    .line 123
-    .line 124
+    .line 117
+    .line 118
+    .line 119
     move-result-wide v8
 
-    .line 125
+    .line 120
     iget-wide v10, v1, Lorg/telegram/utils/recorder/audio/d;->r:J
 
-    .line 126
-    .line 127
+    .line 121
+    .line 122
     sub-long v10, v8, v10
 
-    .line 128
-    .line 129
+    .line 123
+    .line 124
     const-wide/16 v12, 0x20
 
-    .line 130
-    .line 131
+    .line 125
+    .line 126
     cmp-long v5, v10, v12
 
+    .line 127
+    .line 128
+    if-ltz v5, :cond_5
+
+    .line 129
+    .line 130
+    if-nez v0, :cond_4
+
+    .line 131
     .line 132
-    .line 133
-    if-ltz v5, :cond_6
-
-    .line 134
-    .line 135
-    if-nez v0, :cond_5
-
-    .line 136
-    .line 137
     const-wide/16 v5, 0x0
 
-    .line 138
-    .line 139
+    .line 133
+    .line 134
     :goto_2
     move-wide/from16 v16, v5
 
-    .line 140
-    .line 141
+    .line 135
+    .line 136
     goto :goto_3
 
-    .line 142
-    :cond_5
+    .line 137
+    :cond_4
     long-to-double v5, v6
 
-    .line 143
+    .line 138
     int-to-double v10, v0
 
-    .line 144
+    .line 139
     div-double/2addr v5, v10
 
-    .line 145
+    .line 140
     invoke-static {v5, v6}, Ljava/lang/Math;->sqrt(D)D
+
+    .line 141
+    .line 142
+    .line 143
+    move-result-wide v5
+
+    .line 144
+    goto :goto_2
+
+    .line 145
+    :goto_3
+    iget-object v11, v1, Lorg/telegram/utils/recorder/audio/d;->g:Lk40;
 
     .line 146
     .line 147
-    .line 148
-    move-result-wide v5
-
-    .line 149
-    goto :goto_2
-
-    .line 150
-    :goto_3
-    iget-object v11, v1, Lorg/telegram/utils/recorder/audio/d;->g:Ll30;
-
-    .line 151
-    .line 152
     iget-wide v14, v1, Lorg/telegram/utils/recorder/audio/d;->q:J
 
+    .line 148
+    .line 149
+    iget-object v0, v11, Lk40;->c:Ljava/lang/Object;
+
+    .line 150
+    .line 151
+    check-cast v0, Lf50;
+
+    .line 152
     .line 153
+    iget-object v0, v0, Lf50;->i:Landroid/os/Handler;
+
     .line 154
-    iget-object v0, v11, Ll30;->c:Ljava/lang/Object;
-
     .line 155
+    iget-wide v12, v11, Lk40;->a:J
+
     .line 156
-    check-cast v0, Lg40;
-
     .line 157
+    new-instance v10, Ly40;
+
     .line 158
-    iget-object v0, v0, Lg40;->i:Landroid/os/Handler;
-
     .line 159
-    .line 160
-    iget-wide v12, v11, Ll30;->a:J
+    invoke-direct/range {v10 .. v17}, Ly40;-><init>(Lk40;JJD)V
 
+    .line 160
     .line 161
     .line 162
-    new-instance v10, Lz30;
+    invoke-virtual {v0, v10}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
     .line 163
     .line 164
-    invoke-direct/range {v10 .. v17}, Lz30;-><init>(Ll30;JJD)V
-
     .line 165
+    iput-wide v8, v1, Lorg/telegram/utils/recorder/audio/d;->r:J
+
     .line 166
     .line 167
-    invoke-virtual {v0, v10}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+    :cond_5
+    iget-object v0, v1, Lorg/telegram/utils/recorder/audio/d;->i:Landroid/os/Handler;
 
     .line 168
     .line 169
-    .line 170
-    iput-wide v8, v1, Lorg/telegram/utils/recorder/audio/d;->r:J
+    new-instance v5, Lr10;
 
+    .line 170
     .line 171
+    const/4 v6, 0x3
+
     .line 172
-    :cond_6
-    iget-object v0, v1, Lorg/telegram/utils/recorder/audio/d;->i:Landroid/os/Handler;
+    invoke-direct {v5, v1, v6}, Lr10;-><init>(Lorg/telegram/utils/recorder/audio/d;B)V
 
     .line 173
     .line 174
-    new-instance v5, Lx00;
-
     .line 175
-    .line 176
-    const/4 v6, 0x3
-
-    .line 177
-    invoke-direct {v5, v1, v6}, Lx00;-><init>(Lorg/telegram/utils/recorder/audio/d;B)V
-
-    .line 178
-    .line 179
-    .line 180
     invoke-virtual {v0, v5}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
-    .line 181
-    .line 182
-    .line 183
-    return-void
+    .line 176
+    .line 177
+    .line 178
+    goto :goto_4
 
-    .line 184
-    :cond_7
+    .line 179
+    :cond_6
     new-instance v6, Ljava/lang/IllegalStateException;
 
+    .line 180
+    .line 181
+    new-instance v7, Ljava/lang/StringBuilder;
+
+    .line 182
+    .line 183
+    invoke-direct {v7, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 184
     .line 185
     .line 186
-    new-instance v7, Ljava/lang/StringBuilder;
+    invoke-virtual {v7, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     .line 187
     .line 188
-    invoke-direct {v7, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
     .line 189
-    .line 190
-    .line 191
-    invoke-virtual {v7, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    .line 192
-    .line 193
-    .line 194
     invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    .line 195
-    .line 196
-    .line 197
+    .line 190
+    .line 191
+    .line 192
     move-result-object v0
 
-    .line 198
+    .line 193
     invoke-direct {v6, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
-    .line 199
-    .line 200
-    .line 201
+    .line 194
+    .line 195
+    .line 196
     throw v6
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_1
 
-    .line 202
+    .line 197
     :catchall_1
     move-exception v0
 
+    .line 198
+    if-nez v4, :cond_7
+
+    .line 199
+    .line 200
+    invoke-virtual {v1, v2}, Lorg/telegram/utils/recorder/audio/d;->d(Ljava/nio/ByteBuffer;)V
+
+    .line 201
+    .line 202
     .line 203
-    if-nez v4, :cond_8
+    :cond_7
+    iget-boolean v2, v1, Lorg/telegram/utils/recorder/audio/d;->n:Z
 
     .line 204
     .line 205
-    invoke-virtual {v1, v2}, Lorg/telegram/utils/recorder/audio/d;->d(Ljava/nio/ByteBuffer;)V
+    if-nez v2, :cond_8
 
     .line 206
     .line 207
-    .line 208
-    :cond_8
-    iget-boolean v2, v1, Lorg/telegram/utils/recorder/audio/d;->n:Z
-
-    .line 209
-    .line 210
-    if-nez v2, :cond_9
-
-    .line 211
-    .line 212
     invoke-static {v0}, Lorg/telegram/utils/recorder/audio/d;->a(Ljava/lang/Throwable;)Ljava/lang/Exception;
 
-    .line 213
-    .line 214
-    .line 215
+    .line 208
+    .line 209
+    .line 210
     move-result-object v3
 
-    .line 216
-    :cond_9
+    .line 211
+    :cond_8
     invoke-virtual {v1, v3}, Lorg/telegram/utils/recorder/audio/d;->f(Ljava/lang/Exception;)V
 
-    .line 217
-    .line 218
-    .line 219
+    .line 212
+    .line 213
+    .line 214
+    :cond_9
+    :goto_4
     return-void
 .end method
 
@@ -1103,11 +1093,11 @@
 
     .line 9
     .line 10
-    new-instance v2, Lx00;
+    new-instance v2, Lr10;
 
     .line 11
     .line 12
-    invoke-direct {v2, p0, v0}, Lx00;-><init>(Lorg/telegram/utils/recorder/audio/d;B)V
+    invoke-direct {v2, p0, v0}, Lr10;-><init>(Lorg/telegram/utils/recorder/audio/d;B)V
 
     .line 13
     .line 14
@@ -1152,7 +1142,7 @@
 
     .line 12
     .line 13
-    iget-object v0, p0, Lorg/telegram/utils/recorder/audio/d;->f:Lp30;
+    iget-object v0, p0, Lorg/telegram/utils/recorder/audio/d;->f:Lo40;
 
     .line 14
     .line 15
@@ -1160,7 +1150,7 @@
 
     .line 16
     .line 17
-    invoke-virtual {v0, v1, p1}, Lp30;->a(Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-virtual {v0, v1, p1}, Lo40;->a(Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 18
     .line 19

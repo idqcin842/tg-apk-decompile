@@ -1,19 +1,26 @@
 package p000;
 
-import java.util.ArrayList;
+import java.io.File;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public interface m02 {
-    /* renamed from: A */
-    void mo2213A();
+public final class m02 {
 
-    /* renamed from: T */
-    void mo2214T();
+    /* renamed from: a */
+    public int f42129a;
 
-    /* renamed from: l */
-    void mo2215l(ArrayList arrayList, String str, ArrayList arrayList2, ArrayList arrayList3, boolean z, int i, long j, boolean z2, long j2);
+    /* renamed from: b */
+    public String f42130b;
 
-    /* renamed from: n */
-    void mo2216n(ArrayList arrayList, boolean z, int i, long j);
+    /* renamed from: c */
+    public String f42131c = "";
+
+    /* renamed from: d */
+    public String f42132d = "";
+
+    /* renamed from: e */
+    public String f42133e;
+
+    /* renamed from: f */
+    public File f42134f;
 }

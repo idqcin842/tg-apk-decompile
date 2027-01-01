@@ -1,62 +1,38 @@
-.class public final Lcr;
-.super Lre6;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-
-# instance fields
-.field public final synthetic f:Ldr;
+.class public abstract Lcr;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # direct methods
-.method public constructor <init>(Ldr;)V
+.method public static a(Landroid/widget/ThemedSpinnerAdapter;Landroid/content/res/Resources$Theme;)V
     .locals 1
 
     .line 1
-    iput-object p1, p0, Lcr;->f:Ldr;
+    invoke-interface {p0}, Landroid/widget/ThemedSpinnerAdapter;->getDropDownViewTheme()Landroid/content/res/Resources$Theme;
 
     .line 2
     .line 3
-    const/4 v0, 0x5
-
     .line 4
-    invoke-direct {p0, p1, v0}, Lre6;-><init>(Ljava/lang/Object;B)V
+    move-result-object v0
 
     .line 5
+    invoke-static {v0, p1}, Lj$/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
     .line 6
     .line 7
-    return-void
-.end method
+    .line 8
+    move-result v0
 
+    .line 9
+    if-nez v0, :cond_0
 
-# virtual methods
-.method public final d(I)V
-    .locals 0
+    .line 10
+    .line 11
+    invoke-interface {p0, p1}, Landroid/widget/ThemedSpinnerAdapter;->setDropDownViewTheme(Landroid/content/res/Resources$Theme;)V
 
-    .line 1
-    iget-object p0, p0, Lcr;->f:Ldr;
-
-    .line 2
-    .line 3
-    invoke-static {p0, p1}, Ldr;->e(Ldr;I)V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
-
-.method public final h0(I)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lcr;->f:Ldr;
-
-    .line 2
-    .line 3
-    invoke-static {p0, p1}, Ldr;->d(Ldr;I)V
-
-    .line 4
-    .line 5
-    .line 6
+    .line 12
+    .line 13
+    .line 14
+    :cond_0
     return-void
 .end method

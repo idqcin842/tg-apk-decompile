@@ -1,69 +1,74 @@
 package p000;
 
-import android.app.Activity;
-import org.telegram.messenger.web.R;
-import org.telegram.p006ui.ActionBar.AlertDialog$Builder;
+import android.text.Editable;
+import android.text.TextUtils;
+import android.text.TextWatcher;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final /* synthetic */ class gv9 implements Runnable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class gv9 implements TextWatcher {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f25069a;
+    public final p30 f24097a;
 
     /* renamed from: b */
-    public final /* synthetic */ kv9 f25070b;
+    public final C0935j7 f24098b;
 
     /* renamed from: c */
-    public final /* synthetic */ Activity f25071c;
+    public String f24099c;
 
     /* renamed from: d */
-    public final /* synthetic */ DialogC1536sd f25072d;
+    public boolean f24100d;
 
-    public /* synthetic */ gv9(kv9 kv9Var, Activity activity, DialogC1536sd dialogC1536sd, byte b) {
-        this.f25069a = b;
-        this.f25070b = kv9Var;
-        this.f25071c = activity;
-        this.f25072d = dialogC1536sd;
+    /* renamed from: e */
+    public boolean f24101e;
+
+    public gv9(C0935j7 c0935j7, p30 p30Var) {
+        this.f24097a = p30Var;
+        this.f24098b = c0935j7;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f25069a;
-        DialogC1536sd dialogC1536sd = this.f25072d;
-        Activity activity = this.f25071c;
-        kv9 kv9Var = this.f25070b;
-        switch (b) {
-            case 0:
-                kv9Var.f37841n = false;
-                if (!activity.isFinishing()) {
-                    try {
-                        dialogC1536sd.dismiss();
-                        break;
-                    } catch (Exception e) {
-                        f84.m7252g(e);
-                        return;
-                    }
-                }
-                break;
-            default:
-                if (!activity.isFinishing()) {
-                    kv9Var.f37841n = false;
-                    try {
-                        dialogC1536sd.dismiss();
-                    } catch (Exception e2) {
-                        f84.m7252g(e2);
-                    }
-                    AlertDialog$Builder alertDialog$Builder = new AlertDialog$Builder(activity);
-                    String m24195M0 = s76.m24195M0(R.string.AppName, null);
-                    DialogC1536sd dialogC1536sd2 = alertDialog$Builder.f50649a;
-                    dialogC1536sd2.f66220S = m24195M0;
-                    dialogC1536sd2.f66224U = s76.m24195M0(2131751708, null);
-                    alertDialog$Builder.m18800j(s76.m24195M0(2131747506, null), null);
-                    alertDialog$Builder.m18805o().setCanceledOnTouchOutside(true);
-                    break;
-                }
-                break;
+    /* renamed from: a */
+    public final void m9318a() {
+        this.f24101e = true;
+    }
+
+    @Override // android.text.TextWatcher
+    public final void afterTextChanged(Editable editable) {
+        String obj = editable.toString();
+        boolean isEmpty = TextUtils.isEmpty(this.f24099c);
+        boolean isEmpty2 = TextUtils.isEmpty(obj);
+        if (isEmpty && !isEmpty2) {
+            m9319b(true);
         }
+        this.f24099c = obj;
+        this.f24097a.mo2101l(this.f24098b);
+        if (isEmpty || !isEmpty2 || this.f24101e) {
+            return;
+        }
+        m9319b(false);
+    }
+
+    /* renamed from: b */
+    public final void m9319b(boolean z) {
+        if (this.f24100d != z) {
+            p30 p30Var = this.f24097a;
+            if (p30Var.mo15273c()) {
+                if (z) {
+                    p30Var.mo2100i();
+                } else {
+                    p30Var.mo2099h();
+                }
+                this.f24100d = z;
+            }
+        }
+    }
+
+    @Override // android.text.TextWatcher
+    public final void beforeTextChanged(CharSequence charSequence, int i, int i2, int i3) {
+    }
+
+    @Override // android.text.TextWatcher
+    public final void onTextChanged(CharSequence charSequence, int i, int i2, int i3) {
     }
 }

@@ -1,37 +1,37 @@
 .class public final Lzf7;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final a:I
+.field public a:B
 
-.field public final b:B
+.field public b:Ljava/lang/String;
 
-.field public final c:I
+.field public c:Ljava/lang/String;
 
+.field public d:Ljava/lang/String;
 
-# direct methods
-.method public constructor <init>(III)V
-    .locals 0
+.field public e:Ljava/lang/String;
 
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+.field public f:I
 
-    .line 2
-    .line 3
-    .line 4
-    iput p1, p0, Lzf7;->a:I
+.field public g:I
 
-    .line 5
-    .line 6
-    iput-byte p2, p0, Lzf7;->b:B
+.field public h:I
 
-    .line 7
-    .line 8
-    iput p3, p0, Lzf7;->c:I
+.field public i:I
 
-    .line 9
-    .line 10
-    return-void
-.end method
+.field public j:I
+
+.field public k:I
+
+.field public l:Ljava/lang/String;
+
+.field public m:Ljava/lang/String;
+
+.field public n:I
+
+.field public o:Z
+
+.field public p:Ljava/lang/String;

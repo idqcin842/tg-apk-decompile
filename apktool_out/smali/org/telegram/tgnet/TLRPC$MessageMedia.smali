@@ -1,6 +1,6 @@
 .class public abstract Lorg/telegram/tgnet/TLRPC$MessageMedia;
 .super Lorg/telegram/tgnet/TLObject;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -45,7 +45,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/ArrayList<",
-            "Lorg/telegram/tgnet/TLRPC$MessageExtendedMedia;",
+            "Lw3c;",
             ">;"
         }
     .end annotation
@@ -59,9 +59,9 @@
 
 .field public force_small_media:Z
 
-.field public game:Lorg/telegram/tgnet/TLRPC$TL_game;
+.field public game:Ljpb;
 
-.field public geo:Lorg/telegram/tgnet/TLRPC$GeoPoint;
+.field public geo:Lkpb;
 
 .field public heading:I
 
@@ -75,7 +75,7 @@
 
 .field public nopremium:Z
 
-.field public peer:Lorg/telegram/tgnet/TLRPC$Peer;
+.field public peer:Lu6c;
 
 .field public period:I
 
@@ -131,7 +131,7 @@
 
 .field public voice:Z
 
-.field public webpage:Lorg/telegram/tgnet/TLRPC$WebPage;
+.field public webpage:Lbrc;
 
 
 # direct methods
@@ -694,7 +694,7 @@
     .line 258
     .line 259
     :sswitch_24
-    new-instance v0, Ll07;
+    new-instance v0, Lx17;
 
     .line 260
     .line 261
@@ -707,7 +707,7 @@
 
     .line 265
     :sswitch_25
-    new-instance v0, Lk07;
+    new-instance v0, Lw17;
 
     .line 266
     .line 267
@@ -1521,112 +1521,4 @@
         0x7c3c2609 -> :sswitch_1
         0x7c4414d3 -> :sswitch_0
     .end sparse-switch
-.end method
-
-.method public static TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;Z)Lorg/telegram/tgnet/TLRPC$MessageMedia;
-    .locals 1
-
-    .line 631
-    invoke-interface {p0, p1}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
-
-    move-result v0
-
-    invoke-static {p0, v0, p1}, Lorg/telegram/tgnet/TLRPC$MessageMedia;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$MessageMedia;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-
-# virtual methods
-.method public getDocument()Lorg/telegram/tgnet/TLRPC$Document;
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$MessageMedia;->alt_documents:Ljava/util/ArrayList;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/util/ArrayList;->isEmpty()Z
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
-
-    .line 7
-    if-nez v0, :cond_1
-
-    .line 8
-    .line 9
-    sget v0, Le7c;->t0:I
-
-    .line 10
-    .line 11
-    invoke-static {v0}, Ld97;->s1(I)Ld97;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object v0
-
-    .line 15
-    invoke-virtual {v0}, Ldd0;->getUserConfig()Le7c;
-
-    .line 16
-    .line 17
-    .line 18
-    move-result-object v1
-
-    .line 19
-    invoke-virtual {v1}, Le7c;->p()Z
-
-    .line 20
-    .line 21
-    .line 22
-    move-result v1
-
-    .line 23
-    if-eqz v1, :cond_0
-
-    .line 24
-    .line 25
-    iget-boolean v0, v0, Ld97;->T3:Z
-
-    .line 26
-    .line 27
-    if-nez v0, :cond_1
-
-    .line 28
-    .line 29
-    :cond_0
-    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$MessageMedia;->alt_documents:Ljava/util/ArrayList;
-
-    .line 30
-    .line 31
-    const/4 v0, 0x0
-
-    .line 32
-    invoke-virtual {p0, v0}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 33
-    .line 34
-    .line 35
-    move-result-object p0
-
-    .line 36
-    check-cast p0, Lorg/telegram/tgnet/TLRPC$Document;
-
-    .line 37
-    .line 38
-    return-object p0
-
-    .line 39
-    :cond_1
-    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$MessageMedia;->document:Lorg/telegram/tgnet/TLRPC$Document;
-
-    .line 40
-    .line 41
-    return-object p0
 .end method

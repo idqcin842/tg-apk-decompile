@@ -1,17 +1,29 @@
 package p000;
 
-import android.content.Context;
-import android.content.SharedPreferences;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public abstract class ire {
+
     /* renamed from: a */
-    public static SharedPreferences m12118a(Context context) {
-        Context applicationContext = context.getApplicationContext();
-        if (applicationContext != null) {
-            context = applicationContext;
+    public static final me5 f31110a = new me5(17);
+
+    /* renamed from: a */
+    public static void m12052a(int i, Object obj) {
+        if (obj == null || m12053b(i, obj)) {
+            return;
         }
-        return context.getSharedPreferences("com.google.firebase.messaging", 0);
+        ClassCastException classCastException = new ClassCastException(fk6.m7175o(obj.getClass().getName(), " cannot be cast to ", kx8.m14955m(i, "kotlin.jvm.functions.Function")));
+        xq5.m32174b(classCastException, ire.class.getName());
+        throw classCastException;
+    }
+
+    /* renamed from: b */
+    public static boolean m12053b(int i, Object obj) {
+        if (obj instanceof wp4) {
+            if ((obj instanceof fq4 ? ((fq4) obj).getArity() : obj instanceof fp4 ? 0 : obj instanceof hp4 ? 1 : obj instanceof vp4 ? 2 : obj instanceof xp4 ? 3 : -1) == i) {
+                return true;
+            }
+        }
+        return false;
     }
 }

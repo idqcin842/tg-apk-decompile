@@ -1,37 +1,41 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class k7f extends zef {
-    private static final k7f zzb;
-    private int zzd;
-    private int zze;
+import org.telegram.messenger.voip.VoIPService;
+import org.telegram.tgnet.RequestDelegate;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
 
-    static {
-        k7f k7fVar = new k7f();
-        zzb = k7fVar;
-        zef.m32316e(k7f.class, k7fVar);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final /* synthetic */ class k7f implements RequestDelegate {
+
+    /* renamed from: a */
+    public final /* synthetic */ byte f36406a;
+
+    /* renamed from: b */
+    public final /* synthetic */ VoIPService f36407b;
+
+    /* renamed from: c */
+    public final /* synthetic */ hd7 f36408c;
+
+    public /* synthetic */ k7f(VoIPService voIPService, hd7 hd7Var, byte b) {
+        this.f36406a = b;
+        this.f36407b = voIPService;
+        this.f36408c = hd7Var;
     }
 
-    @Override // p000.zef
-    /* renamed from: h */
-    public final Object mo451h(int i, zef zefVar) {
-        int i2 = i - 1;
-        if (i2 == 0) {
-            return (byte) 1;
+    @Override // org.telegram.tgnet.RequestDelegate
+    public final void run(TLObject tLObject, TLRPC.TL_error tL_error) {
+        byte b = this.f36406a;
+        hd7 hd7Var = this.f36408c;
+        VoIPService voIPService = this.f36407b;
+        switch (b) {
+            case 0:
+                voIPService.lambda$startOutgoingCall$11(hd7Var, tLObject, tL_error);
+                break;
+            default:
+                voIPService.lambda$acceptIncomingCall$100(hd7Var, tLObject, tL_error);
+                break;
         }
-        if (i2 == 2) {
-            return new vgf(zzb, "\u0001\u0001\u0000\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0001᠌\u0000", new Object[]{"zzd", "zze", xc7.f83437r});
-        }
-        if (i2 == 3) {
-            return new k7f();
-        }
-        if (i2 == 4) {
-            return new i9e(zzb);
-        }
-        if (i2 != 5) {
-            return null;
-        }
-        return zzb;
     }
 }

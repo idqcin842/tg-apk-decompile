@@ -1,35 +1,21 @@
 package p000;
 
-import android.animation.Animator;
-import android.animation.AnimatorListenerAdapter;
-import org.telegram.p006ui.Components.Switch;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class vcb extends AnimatorListenerAdapter {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class vcb {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f75730a;
+    public final float f78487a;
 
     /* renamed from: b */
-    public final /* synthetic */ Switch f75731b;
+    public final float f78488b;
 
-    public /* synthetic */ vcb(Switch r1, byte b) {
-        this.f75730a = b;
-        this.f75731b = r1;
-    }
+    /* renamed from: c */
+    public final float f78489c;
 
-    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
-    public final void onAnimationEnd(Animator animator) {
-        byte b = this.f75730a;
-        Switch r1 = this.f75731b;
-        switch (b) {
-            case 0:
-                r1.f52079d = null;
-                break;
-            default:
-                r1.f52080e = null;
-                break;
-        }
+    public vcb(float f, float f2, float f3) {
+        this.f78487a = f;
+        this.f78488b = f2;
+        this.f78489c = f3;
     }
 }

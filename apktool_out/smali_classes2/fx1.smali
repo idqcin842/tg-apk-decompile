@@ -1,6 +1,6 @@
 .class public final Lfx1;
 .super Landroid/animation/AnimatorListenerAdapter;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
@@ -8,11 +8,11 @@
 
 .field public final synthetic b:Z
 
-.field public final synthetic c:Lpx1;
+.field public final synthetic c:Ls70;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lpx1;ZB)V
+.method public synthetic constructor <init>(Ls70;ZB)V
     .locals 0
 
     .line 1
@@ -20,7 +20,7 @@
 
     .line 2
     .line 3
-    iput-object p1, p0, Lfx1;->c:Lpx1;
+    iput-object p1, p0, Lfx1;->c:Ls70;
 
     .line 4
     .line 5
@@ -54,7 +54,7 @@
 
     .line 6
     .line 7
-    iget-object p0, p0, Lfx1;->c:Lpx1;
+    iget-object p0, p0, Lfx1;->c:Ls70;
 
     .line 8
     .line 9
@@ -63,145 +63,157 @@
     .line 10
     .line 11
     .line 12
-    iget-object p0, p0, Lpx1;->e:Lqy1;
+    iget-object p0, p0, Ls70;->e:Ljava/lang/Object;
 
     .line 13
     .line 14
-    iput-boolean v2, p0, Lqy1;->F2:Z
+    check-cast p0, Lny1;
 
     .line 15
     .line 16
-    if-nez v2, :cond_0
+    iput-boolean v2, p0, Lny1;->I2:Z
 
     .line 17
     .line 18
-    iget-object p0, p0, Lqy1;->G2:Lorg/telegram/ui/Components/RadialProgressView;
+    if-nez v2, :cond_0
 
     .line 19
     .line 20
-    invoke-virtual {p0, v1}, Landroid/view/View;->setVisibility(I)V
+    iget-object p0, p0, Lny1;->J2:Lorg/telegram/ui/Components/RadialProgressView;
 
     .line 21
     .line 22
+    invoke-virtual {p0, v1}, Landroid/view/View;->setVisibility(I)V
+
     .line 23
+    .line 24
+    .line 25
     :cond_0
     return-void
 
-    .line 24
-    :pswitch_0
-    iget-object v0, p0, Lpx1;->e:Lqy1;
-
-    .line 25
     .line 26
-    const/4 v3, 0x0
+    :pswitch_0
+    iget-object v0, p0, Ls70;->e:Ljava/lang/Object;
 
     .line 27
-    if-nez v2, :cond_1
-
     .line 28
-    .line 29
-    iget-object v2, v0, Lqy1;->I2:Ltn;
+    check-cast v0, Lny1;
 
+    .line 29
     .line 30
+    const/4 v3, 0x0
+
     .line 31
-    invoke-virtual {v2, v1}, Landroid/view/View;->setVisibility(I)V
+    if-nez v2, :cond_1
 
     .line 32
     .line 33
+    iget-object v2, v0, Lny1;->L2:Loo;
+
     .line 34
-    move v1, v3
-
     .line 35
-    goto :goto_0
-
-    .line 36
-    :cond_1
-    iget-object v2, v0, Lqy1;->B2:Lkx1;
-
-    .line 37
-    .line 38
     invoke-virtual {v2, v1}, Landroid/view/View;->setVisibility(I)V
 
+    .line 36
+    .line 37
+    .line 38
+    move v1, v3
+
     .line 39
+    goto :goto_0
+
     .line 40
+    :cond_1
+    iget-object v2, v0, Lny1;->E2:Lkx1;
+
     .line 41
-    const/high16 v1, 0x42100000    # 36.0f
-
     .line 42
-    .line 43
-    invoke-static {v1}, Lnl;->M(F)I
+    invoke-virtual {v2, v1}, Landroid/view/View;->setVisibility(I)V
 
+    .line 43
     .line 44
     .line 45
-    .line 46
-    move-result v1
+    const/high16 v1, 0x42100000    # 36.0f
 
+    .line 46
     .line 47
-    :goto_0
-    iget-object v2, v0, Lqy1;->G1:Landroid/util/LongSparseArray;
+    invoke-static {v1}, Lgm;->M(F)I
 
     .line 48
     .line 49
-    invoke-virtual {v2}, Landroid/util/LongSparseArray;->size()I
-
     .line 50
-    .line 51
-    .line 52
-    move-result v2
+    move-result v1
 
+    .line 51
+    :goto_0
+    iget-object v2, v0, Lny1;->J1:Landroid/util/LongSparseArray;
+
+    .line 52
     .line 53
-    if-ge v3, v2, :cond_2
+    invoke-virtual {v2}, Landroid/util/LongSparseArray;->size()I
 
     .line 54
     .line 55
-    iget-object v2, v0, Lqy1;->G1:Landroid/util/LongSparseArray;
-
     .line 56
+    move-result v2
+
     .line 57
-    invoke-virtual {v2, v3}, Landroid/util/LongSparseArray;->valueAt(I)Ljava/lang/Object;
+    if-ge v3, v2, :cond_2
 
     .line 58
     .line 59
-    .line 60
-    move-result-object v2
+    iget-object v2, v0, Lny1;->J1:Landroid/util/LongSparseArray;
 
+    .line 60
     .line 61
-    check-cast v2, Llz1;
+    invoke-virtual {v2, v3}, Landroid/util/LongSparseArray;->valueAt(I)Ljava/lang/Object;
 
     .line 62
     .line 63
-    invoke-virtual {v2, v1}, Llz1;->setMeasureOffsetY(I)V
-
     .line 64
+    move-result-object v2
+
     .line 65
+    check-cast v2, Lhz1;
+
     .line 66
+    .line 67
+    invoke-virtual {v2, v1}, Lhz1;->setMeasureOffsetY(I)V
+
+    .line 68
+    .line 69
+    .line 70
     add-int/lit8 v3, v3, 0x1
 
-    .line 67
-    .line 68
+    .line 71
+    .line 72
     goto :goto_0
 
-    .line 69
-    :cond_2
-    iget-object v0, p0, Lpx1;->a:Landroid/animation/ValueAnimator;
-
-    .line 70
-    .line 71
-    if-ne v0, p1, :cond_3
-
-    .line 72
     .line 73
-    const/4 p1, 0x0
+    :cond_2
+    iget-object v0, p0, Ls70;->b:Ljava/lang/Object;
 
     .line 74
-    iput-object p1, p0, Lpx1;->a:Landroid/animation/ValueAnimator;
-
     .line 75
+    check-cast v0, Landroid/animation/ValueAnimator;
+
     .line 76
+    .line 77
+    if-ne v0, p1, :cond_3
+
+    .line 78
+    .line 79
+    const/4 p1, 0x0
+
+    .line 80
+    iput-object p1, p0, Ls70;->b:Ljava/lang/Object;
+
+    .line 81
+    .line 82
     :cond_3
     return-void
 
-    .line 77
+    .line 83
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_0
@@ -230,126 +242,130 @@
 
     .line 10
     :pswitch_0
-    iget-object p1, p0, Lfx1;->c:Lpx1;
+    iget-object p1, p0, Lfx1;->c:Ls70;
 
     .line 11
     .line 12
-    iget-object p1, p1, Lpx1;->e:Lqy1;
+    iget-object p1, p1, Ls70;->e:Ljava/lang/Object;
 
     .line 13
     .line 14
-    const/4 v0, 0x0
+    check-cast p1, Lny1;
 
     .line 15
-    const/4 v1, 0x0
-
     .line 16
-    iget-boolean p0, p0, Lfx1;->b:Z
+    const/4 v0, 0x0
 
     .line 17
+    const/4 v1, 0x0
+
     .line 18
-    if-eqz p0, :cond_0
+    iget-boolean p0, p0, Lfx1;->b:Z
 
     .line 19
     .line 20
-    iget-object p0, p1, Lqy1;->I2:Ltn;
+    if-eqz p0, :cond_0
 
     .line 21
     .line 22
-    invoke-virtual {p0, v0}, Landroid/view/View;->setAlpha(F)V
+    iget-object p0, p1, Lny1;->L2:Loo;
 
     .line 23
     .line 24
-    .line 25
-    iget-object p0, p1, Lqy1;->I2:Ltn;
+    invoke-virtual {p0, v0}, Landroid/view/View;->setAlpha(F)V
 
+    .line 25
     .line 26
     .line 27
-    invoke-virtual {p0, v1}, Landroid/view/View;->setVisibility(I)V
+    iget-object p0, p1, Lny1;->L2:Loo;
 
     .line 28
     .line 29
-    .line 30
-    const/high16 p0, 0x42100000    # 36.0f
+    invoke-virtual {p0, v1}, Landroid/view/View;->setVisibility(I)V
 
+    .line 30
     .line 31
     .line 32
-    invoke-static {p0}, Lnl;->M(F)I
+    const/high16 p0, 0x42100000    # 36.0f
 
     .line 33
     .line 34
+    invoke-static {p0}, Lgm;->M(F)I
+
     .line 35
+    .line 36
+    .line 37
     move-result p0
 
-    .line 36
-    :goto_0
-    iget-object v0, p1, Lqy1;->G1:Landroid/util/LongSparseArray;
-
-    .line 37
     .line 38
-    invoke-virtual {v0}, Landroid/util/LongSparseArray;->size()I
+    :goto_0
+    iget-object v0, p1, Lny1;->J1:Landroid/util/LongSparseArray;
 
     .line 39
     .line 40
+    invoke-virtual {v0}, Landroid/util/LongSparseArray;->size()I
+
     .line 41
+    .line 42
+    .line 43
     move-result v0
 
-    .line 42
-    if-ge v1, v0, :cond_1
-
-    .line 43
     .line 44
-    iget-object v0, p1, Lqy1;->G1:Landroid/util/LongSparseArray;
+    if-ge v1, v0, :cond_1
 
     .line 45
     .line 46
-    invoke-virtual {v0, v1}, Landroid/util/LongSparseArray;->valueAt(I)Ljava/lang/Object;
+    iget-object v0, p1, Lny1;->J1:Landroid/util/LongSparseArray;
 
     .line 47
     .line 48
+    invoke-virtual {v0, v1}, Landroid/util/LongSparseArray;->valueAt(I)Ljava/lang/Object;
+
     .line 49
+    .line 50
+    .line 51
     move-result-object v0
 
-    .line 50
-    check-cast v0, Llz1;
-
-    .line 51
     .line 52
-    invoke-virtual {v0, p0}, Llz1;->setMeasureOffsetY(I)V
+    check-cast v0, Lhz1;
 
     .line 53
     .line 54
-    .line 55
-    add-int/lit8 v1, v1, 0x1
+    invoke-virtual {v0, p0}, Lhz1;->setMeasureOffsetY(I)V
 
+    .line 55
     .line 56
     .line 57
-    goto :goto_0
+    add-int/lit8 v1, v1, 0x1
 
     .line 58
-    :cond_0
-    iget-object p0, p1, Lqy1;->B2:Lkx1;
-
     .line 59
+    goto :goto_0
+
     .line 60
-    invoke-virtual {p0, v0}, Landroid/view/View;->setAlpha(F)V
+    :cond_0
+    iget-object p0, p1, Lny1;->E2:Lkx1;
 
     .line 61
     .line 62
-    .line 63
-    iget-object p0, p1, Lqy1;->B2:Lkx1;
+    invoke-virtual {p0, v0}, Landroid/view/View;->setAlpha(F)V
 
+    .line 63
     .line 64
     .line 65
-    invoke-virtual {p0, v1}, Landroid/view/View;->setVisibility(I)V
+    iget-object p0, p1, Lny1;->E2:Lkx1;
 
     .line 66
     .line 67
+    invoke-virtual {p0, v1}, Landroid/view/View;->setVisibility(I)V
+
     .line 68
+    .line 69
+    .line 70
     :cond_1
     return-void
 
-    .line 69
+    .line 71
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_0

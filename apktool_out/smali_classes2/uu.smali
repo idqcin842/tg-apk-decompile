@@ -1,211 +1,190 @@
-.class public final Luu;
-.super Lh25;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final synthetic Luu;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Llwe;
 
 
 # instance fields
-.field public final synthetic S:Lzu;
+.field public final synthetic a:Lorg/telegram/ui/l;
+
+.field public final synthetic b:Ljava/lang/String;
+
+.field public final synthetic c:[Z
+
+.field public final synthetic d:Lzu;
 
 
 # direct methods
-.method public constructor <init>(Lzu;)V
+.method public synthetic constructor <init>(Lorg/telegram/ui/l;Ljava/lang/String;[ZLzu;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Luu;->S:Lzu;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    const/4 p1, 0x1
-
     .line 4
-    invoke-direct {p0, p1}, Lh25;-><init>(Z)V
+    iput-object p1, p0, Luu;->a:Lorg/telegram/ui/l;
 
     .line 5
     .line 6
+    iput-object p2, p0, Luu;->b:Ljava/lang/String;
+
     .line 7
+    .line 8
+    iput-object p3, p0, Luu;->c:[Z
+
+    .line 9
+    .line 10
+    iput-object p4, p0, Luu;->d:Lzu;
+
+    .line 11
+    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public final x0()Z
-    .locals 0
+.method public final run()Ljava/lang/Object;
+    .locals 13
 
     .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    return p0
-.end method
-
-.method public final z1(I)Z
-    .locals 7
-
-    .line 1
-    iget-object p0, p0, Luu;->S:Lzu;
+    iget-object v0, p0, Luu;->b:Ljava/lang/String;
 
     .line 2
     .line 3
-    iget-object v0, p0, Lzu;->s:Lorg/telegram/tgnet/tl/TL_iv$pageBlockCollage;
+    invoke-static {v0}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
 
     .line 4
     .line 5
-    iget-object v0, v0, Lorg/telegram/tgnet/tl/TL_iv$pageBlockCollage;->items:Ljava/util/ArrayList;
-
     .line 6
+    move-result-object v1
+
     .line 7
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+    const/4 v2, 0x0
 
     .line 8
+    iget-object v3, p0, Luu;->c:[Z
+
     .line 9
     .line 10
-    move-result v1
+    invoke-static {v1, v2, v3}, Lby0;->g(Landroid/net/Uri;Z[Z)Z
 
     .line 11
-    sub-int/2addr v1, p1
-
     .line 12
-    const/4 p1, 0x1
-
     .line 13
-    sub-int/2addr v1, p1
+    move-result v1
 
     .line 14
-    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    if-nez v1, :cond_0
 
     .line 15
     .line 16
-    .line 17
-    move-result-object v0
+    sget-object p0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
 
+    .line 17
     .line 18
-    check-cast v0, Lorg/telegram/tgnet/TLObject;
+    return-object p0
 
     .line 19
+    :cond_0
+    iget-object v1, p0, Luu;->a:Lorg/telegram/ui/l;
+
     .line 20
-    iget-object p0, p0, Lzu;->w:Lyu;
-
     .line 21
+    iget-object v7, p0, Luu;->d:Lzu;
+
     .line 22
-    iget-object v1, p0, Lyu;->b:Ljava/util/HashMap;
-
     .line 23
-    .line 24
-    invoke-virtual {v1, v0}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    if-eqz v7, :cond_1
 
+    .line 24
     .line 25
+    new-instance p0, Lhc2;
+
     .line 26
     .line 27
-    move-result-object v0
+    const/16 v2, 0x1b
 
     .line 28
-    check-cast v0, Lo07;
-
     .line 29
-    .line 30
-    iget-byte v1, v0, Lo07;->a:B
+    invoke-direct {p0, v1, v7, v2}, Lhc2;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
+    .line 30
     .line 31
     .line 32
-    iget-byte v2, v0, Lo07;->b:B
+    iput-object p0, v7, Lay0;->c:Ljava/lang/Runnable;
 
     .line 33
     .line 34
-    const/4 v3, 0x0
+    goto :goto_0
 
     .line 35
-    if-eq v1, v2, :cond_1
+    :cond_1
+    iget-object p0, v1, Lorg/telegram/ui/l;->O:Lwx;
 
     .line 36
     .line 37
-    iget-byte v1, v0, Lo07;->c:B
+    if-eqz p0, :cond_2
 
     .line 38
     .line 39
-    iget-byte v2, v0, Lo07;->d:B
+    const/4 v2, 0x1
 
     .line 40
-    .line 41
-    if-ne v1, v2, :cond_1
+    invoke-virtual {p0, v2}, Lwx;->a(Z)V
 
+    .line 41
     .line 42
     .line 43
-    if-eqz v1, :cond_1
+    :cond_2
+    :goto_0
+    iget-object v2, v1, Lorg/telegram/ui/l;->P:Landroid/app/Activity;
 
     .line 44
     .line 45
-    iget-object v1, p0, Lyu;->a:Ljava/util/ArrayList;
+    invoke-static {v0}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
 
     .line 46
     .line 47
-    invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
-
     .line 48
+    move-result-object v3
+
     .line 49
+    const/4 v11, 0x0
+
     .line 50
-    move-result v1
+    const/4 v12, 0x0
 
     .line 51
-    move v2, v3
+    const/4 v4, 0x1
 
     .line 52
-    :goto_0
-    if-ge v2, v1, :cond_1
+    const/4 v5, 0x1
 
     .line 53
+    const/4 v6, 0x0
+
     .line 54
-    iget-object v4, p0, Lyu;->a:Ljava/util/ArrayList;
+    const/4 v8, 0x0
 
     .line 55
+    const/4 v9, 0x1
+
     .line 56
-    invoke-virtual {v4, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    const/4 v10, 0x1
 
     .line 57
+    invoke-static/range {v2 .. v12}, Lby0;->t(Landroid/content/Context;Landroid/net/Uri;ZZZLay0;Ljava/lang/String;ZZZZ)V
+
     .line 58
     .line 59
-    move-result-object v4
-
     .line 60
-    check-cast v4, Lo07;
+    sget-object p0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
 
     .line 61
     .line 62
-    if-eq v4, v0, :cond_0
-
-    .line 63
-    .line 64
-    iget-byte v5, v4, Lo07;->c:B
-
-    .line 65
-    .line 66
-    iget-byte v6, v0, Lo07;->c:B
-
-    .line 67
-    .line 68
-    if-gt v5, v6, :cond_0
-
-    .line 69
-    .line 70
-    iget-byte v4, v4, Lo07;->d:B
-
-    .line 71
-    .line 72
-    if-lt v4, v6, :cond_0
-
-    .line 73
-    .line 74
-    return p1
-
-    .line 75
-    :cond_0
-    add-int/lit8 v2, v2, 0x1
-
-    .line 76
-    .line 77
-    goto :goto_0
-
-    .line 78
-    :cond_1
-    return v3
+    return-object p0
 .end method

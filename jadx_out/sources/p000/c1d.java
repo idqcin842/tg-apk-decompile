@@ -1,45 +1,35 @@
 package p000;
 
-import p003j$.util.Objects;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class c1d extends b1d {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class c1d extends TLObject {
+    public ArrayList<kjb> chats;
+    public ArrayList<Integer> dates;
+    public ArrayList<ioc> users;
 
-    /* renamed from: s */
-    public static final c1d f7456s = new c1d(new Object[0]);
-
-    /* renamed from: r */
-    public final transient Object[] f7457r;
-
-    public c1d(Object[] objArr) {
-        super((byte) 0);
-        this.f7457r = objArr;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.inactiveChats";
     }
 
-    @Override // java.util.List
-    public final Object get(int i) {
-        bye.m3369a(i, 0);
-        Object obj = this.f7457r[i];
-        Objects.requireNonNull(obj);
-        return obj;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.dates = Vector.deserializeInt(inputSerializedData, z);
+        this.chats = Vector.deserialize(inputSerializedData, new wod((byte) 24), z);
+        this.users = Vector.deserialize(inputSerializedData, new wod((byte) 17), z);
     }
 
-    @Override // p000.b1d, p000.y0d
-    /* renamed from: h */
-    public final int mo2115h(Object[] objArr) {
-        System.arraycopy(this.f7457r, 0, objArr, 0, 0);
-        return 0;
-    }
-
-    @Override // p000.y0d
-    /* renamed from: k */
-    public final Object[] mo109k() {
-        return this.f7457r;
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
-    public final int size() {
-        return 0;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1456996667);
+        Vector.serializeInt(outputSerializedData, this.dates);
+        Vector.serialize(outputSerializedData, this.chats);
+        Vector.serialize(outputSerializedData, this.users);
     }
 }

@@ -1,715 +1,960 @@
-.class public final synthetic Lc71;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Ljava/lang/Runnable;
+.class public final Lc71;
+.super Landroid/widget/FrameLayout;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
+.field public final a:Lu7f;
 
-.field public final synthetic b:Lk71;
+.field public final b:Lx61;
+
+.field public final c:Landroid/widget/TextView;
+
+.field public final d:Landroid/widget/TextView;
+
+.field public final e:Landroid/widget/ImageView;
+
+.field public final f:La71;
+
+.field public h:Lioc;
+
+.field public n:Z
+
+.field public r:J
 
 
 # direct methods
-.method public synthetic constructor <init>(Lk71;B)V
-    .locals 0
+.method public constructor <init>(Lorg/telegram/ui/LaunchActivity;)V
+    .locals 18
 
     .line 1
-    iput-byte p2, p0, Lc71;->a:B
+    move-object/from16 v0, p0
 
     .line 2
     .line 3
-    iput-object p1, p0, Lc71;->b:Lk71;
+    invoke-direct/range {p0 .. p1}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;)V
 
     .line 4
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
     .line 6
-    .line 7
-    .line 8
-    return-void
-.end method
-
-
-# virtual methods
-.method public final run()V
-    .locals 6
-
-    .line 1
-    iget-byte v0, p0, Lc71;->a:B
-
-    .line 2
-    .line 3
-    const/4 v1, 0x1
-
-    .line 4
-    const/4 v2, 0x0
-
-    .line 5
-    const/4 v3, 0x0
-
-    .line 6
-    const/4 v4, 0x0
+    const/4 v1, 0x0
 
     .line 7
-    iget-object p0, p0, Lc71;->b:Lk71;
+    iput-boolean v1, v0, Lc71;->n:Z
 
     .line 8
     .line 9
-    packed-switch v0, :pswitch_data_0
+    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
 
     .line 10
     .line 11
     .line 12
-    iget-object v0, p0, Lk71;->h:Landroid/widget/TextView;
+    move-result-wide v1
 
     .line 13
-    .line 14
-    invoke-virtual {v0}, Landroid/view/View;->getTag()Ljava/lang/Object;
+    iput-wide v1, v0, Lc71;->r:J
 
+    .line 14
     .line 15
+    const v1, -0xe4e0dd
+
     .line 16
     .line 17
-    move-result-object v0
-
     .line 18
-    if-eqz v0, :cond_0
+    invoke-virtual {v0, v1}, Landroid/view/View;->setBackgroundColor(I)V
 
     .line 19
     .line 20
-    iget-object v0, p0, Lk71;->h:Landroid/widget/TextView;
-
     .line 21
-    .line 22
-    invoke-virtual {v0, v3}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
+    new-instance v1, Lu7f;
 
+    .line 22
     .line 23
+    const/4 v5, 0x0
+
     .line 24
+    const/4 v6, 0x0
+
     .line 25
-    iget-object p0, p0, Lk71;->h:Landroid/widget/TextView;
+    const/4 v3, 0x0
 
     .line 26
+    const/4 v4, 0x1
+
     .line 27
-    invoke-virtual {p0}, Landroid/view/View;->animate()Landroid/view/ViewPropertyAnimator;
+    move-object/from16 v2, p1
 
     .line 28
     .line 29
+    invoke-direct/range {v1 .. v6}, Lu7f;-><init>(Landroid/content/Context;ZZZZ)V
+
     .line 30
-    move-result-object p0
-
     .line 31
-    const-wide/16 v0, 0xc8
-
     .line 32
-    .line 33
-    invoke-virtual {p0, v0, v1}, Landroid/view/ViewPropertyAnimator;->setDuration(J)Landroid/view/ViewPropertyAnimator;
+    iput-object v1, v0, Lc71;->a:Lu7f;
 
+    .line 33
     .line 34
+    sget-object v3, Lorg/webrtc/RendererCommon$ScalingType;->SCALE_ASPECT_FIT:Lorg/webrtc/RendererCommon$ScalingType;
+
     .line 35
     .line 36
-    move-result-object p0
+    iget-object v4, v1, Lu7f;->d:Lt7f;
 
     .line 37
-    invoke-virtual {p0, v2}, Landroid/view/ViewPropertyAnimator;->alpha(F)Landroid/view/ViewPropertyAnimator;
-
     .line 38
+    invoke-virtual {v4, v3}, Lz6e;->setScalingType(Lorg/webrtc/RendererCommon$ScalingType;)V
+
     .line 39
     .line 40
-    move-result-object p0
-
     .line 41
-    sget-object v0, Ld03;->f:Ld03;
+    const/4 v3, 0x1
 
     .line 42
-    .line 43
-    invoke-virtual {p0, v0}, Landroid/view/ViewPropertyAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)Landroid/view/ViewPropertyAnimator;
+    invoke-virtual {v4, v3}, Lz6e;->setEnableHardwareScaler(Z)V
 
+    .line 43
     .line 44
     .line 45
+    invoke-virtual {v4, v3}, Lz6e;->setRotateTextureWithScreen(Z)V
+
     .line 46
-    move-result-object p0
-
     .line 47
-    invoke-virtual {p0}, Landroid/view/ViewPropertyAnimator;->start()V
-
     .line 48
+    iput-byte v3, v1, Lu7f;->e0:B
+
     .line 49
     .line 50
-    :cond_0
-    return-void
+    invoke-static {}, Lorg/telegram/messenger/voip/VideoCapturerDevice;->getEglBase()Lorg/webrtc/EglBase;
 
     .line 51
-    :pswitch_0
-    new-instance v0, Lil4;
-
     .line 52
     .line 53
-    const/16 v1, 0x1b
+    move-result-object v5
 
     .line 54
-    .line 55
-    invoke-direct {v0, v1}, Lil4;-><init>(B)V
+    invoke-interface {v5}, Lorg/webrtc/EglBase;->getEglBaseContext()Lorg/webrtc/EglBase$Context;
 
+    .line 55
     .line 56
     .line 57
+    move-result-object v5
+
     .line 58
-    iput-object v0, p0, Lk71;->W:Lil4;
+    const/4 v6, 0x0
 
     .line 59
-    .line 60
-    sget-object v0, Lorg/telegram/messenger/a;->b:Landroid/content/Context;
+    invoke-virtual {v4, v5, v6}, Lz6e;->b(Lorg/webrtc/EglBase$Context;Lorg/webrtc/RendererCommon$RendererEvents;)V
 
+    .line 60
     .line 61
     .line 62
-    new-instance v1, Llse;
+    const/16 v4, 0x8
 
     .line 63
     .line 64
-    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+    iget-object v5, v1, Lu7f;->h:Landroid/view/View;
 
     .line 65
     .line 66
+    if-eqz v5, :cond_0
+
     .line 67
-    const/16 v2, 0x100
-
     .line 68
-    .line 69
-    iput v2, v1, Llse;->a:I
+    invoke-virtual {v5, v4}, Landroid/view/View;->setVisibility(I)V
 
+    .line 69
     .line 70
     .line 71
-    new-instance v2, Lncd;
+    :cond_0
+    const/high16 v5, -0x40800000    # -1.0f
 
     .line 72
     .line 73
-    invoke-direct {v2, v0, v1}, Lncd;-><init>(Landroid/content/Context;Llse;)V
+    const/4 v6, -0x1
 
     .line 74
+    invoke-static {v5, v6}, Lzch;->c(FI)Landroid/widget/FrameLayout$LayoutParams;
+
     .line 75
     .line 76
-    new-instance v0, Lnc0;
-
     .line 77
+    move-result-object v7
+
     .line 78
-    invoke-direct {v0, v2}, Lnc0;-><init>(Lncd;)V
+    invoke-virtual {v0, v1, v7}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
     .line 79
     .line 80
     .line 81
-    iput-object v0, p0, Lk71;->X:Lnc0;
+    new-instance v1, Lx61;
 
     .line 82
     .line 83
-    return-void
+    invoke-direct {v1, v2}, Lx61;-><init>(Landroid/content/Context;)V
 
     .line 84
-    :pswitch_1
-    invoke-virtual {p0}, Lk71;->d0()V
-
     .line 85
     .line 86
-    .line 87
-    return-void
+    iput-object v1, v0, Lc71;->b:Lx61;
 
+    .line 87
     .line 88
-    :pswitch_2
-    iget-object v0, p0, Lk71;->O:Lj71;
+    invoke-static {v5, v6}, Lzch;->c(FI)Landroid/widget/FrameLayout$LayoutParams;
 
     .line 89
     .line 90
-    if-eqz v0, :cond_1
-
     .line 91
+    move-result-object v7
+
     .line 92
-    iget-object v1, p0, Lk71;->T:Ljava/lang/String;
+    invoke-virtual {v0, v1, v7}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
     .line 93
     .line 94
-    invoke-interface {v0, v1}, Lj71;->r(Ljava/lang/String;)V
-
     .line 95
+    new-instance v1, Landroid/widget/TextView;
+
     .line 96
     .line 97
-    :cond_1
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->finishFragment()V
+    invoke-direct {v1, v2}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
 
     .line 98
     .line 99
     .line 100
-    return-void
+    iput-object v1, v0, Lc71;->c:Landroid/widget/TextView;
 
     .line 101
-    :pswitch_3
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->finishFragment()V
-
     .line 102
+    invoke-virtual {v1, v6}, Landroid/widget/TextView;->setTextColor(I)V
+
     .line 103
     .line 104
-    return-void
-
     .line 105
-    :pswitch_4
-    iget-object v0, p0, Lk71;->d:Lorg/telegram/messenger/camera/CameraView;
+    const/high16 v7, 0x41500000    # 13.0f
 
     .line 106
     .line 107
-    if-eqz v0, :cond_2
+    invoke-virtual {v1, v3, v7}, Landroid/widget/TextView;->setTextSize(IF)V
 
     .line 108
     .line 109
-    invoke-virtual {v0}, Lorg/telegram/messenger/camera/CameraView;->getTextureView()Landroid/view/TextureView;
-
     .line 110
+    invoke-virtual {v1}, Landroid/widget/TextView;->setSingleLine()V
+
     .line 111
     .line 112
-    move-result-object v0
-
     .line 113
-    invoke-virtual {v0}, Landroid/view/TextureView;->getBitmap()Landroid/graphics/Bitmap;
+    sget-object v7, Landroid/text/TextUtils$TruncateAt;->END:Landroid/text/TextUtils$TruncateAt;
 
     .line 114
     .line 115
+    invoke-virtual {v1, v7}, Landroid/widget/TextView;->setEllipsize(Landroid/text/TextUtils$TruncateAt;)V
+
     .line 116
-    move-result-object v0
-
     .line 117
-    invoke-virtual {p0, v0}, Lk71;->h0(Landroid/graphics/Bitmap;)V
-
     .line 118
+    invoke-virtual {v1, v3}, Landroid/widget/TextView;->setGravity(I)V
+
     .line 119
     .line 120
-    :cond_2
-    return-void
-
     .line 121
-    :pswitch_5
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->isFinishing()Z
+    const/high16 v7, 0x40000000    # 2.0f
 
     .line 122
     .line 123
+    invoke-static {v7}, Lgm;->M(F)I
+
     .line 124
-    move-result v0
-
     .line 125
-    if-nez v0, :cond_3
-
     .line 126
+    move-result v8
+
     .line 127
-    iput-object v3, p0, Lk71;->T:Ljava/lang/String;
+    int-to-float v8, v8
 
     .line 128
+    const/4 v9, 0x0
+
     .line 129
-    iput-boolean v4, p0, Lk71;->P:Z
+    const/high16 v10, -0x80000000
 
     .line 130
     .line 131
-    iget-object v0, p0, Lk71;->f0:Lm1;
+    invoke-virtual {v1, v8, v9, v9, v10}, Landroid/widget/TextView;->setShadowLayer(FFFI)V
 
     .line 132
     .line 133
-    invoke-virtual {v0}, Lm1;->run()V
-
     .line 134
+    const/high16 v16, 0x41400000    # 12.0f
+
     .line 135
     .line 136
-    iget-boolean v0, p0, Lk71;->P:Z
+    const/high16 v17, 0x41000000    # 8.0f
 
     .line 137
     .line 138
-    if-nez v0, :cond_3
+    const/4 v11, -0x1
 
     .line 139
+    const/high16 v12, -0x40000000    # -2.0f
+
     .line 140
-    new-instance v0, Lc71;
-
     .line 141
-    .line 142
-    invoke-direct {v0, p0, v1}, Lc71;-><init>(Lk71;B)V
+    const/16 v13, 0x51
 
+    .line 142
     .line 143
+    const/high16 v14, 0x41400000    # 12.0f
+
     .line 144
     .line 145
-    const-wide/16 v1, 0x1f4
+    const/4 v15, 0x0
 
     .line 146
-    .line 147
-    invoke-static {v0, v1, v2}, Lnl;->f3(Ljava/lang/Runnable;J)V
+    invoke-static/range {v11 .. v17}, Lzch;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
 
+    .line 147
     .line 148
     .line 149
+    move-result-object v8
+
     .line 150
-    :cond_3
-    return-void
+    invoke-virtual {v0, v1, v8}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
     .line 151
-    :pswitch_6
-    iget v0, p0, Lk71;->a0:F
-
     .line 152
     .line 153
-    iget-boolean v3, p0, Lk71;->P:Z
+    new-instance v1, Landroid/widget/TextView;
 
     .line 154
     .line 155
-    const/high16 v5, 0x3f800000    # 1.0f
+    invoke-direct {v1, v2}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
 
     .line 156
     .line 157
-    if-eqz v3, :cond_4
-
     .line 158
-    .line 159
-    move v2, v5
+    iput-object v1, v0, Lc71;->d:Landroid/widget/TextView;
 
+    .line 159
     .line 160
-    :cond_4
-    iput v2, p0, Lk71;->b0:F
+    const v8, -0x4c000001
 
     .line 161
     .line 162
-    cmpl-float v0, v0, v2
-
     .line 163
-    .line 164
-    if-eqz v0, :cond_8
+    invoke-virtual {v1, v8}, Landroid/widget/TextView;->setTextColor(I)V
 
+    .line 164
     .line 165
     .line 166
-    iget-object v0, p0, Lk71;->Z:Landroid/animation/ValueAnimator;
+    const/high16 v8, 0x41300000    # 11.0f
 
     .line 167
     .line 168
-    if-eqz v0, :cond_5
+    invoke-virtual {v1, v3, v8}, Landroid/widget/TextView;->setTextSize(IF)V
 
     .line 169
     .line 170
-    invoke-virtual {v0}, Landroid/animation/ValueAnimator;->cancel()V
-
     .line 171
+    invoke-virtual {v1}, Landroid/widget/TextView;->setSingleLine()V
+
     .line 172
     .line 173
-    :cond_5
-    iget v0, p0, Lk71;->a0:F
-
     .line 174
-    .line 175
-    iget v2, p0, Lk71;->b0:F
+    invoke-virtual {v1, v3}, Landroid/widget/TextView;->setGravity(I)V
 
+    .line 175
     .line 176
     .line 177
-    const/4 v3, 0x2
+    invoke-static {v7}, Lgm;->M(F)I
 
     .line 178
-    new-array v3, v3, [F
-
     .line 179
     .line 180
-    aput v0, v3, v4
+    move-result v3
 
     .line 181
+    int-to-float v3, v3
+
     .line 182
-    aput v2, v3, v1
+    invoke-virtual {v1, v3, v9, v9, v10}, Landroid/widget/TextView;->setShadowLayer(FFFI)V
 
     .line 183
     .line 184
-    invoke-static {v3}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
-
     .line 185
+    invoke-virtual {v1, v4}, Landroid/view/View;->setVisibility(I)V
+
     .line 186
     .line 187
-    move-result-object v0
-
     .line 188
-    iput-object v0, p0, Lk71;->Z:Landroid/animation/ValueAnimator;
+    const/high16 v16, 0x42000000    # 32.0f
 
     .line 189
     .line 190
-    new-instance v1, Ld71;
+    const/16 v17, 0x0
 
     .line 191
     .line 192
-    invoke-direct {v1, p0, v4}, Ld71;-><init>(Lk71;B)V
+    const/16 v13, 0x31
 
     .line 193
     .line 194
-    .line 195
-    invoke-virtual {v0, v1}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
+    const/high16 v14, 0x42000000    # 32.0f
 
+    .line 195
     .line 196
+    const/high16 v15, 0x41000000    # 8.0f
+
     .line 197
     .line 198
-    iget-object v0, p0, Lk71;->Z:Landroid/animation/ValueAnimator;
+    invoke-static/range {v11 .. v17}, Lzch;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
 
     .line 199
     .line 200
-    iget v1, p0, Lk71;->a0:F
-
     .line 201
+    move-result-object v3
+
     .line 202
-    iget v2, p0, Lk71;->b0:F
+    invoke-virtual {v0, v1, v3}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
     .line 203
     .line 204
-    sub-float/2addr v1, v2
-
     .line 205
-    invoke-static {v1}, Ljava/lang/Math;->abs(F)F
+    new-instance v1, La71;
 
     .line 206
     .line 207
+    invoke-direct {v1, v2}, La71;-><init>(Lorg/telegram/ui/LaunchActivity;)V
+
     .line 208
-    move-result v1
-
     .line 209
-    const/high16 v2, 0x43960000    # 300.0f
-
     .line 210
-    .line 211
-    mul-float/2addr v1, v2
+    iput-object v1, v0, Lc71;->f:La71;
 
+    .line 211
     .line 212
-    float-to-long v1, v1
+    invoke-static {v5, v6}, Lzch;->c(FI)Landroid/widget/FrameLayout$LayoutParams;
 
     .line 213
-    invoke-virtual {v0, v1, v2}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
-
     .line 214
     .line 215
+    move-result-object v3
+
     .line 216
-    iget-object v0, p0, Lk71;->Z:Landroid/animation/ValueAnimator;
+    invoke-virtual {v0, v1, v3}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
     .line 217
     .line 218
-    sget-object v1, Ld03;->f:Ld03;
-
     .line 219
-    .line 220
-    invoke-virtual {v0, v1}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
+    invoke-virtual {v1}, La71;->a()V
 
+    .line 220
     .line 221
     .line 222
+    new-instance v1, Landroid/widget/ImageView;
+
     .line 223
-    iget-object v0, p0, Lk71;->Z:Landroid/animation/ValueAnimator;
-
     .line 224
-    .line 225
-    invoke-virtual {v0}, Landroid/animation/ValueAnimator;->start()V
+    invoke-direct {v1, v2}, Landroid/widget/ImageView;-><init>(Landroid/content/Context;)V
 
+    .line 225
     .line 226
     .line 227
+    iput-object v1, v0, Lc71;->e:Landroid/widget/ImageView;
+
     .line 228
-    iget-object v0, p0, Lk71;->c0:Ldma;
-
     .line 229
+    sget-object v2, Landroid/widget/ImageView$ScaleType;->CENTER:Landroid/widget/ImageView$ScaleType;
+
     .line 230
-    if-eqz v0, :cond_6
-
     .line 231
-    .line 232
-    invoke-virtual {v0}, Ldma;->d()V
+    invoke-virtual {v1, v2}, Landroid/widget/ImageView;->setScaleType(Landroid/widget/ImageView$ScaleType;)V
 
+    .line 232
     .line 233
     .line 234
-    .line 235
-    :cond_6
-    new-instance v0, Ldma;
+    invoke-virtual {v1, v6}, Landroid/widget/ImageView;->setColorFilter(I)V
 
+    .line 235
     .line 236
     .line 237
-    new-instance v1, Ljg4;
+    const/high16 v2, 0x41e00000    # 28.0f
 
     .line 238
     .line 239
-    iget-boolean v2, p0, Lk71;->P:Z
+    invoke-static {v2}, Lgm;->M(F)I
 
     .line 240
     .line 241
-    iget v3, p0, Lk71;->d0:F
-
     .line 242
+    move-result v2
+
     .line 243
-    if-nez v2, :cond_7
+    const/high16 v3, 0x66000000
 
     .line 244
     .line 245
-    sub-float v3, v5, v3
+    invoke-static {v2, v3}, Lw7e;->I(II)Landroid/graphics/drawable/ShapeDrawable;
 
     .line 246
     .line 247
-    :cond_7
-    const/high16 v2, 0x43fa0000    # 500.0f
-
     .line 248
+    move-result-object v2
+
     .line 249
-    mul-float/2addr v3, v2
+    invoke-virtual {v1, v2}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
 
     .line 250
-    invoke-direct {v1, v3}, Ljg4;-><init>(F)V
-
     .line 251
     .line 252
+    const/4 v8, 0x0
+
     .line 253
-    invoke-direct {v0, v1}, Ldma;-><init>(Ljg4;)V
+    const/16 v3, 0x1c
 
     .line 254
     .line 255
+    const/high16 v4, 0x41e00000    # 28.0f
+
     .line 256
-    iput-object v0, p0, Lk71;->c0:Ldma;
-
     .line 257
+    const/16 v5, 0x33
+
     .line 258
-    new-instance v1, Le71;
-
     .line 259
-    .line 260
-    invoke-direct {v1, p0, v4}, Le71;-><init>(Lk71;B)V
+    const/high16 v6, 0x40c00000    # 6.0f
 
+    .line 260
     .line 261
+    const/high16 v7, 0x40c00000    # 6.0f
+
     .line 262
     .line 263
-    invoke-virtual {v0, v1}, Ldma;->b(Lao3;)V
+    invoke-static/range {v3 .. v9}, Lzch;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
 
     .line 264
     .line 265
     .line 266
-    iget-object v0, p0, Lk71;->c0:Ldma;
+    move-result-object v2
 
     .line 267
-    .line 268
-    new-instance v1, Lema;
+    invoke-virtual {v0, v1, v2}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
+    .line 268
     .line 269
     .line 270
-    invoke-direct {v1, v2}, Lema;-><init>(F)V
+    return-void
+.end method
 
-    .line 271
-    .line 272
-    .line 273
-    iput-object v1, v0, Ldma;->m:Lema;
+.method public static a(Lorg/telegram/messenger/voip/VoIPService;)Z
+    .locals 1
 
-    .line 274
-    .line 275
-    iget-object v0, p0, Lk71;->c0:Ldma;
+    .line 1
+    if-eqz p0, :cond_0
 
-    .line 276
-    .line 277
-    iget-object v0, v0, Ldma;->m:Lema;
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lorg/telegram/messenger/voip/VoIPService;->getRemoteVideoState()I
 
-    .line 278
-    .line 279
-    invoke-virtual {v0, v5}, Lema;->a(F)V
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
 
-    .line 280
-    .line 281
-    .line 282
-    iget-object v0, p0, Lk71;->c0:Ldma;
+    .line 7
+    const/4 v0, 0x2
 
-    .line 283
-    .line 284
-    iget-object v0, v0, Ldma;->m:Lema;
+    .line 8
+    if-ne p0, v0, :cond_0
 
-    .line 285
-    .line 286
-    invoke-virtual {v0, v2}, Lema;->b(F)V
+    .line 9
+    .line 10
+    const/4 p0, 0x1
 
-    .line 287
-    .line 288
-    .line 289
-    iget-object p0, p0, Lk71;->c0:Ldma;
+    .line 11
+    return p0
 
-    .line 290
-    .line 291
-    invoke-virtual {p0}, Ldma;->h()V
+    .line 12
+    :cond_0
+    const/4 p0, 0x0
 
-    .line 292
-    .line 293
-    .line 294
-    :cond_8
+    .line 13
+    return p0
+.end method
+
+
+# virtual methods
+.method public final b()V
+    .locals 11
+
+    .line 1
+    invoke-static {}, Lorg/telegram/messenger/voip/VoIPService;->getSharedInstance()Lorg/telegram/messenger/voip/VoIPService;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    if-nez v0, :cond_0
+
+    .line 6
+    .line 7
     return-void
 
-    .line 295
-    :pswitch_7
-    iget-object v0, p0, Lk71;->d:Lorg/telegram/messenger/camera/CameraView;
+    .line 8
+    :cond_0
+    invoke-virtual {v0}, Lorg/telegram/messenger/voip/VoIPService;->getUser()Lioc;
 
-    .line 296
-    .line 297
-    if-eqz v0, :cond_9
-
-    .line 298
-    .line 299
-    invoke-virtual {v0}, Lorg/telegram/messenger/camera/CameraView;->getCameraSession()Lorg/telegram/messenger/camera/CameraSessionWrapper;
-
-    .line 300
-    .line 301
-    .line 302
-    move-result-object v0
-
-    .line 303
-    if-eqz v0, :cond_9
-
-    .line 304
-    .line 305
-    invoke-static {}, Lorg/telegram/messenger/camera/CameraController;->getInstance()Lorg/telegram/messenger/camera/CameraController;
-
-    .line 306
-    .line 307
-    .line 308
-    move-result-object v0
-
-    .line 309
-    iget-object v1, p0, Lk71;->d:Lorg/telegram/messenger/camera/CameraView;
-
-    .line 310
-    .line 311
-    invoke-virtual {v1}, Lorg/telegram/messenger/camera/CameraView;->getCameraSession()Lorg/telegram/messenger/camera/CameraSessionWrapper;
-
-    .line 312
-    .line 313
-    .line 314
+    .line 9
+    .line 10
+    .line 11
     move-result-object v1
 
-    .line 315
-    invoke-virtual {v0, v1}, Lorg/telegram/messenger/camera/CameraController;->stopPreview(Ljava/lang/Object;)V
+    .line 12
+    iget-object v2, p0, Lc71;->c:Landroid/widget/TextView;
 
-    .line 316
-    .line 317
-    .line 318
-    :cond_9
-    new-instance v0, Lc71;
+    .line 13
+    .line 14
+    iget-object v3, p0, Lc71;->b:Lx61;
 
-    .line 319
-    .line 320
+    .line 15
+    .line 16
+    if-eqz v1, :cond_1
+
+    .line 17
+    .line 18
+    iget-object v4, p0, Lc71;->h:Lioc;
+
+    .line 19
+    .line 20
+    if-eq v1, v4, :cond_1
+
+    .line 21
+    .line 22
+    iput-object v1, p0, Lc71;->h:Lioc;
+
+    .line 23
+    .line 24
+    invoke-virtual {v0}, Lorg/telegram/messenger/voip/VoIPService;->getAccount()I
+
+    .line 25
+    .line 26
+    .line 27
+    invoke-virtual {v3, v1}, Lx61;->a(Lorg/telegram/tgnet/TLObject;)V
+
+    .line 28
+    .line 29
+    .line 30
+    invoke-static {v1}, Leve;->r(Lioc;)Ljava/lang/String;
+
+    .line 31
+    .line 32
+    .line 33
+    move-result-object v1
+
+    .line 34
+    invoke-virtual {v2, v1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    .line 35
+    .line 36
+    .line 37
+    :cond_1
+    invoke-static {v0}, Lc71;->a(Lorg/telegram/messenger/voip/VoIPService;)Z
+
+    .line 38
+    .line 39
+    .line 40
+    move-result v1
+
+    .line 41
+    const/4 v4, 0x1
+
+    .line 42
+    iget-object v5, p0, Lc71;->a:Lu7f;
+
+    .line 43
+    .line 44
+    const/4 v6, 0x0
+
+    .line 45
+    if-eqz v1, :cond_2
+
+    .line 46
+    .line 47
+    iget-object v7, v5, Lu7f;->d:Lt7f;
+
+    .line 48
+    .line 49
+    iget-object v7, v7, Lz6e;->c:Ly6e;
+
+    .line 50
+    .line 51
+    iget-boolean v7, v7, Ly6e;->S:Z
+
+    .line 52
+    .line 53
+    if-nez v7, :cond_2
+
+    .line 54
+    .line 55
+    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
+
+    .line 56
+    .line 57
+    .line 58
+    move-result-wide v7
+
+    .line 59
+    iget-wide v9, p0, Lc71;->r:J
+
+    .line 60
+    .line 61
+    sub-long/2addr v7, v9
+
+    .line 62
+    const-wide/16 v9, 0x4b0
+
+    .line 63
+    .line 64
+    cmp-long v7, v7, v9
+
+    .line 65
+    .line 66
+    if-gez v7, :cond_2
+
+    .line 67
+    .line 68
+    move v7, v4
+
+    .line 69
+    goto :goto_0
+
+    .line 70
+    :cond_2
+    move v7, v6
+
+    .line 71
+    :goto_0
+    if-eqz v1, :cond_3
+
+    .line 72
+    .line 73
+    iget-object v1, v5, Lu7f;->d:Lt7f;
+
+    .line 74
+    .line 75
+    iget-object v1, v1, Lz6e;->c:Ly6e;
+
+    .line 76
+    .line 77
+    iget-boolean v1, v1, Ly6e;->S:Z
+
+    .line 78
+    .line 79
+    if-nez v1, :cond_4
+
+    .line 80
+    .line 81
+    if-nez v7, :cond_4
+
+    .line 82
+    .line 83
+    :cond_3
+    move v4, v6
+
+    .line 84
+    :cond_4
+    iget-boolean v1, p0, Lc71;->n:Z
+
+    .line 85
+    .line 86
+    const/16 v5, 0x8
+
+    .line 87
+    .line 88
+    if-eq v1, v4, :cond_7
+
+    .line 89
+    .line 90
+    iput-boolean v4, p0, Lc71;->n:Z
+
+    .line 91
+    .line 92
+    if-eqz v4, :cond_5
+
+    .line 93
+    .line 94
+    move v1, v5
+
+    .line 95
+    goto :goto_1
+
+    .line 96
+    :cond_5
+    move v1, v6
+
+    .line 97
+    :goto_1
+    invoke-virtual {v3, v1}, Landroid/view/View;->setVisibility(I)V
+
+    .line 98
+    .line 99
+    .line 100
+    if-eqz v4, :cond_6
+
+    .line 101
+    .line 102
+    move v1, v5
+
+    .line 103
+    goto :goto_2
+
+    .line 104
+    :cond_6
+    move v1, v6
+
+    .line 105
+    :goto_2
+    invoke-virtual {v2, v1}, Landroid/view/View;->setVisibility(I)V
+
+    .line 106
+    .line 107
+    .line 108
+    :cond_7
+    invoke-virtual {v0}, Lorg/telegram/messenger/voip/VoIPService;->isMicMute()Z
+
+    .line 109
+    .line 110
+    .line 111
+    move-result v1
+
+    .line 112
+    if-eqz v1, :cond_8
+
+    .line 113
+    .line 114
+    const v1, 0x7f0806bf
+
+    .line 115
+    .line 116
+    .line 117
+    goto :goto_3
+
+    .line 118
+    :cond_8
+    const v1, 0x7f0806c3
+
+    .line 119
+    .line 120
+    .line 121
+    :goto_3
+    iget-object v2, p0, Lc71;->e:Landroid/widget/ImageView;
+
+    .line 122
+    .line 123
+    invoke-virtual {v2, v1}, Landroid/widget/ImageView;->setImageResource(I)V
+
+    .line 124
+    .line 125
+    .line 126
+    iget-object v1, p0, Lc71;->f:La71;
+
+    .line 127
+    .line 128
+    invoke-virtual {v1}, La71;->c()V
+
+    .line 129
+    .line 130
+    .line 131
+    invoke-virtual {v0}, Lorg/telegram/messenger/voip/VoIPService;->getCallState()I
+
+    .line 132
+    .line 133
+    .line 134
+    move-result v0
+
+    .line 135
     const/4 v1, 0x5
 
-    .line 321
-    invoke-direct {v0, p0, v1}, Lc71;-><init>(Lk71;B)V
+    .line 136
+    const/4 v2, 0x0
 
-    .line 322
-    .line 323
-    .line 324
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    .line 137
+    iget-object p0, p0, Lc71;->d:Landroid/widget/TextView;
 
-    .line 325
-    .line 326
-    .line 327
+    .line 138
+    .line 139
+    if-ne v0, v1, :cond_9
+
+    .line 140
+    .line 141
+    const v0, 0x7f0fcfa7
+
+    .line 142
+    .line 143
+    .line 144
+    invoke-static {v0, v2}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
+
+    .line 145
+    .line 146
+    .line 147
+    move-result-object v0
+
+    .line 148
+    invoke-virtual {p0, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    .line 149
+    .line 150
+    .line 151
+    invoke-virtual {p0, v6}, Landroid/view/View;->setVisibility(I)V
+
+    .line 152
+    .line 153
+    .line 154
     return-void
 
-    .line 328
-    nop
+    .line 155
+    :cond_9
+    const/4 v1, 0x3
 
-    .line 329
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_7
-        :pswitch_6
-        :pswitch_5
-        :pswitch_4
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    .line 156
+    if-eq v0, v1, :cond_a
+
+    .line 157
+    .line 158
+    const v0, 0x7f0fd04d
+
+    .line 159
+    .line 160
+    .line 161
+    invoke-static {v0, v2}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
+
+    .line 162
+    .line 163
+    .line 164
+    move-result-object v0
+
+    .line 165
+    invoke-virtual {p0, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    .line 166
+    .line 167
+    .line 168
+    invoke-virtual {p0, v6}, Landroid/view/View;->setVisibility(I)V
+
+    .line 169
+    .line 170
+    .line 171
+    return-void
+
+    .line 172
+    :cond_a
+    invoke-virtual {p0, v5}, Landroid/view/View;->setVisibility(I)V
+
+    .line 173
+    .line 174
+    .line 175
+    return-void
 .end method

@@ -1,6 +1,6 @@
 .class public final Ljbe;
 .super La4;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
@@ -16,9 +16,9 @@
 
 
 # instance fields
-.field public final a:I
+.field public a:J
 
-.field public final b:Lrpd;
+.field public b:J
 
 
 # direct methods
@@ -26,15 +26,15 @@
     .locals 2
 
     .line 1
-    new-instance v0, Lxyd;
+    new-instance v0, Lh7h;
 
     .line 2
     .line 3
-    const/16 v1, 0x11
+    const/16 v1, 0x17
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Lxyd;-><init>(B)V
+    invoke-direct {v0, v1}, Lh7h;-><init>(B)V
 
     .line 6
     .line 7
@@ -46,80 +46,66 @@
     return-void
 .end method
 
-.method public constructor <init>(ILrpd;)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput p1, p0, Ljbe;->a:I
-
-    .line 5
-    .line 6
-    iput-object p2, p0, Ljbe;->b:Lrpd;
-
-    .line 7
-    .line 8
-    return-void
-.end method
-
 
 # virtual methods
 .method public final writeToParcel(Landroid/os/Parcel;I)V
-    .locals 3
+    .locals 4
 
     .line 1
-    const/16 v0, 0x4f45
+    const/16 p2, 0x4f45
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, Lwse;->r(Landroid/os/Parcel;I)I
+    invoke-static {p1, p2}, Lkjh;->r(Landroid/os/Parcel;I)I
 
     .line 4
     .line 5
     .line 6
-    move-result v0
+    move-result p2
 
     .line 7
-    const/4 v1, 0x4
+    iget-wide v0, p0, Ljbe;->a:J
 
     .line 8
+    .line 9
     const/4 v2, 0x2
 
-    .line 9
-    invoke-static {p1, v2, v1}, Lwse;->q(Landroid/os/Parcel;II)V
-
     .line 10
+    const/16 v3, 0x8
+
     .line 11
     .line 12
-    iget v1, p0, Ljbe;->a:I
+    invoke-static {p1, v2, v3}, Lkjh;->q(Landroid/os/Parcel;II)V
 
     .line 13
     .line 14
-    invoke-virtual {p1, v1}, Landroid/os/Parcel;->writeInt(I)V
-
     .line 15
+    invoke-virtual {p1, v0, v1}, Landroid/os/Parcel;->writeLong(J)V
+
     .line 16
     .line 17
-    const/4 v1, 0x3
-
     .line 18
-    iget-object p0, p0, Ljbe;->b:Lrpd;
+    iget-wide v0, p0, Ljbe;->b:J
 
     .line 19
     .line 20
-    invoke-static {p1, v1, p0, p2}, Lwse;->k(Landroid/os/Parcel;ILandroid/os/Parcelable;I)V
+    const/4 p0, 0x3
 
     .line 21
+    invoke-static {p1, p0, v3}, Lkjh;->q(Landroid/os/Parcel;II)V
+
     .line 22
     .line 23
-    invoke-static {p1, v0}, Lwse;->s(Landroid/os/Parcel;I)V
-
     .line 24
+    invoke-virtual {p1, v0, v1}, Landroid/os/Parcel;->writeLong(J)V
+
     .line 25
     .line 26
+    .line 27
+    invoke-static {p1, p2}, Lkjh;->s(Landroid/os/Parcel;I)V
+
+    .line 28
+    .line 29
+    .line 30
     return-void
 .end method

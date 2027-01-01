@@ -1,6 +1,6 @@
 .class public Lorg/telegram/messenger/voip/VoIPService$RequestedParticipant;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -17,13 +17,13 @@
 # instance fields
 .field public audioSsrc:I
 
-.field public participant:Lorg/telegram/tgnet/TLRPC$GroupCallParticipant;
+.field public participant:Lupb;
 
 .field public userId:J
 
 
 # direct methods
-.method public constructor <init>(Lorg/telegram/tgnet/TLRPC$GroupCallParticipant;I)V
+.method public constructor <init>(Lupb;I)V
     .locals 0
 
     .line 1
@@ -32,7 +32,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lorg/telegram/messenger/voip/VoIPService$RequestedParticipant;->participant:Lorg/telegram/tgnet/TLRPC$GroupCallParticipant;
+    iput-object p1, p0, Lorg/telegram/messenger/voip/VoIPService$RequestedParticipant;->participant:Lupb;
 
     .line 5
     .line 6
@@ -52,11 +52,11 @@
 
     .line 13
     :cond_0
-    iget-object p1, p1, Lorg/telegram/tgnet/TLRPC$GroupCallParticipant;->peer:Lorg/telegram/tgnet/TLRPC$Peer;
+    iget-object p1, p1, Lupb;->peer:Lu6c;
 
     .line 14
     .line 15
-    invoke-static {p1}, Lib3;->n(Lorg/telegram/tgnet/TLRPC$Peer;)J
+    invoke-static {p1}, Luc3;->n(Lu6c;)J
 
     .line 16
     .line 17

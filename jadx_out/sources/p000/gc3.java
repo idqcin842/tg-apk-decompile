@@ -1,44 +1,36 @@
 package p000;
 
-import android.content.DialogInterface;
+import android.view.animation.Interpolator;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class gc3 implements DialogInterface.OnDismissListener {
+public final class gc3 implements Interpolator {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f22065a;
+    public final /* synthetic */ byte f21743a;
 
-    /* renamed from: b */
-    public final /* synthetic */ gf3 f22066b;
-
-    public /* synthetic */ gc3(gf3 gf3Var, byte b) {
-        this.f22065a = b;
-        this.f22066b = gf3Var;
+    public /* synthetic */ gc3(byte b) {
+        this.f21743a = b;
     }
 
-    @Override // android.content.DialogInterface.OnDismissListener
-    public final void onDismiss(DialogInterface dialogInterface) {
-        byte b = this.f22065a;
-        gf3 gf3Var = this.f22066b;
-        switch (b) {
+    @Override // android.animation.TimeInterpolator
+    public final float getInterpolation(float f) {
+        switch (this.f21743a) {
             case 0:
-                gf3Var.m9190X3();
-                break;
-            case 1:
-                if (gf3Var.f22489Y3 != null) {
-                    gf3Var.getMessagesController().m5427w4(0L, gf3Var.f22489Y3);
-                    gf3Var.f22489Y3 = null;
-                    gf3Var.m9221h5();
-                    break;
+                if (f < 0.33f) {
+                    return (f / 0.33f) * 0.1f;
                 }
-                break;
+                float f2 = f - 0.33f;
+                return f2 < 0.33f ? lbb.m15379x(f2, 0.34f, 0.15f, 0.1f) : (((f2 - 0.34f) / 0.33f) * 0.05f) - 0.05f;
+            case 1:
+                return f * f * f * f * f;
             case 2:
-                gf3Var.m9272z3(true);
-                break;
+            case 3:
             default:
-                gf3Var.m9272z3(true);
-                break;
+                float f3 = f - 1.0f;
+                return (f3 * f3 * f3 * f3 * f3) + 1.0f;
+            case 4:
+                return (float) Math.pow(f, 2.0d);
         }
     }
 }

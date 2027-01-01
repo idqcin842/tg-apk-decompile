@@ -1,6 +1,6 @@
 .class public abstract Landroidx/car/app/media/IMediaPlaybackHost$Stub;
 .super Landroid/os/Binder;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Landroidx/car/app/media/IMediaPlaybackHost;
@@ -181,7 +181,7 @@
 
     .line 30
     :cond_2
-    sget-object p1, Le01;->CREATOR:Landroid/os/Parcelable$Creator;
+    sget-object p1, Lu01;->CREATOR:Landroid/os/Parcelable$Creator;
 
     .line 31
     .line 32
@@ -213,11 +213,11 @@
 
     .line 44
     :goto_0
-    check-cast p1, Le01;
+    check-cast p1, Lu01;
 
     .line 45
     .line 46
-    invoke-interface {p0, p1}, Landroidx/car/app/media/IMediaPlaybackHost;->registerMediaSessionToken(Le01;)V
+    invoke-interface {p0, p1}, Landroidx/car/app/media/IMediaPlaybackHost;->registerMediaSessionToken(Lu01;)V
 
     .line 47
     .line 48

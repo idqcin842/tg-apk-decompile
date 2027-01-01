@@ -1,11 +1,27 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public interface j93 {
-    /* renamed from: a */
-    sk3 mo12869a(long j, qob qobVar, wu2 wu2Var);
+public final class j93 extends AbstractC0254dq {
 
-    /* renamed from: b */
-    void mo12870b(long j, u71 u71Var);
+    /* renamed from: c */
+    public final /* synthetic */ byte f33648c;
+
+    @Override // p000.AbstractC0254dq
+    /* renamed from: h */
+    public final int mo5181h(int i, int i2) {
+        switch (this.f33648c) {
+            case 1:
+                return i % i2;
+            default:
+                return super.mo5181h(i, i2);
+        }
+    }
+
+    @Override // p000.AbstractC0254dq
+    /* renamed from: i */
+    public final int mo1621i(int i) {
+        byte b = this.f33648c;
+        return 1;
+    }
 }

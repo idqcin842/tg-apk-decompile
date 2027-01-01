@@ -1,29 +1,36 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class fx7 implements ju2 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class fx7 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ ok1 f19970a;
+    public final /* synthetic */ byte f19535a;
 
-    public fx7(ok1 ok1Var) {
-        this.f19970a = ok1Var;
+    /* renamed from: b */
+    public final /* synthetic */ ix7 f19536b;
+
+    public /* synthetic */ fx7(ix7 ix7Var, byte b) {
+        this.f19535a = b;
+        this.f19536b = ix7Var;
     }
 
-    @Override // p000.ju2
-    public final wu2 getContext() {
-        return dy3.f13886a;
-    }
-
-    @Override // p000.ju2
-    public final void resumeWith(Object obj) {
-        boolean z = obj instanceof hb9;
-        ok1 ok1Var = this.f19970a;
-        if (z) {
-            ok1Var.mo1633a(null, ((hb9) obj).f26481a);
-        } else {
-            ok1Var.mo1633a(obj, null);
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f19535a;
+        ix7 ix7Var = this.f19536b;
+        switch (b) {
+            case 0:
+                ix7Var.f31516c = null;
+                tg7 tg7Var = ix7Var.f31514a;
+                if (tg7Var != null) {
+                    tg7Var.m27822F();
+                    break;
+                }
+                break;
+            default:
+                ix7Var.m12167b();
+                break;
         }
     }
 }

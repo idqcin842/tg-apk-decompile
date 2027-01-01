@@ -1,46 +1,119 @@
-.class public abstract Lv0f;
+.class public final synthetic Lv0f;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic a:B
+
+.field public final synthetic b:Lorg/telegram/messenger/video/VideoPlayerHolderBase;
 
 
 # direct methods
-.method public static a(Ljava/lang/Object;Ljava/lang/Object;)Z
-    .locals 2
+.method public synthetic constructor <init>(Lorg/telegram/messenger/video/VideoPlayerHolderBase;B)V
+    .locals 0
 
     .line 1
-    const/4 v0, 0x1
+    iput-byte p2, p0, Lv0f;->a:B
 
     .line 2
-    if-eq p0, p1, :cond_1
-
     .line 3
-    .line 4
-    const/4 v1, 0x0
+    iput-object p1, p0, Lv0f;->b:Lorg/telegram/messenger/video/VideoPlayerHolderBase;
 
+    .line 4
     .line 5
-    if-eqz p0, :cond_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 6
     .line 7
-    invoke-virtual {p0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
-
     .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 1
+
+    .line 1
+    iget-byte v0, p0, Lv0f;->a:B
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Lv0f;->b:Lorg/telegram/messenger/video/VideoPlayerHolderBase;
+
+    .line 4
+    .line 5
+    packed-switch v0, :pswitch_data_0
+
+    .line 6
+    .line 7
+    .line 8
+    invoke-static {p0}, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->f(Lorg/telegram/messenger/video/VideoPlayerHolderBase;)V
+
     .line 9
     .line 10
-    move-result p0
-
     .line 11
-    if-eqz p0, :cond_0
+    return-void
 
     .line 12
+    :pswitch_0
+    invoke-static {p0}, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->a(Lorg/telegram/messenger/video/VideoPlayerHolderBase;)V
+
     .line 13
-    return v0
-
     .line 14
-    :cond_0
-    return v1
-
     .line 15
-    :cond_1
-    return v0
+    return-void
+
+    .line 16
+    :pswitch_1
+    invoke-static {p0}, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->g(Lorg/telegram/messenger/video/VideoPlayerHolderBase;)V
+
+    .line 17
+    .line 18
+    .line 19
+    return-void
+
+    .line 20
+    :pswitch_2
+    invoke-static {p0}, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->h(Lorg/telegram/messenger/video/VideoPlayerHolderBase;)V
+
+    .line 21
+    .line 22
+    .line 23
+    return-void
+
+    .line 24
+    :pswitch_3
+    invoke-static {p0}, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->j(Lorg/telegram/messenger/video/VideoPlayerHolderBase;)V
+
+    .line 25
+    .line 26
+    .line 27
+    return-void
+
+    .line 28
+    :pswitch_4
+    invoke-static {p0}, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->k(Lorg/telegram/messenger/video/VideoPlayerHolderBase;)V
+
+    .line 29
+    .line 30
+    .line 31
+    return-void
+
+    .line 32
+    nop
+
+    .line 33
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

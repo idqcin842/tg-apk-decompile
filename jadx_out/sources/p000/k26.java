@@ -1,184 +1,135 @@
 package p000;
 
-import android.graphics.CornerPathEffect;
-import android.graphics.Path;
-import android.os.Build;
-import android.text.Layout;
+import android.view.View;
+import android.widget.TextView;
+import java.util.ArrayList;
+import java.util.HashSet;
+import java.util.Iterator;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
+import org.telegram.p006ui.ActionBar.AlertDialog$Builder;
+import org.telegram.p006ui.PremiumPreviewFragment;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public class k26 extends tu2 {
+public final /* synthetic */ class k26 implements View.OnClickListener {
 
-    /* renamed from: w */
-    public static CornerPathEffect f35656w;
+    /* renamed from: a */
+    public final /* synthetic */ byte f35890a;
 
-    /* renamed from: x */
-    public static int f35657x;
+    /* renamed from: b */
+    public final /* synthetic */ z26 f35891b;
 
-    /* renamed from: h */
-    public Layout f35658h;
-
-    /* renamed from: i */
-    public int f35659i;
-
-    /* renamed from: k */
-    public float f35661k;
-
-    /* renamed from: l */
-    public float f35662l;
-
-    /* renamed from: m */
-    public final boolean f35663m;
-
-    /* renamed from: o */
-    public int f35665o;
-
-    /* renamed from: p */
-    public int f35666p;
-
-    /* renamed from: q */
-    public float f35667q;
-
-    /* renamed from: r */
-    public float f35668r;
-
-    /* renamed from: t */
-    public float f35670t;
-
-    /* renamed from: v */
-    public float f35672v;
-
-    /* renamed from: j */
-    public float f35660j = -1.0f;
-
-    /* renamed from: n */
-    public boolean f35664n = true;
-
-    /* renamed from: s */
-    public float f35669s = Float.MAX_VALUE;
-
-    /* renamed from: u */
-    public float f35671u = Float.MAX_VALUE;
-
-    public k26(boolean z) {
-        this.f35663m = z;
-        this.f71535c = false;
+    public /* synthetic */ k26(z26 z26Var, byte b) {
+        this.f35890a = b;
+        this.f35891b = z26Var;
     }
 
-    /* renamed from: c */
-    public static CornerPathEffect m13707c() {
-        if (f35656w == null || f35657x != AbstractC1097nl.m16645M(5.0f)) {
-            int m16645M = AbstractC1097nl.m16645M(5.0f);
-            f35657x = m16645M;
-            f35656w = new CornerPathEffect(m16645M);
-        }
-        return f35656w;
-    }
-
-    @Override // p000.tu2, android.graphics.Path
-    public final void addRect(float f, float f2, float f3, float f4, Path.Direction direction) {
-        Layout layout = this.f35658h;
-        if (layout == null) {
-            m13710f(f, f2, f3, f4, direction);
-            return;
-        }
-        try {
-            float f5 = this.f35662l;
-            float f6 = f2 + f5;
-            float f7 = f4 + f5;
-            float f8 = this.f35660j;
-            if (f8 == -1.0f) {
-                this.f35660j = f6;
-            } else if (f8 != f6) {
-                this.f35660j = f6;
-                this.f35659i++;
-            }
-            float lineRight = layout.getLineRight(this.f35659i);
-            float lineLeft = this.f35658h.getLineLeft(this.f35659i);
-            if (f < lineRight) {
-                if (f > lineLeft || f3 > lineLeft) {
-                    if (f3 > lineRight) {
-                        f3 = lineRight;
+    @Override // android.view.View.OnClickListener
+    public final void onClick(View view) {
+        byte b = this.f35890a;
+        z26 z26Var = this.f35891b;
+        switch (b) {
+            case 0:
+                AbstractC0361gm.m8900g(z26Var.m33428X0());
+                z26Var.dismiss();
+                break;
+            case 1:
+                p26 p26Var = z26Var.f92010y2;
+                if (!p26Var.f1838w) {
+                    p26Var.f1840y.performClick();
+                    break;
+                } else {
+                    p26Var.f1836r.performClick();
+                    break;
+                }
+            case 2:
+                p26 p26Var2 = z26Var.f92010y2;
+                if (!p26Var2.f1838w) {
+                    p26Var2.f1840y.performClick();
+                    break;
+                } else {
+                    p26Var2.f1836r.performClick();
+                    break;
+                }
+            default:
+                z26 z26Var2 = this.f35891b;
+                int i = z26Var2.f91987b2;
+                HashSet hashSet = z26Var2.f92004s2;
+                byte b2 = 1;
+                if (!z26Var2.f91989d2) {
+                    if (i == 19 || i == 32 || z26Var2.m33434f1()) {
+                        ge1 ge1Var = z26Var2.f91982W1;
+                        if (!ge1Var.f22104a) {
+                            if (!ge1Var.f22107d || !kl0.m14557i() || z26Var2.f91982W1.f22116m) {
+                                z26Var2.dismiss();
+                                break;
+                            } else {
+                                al0.m928i(z26Var2.f91980U1, z26Var2);
+                                break;
+                            }
+                        } else {
+                            z26Var2.f92010y2.f1840y.callOnClick();
+                            ge1 ge1Var2 = z26Var2.f91982W1;
+                            if (ge1Var2.f22107d && ge1Var2.f22115l) {
+                                AbstractC0361gm.m8914i3(new m26(z26Var2, b2), ge1Var2.f22108e ? 300L : 0L);
+                                break;
+                            }
+                        }
                     }
-                    if (f < lineLeft) {
-                        f = lineLeft;
-                    }
-                    float f9 = this.f35661k;
-                    float f10 = f + f9;
-                    float f11 = f3 + f9;
-                    if (Build.VERSION.SDK_INT < 28) {
-                        f7 -= f7 != ((float) this.f35658h.getHeight()) ? this.f35658h.getSpacingAdd() : 0.0f;
-                    } else if (f7 - f6 > this.f35666p) {
-                        f7 = this.f35662l + (f7 != ((float) this.f35658h.getHeight()) ? this.f35658h.getLineBottom(this.f35659i) - this.f35658h.getSpacingAdd() : 0.0f);
-                    }
-                    int i = this.f35665o;
-                    if (i < 0) {
-                        f7 += i;
-                    } else if (i > 0) {
-                        f6 += i;
-                    }
-                    if (this.f35663m) {
-                        m13710f(f10 - (AbstractC1097nl.m16645M(5.0f) / 2.0f), f6, f11 + (AbstractC1097nl.m16645M(5.0f) / 2.0f), f7, direction);
-                    } else {
-                        m13710f(f10, f6, f11, f7, direction);
+                } else {
+                    AbstractC1224e abstractC1224e = z26Var2.f91965E2;
+                    if (abstractC1224e != null) {
+                        je0 je0Var = new je0();
+                        je0Var.f33961a = true;
+                        abstractC1224e.showAsSheet(new PremiumPreviewFragment(0, "invite_privacy"), je0Var);
                     }
                 }
-            }
-        } catch (Exception unused) {
+                if (i != 11 && i != 34) {
+                    if (!hashSet.isEmpty()) {
+                        if (i != 2) {
+                            if (i == 5) {
+                                ioc m25713b2 = ra7.m25539w1(z26Var2.f6389a).m25713b2(Long.valueOf(sue.m27337h(z26Var2.f6389a).m27344e()));
+                                ArrayList arrayList = new ArrayList();
+                                Iterator it = hashSet.iterator();
+                                while (it.hasNext()) {
+                                    arrayList.add((kjb) it.next());
+                                }
+                                AlertDialog$Builder alertDialog$Builder = new AlertDialog$Builder(0, z26Var2.f6358K0, z26Var2.getContext());
+                                String m31720G = x96.m31720G(arrayList.size(), "LeaveCommunities", new Object[0]);
+                                DialogC1643ve dialogC1643ve = alertDialog$Builder.f52302a;
+                                dialogC1643ve.f78612V = m31720G;
+                                if (arrayList.size() == 1) {
+                                    dialogC1643ve.f78616X = AbstractC0361gm.m8854X2(x96.m31752a0("ChannelLeaveAlertWithName", null, 2131752320, ((kjb) arrayList.get(0)).title));
+                                } else {
+                                    dialogC1643ve.f78616X = AbstractC0361gm.m8854X2(x96.m31752a0("ChatsLeaveAlert", null, 2131752099, new Object[0]));
+                                }
+                                alertDialog$Builder.m19725g(x96.m31732M0(2131752532, null), null);
+                                alertDialog$Builder.m19728j(x96.m31732M0(2131742742, null), new tr2(z26Var2, arrayList, m25713b2, false, (byte) 14));
+                                dialogC1643ve.show();
+                                TextView textView = (TextView) dialogC1643ve.m30057d(-1);
+                                if (textView != null) {
+                                    z8e.m33887W(textView, w7e.f81777k7, z26Var2.f6358K0);
+                                    break;
+                                }
+                            }
+                        } else {
+                            ArrayList arrayList2 = new ArrayList();
+                            Iterator it2 = hashSet.iterator();
+                            while (it2.hasNext()) {
+                                z26Var2.f91988c2.add((kjb) it2.next());
+                            }
+                            z26Var2.m33437k1(arrayList2);
+                            break;
+                        }
+                    }
+                } else if (!hashSet.isEmpty()) {
+                    z26Var2.m33438l1(null);
+                    break;
+                } else {
+                    z26Var2.dismiss();
+                    break;
+                }
+                break;
         }
-    }
-
-    /* renamed from: d */
-    public final void m13708d(Layout layout, int i, float f) {
-        m13709e(layout, i, 0.0f, f);
-    }
-
-    /* renamed from: e */
-    public final void m13709e(Layout layout, int i, float f, float f2) {
-        int lineCount;
-        if (layout == null) {
-            this.f35658h = null;
-            this.f35659i = 0;
-            this.f35660j = -1.0f;
-            this.f35661k = f;
-            this.f35662l = f2;
-            return;
-        }
-        this.f35658h = layout;
-        this.f35659i = layout.getLineForOffset(i);
-        this.f35660j = -1.0f;
-        this.f35661k = f;
-        this.f35662l = f2;
-        if (Build.VERSION.SDK_INT < 28 || (lineCount = layout.getLineCount()) <= 0) {
-            return;
-        }
-        int i2 = lineCount - 1;
-        this.f35666p = layout.getLineBottom(i2) - layout.getLineTop(i2);
-    }
-
-    /* renamed from: f */
-    public final void m13710f(float f, float f2, float f3, float f4, Path.Direction direction) {
-        float f5 = this.f35668r;
-        float f6 = f - f5;
-        float f7 = this.f35667q;
-        float f8 = f2 - f7;
-        float f9 = f3 + f5;
-        float f10 = f4 + f7;
-        this.f35669s = Math.min(this.f35669s, Math.min(f6, f9));
-        this.f35671u = Math.min(this.f35671u, Math.min(f8, f10));
-        this.f35670t = Math.max(this.f35670t, Math.max(f6, f9));
-        this.f35672v = Math.max(this.f35672v, Math.max(f8, f10));
-        super.addRect(f6, f8, f9, f10, direction);
-    }
-
-    @Override // p000.tu2, android.graphics.Path
-    public final void reset() {
-        if (this.f35664n) {
-            super.reset();
-        }
-    }
-
-    public k26() {
-        this.f71535c = false;
     }
 }

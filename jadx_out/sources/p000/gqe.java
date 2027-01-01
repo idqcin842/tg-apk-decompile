@@ -1,33 +1,14 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class gqe {
-
+public interface gqe {
     /* renamed from: a */
-    public final Long f24732a;
-
-    /* renamed from: b */
-    public final Long f24733b;
+    void mo2870a(int i, zx7 zx7Var);
 
     /* renamed from: c */
-    public final Long f24734c;
+    void mo2871c();
 
     /* renamed from: d */
-    public final Long f24735d;
-
-    /* renamed from: e */
-    public final Long f24736e;
-
-    /* renamed from: f */
-    public final Long f24737f;
-
-    public /* synthetic */ gqe(vpe vpeVar) {
-        this.f24732a = vpeVar.f76641a;
-        this.f24733b = vpeVar.f76642b;
-        this.f24734c = vpeVar.f76643c;
-        this.f24735d = vpeVar.f76644d;
-        this.f24736e = vpeVar.f76645e;
-        this.f24737f = vpeVar.f76646f;
-    }
+    void mo2872d(sce sceVar, a54 a54Var, fqe fqeVar);
 }

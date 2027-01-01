@@ -1,198 +1,199 @@
 package p000;
 
+import android.animation.ValueAnimator;
 import android.graphics.RectF;
-import android.os.Bundle;
-import org.telegram.p006ui.PrivacyControlActivity;
+import android.graphics.drawable.Drawable;
+import android.widget.TextView;
+import org.telegram.p006ui.Components.Premium.LimitPreviewView;
+import org.telegram.p006ui.PasscodeActivity;
+import org.telegram.p006ui.PhotoViewer;
 import org.telegram.p006ui.ProfileActivity;
-import org.telegram.p006ui.UserInfoActivity;
-import org.telegram.tgnet.ConnectionsManager;
-import org.telegram.tgnet.TLRPC;
+import org.telegram.p006ui.ViewTreeObserverOnPreDrawListenerC1297s;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class d26 implements Runnable {
+public final /* synthetic */ class d26 implements ValueAnimator.AnimatorUpdateListener {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f10990a;
+    public final /* synthetic */ byte f10449a;
 
     /* renamed from: b */
-    public final /* synthetic */ ProfileActivity f10991b;
+    public final /* synthetic */ Object f10450b;
 
-    public /* synthetic */ d26(ProfileActivity profileActivity, byte b) {
-        this.f10990a = b;
-        this.f10991b = profileActivity;
+    public /* synthetic */ d26(Object obj, byte b) {
+        this.f10449a = b;
+        this.f10450b = obj;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        ip8 ip8Var;
-        byte b = this.f10990a;
-        byte b2 = 3;
-        byte b3 = 1;
-        byte b4 = 0;
-        ProfileActivity profileActivity = this.f10991b;
+    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
+    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
+        byte b = this.f10449a;
+        Object obj = this.f10450b;
         switch (b) {
             case 0:
-                in8 in8Var = profileActivity.f53652O;
-                if (in8Var != null) {
-                    in8Var.m16425j1(14);
-                    profileActivity.m20181u3(false);
-                    break;
-                }
+                LimitPreviewView limitPreviewView = (LimitPreviewView) obj;
+                int i = LimitPreviewView.f53620s0;
+                float floatValue = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                limitPreviewView.f53648f0 = floatValue < 0.5f ? (floatValue / 0.5f) * (-7.0f) : (1.0f - ((floatValue - 0.5f) / 0.5f)) * (-7.0f);
                 break;
             case 1:
-                in8 in8Var2 = profileActivity.f53652O;
-                if (in8Var2 != null) {
-                    in8Var2.m16425j1(14);
-                    profileActivity.m20181u3(false);
+                f76 f76Var = (f76) obj;
+                f76Var.f17698d = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                f76Var.invalidateSelf();
+                break;
+            case 2:
+                r48 r48Var = (r48) obj;
+                float floatValue2 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                r48Var.f92642c.setAlpha(floatValue2);
+                r48Var.f92638a.setAlpha(AbstractC0361gm.m8848W1(0.0f, 0.5f, floatValue2));
+                r48Var.invalidate();
+                break;
+            case 3:
+                ((z76) obj).invalidate();
+                break;
+            case 4:
+                s76 s76Var = (s76) obj;
+                float floatValue3 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                Drawable drawable = s76Var.f68594e;
+                if (drawable != null) {
+                    drawable.setAlpha((int) (AbstractC0361gm.m8848W1(s76Var.f68595f, 1.0f, floatValue3) * 255.0f));
+                    s76Var.f68596h.invalidate();
                     break;
                 }
                 break;
-            case 2:
-                AbstractC1097nl.m16744f3(new d26(profileActivity, b4), 200L);
-                break;
-            case 3:
-                AbstractC1097nl.m16744f3(new d26(profileActivity, b3), 200L);
-                break;
-            case 4:
-                RectF rectF = ProfileActivity.f53542s7;
-                profileActivity.m20181u3(true);
-                break;
             case 5:
-                RectF rectF2 = ProfileActivity.f53542s7;
-                TLRPC.UserFull userFull = profileActivity.f53933w2;
-                if (userFull != null) {
-                    AbstractC1097nl.m16745g(w07.m28875h0(userFull.note, false));
-                    a01.m10b0(profileActivity).m47i(s76.m24195M0(2131743722, null)).mo22340j();
+                float floatValue4 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                s76 s76Var2 = (s76) ((sb4) obj).f68927b;
+                Drawable drawable2 = s76Var2.f68594e;
+                if (drawable2 != null) {
+                    drawable2.setAlpha((int) (AbstractC0361gm.m8848W1(1.0f, s76Var2.f68595f, floatValue4) * 255.0f));
+                    s76Var2.f68596h.invalidate();
                     break;
                 }
                 break;
             case 6:
-                RectF rectF3 = ProfileActivity.f53542s7;
-                Bundle bundle = new Bundle();
-                bundle.putLong("user_id", profileActivity.f53786e1);
-                bundle.putBoolean("focus_notes", true);
-                profileActivity.presentFragment(new nr2(bundle, profileActivity.f53544A0));
+                ((db6) obj).m4716D0();
                 break;
             case 7:
-                RectF rectF4 = ProfileActivity.f53542s7;
-                profileActivity.m20160n3(false);
+                ((sb8) obj).f68996O.f55019i0.invalidate();
                 break;
             case 8:
-                RectF rectF5 = ProfileActivity.f53542s7;
-                profileActivity.presentFragment(new UserInfoActivity());
+                p47 p47Var = (p47) obj;
+                p47Var.f57992L = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                p47Var.invalidate();
                 break;
             case 9:
-                RectF rectF6 = ProfileActivity.f53542s7;
-                profileActivity.m20160n3(true);
+                ((ch7) obj).invalidate();
                 break;
             case 10:
-                RectF rectF7 = ProfileActivity.f53542s7;
-                profileActivity.presentFragment(new hr7());
+                go7 go7Var = (go7) obj;
+                go7Var.f23286f = Math.max(1.0f, ((Float) valueAnimator.getAnimatedValue()).floatValue());
+                go7Var.invalidate();
                 break;
             case 11:
-                RectF rectF8 = ProfileActivity.f53542s7;
-                profileActivity.presentFragment(new x86());
+                wu7 wu7Var = (wu7) obj;
+                wu7Var.f83924n = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                wu7Var.invalidate();
                 break;
             case 12:
-                RectF rectF9 = ProfileActivity.f53542s7;
-                profileActivity.presentFragment(new vb1(null));
+                kv7 kv7Var = (kv7) obj;
+                kv7Var.f38975n = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                kv7Var.invalidate();
                 break;
             case 13:
-                RectF rectF10 = ProfileActivity.f53542s7;
-                profileActivity.presentFragment(new UserInfoActivity());
+                PasscodeActivity passcodeActivity = (PasscodeActivity) obj;
+                float floatValue5 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                passcodeActivity.f54665w.setAlpha(floatValue5);
+                passcodeActivity.f54665w.setTranslationY((1.0f - floatValue5) * AbstractC0361gm.m8796M(230.0f) * 0.75f);
+                passcodeActivity.fragmentView.requestLayout();
                 break;
             case 14:
-                RectF rectF11 = ProfileActivity.f53542s7;
-                profileActivity.presentFragment(new C1605u8(3));
+                bz7 bz7Var = ((uy7) obj).f76860d;
+                float floatValue6 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                bz7Var.f7095e0 = floatValue6;
+                bz7Var.mo3028h(floatValue6);
                 break;
             case 15:
-                RectF rectF12 = ProfileActivity.f53542s7;
-                nd0 nd0Var = new nd0();
-                nd0Var.f45225a = true;
-                profileActivity.showAsSheet(new PrivacyControlActivity(11, false), nd0Var);
+                float floatValue7 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                TextView[] textViewArr = ((a68) obj).f468c;
+                textViewArr[0].setAlpha(floatValue7);
+                float f = 1.0f - floatValue7;
+                textViewArr[0].setTranslationY((-AbstractC0361gm.m8796M(4.0f)) * f);
+                textViewArr[1].setAlpha(f);
+                textViewArr[1].setTranslationY(floatValue7 * AbstractC0361gm.m8796M(4.0f));
                 break;
             case 16:
-                RectF rectF13 = ProfileActivity.f53542s7;
-                profileActivity.m20115Y2(true);
-                if (profileActivity.f53837k2.isRunning()) {
-                    profileActivity.f53837k2.cancel();
-                }
-                profileActivity.m20192y3(1.0f);
+                ((n78) obj).m17438c();
                 break;
             case 17:
-                RectF rectF14 = ProfileActivity.f53542s7;
-                profileActivity.f53578E5.setVisibility(8);
+                PhotoViewer photoViewer = ((vb8) obj).f78381d;
+                photoViewer.f54904X1.f18042n0 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                photoViewer.f54904X1.invalidate();
                 break;
             case 18:
-                RectF rectF15 = ProfileActivity.f53542s7;
-                d97 messagesController = profileActivity.getMessagesController();
-                long m20120a = profileActivity.m20120a();
-                messagesController.getClass();
-                TLRPC.TL_users_getUsers tL_users_getUsers = new TLRPC.TL_users_getUsers();
-                tL_users_getUsers.f50419id.add(messagesController.m5375o1(m20120a));
-                ConnectionsManager.getInstance(messagesController.currentAccount).sendRequest(tL_users_getUsers, new p37(messagesController, b2));
+                PhotoViewer photoViewer2 = ((vb8) obj).f78381d;
+                photoViewer2.f54904X1.f18042n0 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                photoViewer2.f54904X1.invalidate();
                 break;
             case 19:
-                RectF rectF16 = ProfileActivity.f53542s7;
-                profileActivity.m20149j4(false, false);
+                ((PhotoViewer) ((xb8) obj).f85488b).f54904X1.scrollTo(0, ((Integer) valueAnimator.getAnimatedValue()).intValue());
                 break;
             case 20:
-                RectF rectF17 = ProfileActivity.f53542s7;
-                profileActivity.m20098S1();
+                PhotoViewer photoViewer3 = ((ViewTreeObserverOnPreDrawListenerC1297s) obj).f56675r;
+                photoViewer3.f55080o6 = 1.0f - ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                photoViewer3.m20702I0();
                 break;
             case 21:
-                RectF rectF18 = ProfileActivity.f53542s7;
-                in8 in8Var3 = profileActivity.f53652O;
-                if (in8Var3 != null) {
-                    in8Var3.mo11895S1(true);
-                    profileActivity.f53652O.m16364H1();
-                    break;
-                }
+                ((kc8) obj).setAlpha(((Float) valueAnimator.getAnimatedValue()).floatValue());
                 break;
             case 22:
-                RectF rectF19 = ProfileActivity.f53542s7;
-                if (!profileActivity.f53748a.m1571e0() && (ip8Var = profileActivity.f53775d) != null) {
-                    ip8Var.mo2207f();
-                    break;
-                }
+                qd8 qd8Var = (qd8) obj;
+                qd8Var.f62646A = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                qd8Var.mo24503f();
                 break;
             case 23:
-                RectF rectF20 = ProfileActivity.f53542s7;
-                profileActivity.m20059E1();
+                be8 be8Var = (be8) obj;
+                be8Var.f5112y = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                be8Var.invalidate();
                 break;
             case 24:
-                RectF rectF21 = ProfileActivity.f53542s7;
-                profileActivity.m20149j4(false, false);
+                wj2 wj2Var = (wj2) obj;
+                wj2Var.f5112y = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                wj2Var.invalidate();
                 break;
             case 25:
-                RectF rectF22 = ProfileActivity.f53542s7;
-                profileActivity.m20093Q2();
-                break;
-            case 26:
-                RectF rectF23 = ProfileActivity.f53542s7;
-                profileActivity.getClass();
-                Bundle bundle2 = new Bundle();
-                bundle2.putLong("chat_id", profileActivity.f53795f1);
-                bundle2.putLong("user_id", profileActivity.f53786e1);
-                profileActivity.presentFragment(new ex8(bundle2));
-                break;
-            case 27:
-                RectF rectF24 = ProfileActivity.f53542s7;
-                profileActivity.getClass();
-                profileActivity.presentFragment(new vb1(null));
-                break;
-            case 28:
-                RectF rectF25 = ProfileActivity.f53542s7;
-                profileActivity.getSendMessagesHelper().m10212q0(f5a.m7210b("/start", profileActivity.f53786e1, null, null, null, false, null, null, null, true, 0, 0, null, false));
-                break;
-            default:
-                in8 in8Var4 = profileActivity.f53652O;
-                if (in8Var4 != null) {
-                    in8Var4.m16425j1(14);
-                    profileActivity.m20181u3(false);
+                ak8 ak8Var = (ak8) obj;
+                ak8Var.f1825U = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                ak8Var.f1835n.invalidate();
+                yj8 yj8Var = ak8Var.f1836r;
+                if (yj8Var != null) {
+                    yj8Var.invalidate();
                     break;
                 }
+                break;
+            case 26:
+                ul8 ul8Var = (ul8) obj;
+                ul8Var.getClass();
+                ul8Var.f75874n = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                ul8Var.m29208e();
+                break;
+            case 27:
+                tl8 tl8Var = (tl8) obj;
+                tl8Var.f72620w = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                tl8Var.invalidate();
+                break;
+            case 28:
+                u5f u5fVar = (u5f) obj;
+                u5fVar.f59792I = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                int m8796M = (AbstractC0361gm.f23080q.x - AbstractC0361gm.m8796M(36.0f)) - AbstractC0361gm.m8796M(52.0f);
+                nn8 nn8Var = u5fVar.f59811c;
+                nn8Var.getLayoutParams().width = AbstractC0361gm.m8796M(52.0f) + ((int) (m8796M * u5fVar.f59792I));
+                nn8Var.requestLayout();
+                break;
+            default:
+                ProfileActivity profileActivity = ((ap8) obj).f2942o2;
+                RectF rectF = ProfileActivity.f55423o7;
+                profileActivity.m21165g4();
                 break;
         }
     }

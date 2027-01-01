@@ -1,89 +1,37 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.Point;
-import android.widget.FrameLayout;
+import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class w41 extends FrameLayout {
+public final class w41 implements c59 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f79345a;
+    public final /* synthetic */ o59 f80654a;
 
     /* renamed from: b */
-    public int f79346b;
+    public final /* synthetic */ x41 f80655b;
 
-    /* renamed from: c */
-    public final /* synthetic */ vk7 f79347c;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ w41(vk7 vk7Var, Context context, byte b) {
-        super(context);
-        this.f79345a = b;
-        this.f79347c = vk7Var;
-        this.f79346b = -1;
+    public w41(x41 x41Var, o59 o59Var) {
+        this.f80655b = x41Var;
+        this.f80654a = o59Var;
     }
 
-    @Override // android.widget.FrameLayout, android.view.ViewGroup, android.view.View
-    public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
-        byte b = this.f79345a;
-        vk7 vk7Var = this.f79347c;
-        switch (b) {
-            case 0:
-                super.onLayout(z, i, i2, i3, i4);
-                int measuredWidth = (getMeasuredWidth() + getMeasuredHeight()) << 16;
-                if (this.f79346b != measuredWidth) {
-                    this.f79346b = measuredWidth;
-                    ((i51) vk7Var).f28979M.mo2207f();
-                    break;
-                }
-                break;
-            case 1:
-                super.onLayout(z, i, i2, i3, i4);
-                int i5 = i4 - i2;
-                int i6 = this.f79346b;
-                if (i6 != -1 && Math.abs(i6 - i5) > AbstractC1097nl.m16645M(20.0f)) {
-                    ((ab2) vk7Var).f961b.m1544C0(r1.f950W - 1);
-                }
-                this.f79346b = i5;
-                break;
-            default:
-                super.onLayout(z, i, i2, i3, i4);
-                Point point = AbstractC1097nl.f46119q;
-                int i7 = point.x + point.y;
-                int i8 = this.f79346b;
-                if (i8 > 0 && i8 != i7) {
-                    setVisibility(8);
-                    f75 f75Var = (f75) vk7Var;
-                    f75Var.f17589y = false;
-                    f75Var.m7236a();
-                }
-                this.f79346b = i7;
-                break;
+    @Override // p000.c59
+    /* renamed from: f */
+    public final void mo461f(int i, View view) {
+        m51 m51Var = this.f80655b.f84744f;
+        o59 o59Var = this.f80654a;
+        y41 y41Var = (y41) o59Var.getAdapter();
+        f51 f51Var = (f51) y41Var.f88324e.get(i);
+        if (view instanceof xfa) {
+            int i2 = m51.f42479K;
+            m51Var.m16132c(f51Var, (h51) y41Var, o59Var);
+        } else {
+            b51 b51Var = m51Var.f42482J;
+            if (b51Var != null) {
+                b51Var.mo1680l(f51Var.f17318c, f51Var.f17319d, false);
+            }
         }
-    }
-
-    @Override // android.view.View
-    public final void setVisibility(int i) {
-        switch (this.f79345a) {
-            case 2:
-                super.setVisibility(i);
-                if (i == 8) {
-                    this.f79346b = -1;
-                    break;
-                }
-                break;
-            default:
-                super.setVisibility(i);
-                break;
-        }
-    }
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public w41(i51 i51Var, Context context) {
-        super(context);
-        this.f79345a = (byte) 0;
-        this.f79347c = i51Var;
     }
 }

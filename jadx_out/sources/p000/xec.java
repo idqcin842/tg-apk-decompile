@@ -1,28 +1,53 @@
 package p000;
 
-import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public interface xec {
-    /* renamed from: O */
-    void mo1208O();
+public final class xec extends vec {
+    public long average_price;
+    public int end_date;
+    private int flags;
+    public int fragment_listed_count;
+    public String fragment_listed_url;
+    public int listed_count;
+    public int start_date;
 
-    /* renamed from: a */
-    void mo1213a(float f);
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "starGiftAuctionStateFinished";
+    }
 
-    /* renamed from: b */
-    boolean mo1214b();
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.flags = inputSerializedData.readInt32(z);
+        this.start_date = inputSerializedData.readInt32(z);
+        this.end_date = inputSerializedData.readInt32(z);
+        this.average_price = inputSerializedData.readInt64(z);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.listed_count = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.fragment_listed_count = inputSerializedData.readInt32(z);
+            this.fragment_listed_url = inputSerializedData.readString(z);
+        }
+    }
 
-    /* renamed from: c */
-    void mo1215c(int i, boolean z);
-
-    /* renamed from: f */
-    void mo1218f();
-
-    /* renamed from: h */
-    boolean mo1220h(int i);
-
-    /* renamed from: t */
-    void mo1229t(ArrayList arrayList);
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1758614593);
+        outputSerializedData.writeInt32(this.flags);
+        outputSerializedData.writeInt32(this.start_date);
+        outputSerializedData.writeInt32(this.end_date);
+        outputSerializedData.writeInt64(this.average_price);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            outputSerializedData.writeInt32(this.listed_count);
+        }
+        if (TLObject.hasFlag(this.flags, 2)) {
+            outputSerializedData.writeInt32(this.fragment_listed_count);
+            outputSerializedData.writeString(this.fragment_listed_url);
+        }
+    }
 }

@@ -1,90 +1,86 @@
 package p000;
 
 import java.util.ArrayList;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
+import org.telegram.p006ui.ActionBar.ActionBarLayout;
+import org.telegram.p006ui.LaunchActivity;
+import org.telegram.p006ui.ProfileActivity;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
 public final /* synthetic */ class g3a implements Runnable {
 
-    /* renamed from: E */
-    public final /* synthetic */ i37 f20349E;
-
-    /* renamed from: F */
-    public final /* synthetic */ dg8 f20350F;
-
-    /* renamed from: G */
-    public final /* synthetic */ ArrayList f20351G;
-
-    /* renamed from: H */
-    public final /* synthetic */ ArrayList f20352H;
-
     /* renamed from: a */
-    public final /* synthetic */ ArrayList f20353a;
+    public final /* synthetic */ byte f20017a;
 
     /* renamed from: b */
-    public final /* synthetic */ ArrayList f20354b;
+    public final /* synthetic */ p3a f20018b;
 
-    /* renamed from: c */
-    public final /* synthetic */ C0418i5 f20355c;
-
-    /* renamed from: d */
-    public final /* synthetic */ ArrayList f20356d;
-
-    /* renamed from: e */
-    public final /* synthetic */ long f20357e;
-
-    /* renamed from: f */
-    public final /* synthetic */ w07 f20358f;
-
-    /* renamed from: h */
-    public final /* synthetic */ w07 f20359h;
-
-    /* renamed from: n */
-    public final /* synthetic */ kr1 f20360n;
-
-    /* renamed from: r */
-    public final /* synthetic */ boolean f20361r;
-
-    /* renamed from: s */
-    public final /* synthetic */ int f20362s;
-
-    /* renamed from: w */
-    public final /* synthetic */ s2a f20363w;
-
-    /* renamed from: x */
-    public final /* synthetic */ long f20364x;
-
-    /* renamed from: y */
-    public final /* synthetic */ long f20365y;
-
-    public /* synthetic */ g3a(ArrayList arrayList, ArrayList arrayList2, C0418i5 c0418i5, ArrayList arrayList3, long j, w07 w07Var, w07 w07Var2, kr1 kr1Var, boolean z, int i, s2a s2aVar, long j2, long j3, i37 i37Var, dg8 dg8Var, ArrayList arrayList4, ArrayList arrayList5) {
-        this.f20353a = arrayList;
-        this.f20354b = arrayList2;
-        this.f20355c = c0418i5;
-        this.f20356d = arrayList3;
-        this.f20357e = j;
-        this.f20358f = w07Var;
-        this.f20359h = w07Var2;
-        this.f20360n = kr1Var;
-        this.f20361r = z;
-        this.f20362s = i;
-        this.f20363w = s2aVar;
-        this.f20364x = j2;
-        this.f20365y = j3;
-        this.f20349E = i37Var;
-        this.f20350F = dg8Var;
-        this.f20351G = arrayList4;
-        this.f20352H = arrayList5;
+    public /* synthetic */ g3a(p3a p3aVar, byte b) {
+        this.f20017a = b;
+        this.f20018b = p3aVar;
     }
 
     @Override // java.lang.Runnable
     public final void run() {
-        ArrayList arrayList = this.f20353a;
-        boolean isEmpty = arrayList.isEmpty();
-        ArrayList arrayList2 = this.f20354b;
-        if (isEmpty && arrayList2.isEmpty()) {
-            return;
+        byte b = this.f20017a;
+        int i = 0;
+        p3a p3aVar = this.f20018b;
+        switch (b) {
+            case 0:
+                AbstractC1224e abstractC1224e = p3aVar.f6544q1;
+                int i2 = p3aVar.f57874S1;
+                ra7 m25539w1 = ra7.m25539w1(i2);
+                long j = p3aVar.f57875T1;
+                joc m25719c2 = m25539w1.m25719c2(j);
+                TLObject m25738f2 = ra7.m25539w1(i2).m25738f2(j);
+                if (m25719c2 != null && (m25738f2 instanceof ioc)) {
+                    ioc iocVar = (ioc) m25738f2;
+                    iocVar.premium = true;
+                    ra7.m25539w1(i2).m25800p4(iocVar, true, false);
+                    xm7.m32092f(i2).m32101k(70, Long.valueOf(iocVar.f30950id), m25719c2);
+                }
+                if (abstractC1224e != null) {
+                    ArrayList arrayList = new ArrayList(((LaunchActivity) abstractC1224e.getParentActivity()).m20531N().getFragmentStack());
+                    rj5 parentLayout = abstractC1224e.getParentLayout();
+                    int size = arrayList.size();
+                    pr1 pr1Var = null;
+                    while (i < size) {
+                        Object obj = arrayList.get(i);
+                        i++;
+                        AbstractC1224e abstractC1224e2 = (AbstractC1224e) obj;
+                        if (abstractC1224e2 instanceof pr1) {
+                            pr1Var = (pr1) abstractC1224e2;
+                            if (pr1Var.mo9326a() != j) {
+                                abstractC1224e2.removeSelfFromStack();
+                            }
+                        } else if (abstractC1224e2 instanceof ProfileActivity) {
+                            abstractC1224e2.removeSelfFromStack();
+                        }
+                    }
+                    if (pr1Var == null || pr1Var.mo9326a() != j) {
+                        ((ActionBarLayout) parentLayout).m19676S(new pr1(fk6.m7171k(j, "user_id")), true);
+                    }
+                }
+                p3aVar.dismiss();
+                break;
+            case 1:
+                xra xraVar = new xra(p3aVar.getContext(), p3aVar.f57874S1, p3aVar.f57875T1, p3aVar.f6358K0, null);
+                long j2 = p3aVar.f57878W1.f52160id;
+                String str = p3aVar.f57881Z1;
+                xraVar.f87301r3 = true;
+                hua.m11078v(xraVar.f6389a, false).m11085H(j2, new dc9(xraVar, str, (byte) 15));
+                break;
+            case 2:
+                b10.m1846X0(p3aVar.f6358K0, p3aVar.getContext(), p3aVar.f57878W1);
+                break;
+            case 3:
+                new awa(p3aVar.getContext(), p3aVar.f6358K0).show();
+                break;
+            default:
+                p3aVar.dismiss();
+                break;
         }
-        h5a.m10157U(this.f20362s, this.f20357e, 0L, this.f20364x, this.f20365y, this.f20355c, this.f20360n, null, this.f20358f, this.f20359h, null, this.f20349E, this.f20350F, this.f20363w, null, null, arrayList, this.f20356d, arrayList2, null, this.f20351G, this.f20352H, null, this.f20361r, false);
     }
 }

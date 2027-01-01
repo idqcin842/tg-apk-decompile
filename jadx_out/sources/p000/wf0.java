@@ -1,51 +1,50 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class wf0 extends aqb {
+public final class wf0 {
+
+    /* renamed from: e */
+    public static final byte[] f82773e = new byte[1792];
+
+    /* renamed from: a */
+    public final CharSequence f82774a;
+
+    /* renamed from: b */
+    public final int f82775b;
 
     /* renamed from: c */
-    public final int f80411c;
+    public int f82776c;
 
     /* renamed from: d */
-    public final int f80412d;
+    public char f82777d;
 
-    public wf0(aqb aqbVar, int i, int i2) {
-        super(aqbVar);
-        this.f80411c = i;
-        this.f80412d = i2;
-    }
-
-    @Override // p000.aqb
-    /* renamed from: a */
-    public final void mo1693a(xg0 xg0Var, byte[] bArr) {
-        int i = 0;
-        while (true) {
-            int i2 = this.f80412d;
-            if (i >= i2) {
-                return;
-            }
-            if (i == 0 || (i == 31 && i2 <= 62)) {
-                xg0Var.m30598b(31, 5);
-                if (i2 > 62) {
-                    xg0Var.m30598b(i2 - 31, 16);
-                } else if (i == 0) {
-                    xg0Var.m30598b(Math.min(i2, 31), 5);
-                } else {
-                    xg0Var.m30598b(i2 - 31, 5);
-                }
-            }
-            xg0Var.m30598b(bArr[this.f80411c + i], 8);
-            i++;
+    static {
+        for (int i = 0; i < 1792; i++) {
+            f82773e[i] = Character.getDirectionality(i);
         }
     }
 
-    public final String toString() {
-        StringBuilder sb = new StringBuilder("<");
-        sb.append(this.f80411c);
-        sb.append("::");
-        sb.append((r1 + this.f80412d) - 1);
-        sb.append('>');
-        return sb.toString();
+    public wf0(CharSequence charSequence) {
+        this.f82774a = charSequence;
+        this.f82775b = charSequence.length();
+    }
+
+    /* renamed from: a */
+    public final byte m31022a() {
+        int i = this.f82776c - 1;
+        CharSequence charSequence = this.f82774a;
+        char charAt = charSequence.charAt(i);
+        this.f82777d = charAt;
+        boolean isLowSurrogate = Character.isLowSurrogate(charAt);
+        int i2 = this.f82776c;
+        if (isLowSurrogate) {
+            int codePointBefore = Character.codePointBefore(charSequence, i2);
+            this.f82776c -= Character.charCount(codePointBefore);
+            return Character.getDirectionality(codePointBefore);
+        }
+        this.f82776c = i2 - 1;
+        char c = this.f82777d;
+        return c < 1792 ? f82773e[c] : Character.getDirectionality(c);
     }
 }

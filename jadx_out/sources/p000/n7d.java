@@ -1,31 +1,32 @@
 package p000;
 
-import java.util.concurrent.atomic.AtomicInteger;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class n7d {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class n7d extends m7d {
+    public int count;
+    public ArrayList<TLRPC.Document> documents;
 
-    /* renamed from: a */
-    public final long f44640a;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "users.savedMusic";
+    }
 
-    /* renamed from: b */
-    public long f44641b;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.count = inputSerializedData.readInt32(z);
+        this.documents = Vector.deserialize(inputSerializedData, new wod((byte) 22), z);
+    }
 
-    /* renamed from: c */
-    public long f44642c;
-
-    /* renamed from: d */
-    public final AtomicInteger f44643d;
-
-    /* renamed from: e */
-    public final byte f44644e;
-
-    public n7d(c10 c10Var) {
-        this.f44644e = c10Var.f7292a;
-        long currentTimeMillis = System.currentTimeMillis();
-        this.f44640a = currentTimeMillis;
-        this.f44641b = currentTimeMillis;
-        this.f44643d = new AtomicInteger(1);
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(883094167);
+        outputSerializedData.writeInt32(this.count);
+        Vector.serialize(outputSerializedData, this.documents);
     }
 }

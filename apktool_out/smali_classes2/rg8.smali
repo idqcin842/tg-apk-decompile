@@ -1,101 +1,195 @@
-.class public final synthetic Lrg8;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Landroid/view/View$OnClickListener;
+.class public final Lrg8;
+.super Lkg8;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
-
-.field public final synthetic b:Lorg/telegram/ui/PopupNotificationActivity;
+.field public final b:Lorg/telegram/tgnet/TLRPC$MessageMedia;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lorg/telegram/ui/PopupNotificationActivity;B)V
-    .locals 0
+.method public constructor <init>(Lorg/telegram/tgnet/TLRPC$MessageMedia;)V
+    .locals 13
 
     .line 1
-    iput-byte p2, p0, Lrg8;->a:B
+    invoke-direct {p0}, Lkg8;-><init>()V
 
     .line 2
     .line 3
-    iput-object p1, p0, Lrg8;->b:Lorg/telegram/ui/PopupNotificationActivity;
-
     .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lrg8;->b:Lorg/telegram/tgnet/TLRPC$MessageMedia;
 
+    .line 5
     .line 6
+    iget-object v0, p0, Lkg8;->a:Lorg/telegram/messenger/ImageReceiver;
+
     .line 7
     .line 8
+    const/high16 v1, 0x40e00000    # 7.0f
+
+    .line 9
+    .line 10
+    invoke-static {v1}, Lgm;->M(F)I
+
+    .line 11
+    .line 12
+    .line 13
+    move-result v1
+
+    .line 14
+    invoke-virtual {v0, v1}, Lorg/telegram/messenger/ImageReceiver;->o0(I)V
+
+    .line 15
+    .line 16
+    .line 17
+    iget-object v2, p0, Lkg8;->a:Lorg/telegram/messenger/ImageReceiver;
+
+    .line 18
+    .line 19
+    iget-object p0, p1, Lorg/telegram/tgnet/TLRPC$MessageMedia;->geo:Lkpb;
+
+    .line 20
+    .line 21
+    if-nez p0, :cond_0
+
+    .line 22
+    .line 23
+    invoke-virtual {v2}, Lorg/telegram/messenger/ImageReceiver;->f()V
+
+    .line 24
+    .line 25
+    .line 26
+    return-void
+
+    .line 27
+    :cond_0
+    sget p1, Lgm;->p:F
+
+    .line 28
+    .line 29
+    float-to-double v0, p1
+
+    .line 30
+    invoke-static {v0, v1}, Ljava/lang/Math;->ceil(D)D
+
+    .line 31
+    .line 32
+    .line 33
+    move-result-wide v0
+
+    .line 34
+    double-to-int p1, v0
+
+    .line 35
+    const/4 v0, 0x2
+
+    .line 36
+    invoke-static {v0, p1}, Ljava/lang/Math;->min(II)I
+
+    .line 37
+    .line 38
+    .line 39
+    move-result v12
+
+    .line 40
+    sget p1, Ljjf;->i:I
+
+    .line 41
+    .line 42
+    iget-wide v3, p0, Lkpb;->lat:D
+
+    .line 43
+    .line 44
+    iget-wide v5, p0, Lkpb;->_long:D
+
+    .line 45
+    .line 46
+    iget-wide v7, p0, Lkpb;->access_hash:J
+
+    .line 47
+    .line 48
+    const/16 v9, 0x26
+
+    .line 49
+    .line 50
+    const/16 v10, 0x26
+
+    .line 51
+    .line 52
+    const/16 v11, 0xd
+
+    .line 53
+    .line 54
+    invoke-static/range {v3 .. v12}, Ljjf;->a(DDJIIII)Ljjf;
+
+    .line 55
+    .line 56
+    .line 57
+    move-result-object p0
+
+    .line 58
+    invoke-static {p0}, Lfm5;->p(Ljjf;)Lfm5;
+
+    .line 59
+    .line 60
+    .line 61
+    move-result-object v3
+
+    .line 62
+    const/4 v8, 0x0
+
+    .line 63
+    const/4 v9, 0x0
+
+    .line 64
+    const/4 v4, 0x0
+
+    .line 65
+    const/4 v5, 0x0
+
+    .line 66
+    const/4 v6, 0x0
+
+    .line 67
+    const/4 v7, 0x0
+
+    .line 68
+    invoke-virtual/range {v2 .. v9}, Lorg/telegram/messenger/ImageReceiver;->Y(Lfm5;Ljava/lang/String;Lfm5;Ljava/lang/String;Landroid/graphics/drawable/Drawable;Ljava/lang/Object;I)V
+
+    .line 69
+    .line 70
+    .line 71
     return-void
 .end method
 
 
 # virtual methods
-.method public final onClick(Landroid/view/View;)V
-    .locals 0
+.method public final c(Landroid/graphics/Canvas;II)V
+    .locals 1
 
     .line 1
-    iget-byte p1, p0, Lrg8;->a:B
+    int-to-float p2, p2
 
     .line 2
+    int-to-float p3, p3
+
     .line 3
-    iget-object p0, p0, Lrg8;->b:Lorg/telegram/ui/PopupNotificationActivity;
+    iget-object p0, p0, Lkg8;->a:Lorg/telegram/messenger/ImageReceiver;
 
     .line 4
     .line 5
-    packed-switch p1, :pswitch_data_0
+    const/4 v0, 0x0
 
     .line 6
+    invoke-virtual {p0, v0, v0, p2, p3}, Lorg/telegram/messenger/ImageReceiver;->g0(FFFF)V
+
     .line 7
     .line 8
-    sget p1, Lorg/telegram/ui/PopupNotificationActivity;->c0:I
-
     .line 9
-    .line 10
-    invoke-virtual {p0}, Lorg/telegram/ui/PopupNotificationActivity;->k()V
+    invoke-virtual {p0, p1}, Lorg/telegram/messenger/ImageReceiver;->g(Landroid/graphics/Canvas;)Z
 
+    .line 10
     .line 11
     .line 12
-    .line 13
     return-void
-
-    .line 14
-    :pswitch_0
-    sget p1, Lorg/telegram/ui/PopupNotificationActivity;->c0:I
-
-    .line 15
-    .line 16
-    invoke-virtual {p0}, Lorg/telegram/ui/PopupNotificationActivity;->k()V
-
-    .line 17
-    .line 18
-    .line 19
-    return-void
-
-    .line 20
-    :pswitch_1
-    sget p1, Lorg/telegram/ui/PopupNotificationActivity;->c0:I
-
-    .line 21
-    .line 22
-    invoke-virtual {p0}, Lorg/telegram/ui/PopupNotificationActivity;->k()V
-
-    .line 23
-    .line 24
-    .line 25
-    return-void
-
-    .line 26
-    nop
-
-    .line 27
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
 .end method

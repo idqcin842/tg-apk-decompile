@@ -1,15 +1,15 @@
 package androidx.car.app.model.signin;
 
 import androidx.car.app.model.CarText;
-import p000.eha;
-import p000.pm5;
-import p000.ug9;
-import p000.wm5;
+import p000.ap5;
+import p000.hp5;
+import p000.lbb;
+import p000.lha;
 import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class InputSignInMethod implements eha {
+public final class InputSignInMethod implements lha {
     public static final int INPUT_TYPE_DEFAULT = 1;
     public static final int INPUT_TYPE_PASSWORD = 2;
     public static final int KEYBOARD_DEFAULT = 1;
@@ -19,7 +19,7 @@ public final class InputSignInMethod implements eha {
     private final CarText mDefaultValue;
     private final CarText mErrorMessage;
     private final CarText mHint;
-    private final pm5 mInputCallbackDelegate;
+    private final ap5 mInputCallbackDelegate;
     private final int mInputType;
     private final int mKeyboardType;
     private final boolean mShowKeyboardByDefault;
@@ -57,10 +57,10 @@ public final class InputSignInMethod implements eha {
         return this.mHint;
     }
 
-    public pm5 getInputCallbackDelegate() {
-        pm5 pm5Var = this.mInputCallbackDelegate;
-        Objects.requireNonNull(pm5Var);
-        return pm5Var;
+    public ap5 getInputCallbackDelegate() {
+        ap5 ap5Var = this.mInputCallbackDelegate;
+        Objects.requireNonNull(ap5Var);
+        return ap5Var;
     }
 
     public int getInputType() {
@@ -83,10 +83,10 @@ public final class InputSignInMethod implements eha {
         StringBuilder sb = new StringBuilder("[inputType:");
         sb.append(this.mInputType);
         sb.append(", keyboardType: ");
-        return ug9.m26551k(sb, this.mKeyboardType, "]");
+        return lbb.m15365j(sb, this.mKeyboardType, "]");
     }
 
-    public InputSignInMethod(wm5 wm5Var) {
+    public InputSignInMethod(hp5 hp5Var) {
         throw null;
     }
 }

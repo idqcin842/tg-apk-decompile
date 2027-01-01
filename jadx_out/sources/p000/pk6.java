@@ -1,18 +1,17 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class pk6 {
-
-    /* renamed from: a */
-    public w07 f57371a;
-
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public interface pk6 {
     /* renamed from: b */
-    public sac f57372b;
+    void mo1238b(bf8 bf8Var);
 
-    /* renamed from: c */
-    public int f57373c;
+    /* renamed from: k */
+    bf8 mo1241k();
 
-    /* renamed from: d */
-    public boolean f57374d;
+    /* renamed from: o */
+    long mo1242o();
+
+    /* renamed from: q */
+    boolean mo1243q();
 }

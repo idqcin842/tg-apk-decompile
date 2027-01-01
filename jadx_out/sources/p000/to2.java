@@ -1,58 +1,138 @@
 package p000;
 
-import android.util.SparseArray;
-import java.util.ArrayList;
-import org.telegram.messenger.Utilities;
-import p003j$.util.Objects;
+import java.util.List;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class to2 {
-
-    /* renamed from: e */
-    public static final SparseArray f70930e = new SparseArray();
-
-    /* renamed from: f */
-    public static final ArrayList f70931f = new ArrayList();
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class to2 implements a7a {
 
     /* renamed from: a */
-    public final int f70932a;
+    public final s79 f72823a;
 
     /* renamed from: b */
-    public final boolean f70933b;
+    public long f72824b;
 
-    /* renamed from: c */
-    public final int f70934c;
+    public to2(List list, List list2) {
+        in5 m14648p = kn5.m14648p();
+        fhh.m7046f(list.size() == list2.size());
+        for (int i = 0; i < list.size(); i++) {
+            m14648p.m5133c(new so2((a7a) list.get(i), (List) list2.get(i)));
+        }
+        this.f72823a = m14648p.m11952g();
+        this.f72824b = -9223372036854775807L;
+    }
 
+    @Override // p000.a7a
     /* renamed from: d */
-    public final boolean f70935d;
-
-    /* JADX WARN: Multi-variable type inference failed */
-    public to2(int i, int i2) {
-        if (i == -2) {
-            this.f70935d = true;
-            i = -1;
+    public final boolean mo318d() {
+        int i = 0;
+        while (true) {
+            s79 s79Var = this.f72823a;
+            if (i >= s79Var.f68633d) {
+                return false;
+            }
+            if (((so2) s79Var.get(i)).f70098a.mo318d()) {
+                return true;
+            }
+            i++;
         }
-        this.f70932a = i;
-        Integer valueOf = Integer.valueOf(i);
-        this.f70933b = i2;
-        this.f70934c = Objects.hash(0, valueOf, Integer.valueOf(i2));
     }
 
-    /* renamed from: a */
-    public final void m25980a() {
-        if (f70930e.indexOfKey(this.f70934c) >= 0) {
-            return;
+    @Override // p000.a7a
+    /* renamed from: i */
+    public final long mo319i() {
+        int i = 0;
+        long j = Long.MAX_VALUE;
+        while (true) {
+            s79 s79Var = this.f72823a;
+            if (i >= s79Var.f68633d) {
+                break;
+            }
+            long mo319i = ((so2) s79Var.get(i)).f70098a.mo319i();
+            if (mo319i != Long.MIN_VALUE) {
+                j = Math.min(j, mo319i);
+            }
+            i++;
         }
-        ArrayList arrayList = f70931f;
-        if (arrayList.contains(Integer.valueOf(this.f70934c))) {
-            return;
+        if (j == Long.MAX_VALUE) {
+            return Long.MIN_VALUE;
         }
-        arrayList.add(Integer.valueOf(this.f70934c));
-        Utilities.f50155e.m10678b(new gb2(this, (byte) 14));
+        return j;
     }
 
-    public final int hashCode() {
-        return this.f70934c;
+    @Override // p000.a7a
+    /* renamed from: t */
+    public final boolean mo320t(h96 h96Var) {
+        boolean z;
+        boolean z2 = false;
+        do {
+            long mo319i = mo319i();
+            if (mo319i == Long.MIN_VALUE) {
+                return z2;
+            }
+            int i = 0;
+            z = false;
+            while (true) {
+                s79 s79Var = this.f72823a;
+                if (i >= s79Var.f68633d) {
+                    break;
+                }
+                long mo319i2 = ((so2) s79Var.get(i)).f70098a.mo319i();
+                boolean z3 = mo319i2 != Long.MIN_VALUE && mo319i2 <= h96Var.f26232a;
+                if (mo319i2 == mo319i || z3) {
+                    z |= ((so2) s79Var.get(i)).f70098a.mo320t(h96Var);
+                }
+                i++;
+            }
+            z2 |= z;
+        } while (z);
+        return z2;
+    }
+
+    @Override // p000.a7a
+    /* renamed from: u */
+    public final long mo321u() {
+        int i = 0;
+        long j = Long.MAX_VALUE;
+        long j2 = Long.MAX_VALUE;
+        while (true) {
+            s79 s79Var = this.f72823a;
+            if (i >= s79Var.f68633d) {
+                break;
+            }
+            so2 so2Var = (so2) s79Var.get(i);
+            long mo321u = so2Var.f70098a.mo321u();
+            kn5 kn5Var = so2Var.f70099b;
+            if ((kn5Var.contains(1) || kn5Var.contains(2) || kn5Var.contains(4)) && mo321u != Long.MIN_VALUE) {
+                j = Math.min(j, mo321u);
+            }
+            if (mo321u != Long.MIN_VALUE) {
+                j2 = Math.min(j2, mo321u);
+            }
+            i++;
+        }
+        if (j != Long.MAX_VALUE) {
+            this.f72824b = j;
+            return j;
+        }
+        if (j2 == Long.MAX_VALUE) {
+            return Long.MIN_VALUE;
+        }
+        long j3 = this.f72824b;
+        return j3 != -9223372036854775807L ? j3 : j2;
+    }
+
+    @Override // p000.a7a
+    /* renamed from: v */
+    public final void mo322v(long j) {
+        int i = 0;
+        while (true) {
+            s79 s79Var = this.f72823a;
+            if (i >= s79Var.f68633d) {
+                return;
+            }
+            ((so2) s79Var.get(i)).mo322v(j);
+            i++;
+        }
     }
 }

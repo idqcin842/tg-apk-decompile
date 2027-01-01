@@ -1,80 +1,100 @@
 package p000;
 
 import android.content.Context;
-import android.text.TextPaint;
-import android.text.style.ClickableSpan;
-import android.view.View;
-import org.telegram.messenger.AbstractApplicationC1159a;
+import android.content.IntentFilter;
+import android.database.Cursor;
+import android.net.Uri;
+import android.os.Build;
+import java.util.concurrent.Executor;
+import java.util.concurrent.atomic.AtomicBoolean;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: al */
-/* loaded from: classes2.dex */
-public final class C0022al extends ClickableSpan {
+/* loaded from: classes.dex */
+public final class C0022al {
+
+    /* renamed from: g */
+    public static final Uri f1887g = Uri.parse("content://androidx.car.app.connection");
 
     /* renamed from: a */
-    public final /* synthetic */ byte f2262a;
+    public final Context f1888a;
 
     /* renamed from: b */
-    public final /* synthetic */ Object f2263b;
+    public final qv6 f1889b;
 
     /* renamed from: c */
-    public final /* synthetic */ Object f2264c;
+    public final Executor f1890c;
 
     /* renamed from: d */
-    public final /* synthetic */ Object f2265d;
+    public final C1798zk f1891d;
 
-    public C0022al(DialogC1536sd[] dialogC1536sdArr, Context context, String str) {
-        this.f2262a = (byte) 2;
-        this.f2263b = dialogC1536sdArr;
-        this.f2265d = context;
-        this.f2264c = str;
+    /* renamed from: e */
+    public final AtomicBoolean f1892e;
+
+    /* renamed from: f */
+    public final AtomicBoolean f1893f;
+
+    public C0022al(Context context, qv6 qv6Var) {
+        this.f1888a = context.getApplicationContext();
+        this.f1889b = qv6Var;
+        Executor m33946a = zb0.m33946a();
+        this.f1890c = m33946a;
+        this.f1891d = new C1798zk(this, (byte) 0);
+        this.f1892e = new AtomicBoolean();
+        this.f1893f = new AtomicBoolean();
+        m33946a.execute(new RunnableC1761yk(this, (byte) 1));
     }
 
-    @Override // android.text.style.ClickableSpan
-    public final void onClick(View view) {
-        switch (this.f2262a) {
-            case 0:
-                ff0 ff0Var = (ff0) this.f2263b;
-                if (ff0Var != null) {
-                    ff0Var.run();
-                }
-                kx0.m14490u(AbstractApplicationC1159a.f50188b, (String) this.f2264c);
-                break;
-            case 1:
-                ((kf5) this.f2263b).mo14031a((C1518rx) this.f2264c, (xhb) this.f2265d);
-                break;
-            default:
-                DialogC1536sd dialogC1536sd = ((DialogC1536sd[]) this.f2263b)[0];
-                if (dialogC1536sd != null) {
-                    dialogC1536sd.dismiss();
-                }
-                kx0.m14490u((Context) this.f2265d, "https://t.me/" + ((String) this.f2264c));
-                break;
+    /* renamed from: a */
+    public final /* synthetic */ void m918a() {
+        IntentFilter intentFilter = new IntentFilter("androidx.car.app.connection.action.CAR_CONNECTION_UPDATED");
+        int i = Build.VERSION.SDK_INT;
+        C1798zk c1798zk = this.f1891d;
+        Context context = this.f1888a;
+        if (i >= 33) {
+            context.registerReceiver(c1798zk, intentFilter, 2);
+        } else {
+            AbstractC1016le.m15490w(context, c1798zk, intentFilter, 2);
         }
+        m919b();
     }
 
-    @Override // android.text.style.ClickableSpan, android.text.style.CharacterStyle
-    public final void updateDrawState(TextPaint textPaint) {
-        switch (this.f2262a) {
-            case 0:
-                textPaint.setColor(gkb.m9653w0(gkb.f23606Xc, (ckb) this.f2265d));
-                textPaint.setUnderlineText(false);
-                break;
-            case 1:
-            default:
-                super.updateDrawState(textPaint);
-                break;
-            case 2:
-                super.updateDrawState(textPaint);
-                textPaint.setUnderlineText(false);
-                break;
+    /* JADX WARN: Code restructure failed: missing block: B:5:0x001e, code lost:
+    
+        if (r4 != null) goto L11;
+     */
+    /* renamed from: b */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public final void m919b() {
+        Cursor query;
+        AtomicBoolean atomicBoolean = this.f1892e;
+        boolean z = atomicBoolean.get();
+        boolean z2 = false;
+        try {
+            query = this.f1888a.getContentResolver().query(f1887g, new String[]{"CarConnectionState"}, null, null, null);
+        } catch (Exception unused) {
         }
-    }
-
-    public /* synthetic */ C0022al(Object obj, Object obj2, Object obj3, byte b) {
-        this.f2262a = b;
-        this.f2263b = obj;
-        this.f2264c = obj2;
-        this.f2265d = obj3;
+        if (query != null) {
+            try {
+                int columnIndex = query.getColumnIndex("CarConnectionState");
+                if (columnIndex != -1 && query.moveToNext()) {
+                    boolean z3 = query.getInt(columnIndex) != 0;
+                    query.close();
+                    z2 = z3;
+                    atomicBoolean.set(z2);
+                    if (z != z2 || this.f1893f.get()) {
+                    }
+                    this.f1889b.run();
+                    return;
+                }
+            } finally {
+            }
+        }
+        query.close();
+        atomicBoolean.set(z2);
+        if (z != z2) {
+        }
     }
 }

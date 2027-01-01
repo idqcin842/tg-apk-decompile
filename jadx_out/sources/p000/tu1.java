@@ -1,32 +1,69 @@
 package p000;
 
-import android.content.Context;
-import org.telegram.p006ui.Components.ChatActivityEnterView;
+import android.view.KeyEvent;
+import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class tu1 extends w27 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class tu1 implements View.OnKeyListener {
 
-    /* renamed from: E0 */
-    public final /* synthetic */ rjc f71530E0;
+    /* renamed from: a */
+    public final /* synthetic */ byte f73434a;
 
-    /* renamed from: F0 */
-    public final /* synthetic */ ChatActivityEnterView f71531F0;
+    /* renamed from: b */
+    public final /* synthetic */ bv4 f73435b;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public tu1(ChatActivityEnterView chatActivityEnterView, Context context, ckb ckbVar, rjc rjcVar) {
-        super(context, ckbVar);
-        this.f71531F0 = chatActivityEnterView;
-        this.f71530E0 = rjcVar;
+    public /* synthetic */ tu1(bv4 bv4Var, byte b) {
+        this.f73434a = b;
+        this.f73435b = bv4Var;
     }
 
-    @Override // p000.w27
-    /* renamed from: m */
-    public final void mo14399m(long j) {
-        this.f71531F0.setEffectId(j);
-        rjc rjcVar = this.f71530E0;
-        if (rjcVar != null) {
-            rjcVar.invalidate();
+    @Override // android.view.View.OnKeyListener
+    public final boolean onKey(View view, int i, KeyEvent keyEvent) {
+        byte b = this.f73434a;
+        bv4 bv4Var = this.f73435b;
+        switch (b) {
+            case 0:
+                if (i == 4) {
+                    if (keyEvent.getAction() == 1 && !bv4Var.m2793d()) {
+                        bv4Var.m2792c(null);
+                    }
+                    break;
+                }
+                break;
+            case 1:
+                if (i == 4) {
+                    if (keyEvent.getAction() == 1 && !bv4Var.m2793d()) {
+                        bv4Var.m2792c(null);
+                    }
+                    break;
+                }
+                break;
+            case 2:
+                if (i == 4) {
+                    if (keyEvent.getAction() == 1 && !bv4Var.m2793d()) {
+                        bv4Var.m2792c(null);
+                    }
+                    break;
+                }
+                break;
+            case 3:
+                if (i == 4) {
+                    if (keyEvent.getAction() == 1) {
+                        bv4Var.m2792c(null);
+                    }
+                    break;
+                }
+                break;
+            default:
+                if (i == 4) {
+                    if (keyEvent.getAction() == 1) {
+                        bv4Var.m2792c(null);
+                    }
+                    break;
+                }
+                break;
         }
+        return true;
     }
 }

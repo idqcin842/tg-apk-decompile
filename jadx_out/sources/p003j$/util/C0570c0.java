@@ -1,22 +1,22 @@
 package p003j$.util;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: j$.util.c0 */
 /* loaded from: classes4.dex */
 public final class C0570c0 {
 
     /* renamed from: c */
-    public static final C0570c0 f32080c = new C0570c0();
+    public static final C0570c0 f32102c = new C0570c0();
 
     /* renamed from: a */
-    public final boolean f32081a;
+    public final boolean f32103a;
 
     /* renamed from: b */
-    public final int f32082b;
+    public final int f32104b;
 
     public C0570c0() {
-        this.f32081a = false;
-        this.f32082b = 0;
+        this.f32103a = false;
+        this.f32104b = 0;
     }
 
     public final boolean equals(Object obj) {
@@ -27,27 +27,27 @@ public final class C0570c0 {
             return false;
         }
         C0570c0 c0570c0 = (C0570c0) obj;
-        boolean z = c0570c0.f32081a;
-        boolean z2 = this.f32081a;
-        return (z2 && z) ? this.f32082b == c0570c0.f32082b : z2 == z;
+        boolean z = c0570c0.f32103a;
+        boolean z2 = this.f32103a;
+        return (z2 && z) ? this.f32104b == c0570c0.f32104b : z2 == z;
     }
 
     public final int hashCode() {
-        if (this.f32081a) {
-            return this.f32082b;
+        if (this.f32103a) {
+            return this.f32104b;
         }
         return 0;
     }
 
     public final String toString() {
-        if (!this.f32081a) {
+        if (!this.f32103a) {
             return "OptionalInt.empty";
         }
-        return "OptionalInt[" + this.f32082b + "]";
+        return "OptionalInt[" + this.f32104b + "]";
     }
 
     public C0570c0(int i) {
-        this.f32081a = true;
-        this.f32082b = i;
+        this.f32103a = true;
+        this.f32104b = i;
     }
 }

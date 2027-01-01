@@ -1,6 +1,6 @@
 .class public final Lov2;
 .super Landroid/view/View;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
@@ -8,7 +8,7 @@
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;Lckb;)V
+.method public constructor <init>(Landroid/content/Context;Ls7e;)V
     .locals 1
 
     .line 1
@@ -33,7 +33,7 @@
     const/4 v0, 0x1
 
     .line 12
-    invoke-direct {p1, p0, v0, p2}, Lnv2;-><init>(Landroid/view/View;ZLckb;)V
+    invoke-direct {p1, p2, p0, v0}, Lnv2;-><init>(Ls7e;Landroid/view/View;Z)V
 
     .line 13
     .line 14
@@ -42,7 +42,7 @@
 
     .line 16
     .line 17
-    iput-boolean v0, p1, Lnv2;->F:Z
+    iput-boolean v0, p1, Lnv2;->E:Z
 
     .line 18
     .line 19
@@ -59,7 +59,7 @@
 
     .line 2
     .line 3
-    iget v0, p0, Lnv2;->l:F
+    iget v0, p0, Lnv2;->k:F
 
     .line 4
     .line 5
@@ -106,7 +106,7 @@
 
     .line 23
     :cond_2
-    iget p0, p0, Lnv2;->h:I
+    iget p0, p0, Lnv2;->g:I
 
     .line 24
     .line 25
@@ -185,7 +185,7 @@
 
     .line 2
     .line 3
-    iput p1, p0, Lnv2;->z:I
+    iput p1, p0, Lnv2;->y:I
 
     .line 4
     .line 5
@@ -200,7 +200,7 @@
 
     .line 2
     .line 3
-    iput-boolean p1, p0, Lnv2;->C:Z
+    iput-boolean p1, p0, Lnv2;->B:Z
 
     .line 4
     .line 5

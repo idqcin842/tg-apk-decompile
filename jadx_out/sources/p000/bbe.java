@@ -1,22 +1,21 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class bbe implements lo7 {
+public abstract class bbe {
 
     /* renamed from: a */
-    public static final bbe f5221a = new bbe();
+    public static final ThreadLocal f4846a = new ThreadLocal();
 
-    static {
-        eqb.m6874x(eqb.m6866p(cjd.class, new ygd(1)));
-    }
-
-    @Override // p000.uy3
     /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
+    public static l14 m2114a() {
+        ThreadLocal threadLocal = f4846a;
+        l14 l14Var = (l14) threadLocal.get();
+        if (l14Var != null) {
+            return l14Var;
         }
-        throw null;
+        wi0 wi0Var = new wi0(Thread.currentThread());
+        threadLocal.set(wi0Var);
+        return wi0Var;
     }
 }

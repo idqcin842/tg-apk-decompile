@@ -1,213 +1,142 @@
-.class public final Lnz1;
-.super Lvrc;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final synthetic Lnz1;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Ltwe;
 
 
 # instance fields
-.field public final synthetic x:B
+.field public final synthetic a:La02;
 
-.field public final synthetic y:Lg49;
+.field public final synthetic b:Ljava/util/ArrayList;
+
+.field public final synthetic c:Z
+
+.field public final synthetic d:I
+
+.field public final synthetic e:J
+
+.field public final synthetic f:Z
 
 
 # direct methods
-.method public synthetic constructor <init>(Lg49;Landroid/content/Context;B)V
+.method public synthetic constructor <init>(La02;Ljava/util/ArrayList;ZIJZ)V
     .locals 0
 
-    .line 11
-    iput-byte p3, p0, Lnz1;->x:B
-
-    iput-object p1, p0, Lnz1;->y:Lg49;
-
-    const/4 p1, 0x5
-
-    invoke-direct {p0, p2, p1}, Lvrc;-><init>(Landroid/content/Context;I)V
-
-    return-void
-.end method
-
-.method public constructor <init>(Lkv0;Landroid/content/Context;)V
-    .locals 1
-
     .line 1
-    const/4 v0, 0x0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    iput-byte v0, p0, Lnz1;->x:B
-
     .line 3
     .line 4
-    iput-object p1, p0, Lnz1;->y:Lg49;
+    iput-object p1, p0, Lnz1;->a:La02;
 
     .line 5
     .line 6
-    const/4 p1, 0x1
+    iput-object p2, p0, Lnz1;->b:Ljava/util/ArrayList;
 
     .line 7
-    invoke-direct {p0, p2, p1}, Lvrc;-><init>(Landroid/content/Context;I)V
-
     .line 8
+    iput-boolean p3, p0, Lnz1;->c:Z
+
     .line 9
     .line 10
+    iput p4, p0, Lnz1;->d:I
+
+    .line 11
+    .line 12
+    iput-wide p5, p0, Lnz1;->e:J
+
+    .line 13
+    .line 14
+    iput-boolean p7, p0, Lnz1;->f:Z
+
+    .line 15
+    .line 16
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(ILjava/lang/Object;)V
-    .locals 2
+.method public final a(Ljava/lang/Object;)V
+    .locals 9
 
     .line 1
-    iget-byte v0, p0, Lnz1;->x:B
+    check-cast p1, Ljava/lang/Long;
 
     .line 2
     .line 3
-    iget-object v1, p0, Lnz1;->y:Lg49;
+    iget-object v0, p0, Lnz1;->a:La02;
 
     .line 4
     .line 5
-    packed-switch v0, :pswitch_data_0
+    iget-object v1, v0, La02;->b0:Lrz1;
 
     .line 6
     .line 7
+    iget-object v0, v0, Lby1;->d:Lny1;
+
     .line 8
-    check-cast v1, Lysc;
-
     .line 9
-    .line 10
-    iget-object p0, v1, Lysc;->F:Lorg/telegram/ui/WallpapersListActivity;
+    invoke-virtual {v0}, Lny1;->i0()Lgr3;
 
+    .line 10
     .line 11
     .line 12
-    new-instance p1, Lwmb;
+    move-result-object v2
 
     .line 13
+    invoke-virtual {v2}, Lgr3;->getText()Landroid/text/Editable;
+
     .line 14
-    const/4 v0, 0x0
-
     .line 15
-    const/4 v1, 0x1
-
     .line 16
-    invoke-direct {p1, p2, v0, v1}, Lwmb;-><init>(Ljava/lang/Object;Landroid/graphics/Bitmap;Z)V
+    move-result-object v2
 
     .line 17
+    invoke-virtual {v2}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
     .line 18
     .line 19
-    invoke-virtual {p0, p1}, Lorg/telegram/ui/ActionBar/e;->presentFragment(Lorg/telegram/ui/ActionBar/e;)Z
-
     .line 20
+    move-result-object v3
+
     .line 21
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 22
-    return-void
-
     .line 23
-    :pswitch_0
-    check-cast v1, Lwsc;
-
     .line 24
+    iget-object v2, p0, Lnz1;->b:Ljava/util/ArrayList;
+
     .line 25
-    iget-object v0, v1, Lwsc;->d:Lorg/telegram/ui/WallpapersListActivity;
-
     .line 26
-    .line 27
-    invoke-virtual {v0, p0, p2, p1}, Lorg/telegram/ui/WallpapersListActivity;->F0(Lnz1;Ljava/lang/Object;I)V
+    iget-boolean v4, p0, Lnz1;->c:Z
 
+    .line 27
     .line 28
+    iget v5, p0, Lnz1;->d:I
+
     .line 29
     .line 30
-    return-void
+    iget-wide v6, p0, Lnz1;->e:J
 
     .line 31
-    :pswitch_1
-    check-cast v1, Lkv0;
-
     .line 32
+    iget-boolean v8, p0, Lnz1;->f:Z
+
     .line 33
-    iget-object p0, v1, Lkv0;->f:Landroid/view/KeyEvent$Callback;
-
     .line 34
-    .line 35
-    check-cast p0, Loz1;
+    invoke-interface/range {v1 .. v8}, Lrz1;->i(Ljava/util/ArrayList;Ljava/lang/String;ZIJZ)V
 
+    .line 35
     .line 36
     .line 37
-    iget-object p0, p0, Loz1;->O:Lzq2;
+    invoke-virtual {v0}, Lny1;->dismiss()V
 
     .line 38
     .line 39
-    if-eqz p0, :cond_0
-
     .line 40
-    .line 41
-    invoke-interface {p0, p2}, Lzq2;->accept(Ljava/lang/Object;)V
-
-    .line 42
-    .line 43
-    .line 44
-    :cond_0
     return-void
-
-    .line 45
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final b(Ljava/lang/Object;I)Z
-    .locals 1
-
-    .line 1
-    iget-byte v0, p0, Lnz1;->x:B
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-super {p0, p1, p2}, Lvrc;->b(Ljava/lang/Object;I)Z
-
-    .line 7
-    .line 8
-    .line 9
-    move-result p0
-
-    .line 10
-    return p0
-
-    .line 11
-    :pswitch_0
-    iget-object v0, p0, Lnz1;->y:Lg49;
-
-    .line 12
-    .line 13
-    check-cast v0, Lwsc;
-
-    .line 14
-    .line 15
-    iget-object v0, v0, Lwsc;->d:Lorg/telegram/ui/WallpapersListActivity;
-
-    .line 16
-    .line 17
-    invoke-virtual {v0, p0, p1, p2}, Lorg/telegram/ui/WallpapersListActivity;->G0(Lnz1;Ljava/lang/Object;I)Z
-
-    .line 18
-    .line 19
-    .line 20
-    move-result p0
-
-    .line 21
-    return p0
-
-    .line 22
-    nop
-
-    .line 23
-    :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_0
-    .end packed-switch
 .end method

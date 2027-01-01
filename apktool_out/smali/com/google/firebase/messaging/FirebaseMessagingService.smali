@@ -1,6 +1,6 @@
 .class public Lcom/google/firebase/messaging/FirebaseMessagingService;
 .super Landroid/app/Service;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
@@ -10,7 +10,7 @@
 # instance fields
 .field public final a:Ljava/util/concurrent/ExecutorService;
 
-.field public b:La0d;
+.field public b:Ldpf;
 
 .field public final c:Ljava/lang/Object;
 
@@ -18,7 +18,7 @@
 
 .field public e:I
 
-.field public f:Ltm9;
+.field public f:Lco9;
 
 
 # direct methods
@@ -55,7 +55,7 @@
     .line 2
     .line 3
     .line 4
-    new-instance v7, Lxn7;
+    new-instance v7, Lwp7;
 
     .line 5
     .line 6
@@ -63,7 +63,7 @@
 
     .line 7
     .line 8
-    invoke-direct {v7, v0}, Lxn7;-><init>(Ljava/lang/String;)V
+    invoke-direct {v7, v0}, Lwp7;-><init>(Ljava/lang/String;)V
 
     .line 9
     .line 10
@@ -150,7 +150,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1}, Lded;->b(Landroid/content/Intent;)V
+    invoke-static {p1}, Lv3g;->b(Landroid/content/Intent;)V
 
     .line 4
     .line 5
@@ -706,7 +706,7 @@
     .line 237
     .line 238
     :cond_9
-    new-instance v0, Lu40;
+    new-instance v0, Lu50;
 
     .line 239
     .line 240
@@ -752,7 +752,7 @@
 
     .line 261
     :pswitch_2
-    invoke-static {p1}, Lvoe;->b(Landroid/content/Intent;)V
+    invoke-static {p1}, Lreh;->b(Landroid/content/Intent;)V
 
     .line 262
     .line 263
@@ -788,7 +788,7 @@
     .line 278
     .line 279
     .line 280
-    invoke-static {v0}, Llp6;->f(Landroid/os/Bundle;)Z
+    invoke-static {v0}, Lhr6;->f(Landroid/os/Bundle;)Z
 
     .line 281
     .line 282
@@ -800,16 +800,16 @@
 
     .line 285
     .line 286
-    new-instance v4, Llp6;
+    new-instance v4, Lhr6;
 
     .line 287
     .line 288
-    invoke-direct {v4, v0}, Llp6;-><init>(Landroid/os/Bundle;)V
+    invoke-direct {v4, v0}, Lhr6;-><init>(Landroid/os/Bundle;)V
 
     .line 289
     .line 290
     .line 291
-    new-instance v5, Lxn7;
+    new-instance v5, Lwp7;
 
     .line 292
     .line 293
@@ -817,7 +817,7 @@
 
     .line 294
     .line 295
-    invoke-direct {v5, v8}, Lxn7;-><init>(Ljava/lang/String;)V
+    invoke-direct {v5, v8}, Lwp7;-><init>(Ljava/lang/String;)V
 
     .line 296
     .line 297
@@ -830,17 +830,17 @@
     move-result-object v5
 
     .line 302
-    new-instance v8, Lot6;
+    new-instance v8, Liq2;
 
     .line 303
     .line 304
-    invoke-direct {v8, p0, v4, v5}, Lot6;-><init>(Lcom/google/firebase/messaging/FirebaseMessagingService;Llp6;Ljava/util/concurrent/ExecutorService;)V
+    invoke-direct {v8, p0, v4, v5}, Liq2;-><init>(Lcom/google/firebase/messaging/FirebaseMessagingService;Lhr6;Ljava/util/concurrent/ExecutorService;)V
 
     .line 305
     .line 306
     .line 307
     :try_start_0
-    invoke-virtual {v8}, Lot6;->X()Z
+    invoke-virtual {v8}, Liq2;->B()Z
 
     .line 308
     .line 309
@@ -859,7 +859,7 @@
 
     .line 315
     .line 316
-    invoke-static {p1}, Lvoe;->d(Landroid/content/Intent;)Z
+    invoke-static {p1}, Lreh;->d(Landroid/content/Intent;)Z
 
     .line 317
     .line 318
@@ -883,7 +883,7 @@
     move-result-object v5
 
     .line 328
-    invoke-static {v4, v5}, Lvoe;->c(Ljava/lang/String;Landroid/os/Bundle;)V
+    invoke-static {v4, v5}, Lreh;->c(Ljava/lang/String;Landroid/os/Bundle;)V
 
     .line 329
     .line 330
@@ -905,16 +905,16 @@
     .line 337
     :cond_b
     :goto_1
-    new-instance v4, La79;
+    new-instance v4, Lf89;
 
     .line 338
     .line 339
-    invoke-direct {v4, v0}, La79;-><init>(Landroid/os/Bundle;)V
+    invoke-direct {v4, v0}, Lf89;-><init>(Landroid/os/Bundle;)V
 
     .line 340
     .line 341
     .line 342
-    invoke-virtual {p0, v4}, Lcom/google/firebase/messaging/FirebaseMessagingService;->c(La79;)V
+    invoke-virtual {p0, v4}, Lcom/google/firebase/messaging/FirebaseMessagingService;->c(Lf89;)V
 
     .line 343
     .line 344
@@ -922,7 +922,7 @@
     :cond_c
     :goto_2
     :pswitch_3
-    iget-object v0, p0, Lcom/google/firebase/messaging/FirebaseMessagingService;->f:Ltm9;
+    iget-object v0, p0, Lcom/google/firebase/messaging/FirebaseMessagingService;->f:Lco9;
 
     .line 346
     .line 347
@@ -930,7 +930,7 @@
 
     .line 348
     .line 349
-    new-instance v0, Ltm9;
+    new-instance v0, Lco9;
 
     .line 350
     .line 351
@@ -942,21 +942,21 @@
     move-result-object v4
 
     .line 355
-    invoke-direct {v0, v4}, Ltm9;-><init>(Landroid/content/Context;)V
+    invoke-direct {v0, v4}, Lco9;-><init>(Landroid/content/Context;)V
 
     .line 356
     .line 357
     .line 358
-    iput-object v0, p0, Lcom/google/firebase/messaging/FirebaseMessagingService;->f:Ltm9;
+    iput-object v0, p0, Lcom/google/firebase/messaging/FirebaseMessagingService;->f:Lco9;
 
     .line 359
     .line 360
     :cond_d
-    iget-object p0, v0, Ltm9;->c:Lchf;
+    iget-object p0, v0, Lco9;->c:Ld6i;
 
     .line 361
     .line 362
-    invoke-virtual {p0}, Lchf;->b()I
+    invoke-virtual {p0}, Ld6i;->b()I
 
     .line 363
     .line 364
@@ -1062,11 +1062,11 @@
     .line 413
     .line 414
     :cond_10
-    iget-object p1, v0, Ltm9;->b:Landroid/content/Context;
+    iget-object p1, v0, Lco9;->b:Landroid/content/Context;
 
     .line 415
     .line 416
-    invoke-static {p1}, Llgf;->g(Landroid/content/Context;)Llgf;
+    invoke-static {p1}, Lm5i;->g(Landroid/content/Context;)Lm5i;
 
     .line 417
     .line 418
@@ -1074,7 +1074,7 @@
     move-result-object p1
 
     .line 420
-    new-instance v0, Llbf;
+    new-instance v0, Lm0i;
 
     .line 421
     .line 422
@@ -1082,7 +1082,7 @@
 
     .line 423
     :try_start_1
-    iget v1, p1, Llgf;->a:I
+    iget v1, p1, Lm5i;->a:I
 
     .line 424
     .line 425
@@ -1090,7 +1090,7 @@
 
     .line 426
     .line 427
-    iput v2, p1, Llgf;->a:I
+    iput v2, p1, Lm5i;->a:I
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
@@ -1099,12 +1099,12 @@
     monitor-exit p1
 
     .line 430
-    invoke-direct {v0, v1, v6, p0, v7}, Llbf;-><init>(IILandroid/os/Bundle;B)V
+    invoke-direct {v0, v1, v6, p0, v7}, Lm0i;-><init>(IILandroid/os/Bundle;B)V
 
     .line 431
     .line 432
     .line 433
-    invoke-virtual {p1, v0}, Llgf;->h(Llbf;)Lcom/google/android/gms/tasks/Task;
+    invoke-virtual {p1, v0}, Lm5i;->h(Lm0i;)Lcom/google/android/gms/tasks/Task;
 
     .line 434
     .line 435
@@ -1189,7 +1189,7 @@
     .end packed-switch
 .end method
 
-.method public c(La79;)V
+.method public c(Lf89;)V
     .locals 0
 
     .line 1
@@ -1204,7 +1204,7 @@
 .end method
 
 .method public final declared-synchronized onBind(Landroid/content/Intent;)Landroid/os/IBinder;
-    .locals 2
+    .locals 1
 
     .line 1
     monitor-enter p0
@@ -1244,7 +1244,7 @@
     .line 17
     .line 18
     :cond_0
-    iget-object p1, p0, Lcom/google/firebase/messaging/FirebaseMessagingService;->b:La0d;
+    iget-object p1, p0, Lcom/google/firebase/messaging/FirebaseMessagingService;->b:Ldpf;
 
     .line 19
     .line 20
@@ -1252,55 +1252,51 @@
 
     .line 21
     .line 22
-    new-instance p1, La0d;
+    new-instance p1, Ldpf;
 
     .line 23
     .line 24
-    new-instance v0, Lre6;
+    new-instance v0, Lbh6;
 
     .line 25
     .line 26
-    const/16 v1, 0x1c
+    invoke-direct {v0, p0}, Lbh6;-><init>(Ljava/lang/Object;)V
 
     .line 27
     .line 28
-    invoke-direct {v0, p0, v1}, Lre6;-><init>(Ljava/lang/Object;B)V
-
     .line 29
+    invoke-direct {p1, v0}, Ldpf;-><init>(Lbh6;)V
+
     .line 30
     .line 31
-    invoke-direct {p1, v0}, La0d;-><init>(Lre6;)V
-
     .line 32
-    .line 33
-    .line 34
-    iput-object p1, p0, Lcom/google/firebase/messaging/FirebaseMessagingService;->b:La0d;
+    iput-object p1, p0, Lcom/google/firebase/messaging/FirebaseMessagingService;->b:Ldpf;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 35
-    .line 36
+    .line 33
+    .line 34
     :cond_1
     monitor-exit p0
 
-    .line 37
+    .line 35
     return-object p1
 
-    .line 38
+    .line 36
     :goto_0
     :try_start_1
     monitor-exit p0
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 39
+    .line 37
     throw p1
 
-    .line 40
+    .line 38
     :catchall_0
     move-exception p1
 
-    .line 41
+    .line 39
     goto :goto_0
 .end method
 
@@ -1360,7 +1356,7 @@
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     .line 13
-    invoke-static {}, Lg6a;->w()Lg6a;
+    invoke-static {}, Lm7a;->x()Lm7a;
 
     .line 14
     .line 15
@@ -1368,7 +1364,7 @@
     move-result-object p2
 
     .line 17
-    iget-object p2, p2, Lg6a;->e:Ljava/lang/Object;
+    iget-object p2, p2, Lm7a;->e:Ljava/lang/Object;
 
     .line 18
     .line 19
@@ -1417,15 +1413,15 @@
 
     .line 40
     .line 41
-    new-instance v3, Lgw2;
+    new-instance v3, Ly83;
 
     .line 42
     .line 43
-    const/16 v4, 0x14
+    const/16 v4, 0x13
 
     .line 44
     .line 45
-    invoke-direct {v3, p0, p2, v1, v4}, Lgw2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v3, p0, p2, v1, v4}, Ly83;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 46
     .line 47
@@ -1464,52 +1460,48 @@
 
     .line 65
     :cond_1
-    new-instance p3, Loc;
+    new-instance p3, Lhc;
 
     .line 66
     .line 67
-    invoke-direct {p3, v0}, Loc;-><init>(B)V
+    invoke-direct {p3, v0}, Lhc;-><init>(B)V
 
     .line 68
     .line 69
     .line 70
-    new-instance v0, Ll62;
+    new-instance v1, Lvu3;
 
     .line 71
     .line 72
-    const/16 v1, 0x1d
+    invoke-direct {v1, p0, p1, v0}, Lvu3;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 73
     .line 74
-    invoke-direct {v0, p0, p1, v1}, Ll62;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
-
     .line 75
+    invoke-virtual {p2, p3, v1}, Lcom/google/android/gms/tasks/Task;->addOnCompleteListener(Ljava/util/concurrent/Executor;Lcom/google/android/gms/tasks/OnCompleteListener;)Lcom/google/android/gms/tasks/Task;
+
     .line 76
     .line 77
-    invoke-virtual {p2, p3, v0}, Lcom/google/android/gms/tasks/Task;->addOnCompleteListener(Ljava/util/concurrent/Executor;Lcom/google/android/gms/tasks/OnCompleteListener;)Lcom/google/android/gms/tasks/Task;
-
     .line 78
-    .line 79
-    .line 80
     const/4 p0, 0x3
 
-    .line 81
+    .line 79
     return p0
 
-    .line 82
+    .line 80
     :goto_0
     :try_start_1
     monitor-exit p2
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 83
+    .line 81
     throw p0
 
-    .line 84
+    .line 82
     :catchall_0
     move-exception p0
 
-    .line 85
+    .line 83
     goto :goto_0
 .end method

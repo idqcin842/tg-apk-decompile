@@ -1,35 +1,29 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class zt5 implements Comparable {
+import java.util.regex.Pattern;
 
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class zt5 extends to5 {
+
+    /* renamed from: e */
+    public static final Pattern f94245e = Pattern.compile("(\\${2})([\\s\\S]+?)\\1");
+
+    @Override // p000.to5
     /* renamed from: b */
-    public static final zt5 f91411b = new zt5();
-
-    /* renamed from: a */
-    public final int f91412a = 131594;
-
-    @Override // java.lang.Comparable
-    public final int compareTo(Object obj) {
-        zt5 zt5Var = (zt5) obj;
-        zt5Var.getClass();
-        return this.f91412a - zt5Var.f91412a;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    public final ih6 mo783b() {
+        String m28037a = m28037a(f94245e);
+        if (m28037a == null) {
+            return null;
         }
-        zt5 zt5Var = obj instanceof zt5 ? (zt5) obj : null;
-        return zt5Var != null && this.f91412a == zt5Var.f91412a;
+        au5 au5Var = new au5();
+        au5Var.f3238g = pp2.m23208n(2, 2, m28037a);
+        return au5Var;
     }
 
-    public final int hashCode() {
-        return this.f91412a;
-    }
-
-    public final String toString() {
-        return "2.2.10";
+    @Override // p000.to5
+    /* renamed from: c */
+    public final char mo784c() {
+        return '$';
     }
 }

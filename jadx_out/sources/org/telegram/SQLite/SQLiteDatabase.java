@@ -1,11 +1,11 @@
 package org.telegram.SQLite;
 
 import org.telegram.messenger.AbstractApplicationC1159a;
-import p000.AbstractC1442pw;
-import p000.cy0;
-import p000.f84;
+import p000.AbstractC0409hx;
+import p000.u94;
+import p000.uy0;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class SQLiteDatabase {
     private boolean inTransaction;
@@ -13,12 +13,12 @@ public class SQLiteDatabase {
     private final long sqliteHandle;
 
     public SQLiteDatabase(String str) {
-        this.sqliteHandle = opendb(str, AbstractApplicationC1159a.m18179g().getPath());
+        this.sqliteHandle = opendb(str, AbstractApplicationC1159a.m19108g().getPath());
     }
 
     public void beginTransaction() {
         if (this.inTransaction) {
-            boolean z = cy0.f10488a;
+            boolean z = uy0.f76835a;
             commitTransaction();
         }
         this.inTransaction = true;
@@ -39,8 +39,8 @@ public class SQLiteDatabase {
                 commitTransaction();
                 closedb(this.sqliteHandle);
             } catch (SQLiteException e) {
-                if (cy0.f10488a) {
-                    f84.m7250e(e.getMessage(), e);
+                if (uy0.f76835a) {
+                    u94.m28730e(e.getMessage(), e);
                 }
             }
             this.isOpen = false;
@@ -78,7 +78,7 @@ public class SQLiteDatabase {
 
     public void explainQuery(String str, Object... objArr) {
         checkOpened();
-        SQLiteCursor query = new SQLitePreparedStatement(this, AbstractC1442pw.m22208k("EXPLAIN QUERY PLAN ", str)).query(objArr);
+        SQLiteCursor query = new SQLitePreparedStatement(this, AbstractC0409hx.m11229j("EXPLAIN QUERY PLAN ", str)).query(objArr);
         while (query.next()) {
             int columnCount = query.getColumnCount();
             StringBuilder sb = new StringBuilder();
@@ -86,7 +86,7 @@ public class SQLiteDatabase {
                 sb.append(query.stringValue(i));
                 sb.append(", ");
             }
-            f84.m7247b("EXPLAIN QUERY PLAN ".concat(sb.toString()));
+            u94.m28727b("EXPLAIN QUERY PLAN ".concat(sb.toString()));
         }
         query.dispose();
     }

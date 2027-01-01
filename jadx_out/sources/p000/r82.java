@@ -1,44 +1,39 @@
 package p000;
 
-import android.view.View;
-import java.util.Iterator;
+import android.graphics.Bitmap;
+import android.graphics.BitmapShader;
+import android.graphics.Canvas;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class r82 implements InterfaceC0987km {
+public final /* synthetic */ class r82 implements ph4, im5 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f62467a;
+    public final /* synthetic */ g92 f64984a;
 
-    /* renamed from: b */
-    public final /* synthetic */ Object f62468b;
-
-    public /* synthetic */ r82(Object obj, byte b) {
-        this.f62467a = b;
-        this.f62468b = obj;
+    public /* synthetic */ r82(g92 g92Var) {
+        this.f64984a = g92Var;
     }
 
-    @Override // p000.InterfaceC0987km
-    public final void invalidate() {
-        byte b = this.f62467a;
-        Object obj = this.f62468b;
-        switch (b) {
-            case 0:
-                ((g92) obj).m8731q2();
-                break;
-            case 1:
-                Iterator it = ((l55) obj).f38469i.iterator();
-                while (it.hasNext()) {
-                    ((View) it.next()).invalidate();
-                }
-                break;
-            default:
-                ly9 ly9Var = (ly9) obj;
-                if (!ef5.f15381b && ly9Var.getParent() != null) {
-                    ((View) ly9Var.getParent()).invalidate();
-                    break;
-                }
-                break;
+    @Override // p000.im5
+    /* renamed from: d */
+    public final void mo11943d(Canvas canvas, Bitmap bitmap, BitmapShader bitmapShader, int i, float f, int i2, int i3) {
+        this.f64984a.m7973e3(canvas, bitmap, bitmapShader, i, f, i2, i3);
+    }
+
+    @Override // p000.ph4
+    public final boolean run() {
+        TLRPC.Message message;
+        ec5 ec5Var;
+        g92 g92Var = this.f64984a;
+        h27 h27Var = g92Var.f21021W5;
+        if (h27Var == null || (message = h27Var.f25345k) == null) {
+            return false;
         }
+        if (h27Var.f25203D != 29 || ((ec5Var = g92Var.f21123d6) != null && ec5Var.f15077i)) {
+            return (message.noforwards && !h27.m9738p3(message)) || g92Var.f21021W5.m9908f5() || g92Var.f21021W5.m9808I2();
+        }
+        return true;
     }
 }

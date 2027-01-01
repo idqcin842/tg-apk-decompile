@@ -1,326 +1,479 @@
 .class public final synthetic Ldg;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Landroid/view/View$OnClickListener;
+.implements Lne;
 
 
 # instance fields
-.field public final synthetic a:[Z
+.field public final synthetic a:B
 
-.field public final synthetic b:J
-
-.field public final synthetic c:J
-
-.field public final synthetic d:Lvn7;
-
-.field public final synthetic e:Lni;
-
-.field public final synthetic f:Loi;
-
-.field public final synthetic h:Ljava/util/Calendar;
-
-.field public final synthetic n:Lrj;
-
-.field public final synthetic r:[Z
-
-.field public final synthetic s:[I
-
-.field public final synthetic w:Lre6;
+.field public final synthetic b:Landroid/app/Activity;
 
 
 # direct methods
-.method public synthetic constructor <init>([ZJJLvn7;Lni;Loi;Ljava/util/Calendar;Lrj;[Z[ILre6;)V
+.method public synthetic constructor <init>(Landroid/app/Activity;B)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p2, p0, Ldg;->a:B
 
     .line 2
     .line 3
+    iput-object p1, p0, Ldg;->b:Landroid/app/Activity;
+
     .line 4
-    iput-object p1, p0, Ldg;->a:[Z
-
     .line 5
-    .line 6
-    iput-wide p2, p0, Ldg;->b:J
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 6
     .line 7
     .line 8
-    iput-wide p4, p0, Ldg;->c:J
-
-    .line 9
-    .line 10
-    iput-object p6, p0, Ldg;->d:Lvn7;
-
-    .line 11
-    .line 12
-    iput-object p7, p0, Ldg;->e:Lni;
-
-    .line 13
-    .line 14
-    iput-object p8, p0, Ldg;->f:Loi;
-
-    .line 15
-    .line 16
-    iput-object p9, p0, Ldg;->h:Ljava/util/Calendar;
-
-    .line 17
-    .line 18
-    iput-object p10, p0, Ldg;->n:Lrj;
-
-    .line 19
-    .line 20
-    iput-object p11, p0, Ldg;->r:[Z
-
-    .line 21
-    .line 22
-    iput-object p12, p0, Ldg;->s:[I
-
-    .line 23
-    .line 24
-    iput-object p13, p0, Ldg;->w:Lre6;
-
-    .line 25
-    .line 26
     return-void
 .end method
 
 
 # virtual methods
-.method public final onClick(Landroid/view/View;)V
-    .locals 11
+.method public final u(Lve;I)V
+    .locals 3
 
     .line 1
-    iget-object p1, p0, Ldg;->a:[Z
+    iget-byte p1, p0, Ldg;->a:B
 
     .line 2
     .line 3
-    const/4 v0, 0x0
+    const/4 p2, 0x0
 
     .line 4
-    aput-boolean v0, p1, v0
+    const-string v0, "package"
 
     .line 5
     .line 6
-    iget-wide v1, p0, Ldg;->b:J
+    const-string v1, "package:"
 
     .line 7
     .line 8
-    iget-wide v3, p0, Ldg;->c:J
+    const-string v2, "android.settings.APPLICATION_DETAILS_SETTINGS"
 
     .line 9
     .line 10
-    cmp-long p1, v1, v3
+    iget-object p0, p0, Ldg;->b:Landroid/app/Activity;
 
     .line 11
     .line 12
-    if-nez p1, :cond_0
+    packed-switch p1, :pswitch_data_0
 
     .line 13
     .line 14
-    const/4 p1, 0x1
-
     .line 15
-    move v7, p1
+    new-instance p1, Landroid/content/Intent;
 
     .line 16
-    goto :goto_0
-
     .line 17
-    :cond_0
-    move v7, v0
+    invoke-direct {p1, v2}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
 
     .line 18
-    :goto_0
-    const-wide/16 v3, 0x0
-
     .line 19
     .line 20
-    const-wide/16 v5, 0x0
+    invoke-virtual {p0}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
 
     .line 21
     .line 22
-    const/4 v1, 0x0
-
     .line 23
-    const/4 v2, 0x0
+    move-result-object v1
 
     .line 24
-    iget-object v8, p0, Ldg;->d:Lvn7;
+    invoke-static {v0, v1, p2}, Landroid/net/Uri;->fromParts(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Landroid/net/Uri;
 
     .line 25
     .line 26
-    iget-object v9, p0, Ldg;->e:Lni;
-
     .line 27
+    move-result-object p2
+
     .line 28
-    iget-object v10, p0, Ldg;->f:Loi;
+    invoke-virtual {p1, p2}, Landroid/content/Intent;->setData(Landroid/net/Uri;)Landroid/content/Intent;
 
     .line 29
     .line 30
-    invoke-static/range {v1 .. v10}, Ltj;->g(Landroid/widget/TextView;Landroid/widget/TextView;JJILvn7;Lvn7;Lvn7;)Z
-
     .line 31
+    invoke-virtual {p0, p1}, Landroid/app/Activity;->startActivity(Landroid/content/Intent;)V
+
     .line 32
     .line 33
-    move-result p1
-
     .line 34
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+    return-void
 
     .line 35
+    :pswitch_0
+    new-instance p1, Landroid/content/Intent;
+
     .line 36
     .line 37
-    move-result-wide v1
+    invoke-direct {p1, v2}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
 
     .line 38
-    iget-object v3, p0, Ldg;->h:Ljava/util/Calendar;
-
     .line 39
     .line 40
-    invoke-virtual {v3, v1, v2}, Ljava/util/Calendar;->setTimeInMillis(J)V
+    invoke-virtual {p0}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
 
     .line 41
     .line 42
     .line 43
-    const/4 v1, 0x6
+    move-result-object v1
 
     .line 44
-    invoke-virtual {v8}, Lvn7;->getValue()I
+    invoke-static {v0, v1, p2}, Landroid/net/Uri;->fromParts(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Landroid/net/Uri;
 
     .line 45
     .line 46
     .line 47
-    move-result v2
+    move-result-object p2
 
     .line 48
-    invoke-virtual {v3, v1, v2}, Ljava/util/Calendar;->add(II)V
+    invoke-virtual {p1, p2}, Landroid/content/Intent;->setData(Landroid/net/Uri;)Landroid/content/Intent;
 
     .line 49
     .line 50
     .line 51
-    const/16 v1, 0xb
+    invoke-virtual {p0, p1}, Landroid/app/Activity;->startActivity(Landroid/content/Intent;)V
 
     .line 52
     .line 53
-    invoke-virtual {v9}, Lvn7;->getValue()I
-
     .line 54
-    .line 55
-    .line 56
-    move-result v2
+    return-void
 
+    .line 55
+    :pswitch_1
+    :try_start_0
+    new-instance p1, Landroid/content/Intent;
+
+    .line 56
     .line 57
-    invoke-virtual {v3, v1, v2}, Ljava/util/Calendar;->set(II)V
+    invoke-direct {p1, v2}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
 
     .line 58
     .line 59
     .line 60
-    const/16 v1, 0xc
+    new-instance p2, Ljava/lang/StringBuilder;
 
     .line 61
     .line 62
-    invoke-virtual {v10}, Lvn7;->getValue()I
+    invoke-direct {p2, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 63
     .line 64
     .line 65
-    move-result v2
+    sget-object v0, Lorg/telegram/messenger/a;->b:Landroid/content/Context;
 
     .line 66
-    invoke-virtual {v3, v1, v2}, Ljava/util/Calendar;->set(II)V
-
     .line 67
+    invoke-virtual {v0}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
+
     .line 68
     .line 69
-    if-eqz p1, :cond_1
-
     .line 70
+    move-result-object v0
+
     .line 71
-    const/16 p1, 0xd
+    invoke-virtual {p2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 72
     .line 73
-    invoke-virtual {v3, p1, v0}, Ljava/util/Calendar;->set(II)V
-
     .line 74
+    invoke-virtual {p2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
     .line 75
     .line 76
-    const/16 p1, 0xe
-
     .line 77
+    move-result-object p2
+
     .line 78
-    invoke-virtual {v3, p1, v0}, Ljava/util/Calendar;->set(II)V
+    invoke-static {p2}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
 
     .line 79
     .line 80
     .line 81
-    :cond_1
-    iget-object p1, p0, Ldg;->r:[Z
+    move-result-object p2
 
     .line 82
-    .line 83
-    aget-boolean p1, p1, v0
+    invoke-virtual {p1, p2}, Landroid/content/Intent;->setData(Landroid/net/Uri;)Landroid/content/Intent;
 
+    .line 83
     .line 84
     .line 85
-    invoke-virtual {v3}, Ljava/util/Calendar;->getTimeInMillis()J
+    invoke-virtual {p0, p1}, Landroid/app/Activity;->startActivity(Landroid/content/Intent;)V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 86
     .line 87
     .line 88
-    move-result-wide v1
+    goto :goto_0
 
     .line 89
-    const-wide/16 v3, 0x3e8
+    :catch_0
+    move-exception p0
 
     .line 90
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
+
     .line 91
-    div-long/2addr v1, v3
-
     .line 92
-    long-to-int v1, v1
-
     .line 93
-    iget-object v2, p0, Ldg;->s:[I
+    :goto_0
+    return-void
 
     .line 94
+    :pswitch_2
+    :try_start_1
+    new-instance p1, Landroid/content/Intent;
+
     .line 95
-    aget v0, v2, v0
-
     .line 96
-    .line 97
-    iget-object v2, p0, Ldg;->n:Lrj;
+    invoke-direct {p1, v2}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
 
+    .line 97
     .line 98
     .line 99
-    invoke-interface {v2, v1, v0, p1}, Lrj;->l(IIZ)V
+    new-instance p2, Ljava/lang/StringBuilder;
 
     .line 100
     .line 101
-    .line 102
-    iget-object p0, p0, Ldg;->w:Lre6;
+    invoke-direct {p2, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
+    .line 102
     .line 103
     .line 104
-    iget-object p0, p0, Lre6;->b:Ljava/lang/Object;
+    sget-object v0, Lorg/telegram/messenger/a;->b:Landroid/content/Context;
 
     .line 105
     .line 106
-    check-cast p0, Llu0;
+    invoke-virtual {v0}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
 
     .line 107
     .line 108
-    iget-object p0, p0, Llu0;->w0:Lyt0;
-
     .line 109
+    move-result-object v0
+
     .line 110
-    invoke-virtual {p0}, Lyt0;->run()V
+    invoke-virtual {p2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 111
     .line 112
     .line 113
+    invoke-virtual {p2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 114
+    .line 115
+    .line 116
+    move-result-object p2
+
+    .line 117
+    invoke-static {p2}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
+
+    .line 118
+    .line 119
+    .line 120
+    move-result-object p2
+
+    .line 121
+    invoke-virtual {p1, p2}, Landroid/content/Intent;->setData(Landroid/net/Uri;)Landroid/content/Intent;
+
+    .line 122
+    .line 123
+    .line 124
+    invoke-virtual {p0, p1}, Landroid/app/Activity;->startActivity(Landroid/content/Intent;)V
+    :try_end_1
+    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
+
+    .line 125
+    .line 126
+    .line 127
+    goto :goto_1
+
+    .line 128
+    :catch_1
+    move-exception p0
+
+    .line 129
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
+
+    .line 130
+    .line 131
+    .line 132
+    :goto_1
     return-void
+
+    .line 133
+    :pswitch_3
+    :try_start_2
+    new-instance p1, Landroid/content/Intent;
+
+    .line 134
+    .line 135
+    invoke-direct {p1, v2}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
+
+    .line 136
+    .line 137
+    .line 138
+    new-instance p2, Ljava/lang/StringBuilder;
+
+    .line 139
+    .line 140
+    invoke-direct {p2, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 141
+    .line 142
+    .line 143
+    sget-object v0, Lorg/telegram/messenger/a;->b:Landroid/content/Context;
+
+    .line 144
+    .line 145
+    invoke-virtual {v0}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
+
+    .line 146
+    .line 147
+    .line 148
+    move-result-object v0
+
+    .line 149
+    invoke-virtual {p2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 150
+    .line 151
+    .line 152
+    invoke-virtual {p2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 153
+    .line 154
+    .line 155
+    move-result-object p2
+
+    .line 156
+    invoke-static {p2}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
+
+    .line 157
+    .line 158
+    .line 159
+    move-result-object p2
+
+    .line 160
+    invoke-virtual {p1, p2}, Landroid/content/Intent;->setData(Landroid/net/Uri;)Landroid/content/Intent;
+
+    .line 161
+    .line 162
+    .line 163
+    invoke-virtual {p0, p1}, Landroid/app/Activity;->startActivity(Landroid/content/Intent;)V
+    :try_end_2
+    .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_2
+
+    .line 164
+    .line 165
+    .line 166
+    goto :goto_2
+
+    .line 167
+    :catch_2
+    move-exception p0
+
+    .line 168
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
+
+    .line 169
+    .line 170
+    .line 171
+    :goto_2
+    return-void
+
+    .line 172
+    :pswitch_4
+    :try_start_3
+    new-instance p1, Landroid/content/Intent;
+
+    .line 173
+    .line 174
+    invoke-direct {p1, v2}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
+
+    .line 175
+    .line 176
+    .line 177
+    new-instance p2, Ljava/lang/StringBuilder;
+
+    .line 178
+    .line 179
+    invoke-direct {p2, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 180
+    .line 181
+    .line 182
+    sget-object v0, Lorg/telegram/messenger/a;->b:Landroid/content/Context;
+
+    .line 183
+    .line 184
+    invoke-virtual {v0}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
+
+    .line 185
+    .line 186
+    .line 187
+    move-result-object v0
+
+    .line 188
+    invoke-virtual {p2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 189
+    .line 190
+    .line 191
+    invoke-virtual {p2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 192
+    .line 193
+    .line 194
+    move-result-object p2
+
+    .line 195
+    invoke-static {p2}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
+
+    .line 196
+    .line 197
+    .line 198
+    move-result-object p2
+
+    .line 199
+    invoke-virtual {p1, p2}, Landroid/content/Intent;->setData(Landroid/net/Uri;)Landroid/content/Intent;
+
+    .line 200
+    .line 201
+    .line 202
+    invoke-virtual {p0, p1}, Landroid/content/Context;->startActivity(Landroid/content/Intent;)V
+    :try_end_3
+    .catch Ljava/lang/Exception; {:try_start_3 .. :try_end_3} :catch_3
+
+    .line 203
+    .line 204
+    .line 205
+    goto :goto_3
+
+    .line 206
+    :catch_3
+    move-exception p0
+
+    .line 207
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
+
+    .line 208
+    .line 209
+    .line 210
+    :goto_3
+    return-void
+
+    .line 211
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

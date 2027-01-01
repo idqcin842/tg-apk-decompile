@@ -1,36 +1,56 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import org.telegram.messenger.AbstractApplicationC1159a;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class oa6 implements InterfaceC1423pd {
+public final /* synthetic */ class oa6 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f48393a;
+    public final /* synthetic */ byte f50030a;
 
     /* renamed from: b */
-    public final /* synthetic */ sd6 f48394b;
+    public final /* synthetic */ db6 f50031b;
 
-    public /* synthetic */ oa6(sd6 sd6Var, byte b) {
-        this.f48393a = b;
-        this.f48394b = sd6Var;
+    /* renamed from: c */
+    public final /* synthetic */ si5 f50032c;
+
+    public /* synthetic */ oa6(db6 db6Var, si5 si5Var, byte b) {
+        this.f50030a = b;
+        this.f50031b = db6Var;
+        this.f50032c = si5Var;
     }
 
-    @Override // p000.InterfaceC1423pd
-    /* renamed from: p */
-    public final void mo879p(DialogC1536sd dialogC1536sd, int i) {
-        byte b = this.f48393a;
-        sd6 sd6Var = this.f48394b;
-        switch (b) {
+    @Override // java.lang.Runnable
+    public final void run() {
+        switch (this.f50030a) {
             case 0:
-                sd6Var.f66362b[sd6Var.f66360a].mo755d();
-                sd6Var.m24645v1(true, true);
+                db6 db6Var = this.f50031b;
+                si5 si5Var = this.f50032c;
+                if (db6Var.f11623K != null && db6Var.getParentActivity() != null) {
+                    try {
+                        ((mj2) si5Var).m16709r();
+                        ((xuh) AbstractApplicationC1159a.m19110i()).initializeMaps(AbstractApplicationC1159a.f52044b);
+                        ((mj2) db6Var.f11623K).m16705h(new C1035lx(db6Var, (byte) 9));
+                        db6Var.f11610A0 = true;
+                        if (db6Var.f11611B0) {
+                            ((mj2) db6Var.f11623K).m16713w();
+                            break;
+                        }
+                    } catch (Exception e) {
+                        u94.m28732g(e);
+                        return;
+                    }
+                }
                 break;
             default:
-                sd6Var.f66379m0 = true;
-                if (sd6Var.f66360a != 0) {
-                    sd6Var.m24629G1(0, true, null, true);
-                    break;
+                db6 db6Var2 = this.f50031b;
+                si5 si5Var2 = this.f50032c;
+                try {
+                    ((mj2) si5Var2).m16709r();
+                } catch (Exception unused) {
                 }
+                AbstractC0361gm.m8909h3(new oa6(db6Var2, si5Var2, (byte) 0));
                 break;
         }
     }

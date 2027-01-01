@@ -1,56 +1,98 @@
-.class public final synthetic Lg50;
+.class public interface abstract Lg50;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Ljava/util/concurrent/Executor;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# instance fields
-.field public final synthetic a:B
+# static fields
+.field public static final i:Lk3i;
 
-.field public final synthetic b:Landroid/os/Handler;
+.field public static final j:Lk3i;
+
+.field public static final k:Lk3i;
+
+.field public static final l:Lxuh;
 
 
 # direct methods
-.method public synthetic constructor <init>(Landroid/os/Handler;B)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    iput-byte p2, p0, Lg50;->a:B
+    new-instance v0, Lk3i;
 
     .line 2
     .line 3
-    iput-object p1, p0, Lg50;->b:Landroid/os/Handler;
+    const/16 v1, 0x12
 
     .line 4
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {v0, v1}, Lk3i;-><init>(B)V
 
     .line 6
     .line 7
     .line 8
+    sput-object v0, Lg50;->i:Lk3i;
+
+    .line 9
+    .line 10
+    new-instance v0, Lk3i;
+
+    .line 11
+    .line 12
+    const/16 v1, 0x1b
+
+    .line 13
+    .line 14
+    invoke-direct {v0, v1}, Lk3i;-><init>(B)V
+
+    .line 15
+    .line 16
+    .line 17
+    sput-object v0, Lg50;->j:Lk3i;
+
+    .line 18
+    .line 19
+    new-instance v0, Lk3i;
+
+    .line 20
+    .line 21
+    const/16 v1, 0x16
+
+    .line 22
+    .line 23
+    invoke-direct {v0, v1}, Lk3i;-><init>(B)V
+
+    .line 24
+    .line 25
+    .line 26
+    sput-object v0, Lg50;->k:Lk3i;
+
+    .line 27
+    .line 28
+    new-instance v0, Lxuh;
+
+    .line 29
+    .line 30
+    const/16 v1, 0x1a
+
+    .line 31
+    .line 32
+    invoke-direct {v0, v1}, Lxuh;-><init>(B)V
+
+    .line 33
+    .line 34
+    .line 35
+    sput-object v0, Lg50;->l:Lxuh;
+
+    .line 36
+    .line 37
     return-void
 .end method
 
 
 # virtual methods
-.method public final execute(Ljava/lang/Runnable;)V
-    .locals 1
+.method public abstract i(Ljava/nio/ShortBuffer;ILjava/nio/ShortBuffer;I)V
+.end method
 
-    .line 1
-    iget-byte v0, p0, Lg50;->a:B
-
-    .line 2
-    .line 3
-    iget-object p0, p0, Lg50;->b:Landroid/os/Handler;
-
-    .line 4
-    .line 5
-    invoke-virtual {p0, p1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
-
-    .line 6
-    .line 7
-    .line 8
-    return-void
+.method public abstract n(III)I
 .end method

@@ -1,63 +1,64 @@
 package p000;
 
-import android.animation.Animator;
-import android.animation.AnimatorListenerAdapter;
 import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class ec4 extends AnimatorListenerAdapter {
+public final /* synthetic */ class ec4 implements InterfaceC1090ne, e59 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f15179a;
+    public final /* synthetic */ byte f15064a;
 
     /* renamed from: b */
-    public final /* synthetic */ float f15180b;
+    public final /* synthetic */ gd4 f15065b;
 
-    /* renamed from: c */
-    public final /* synthetic */ int f15181c;
-
-    /* renamed from: d */
-    public final /* synthetic */ View f15182d;
-
-    public ec4(iwa iwaVar, float f, int i) {
-        this.f15179a = (byte) 1;
-        this.f15182d = iwaVar;
-        this.f15180b = f;
-        this.f15181c = i;
+    public /* synthetic */ ec4(gd4 gd4Var, byte b) {
+        this.f15064a = b;
+        this.f15065b = gd4Var;
     }
 
-    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
-    public final void onAnimationEnd(Animator animator) {
-        byte b = this.f15179a;
-        float f = this.f15180b;
-        int i = this.f15181c;
-        View view = this.f15182d;
+    @Override // p000.e59
+    /* renamed from: f */
+    public final boolean mo152f(int i, View view) {
+        gd4 gd4Var = this.f15065b;
+        xc4 xc4Var = (xc4) gd4Var.f22028T.get(i);
+        if (xc4Var == null || !(view instanceof pue)) {
+            return false;
+        }
+        pue pueVar = (pue) view;
+        gd4Var.m8334J0(xc4Var, pueVar.getName(), pueVar.getCurrentObject(), xc4Var.f85564g);
+        return true;
+    }
+
+    @Override // p000.InterfaceC1090ne
+    /* renamed from: u */
+    public final void mo188u(DialogC1643ve dialogC1643ve, int i) {
+        byte b = this.f15064a;
+        gd4 gd4Var = this.f15065b;
         switch (b) {
             case 0:
-                fc4 fc4Var = (fc4) view;
-                fc4Var.m7391b(i == 5 ? 0.0f : -f, i + 1);
-                fc4Var.f18066E = 0.0f;
-                fc4Var.invalidate();
+                gd4Var.m8331E0();
                 break;
             case 1:
-                iwa iwaVar = (iwa) view;
-                iwaVar.f31521d0 = f;
-                if (iwaVar.getValue() != i) {
-                    iwaVar.mo1973e(iwaVar.getValue());
-                }
-                iwaVar.invalidate();
-                break;
             default:
-                ((auc) view).m1844c(i, f, false);
+                gd4Var.finishFragment();
+                break;
+            case 2:
+                byte b2 = 3;
+                DialogC1643ve dialogC1643ve2 = null;
+                if (gd4Var.getParentActivity() != null) {
+                    DialogC1643ve dialogC1643ve3 = new DialogC1643ve(3, null, gd4Var.getParentActivity());
+                    dialogC1643ve3.f78653m0 = false;
+                    dialogC1643ve3.show();
+                    dialogC1643ve2 = dialogC1643ve3;
+                }
+                atd atdVar = new atd();
+                atdVar.f3193id = gd4Var.f22044r.f89056a;
+                gd4Var.getConnectionsManager().sendRequest(atdVar, new nt3(gd4Var, dialogC1643ve2, b2));
+                break;
+            case 3:
+                gd4Var.m8331E0();
                 break;
         }
-    }
-
-    public /* synthetic */ ec4(View view, int i, float f, byte b) {
-        this.f15179a = b;
-        this.f15182d = view;
-        this.f15181c = i;
-        this.f15180b = f;
     }
 }

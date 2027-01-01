@@ -6,23 +6,23 @@ import java.util.NavigableSet;
 import java.util.SortedMap;
 import java.util.SortedSet;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: f3 */
 /* loaded from: classes.dex */
 public final class C0305f3 extends C0416i3 implements NavigableSet {
 
     /* renamed from: e */
-    public final /* synthetic */ ye7 f17200e;
+    public final /* synthetic */ qg7 f17065e;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public C0305f3(ye7 ye7Var, NavigableMap navigableMap) {
-        super(ye7Var, navigableMap);
-        this.f17200e = ye7Var;
+    public C0305f3(qg7 qg7Var, NavigableMap navigableMap) {
+        super(qg7Var, navigableMap);
+        this.f17065e = qg7Var;
     }
 
     @Override // java.util.NavigableSet
     public final Object ceiling(Object obj) {
-        return mo7149h().ceilingKey(obj);
+        return mo6667c().ceilingKey(obj);
     }
 
     @Override // java.util.NavigableSet
@@ -32,33 +32,33 @@ public final class C0305f3 extends C0416i3 implements NavigableSet {
 
     @Override // java.util.NavigableSet
     public final NavigableSet descendingSet() {
-        return new C0305f3(this.f17200e, mo7149h().descendingMap());
+        return new C0305f3(this.f17065e, mo6667c().descendingMap());
     }
 
     @Override // java.util.NavigableSet
     public final Object floor(Object obj) {
-        return mo7149h().floorKey(obj);
+        return mo6667c().floorKey(obj);
+    }
+
+    @Override // p000.C0416i3
+    /* renamed from: g, reason: merged with bridge method [inline-methods] */
+    public final NavigableMap mo6667c() {
+        return (NavigableMap) ((SortedMap) this.f10517b);
     }
 
     @Override // java.util.NavigableSet
     public final NavigableSet headSet(Object obj, boolean z) {
-        return new C0305f3(this.f17200e, mo7149h().headMap(obj, z));
+        return new C0305f3(this.f17065e, mo6667c().headMap(obj, z));
     }
 
     @Override // java.util.NavigableSet
     public final Object higher(Object obj) {
-        return mo7149h().higherKey(obj);
-    }
-
-    @Override // p000.C0416i3
-    /* renamed from: i, reason: merged with bridge method [inline-methods] */
-    public final NavigableMap mo7149h() {
-        return (NavigableMap) ((SortedMap) this.f11028b);
+        return mo6667c().higherKey(obj);
     }
 
     @Override // java.util.NavigableSet
     public final Object lower(Object obj) {
-        return mo7149h().lowerKey(obj);
+        return mo6667c().lowerKey(obj);
     }
 
     @Override // java.util.NavigableSet
@@ -85,12 +85,12 @@ public final class C0305f3 extends C0416i3 implements NavigableSet {
 
     @Override // java.util.NavigableSet
     public final NavigableSet subSet(Object obj, boolean z, Object obj2, boolean z2) {
-        return new C0305f3(this.f17200e, mo7149h().subMap(obj, z, obj2, z2));
+        return new C0305f3(this.f17065e, mo6667c().subMap(obj, z, obj2, z2));
     }
 
     @Override // java.util.NavigableSet
     public final NavigableSet tailSet(Object obj, boolean z) {
-        return new C0305f3(this.f17200e, mo7149h().tailMap(obj, z));
+        return new C0305f3(this.f17065e, mo6667c().tailMap(obj, z));
     }
 
     @Override // p000.C0416i3, java.util.SortedSet, java.util.NavigableSet

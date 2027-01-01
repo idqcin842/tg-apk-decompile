@@ -1,57 +1,30 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class u1f {
-    /* renamed from: a */
-    public static String m26285a(fvd fvdVar) {
-        StringBuilder sb = new StringBuilder(fvdVar.mo8020j());
-        for (int i = 0; i < fvdVar.mo8020j(); i++) {
-            byte mo8018h = fvdVar.mo8018h(i);
-            if (mo8018h == 34) {
-                sb.append("\\\"");
-            } else if (mo8018h == 39) {
-                sb.append("\\'");
-            } else if (mo8018h != 92) {
-                switch (mo8018h) {
-                    case 7:
-                        sb.append("\\a");
-                        break;
-                    case 8:
-                        sb.append("\\b");
-                        break;
-                    case 9:
-                        sb.append("\\t");
-                        break;
-                    case 10:
-                        sb.append("\\n");
-                        break;
-                    case 11:
-                        sb.append("\\v");
-                        break;
-                    case 12:
-                        sb.append("\\f");
-                        break;
-                    case 13:
-                        sb.append("\\r");
-                        break;
-                    default:
-                        if (mo8018h < 32 || mo8018h > 126) {
-                            sb.append('\\');
-                            sb.append((char) (((mo8018h >>> 6) & 3) + 48));
-                            sb.append((char) (((mo8018h >>> 3) & 7) + 48));
-                            sb.append((char) ((mo8018h & 7) + 48));
-                            break;
-                        } else {
-                            sb.append((char) mo8018h);
-                            break;
-                        }
-                        break;
-                }
-            } else {
-                sb.append("\\\\");
-            }
-        }
-        return sb.toString();
+public final class u1f extends ux2 {
+
+    /* renamed from: b */
+    public final zx7 f74059b;
+
+    /* renamed from: c */
+    public final zx7 f74060c;
+
+    /* renamed from: d */
+    public int f74061d;
+
+    /* renamed from: e */
+    public boolean f74062e;
+
+    /* renamed from: f */
+    public boolean f74063f;
+
+    /* renamed from: g */
+    public int f74064g;
+
+    public u1f(sle sleVar) {
+        super(sleVar);
+        this.f74059b = new zx7(z1g.f91934a);
+        this.f74060c = new zx7(4);
     }
 }

@@ -1,117 +1,76 @@
-.class public final synthetic Loe;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Lpd;
+.class public final Loe;
+.super Landroid/widget/FrameLayout;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
+.field public a:I
 
-.field public final synthetic b:Lv8c;
-
-.field public final synthetic c:[Z
-
-
-# direct methods
-.method public synthetic constructor <init>(BLv8c;[Z)V
-    .locals 0
-
-    .line 1
-    iput-byte p1, p0, Loe;->a:B
-
-    .line 2
-    .line 3
-    iput-object p2, p0, Loe;->b:Lv8c;
-
-    .line 4
-    .line 5
-    iput-object p3, p0, Loe;->c:[Z
-
-    .line 6
-    .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 8
-    .line 9
-    .line 10
-    return-void
-.end method
+.field public b:F
 
 
 # virtual methods
-.method public final p(Lsd;I)V
+.method public final dispatchDraw(Landroid/graphics/Canvas;)V
     .locals 2
 
     .line 1
-    iget-byte p2, p0, Loe;->a:B
+    iget v0, p0, Loe;->b:F
 
     .line 2
     .line 3
-    const/4 v0, 0x0
+    const/4 v1, 0x0
 
     .line 4
-    iget-object v1, p0, Loe;->c:[Z
+    cmpl-float v0, v0, v1
 
     .line 5
     .line 6
-    iget-object p0, p0, Loe;->b:Lv8c;
+    if-lez v0, :cond_0
 
     .line 7
     .line 8
-    packed-switch p2, :pswitch_data_0
+    iget v0, p0, Loe;->a:I
 
     .line 9
     .line 10
-    .line 11
-    sget-object p2, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+    invoke-static {v0}, Landroid/graphics/Color;->alpha(I)I
 
+    .line 11
     .line 12
     .line 13
-    invoke-interface {p0, p2}, Lv8c;->a(Ljava/lang/Object;)V
+    move-result v0
 
     .line 14
+    if-lez v0, :cond_0
+
     .line 15
     .line 16
-    const/4 p0, 0x1
+    iget v0, p0, Loe;->a:I
 
     .line 17
-    aput-boolean p0, v1, v0
-
     .line 18
-    .line 19
-    invoke-virtual {p1}, Lsd;->dismiss()V
+    iget v1, p0, Loe;->b:F
 
+    .line 19
     .line 20
+    invoke-static {v1, v0}, Lw7e;->q1(FI)I
+
     .line 21
     .line 22
-    return-void
-
     .line 23
-    :pswitch_0
-    aget-boolean p1, v1, v0
+    move-result v0
 
     .line 24
-    .line 25
-    invoke-static {p1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+    invoke-virtual {p1, v0}, Landroid/graphics/Canvas;->drawColor(I)V
 
+    .line 25
     .line 26
     .line 27
+    :cond_0
+    invoke-super {p0, p1}, Landroid/widget/FrameLayout;->dispatchDraw(Landroid/graphics/Canvas;)V
+
     .line 28
-    move-result-object p1
-
     .line 29
-    invoke-interface {p0, p1}, Lv8c;->a(Ljava/lang/Object;)V
-
     .line 30
-    .line 31
-    .line 32
     return-void
-
-    .line 33
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
 .end method

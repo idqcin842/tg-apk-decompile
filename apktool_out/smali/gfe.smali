@@ -1,113 +1,118 @@
-.class public final Lgfe;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Llo7;
-
-
-# static fields
-.field public static final a:Lgfe;
+.class public final enum Lgfe;
+.super Lmge;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 3
+.method public constructor <init>()V
+    .locals 2
 
     .line 1
-    new-instance v0, Lgfe;
+    const-string v0, "SelfClosingStartTag"
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    const/16 v1, 0x29
 
     .line 4
     .line 5
-    .line 6
-    sput-object v0, Lgfe;->a:Lgfe;
+    invoke-direct {p0, v0, v1}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
+    .line 6
     .line 7
     .line 8
-    new-instance v0, Lygd;
-
-    .line 9
-    .line 10
-    const/4 v1, 0x1
-
-    .line 11
-    invoke-direct {v0, v1}, Lygd;-><init>(I)V
-
-    .line 12
-    .line 13
-    .line 14
-    const-class v1, Lcjd;
-
-    .line 15
-    .line 16
-    invoke-static {v1, v0}, Leqb;->p(Ljava/lang/Class;Lygd;)Ljava/util/HashMap;
-
-    .line 17
-    .line 18
-    .line 19
-    move-result-object v0
-
-    .line 20
-    const/4 v2, 0x2
-
-    .line 21
-    invoke-static {v0, v2}, Leqb;->t(Ljava/util/HashMap;I)Lygd;
-
-    .line 22
-    .line 23
-    .line 24
-    move-result-object v0
-
-    .line 25
-    invoke-static {v1, v0}, Leqb;->p(Ljava/lang/Class;Lygd;)Ljava/util/HashMap;
-
-    .line 26
-    .line 27
-    .line 28
-    move-result-object v0
-
-    .line 29
-    invoke-static {v0}, Leqb;->x(Ljava/util/HashMap;)V
-
-    .line 30
-    .line 31
-    .line 32
     return-void
 .end method
 
 
 # virtual methods
-.method public final synthetic a(Ljava/lang/Object;Ljava/lang/Object;)V
-    .locals 0
+.method public final c(Lwde;Lqh1;)V
+    .locals 3
 
     .line 1
-    if-nez p1, :cond_0
+    invoke-virtual {p2}, Lqh1;->d()C
 
     .line 2
     .line 3
-    check-cast p2, Lmo7;
-
     .line 4
+    move-result v0
+
     .line 5
-    const/4 p0, 0x0
+    const/16 v1, 0x3e
 
     .line 6
-    throw p0
-
     .line 7
-    :cond_0
-    new-instance p0, Ljava/lang/ClassCastException;
+    sget-object v2, Lmge;->a:Lhee;
 
     .line 8
     .line 9
-    invoke-direct {p0}, Ljava/lang/ClassCastException;-><init>()V
+    if-eq v0, v1, :cond_1
 
     .line 10
     .line 11
+    const v1, 0xffff
+
     .line 12
-    throw p0
+    .line 13
+    .line 14
+    if-eq v0, v1, :cond_0
+
+    .line 15
+    .line 16
+    invoke-virtual {p1, p0}, Lwde;->m(Lmge;)V
+
+    .line 17
+    .line 18
+    .line 19
+    invoke-virtual {p2}, Lqh1;->q()V
+
+    .line 20
+    .line 21
+    .line 22
+    sget-object p0, Lmge;->a0:Lxee;
+
+    .line 23
+    .line 24
+    iput-object p0, p1, Lwde;->c:Lmge;
+
+    .line 25
+    .line 26
+    return-void
+
+    .line 27
+    :cond_0
+    invoke-virtual {p1, p0}, Lwde;->l(Lmge;)V
+
+    .line 28
+    .line 29
+    .line 30
+    iput-object v2, p1, Lwde;->c:Lmge;
+
+    .line 31
+    .line 32
+    return-void
+
+    .line 33
+    :cond_1
+    iget-object p0, p1, Lwde;->i:Lrde;
+
+    .line 34
+    .line 35
+    const/4 p2, 0x1
+
+    .line 36
+    iput-boolean p2, p0, Lrde;->l:Z
+
+    .line 37
+    .line 38
+    invoke-virtual {p1}, Lwde;->k()V
+
+    .line 39
+    .line 40
+    .line 41
+    iput-object v2, p1, Lwde;->c:Lmge;
+
+    .line 42
+    .line 43
+    return-void
 .end method

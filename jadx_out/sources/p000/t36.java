@@ -1,46 +1,33 @@
 package p000;
 
-import java.util.WeakHashMap;
+import android.content.Context;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class t36 implements Runnable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class t36 extends tba {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f69209a;
+    /* renamed from: T2 */
+    public final /* synthetic */ x36 f71092T2;
 
-    /* renamed from: b */
-    public final /* synthetic */ v36 f69210b;
-
-    public /* synthetic */ t36(v36 v36Var, byte b) {
-        this.f69209a = b;
-        this.f69210b = v36Var;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public t36(x36 x36Var, Context context, String str, String str2, s7e s7eVar) {
+        super(context, null, str, false, str2, false, s7eVar);
+        this.f71092T2 = x36Var;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f69209a;
-        v36 v36Var = this.f69210b;
-        switch (b) {
-            case 0:
-                in3 in3Var = v36Var.f75113c;
-                if (in3Var != null) {
-                    in3Var.setListSelectionHidden(true);
-                    in3Var.requestLayout();
-                    break;
-                }
-                break;
-            default:
-                in3 in3Var2 = v36Var.f75113c;
-                if (in3Var2 != null) {
-                    WeakHashMap weakHashMap = mdc.f42107a;
-                    if (in3Var2.isAttachedToWindow() && v36Var.f75113c.getCount() > v36Var.f75113c.getChildCount() && v36Var.f75113c.getChildCount() <= v36Var.f75123y) {
-                        v36Var.f75110P.setInputMethodMode(2);
-                        v36Var.mo4277f();
-                        break;
-                    }
-                }
-                break;
+    @Override // p000.tba
+    /* renamed from: H0 */
+    public final void mo218H0(jg6 jg6Var, int i, TLRPC.TL_forumTopic tL_forumTopic, boolean z) {
+        String m31752a0;
+        if (z) {
+            if (jg6Var == null || jg6Var.m13141m() != 1) {
+                m31752a0 = x96.m31752a0(null, null, 2131748829, x96.m31720G(i, "Chats", new Object[0]));
+            } else {
+                long j = ((pmb) jg6Var.m13142n(0)).f59693id;
+                m31752a0 = (j == 0 || j == sue.m27337h(this.f6389a).m27344e()) ? x96.m31732M0(2131748827, null) : x96.m31752a0(null, null, 2131748826, ra7.m25539w1(this.f6389a).m25569E1(j, true));
+            }
+            this.f71092T2.mo28099f(AbstractC0361gm.m8854X2(m31752a0));
         }
     }
 }

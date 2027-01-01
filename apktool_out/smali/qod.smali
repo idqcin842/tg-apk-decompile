@@ -1,272 +1,169 @@
 .class public final Lqod;
-.super Landroid/net/ConnectivityManager$NetworkCallback;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lorg/telegram/tgnet/TLMethod;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:Lxod;
+.field private flags:I
+
+.field public ids:Ljava/util/ArrayList;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/ArrayList<",
+            "Lgub;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public parent_peer:Lgub;
 
 
 # direct methods
-.method public constructor <init>(Lxod;)V
-    .locals 0
+.method public constructor <init>()V
+    .locals 1
 
     .line 1
-    iput-object p1, p0, Lqod;->a:Lxod;
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLMethod;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {p0}, Landroid/net/ConnectivityManager$NetworkCallback;-><init>()V
-
     .line 4
+    new-instance v0, Ljava/util/ArrayList;
+
     .line 5
     .line 6
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    .line 7
+    .line 8
+    .line 9
+    iput-object v0, p0, Lqod;->ids:Ljava/util/ArrayList;
+
+    .line 10
+    .line 11
     return-void
 .end method
 
 
 # virtual methods
-.method public final onAvailable(Landroid/net/Network;)V
+.method public final deserializeResponseT(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
     .locals 0
 
     .line 1
-    return-void
+    invoke-static {p1, p2, p3}, Lz1d;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lz1d;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
 .end method
 
-.method public final onLinkPropertiesChanged(Landroid/net/Network;Landroid/net/LinkProperties;)V
+.method public final getName()Ljava/lang/String;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lqod;->a:Lxod;
+    const-string p0, "messages.getSavedDialogsByID"
 
     .line 2
     .line 3
-    invoke-virtual {p0, p1, p2}, Lxod;->a(Landroid/net/Network;Landroid/net/LinkProperties;)V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
+    return-object p0
 .end method
 
-.method public final onLost(Landroid/net/Network;)V
-    .locals 4
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 3
 
     .line 1
-    iget-object p0, p0, Lqod;->a:Lxod;
+    const v0, 0x6f6f9c96
 
     .line 2
     .line 3
-    iget-object v0, p0, Lxod;->h:Ljava/lang/Object;
-
     .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
     .line 5
-    monitor-enter v0
-
     .line 6
-    :try_start_0
-    iget-object v1, p0, Lxod;->d:Ljava/util/Map;
-
     .line 7
+    iget v0, p0, Lqod;->flags:I
+
     .line 8
-    if-eqz v1, :cond_1
-
     .line 9
+    iget-object v1, p0, Lqod;->parent_peer:Lgub;
+
     .line 10
-    iget-object v1, p0, Lxod;->e:Ljava/util/List;
-
     .line 11
-    .line 12
-    if-eqz v1, :cond_1
+    if-eqz v1, :cond_0
 
+    .line 12
     .line 13
+    const/4 v1, 0x1
+
     .line 14
-    sget-object v1, Lxod;->j:Lla6;
+    goto :goto_0
 
     .line 15
+    :cond_0
+    const/4 v1, 0x0
+
     .line 16
-    const-string v2, "the network is lost"
+    :goto_0
+    const/4 v2, 0x2
 
     .line 17
+    invoke-static {v0, v2, v1}, Lorg/telegram/tgnet/TLObject;->setFlag(IIZ)I
+
     .line 18
-    const/4 v3, 0x0
-
     .line 19
-    new-array v3, v3, [Ljava/lang/Object;
-
     .line 20
+    move-result v0
+
     .line 21
-    invoke-virtual {v1, v2, v3}, Lla6;->b(Ljava/lang/String;[Ljava/lang/Object;)V
+    iput v0, p0, Lqod;->flags:I
 
     .line 22
     .line 23
-    .line 24
-    iget-object v1, p0, Lxod;->e:Ljava/util/List;
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
 
+    .line 24
     .line 25
     .line 26
-    invoke-interface {v1, p1}, Ljava/util/List;->remove(Ljava/lang/Object;)Z
+    iget v0, p0, Lqod;->flags:I
 
     .line 27
     .line 28
+    invoke-static {v0, v2}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
     .line 29
-    move-result v1
-
     .line 30
-    if-eqz v1, :cond_0
-
     .line 31
+    move-result v0
+
     .line 32
-    iget-object v1, p0, Lxod;->d:Ljava/util/Map;
+    if-eqz v0, :cond_1
 
     .line 33
     .line 34
-    invoke-interface {v1, p1}, Ljava/util/Map;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+    iget-object v0, p0, Lqod;->parent_peer:Lgub;
 
     .line 35
     .line 36
+    invoke-virtual {v0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+
     .line 37
-    :cond_0
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
     .line 38
-    invoke-virtual {p0}, Lxod;->b()V
-
     .line 39
-    .line 40
-    .line 41
-    return-void
-
-    .line 42
     :cond_1
-    :try_start_1
-    monitor-exit v0
-
-    .line 43
-    return-void
-
-    .line 44
-    :goto_0
-    monitor-exit v0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    .line 45
-    throw p0
-
-    .line 46
-    :catchall_0
-    move-exception p0
-
-    .line 47
-    goto :goto_0
-.end method
-
-.method public final onUnavailable()V
-    .locals 4
-
-    .line 1
-    iget-object p0, p0, Lqod;->a:Lxod;
-
-    .line 2
-    .line 3
-    iget-object v0, p0, Lxod;->h:Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    monitor-enter v0
-
-    .line 6
-    :try_start_0
-    iget-object v1, p0, Lxod;->d:Ljava/util/Map;
-
-    .line 7
-    .line 8
-    if-eqz v1, :cond_0
-
-    .line 9
-    .line 10
-    iget-object v1, p0, Lxod;->e:Ljava/util/List;
-
-    .line 11
-    .line 12
-    if-eqz v1, :cond_0
-
-    .line 13
-    .line 14
-    sget-object v1, Lxod;->j:Lla6;
-
-    .line 15
-    .line 16
-    const-string v2, "all networks are unavailable."
-
-    .line 17
-    .line 18
-    const/4 v3, 0x0
-
-    .line 19
-    new-array v3, v3, [Ljava/lang/Object;
-
-    .line 20
-    .line 21
-    invoke-virtual {v1, v2, v3}, Lla6;->b(Ljava/lang/String;[Ljava/lang/Object;)V
-
-    .line 22
-    .line 23
-    .line 24
-    iget-object v1, p0, Lxod;->d:Ljava/util/Map;
-
-    .line 25
-    .line 26
-    invoke-interface {v1}, Ljava/util/Map;->clear()V
-
-    .line 27
-    .line 28
-    .line 29
-    iget-object v1, p0, Lxod;->e:Ljava/util/List;
-
-    .line 30
-    .line 31
-    invoke-interface {v1}, Ljava/util/List;->clear()V
-
-    .line 32
-    .line 33
-    .line 34
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 35
-    invoke-virtual {p0}, Lxod;->b()V
-
-    .line 36
-    .line 37
-    .line 38
-    return-void
-
-    .line 39
-    :cond_0
-    :try_start_1
-    monitor-exit v0
+    iget-object p0, p0, Lqod;->ids:Ljava/util/ArrayList;
 
     .line 40
-    return-void
-
     .line 41
-    :goto_0
-    monitor-exit v0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    invoke-static {p1, p0}, Lorg/telegram/tgnet/Vector;->serialize(Lorg/telegram/tgnet/OutputSerializedData;Ljava/util/ArrayList;)V
 
     .line 42
-    throw p0
-
     .line 43
-    :catchall_0
-    move-exception p0
-
     .line 44
-    goto :goto_0
+    return-void
 .end method

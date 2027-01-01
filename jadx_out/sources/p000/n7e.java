@@ -1,112 +1,64 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class n7e extends q8d {
+import android.graphics.Canvas;
+import android.graphics.ColorFilter;
+import android.graphics.Rect;
+import android.graphics.RectF;
+import android.graphics.drawable.Drawable;
 
-    /* renamed from: n */
-    public static final n7e f44645n = new n7e(null, new Object[0], 0);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class n7e extends Drawable {
+
+    /* renamed from: a */
+    public final RectF f46083a = new RectF();
+
+    /* renamed from: b */
+    public final /* synthetic */ int f46084b;
+
+    /* renamed from: c */
+    public final /* synthetic */ int f46085c;
+
+    /* renamed from: d */
+    public final /* synthetic */ int f46086d;
 
     /* renamed from: e */
-    public final transient Object f44646e;
+    public final /* synthetic */ int f46087e;
 
     /* renamed from: f */
-    public final transient Object[] f44647f;
+    public final /* synthetic */ float f46088f;
 
-    /* renamed from: h */
-    public final transient int f44648h;
-
-    public n7e(Object obj, Object[] objArr, int i) {
-        super((byte) 4);
-        this.f44646e = obj;
-        this.f44647f = objArr;
-        this.f44648h = i;
+    public n7e(int i, int i2, int i3, int i4, float f) {
+        this.f46084b = i;
+        this.f46085c = i2;
+        this.f46086d = i3;
+        this.f46087e = i4;
+        this.f46088f = f;
     }
 
-    /* JADX WARN: Removed duplicated region for block: B:11:0x0096 A[RETURN] */
-    /* JADX WARN: Removed duplicated region for block: B:9:0x0095 A[RETURN] */
-    @Override // p000.q8d, java.util.Map
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public final Object get(Object obj) {
-        Object obj2;
-        if (obj != null) {
-            int i = this.f44648h;
-            Object[] objArr = this.f44647f;
-            if (i == 1) {
-                Object obj3 = objArr[0];
-                obj3.getClass();
-                if (obj3.equals(obj)) {
-                    obj2 = objArr[1];
-                    obj2.getClass();
-                }
-            } else {
-                Object obj4 = this.f44646e;
-                if (obj4 != null) {
-                    if (obj4 instanceof byte[]) {
-                        byte[] bArr = (byte[]) obj4;
-                        int length = bArr.length - 1;
-                        int m10016a = h1f.m10016a(obj.hashCode());
-                        while (true) {
-                            int i2 = m10016a & length;
-                            int i3 = bArr[i2] & 255;
-                            if (i3 == 255) {
-                                break;
-                            }
-                            if (obj.equals(objArr[i3])) {
-                                obj2 = objArr[i3 ^ 1];
-                                break;
-                            }
-                            m10016a = i2 + 1;
-                        }
-                    } else if (obj4 instanceof short[]) {
-                        short[] sArr = (short[]) obj4;
-                        int length2 = sArr.length - 1;
-                        int m10016a2 = h1f.m10016a(obj.hashCode());
-                        while (true) {
-                            int i4 = m10016a2 & length2;
-                            char c = (char) sArr[i4];
-                            if (c == 65535) {
-                                break;
-                            }
-                            if (obj.equals(objArr[c])) {
-                                obj2 = objArr[c ^ 1];
-                                break;
-                            }
-                            m10016a2 = i4 + 1;
-                        }
-                    } else {
-                        int[] iArr = (int[]) obj4;
-                        int length3 = iArr.length - 1;
-                        int m10016a3 = h1f.m10016a(obj.hashCode());
-                        while (true) {
-                            int i5 = m10016a3 & length3;
-                            int i6 = iArr[i5];
-                            if (i6 == -1) {
-                                break;
-                            }
-                            if (obj.equals(objArr[i6])) {
-                                obj2 = objArr[i6 ^ 1];
-                                break;
-                            }
-                            m10016a3 = i5 + 1;
-                        }
-                    }
-                }
-            }
-            if (obj2 != null) {
-                return null;
-            }
-            return obj2;
-        }
-        obj2 = null;
-        if (obj2 != null) {
-        }
+    @Override // android.graphics.drawable.Drawable
+    public final void draw(Canvas canvas) {
+        Rect bounds = getBounds();
+        RectF rectF = this.f46083a;
+        rectF.set(bounds);
+        rectF.left += this.f46084b;
+        rectF.top += this.f46085c;
+        rectF.right -= this.f46086d;
+        rectF.bottom -= this.f46087e;
+        float f = this.f46088f;
+        canvas.drawRoundRect(rectF, f, f, w7e.f82129z);
     }
 
-    @Override // java.util.Map
-    public final int size() {
-        return this.f44648h;
+    @Override // android.graphics.drawable.Drawable
+    public final int getOpacity() {
+        return 0;
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final void setAlpha(int i) {
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final void setColorFilter(ColorFilter colorFilter) {
     }
 }

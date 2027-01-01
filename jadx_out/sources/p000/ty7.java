@@ -1,59 +1,51 @@
 package p000;
 
-import org.telegram.tgnet.TLRPC;
+import android.animation.Animator;
+import android.animation.AnimatorListenerAdapter;
+import org.telegram.p006ui.Components.EditTextBoldCursor;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final /* synthetic */ class ty7 implements e3c {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class ty7 extends AnimatorListenerAdapter {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f71778a;
+    public final /* synthetic */ byte f73704a;
 
     /* renamed from: b */
-    public final /* synthetic */ int f71779b;
+    public final /* synthetic */ uy7 f73705b;
 
-    /* renamed from: c */
-    public final /* synthetic */ w8c f71780c;
-
-    /* renamed from: d */
-    public final /* synthetic */ lr0 f71781d;
-
-    /* renamed from: e */
-    public final /* synthetic */ yy7 f71782e;
-
-    /* renamed from: f */
-    public final /* synthetic */ q8c f71783f;
-
-    /* renamed from: h */
-    public final /* synthetic */ boolean f71784h;
-
-    /* renamed from: n */
-    public final /* synthetic */ boolean f71785n;
-
-    /* renamed from: r */
-    public final /* synthetic */ ly3 f71786r;
-
-    public /* synthetic */ ty7(int i, w8c w8cVar, lr0 lr0Var, yy7 yy7Var, q8c q8cVar, boolean z, boolean z2, ly3 ly3Var, byte b) {
-        this.f71778a = b;
-        this.f71779b = i;
-        this.f71780c = w8cVar;
-        this.f71781d = lr0Var;
-        this.f71782e = yy7Var;
-        this.f71783f = q8cVar;
-        this.f71784h = z;
-        this.f71785n = z2;
-        this.f71786r = ly3Var;
+    public /* synthetic */ ty7(uy7 uy7Var, byte b) {
+        this.f73704a = b;
+        this.f73705b = uy7Var;
     }
 
-    @Override // p000.e3c
-    /* renamed from: i */
-    public final void mo1996i(TLRPC.TL_inputCheckPasswordSRP tL_inputCheckPasswordSRP) {
-        switch (this.f71778a) {
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationEnd(Animator animator) {
+        EditTextBoldCursor editTextBoldCursor;
+        byte b = this.f73704a;
+        uy7 uy7Var = this.f73705b;
+        switch (b) {
             case 0:
-                zy7.m32690a(this.f71779b, this.f71780c, this.f71781d, tL_inputCheckPasswordSRP, this.f71782e, this.f71783f, this.f71784h, this.f71785n, this.f71786r);
+                bz7 bz7Var = uy7Var.f76860d;
+                if (!bz7Var.f7082T) {
+                    bz7Var.f7095e0 = 1.0f;
+                    bz7Var.mo3028h(1.0f);
+                    break;
+                }
                 break;
             default:
-                zy7.m32690a(this.f71779b, this.f71780c, this.f71781d, tL_inputCheckPasswordSRP, this.f71782e, this.f71783f, this.f71784h, this.f71785n, this.f71786r);
+                bz7 bz7Var2 = uy7Var.f76860d;
+                if (!bz7Var2.f7082T) {
+                    ty5 ty5Var = uy7Var.f76859c;
+                    if (ty5Var != null) {
+                        ty5Var.run();
+                    }
+                    if (gca.f21870p == 1 && bz7Var2.f7110y.getVisibility() != 0 && (editTextBoldCursor = bz7Var2.f7106r) != null) {
+                        editTextBoldCursor.requestFocus();
+                        AbstractC0361gm.m8785J3(bz7Var2.f7106r);
+                        break;
+                    }
+                }
                 break;
         }
     }

@@ -1,6 +1,6 @@
 .class Lorg/webrtc/Camera2Session$CaptureSessionCallback;
 .super Landroid/hardware/camera2/CameraCaptureSession$StateCallback;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -549,7 +549,7 @@
     neg-int v3, v3
 
     .line 81
-    invoke-static {v1, v2, v3}, Lpw;->b(Lorg/webrtc/TextureBufferImpl;ZI)Lorg/webrtc/TextureBufferImpl;
+    invoke-static {v1, v2, v3}, Lhx;->b(Lorg/webrtc/TextureBufferImpl;ZI)Lorg/webrtc/TextureBufferImpl;
 
     .line 82
     .line 83

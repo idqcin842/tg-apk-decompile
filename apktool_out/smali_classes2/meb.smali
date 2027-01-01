@@ -1,89 +1,117 @@
-.class public final synthetic Lmeb;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Landroid/view/View$OnClickListener;
+.class public final Lmeb;
+.super Lorg/telegram/tgnet/TLObject;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
+.field public bot:Lgeb;
 
-.field public final synthetic b:Llf3;
-
-.field public final synthetic c:Lorg/telegram/tgnet/TLRPC$User;
-
-
-# direct methods
-.method public synthetic constructor <init>(Llf3;Lorg/telegram/tgnet/TLRPC$User;B)V
-    .locals 0
-
-    .line 1
-    iput-byte p3, p0, Lmeb;->a:B
-
-    .line 2
-    .line 3
-    iput-object p1, p0, Lmeb;->b:Llf3;
-
-    .line 4
-    .line 5
-    iput-object p2, p0, Lmeb;->c:Lorg/telegram/tgnet/TLRPC$User;
-
-    .line 6
-    .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 8
-    .line 9
-    .line 10
-    return-void
-.end method
+.field public users:Ljava/util/ArrayList;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/ArrayList<",
+            "Lioc;",
+            ">;"
+        }
+    .end annotation
+.end field
 
 
 # virtual methods
-.method public final onClick(Landroid/view/View;)V
-    .locals 1
+.method public final getName()Ljava/lang/String;
+    .locals 0
 
     .line 1
-    iget-byte p1, p0, Lmeb;->a:B
+    const-string p0, "attachMenuBotsBot"
 
     .line 2
     .line 3
-    iget-object v0, p0, Lmeb;->c:Lorg/telegram/tgnet/TLRPC$User;
+    return-object p0
+.end method
 
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 2
+
+    .line 1
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
+    .line 2
+    .line 3
     .line 4
+    move-result v0
+
     .line 5
-    iget-object p0, p0, Lmeb;->b:Llf3;
+    invoke-static {p1, v0, p2}, Lgeb;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lgeb;
 
     .line 6
     .line 7
-    packed-switch p1, :pswitch_data_0
+    .line 8
+    move-result-object v0
+
+    .line 9
+    iput-object v0, p0, Lmeb;->bot:Lgeb;
+
+    .line 10
+    .line 11
+    new-instance v0, Lwod;
+
+    .line 12
+    .line 13
+    const/16 v1, 0x11
+
+    .line 14
+    .line 15
+    invoke-direct {v0, v1}, Lwod;-><init>(B)V
+
+    .line 16
+    .line 17
+    .line 18
+    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Lorg/telegram/tgnet/Vector$TLDeserializer;Z)Ljava/util/ArrayList;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object p1
+
+    .line 22
+    iput-object p1, p0, Lmeb;->users:Ljava/util/ArrayList;
+
+    .line 23
+    .line 24
+    return-void
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 1
+
+    .line 1
+    const v0, -0x6c409981
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget-object v0, p0, Lmeb;->bot:Lgeb;
 
     .line 8
     .line 9
-    .line 10
-    invoke-virtual {p0, v0}, Llf3;->a(Ljava/lang/Object;)V
+    invoke-virtual {v0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
 
+    .line 10
     .line 11
     .line 12
-    .line 13
-    return-void
+    iget-object p0, p0, Lmeb;->users:Ljava/util/ArrayList;
 
+    .line 13
     .line 14
-    :pswitch_0
-    invoke-virtual {p0, v0}, Llf3;->a(Ljava/lang/Object;)V
+    invoke-static {p1, p0}, Lorg/telegram/tgnet/Vector;->serialize(Lorg/telegram/tgnet/OutputSerializedData;Ljava/util/ArrayList;)V
 
     .line 15
     .line 16
     .line 17
     return-void
-
-    .line 18
-    nop
-
-    .line 19
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
 .end method

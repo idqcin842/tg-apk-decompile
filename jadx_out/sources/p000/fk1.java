@@ -1,50 +1,50 @@
 package p000;
 
-import android.graphics.drawable.Drawable;
-import android.view.View;
-import org.telegram.p006ui.PhotoViewer;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final /* synthetic */ class fk1 implements View.OnClickListener {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class fk1 implements ad7 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f18891a;
+    public final /* synthetic */ byte f18479a;
 
     /* renamed from: b */
-    public final /* synthetic */ rq5 f18892b;
+    public final /* synthetic */ pr1 f18480b;
 
-    public /* synthetic */ fk1(rq5 rq5Var, RunnableC1459qc runnableC1459qc) {
-        this.f18891a = (byte) 1;
-        this.f18892b = rq5Var;
+    public /* synthetic */ fk1(pr1 pr1Var, byte b) {
+        this.f18479a = b;
+        this.f18480b = pr1Var;
     }
 
-    @Override // android.view.View.OnClickListener
-    public final void onClick(View view) {
-        byte b = this.f18891a;
-        rq5 rq5Var = this.f18892b;
+    @Override // p000.ad7
+    /* renamed from: a */
+    public final void mo610a(int i) {
+        byte b = this.f18479a;
+        pr1 pr1Var = this.f18480b;
         switch (b) {
             case 0:
-                rq5Var.m23812s();
-                break;
-            case 1:
-                if (rq5Var.f64213Q) {
-                    rq5Var.m23814v();
+                if (pr1Var.getParentActivity() != null && pr1Var.fragmentView != null && i > 0) {
+                    q01.m24279b0(pr1Var).m24318m(p01.f57625r, i, 0, 0, pr1Var.f60298Na).mo11281j();
                     break;
                 }
                 break;
-            case 2:
-                Drawable[] drawableArr = PhotoViewer.f52791e9;
-                rq5Var.m23812s();
-                break;
+            case 1:
+                pr1 pr1Var2 = this.f18480b;
+                if (i != 0) {
+                    pr1Var2.mo9330l(i, 0, false, 0, true, 0);
+                    break;
+                } else {
+                    pr1Var2.f60234J6 = false;
+                    pr1Var2.m23851ha();
+                    break;
+                }
             default:
-                rq5Var.m23812s();
-                break;
+                if (i != 0) {
+                    pr1Var.finishFragment();
+                    break;
+                } else {
+                    pr1Var.m23719Sd(true);
+                    break;
+                }
         }
-    }
-
-    public /* synthetic */ fk1(rq5 rq5Var, byte b) {
-        this.f18891a = b;
-        this.f18892b = rq5Var;
     }
 }

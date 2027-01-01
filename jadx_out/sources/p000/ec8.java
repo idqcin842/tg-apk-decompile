@@ -1,126 +1,68 @@
 package p000;
 
-import android.graphics.Bitmap;
 import android.graphics.Canvas;
-import android.graphics.Rect;
-import android.graphics.SurfaceTexture;
-import android.view.View;
-import java.util.ArrayList;
-import org.telegram.p006ui.LaunchActivity;
+import android.graphics.Path;
+import org.telegram.p006ui.PhotoViewer;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public interface ec8 {
-    /* renamed from: B */
-    View mo6396B(LaunchActivity launchActivity);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class ec8 extends oza {
 
-    /* renamed from: C */
-    void mo6397C(View view);
+    /* renamed from: w0 */
+    private final Path f15104w0;
 
-    /* renamed from: D */
-    void mo6398D(View view);
+    /* renamed from: x0 */
+    public boolean f15105x0;
 
-    /* renamed from: E */
-    View mo6399E();
+    /* renamed from: y0 */
+    public final C1025ln f15106y0;
 
-    /* renamed from: F */
-    boolean mo6400F();
+    /* renamed from: z0 */
+    public final /* synthetic */ PhotoViewer f15107z0;
 
-    /* renamed from: G */
-    void mo6401G(jc8 jc8Var);
-
-    /* renamed from: H */
-    int mo6402H();
-
-    /* renamed from: J */
-    void mo6403J();
-
-    /* renamed from: L */
-    int mo6404L();
-
-    /* renamed from: M */
-    void mo6405M(float f);
-
-    /* renamed from: P */
-    boolean mo6406P();
-
-    /* renamed from: R */
-    boolean mo6407R();
-
-    /* renamed from: T */
-    zd8 mo6408T();
-
-    /* renamed from: V */
-    boolean mo6409V();
-
-    /* renamed from: Y */
-    void mo6410Y();
-
-    /* renamed from: b0 */
-    void mo6411b0(View view);
-
-    /* renamed from: d0 */
-    void mo6412d0();
-
-    /* renamed from: e0 */
-    int mo6413e0();
-
-    /* renamed from: f */
-    void mo6414f();
-
-    /* renamed from: f0 */
-    float mo6415f0();
-
-    /* renamed from: g */
-    void mo6416g(long j);
-
-    long getDuration();
-
-    /* renamed from: i */
-    boolean mo6417i();
-
-    /* renamed from: i0 */
-    void mo6418i0(int i, ArrayList arrayList);
-
-    /* renamed from: j */
-    void mo6419j();
-
-    /* renamed from: j0 */
-    void mo6420j0(Canvas canvas, int i, int i2);
-
-    /* renamed from: k */
-    long mo6421k();
-
-    /* renamed from: l */
-    void mo6422l(View view);
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public ec8(PhotoViewer photoViewer) {
+        super(photoViewer.f55107r5, photoViewer.f54752I, photoViewer.f55180z2, photoViewer.f54988f0);
+        this.f15107z0 = photoViewer;
+        this.f15104w0 = new Path();
+        this.f15106y0 = new C1025ln(this, 0L, 420L, b03.f3708h);
+    }
 
     /* renamed from: m */
-    int mo6423m();
+    public final void m5959m(boolean z, boolean z2) {
+        this.f15105x0 = z;
+        if (!z2) {
+            this.f15106y0.m15745g(z, true);
+        }
+        invalidate();
+    }
 
-    /* renamed from: n */
-    void mo6424n(SurfaceTexture surfaceTexture, Bitmap bitmap);
+    @Override // p000.oza, p000.s21, android.view.View
+    public final void onDraw(Canvas canvas) {
+        canvas.save();
+        this.f15104w0.rewind();
+        this.f15104w0.addRoundRect(this.f57597q0, AbstractC0361gm.m8796M(this.f57601u0), AbstractC0361gm.m8796M(this.f57601u0), Path.Direction.CW);
+        canvas.clipPath(this.f15104w0);
+        canvas.translate(-getX(), -getY());
+        PhotoViewer photoViewer = this.f15107z0;
+        if (this == photoViewer.f55164x5 || this == photoViewer.f55174y5) {
+            canvas.translate(-photoViewer.f55154w5.getX(), -photoViewer.f55154w5.getY());
+        }
+        photoViewer.m20728P(canvas, this.f57596p0, -13948117, 855638016, false, true, false);
+        float m15743e = this.f15106y0.m15743e(this.f15105x0);
+        if (m15743e > 0.0f) {
+            canvas.drawColor(w7e.m30884q1(m15743e, -1));
+        }
+        setTextColor(jk2.m13434f(m15743e, -1, -16777216));
+        canvas.restore();
+        super.onDraw(canvas);
+    }
 
-    /* renamed from: p */
-    boolean mo6425p();
-
-    /* renamed from: p0 */
-    boolean mo6426p0();
-
-    /* renamed from: r0 */
-    boolean mo6427r0();
-
-    /* renamed from: s0 */
-    void mo6428s0(int i);
-
-    /* renamed from: u */
-    boolean mo6429u();
-
-    /* renamed from: v */
-    boolean mo6430v(boolean z, float f, rw9 rw9Var);
-
-    /* renamed from: w */
-    boolean mo6431w();
-
-    /* renamed from: y */
-    void mo6432y(Rect rect);
+    @Override // android.view.View
+    public final void onDrawForeground(Canvas canvas) {
+        canvas.save();
+        canvas.clipPath(this.f15104w0);
+        super.onDrawForeground(canvas);
+        canvas.restore();
+    }
 }

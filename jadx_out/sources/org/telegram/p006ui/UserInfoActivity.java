@@ -12,534 +12,556 @@ import org.telegram.messenger.web.R;
 import org.telegram.p006ui.ActionBar.ActionBarLayout;
 import org.telegram.p006ui.ActionBar.AlertDialog$Builder;
 import org.telegram.tgnet.ConnectionsManager;
+import org.telegram.tgnet.TLMethod;
 import org.telegram.tgnet.TLObject;
 import org.telegram.tgnet.TLRPC;
-import org.telegram.tgnet.p005tl.TL_account;
-import p000.AbstractC1097nl;
-import p000.AbstractC1579tj;
-import p000.C1474qr;
-import p000.C1605u8;
-import p000.C1607ua;
-import p000.DialogC1536sd;
-import p000.a01;
-import p000.a8a;
-import p000.ahb;
-import p000.bi8;
-import p000.c8a;
-import p000.d97;
-import p000.e7c;
-import p000.eqb;
-import p000.f7c;
-import p000.fta;
-import p000.g4c;
-import p000.g7c;
-import p000.h49;
-import p000.h7c;
-import p000.hp3;
-import p000.hr7;
-import p000.i7c;
-import p000.j7c;
-import p000.jh5;
-import p000.ll8;
-import p000.lu0;
-import p000.me2;
-import p000.o77;
-import p000.p5c;
-import p000.q06;
-import p000.qu1;
-import p000.r5c;
-import p000.r7c;
-import p000.s42;
-import p000.s76;
-import p000.sd6;
-import p000.ug9;
-import p000.v01;
-import p000.v48;
-import p000.vb1;
-import p000.vd6;
-import p000.vk7;
-import p000.wd2;
-import p000.wha;
-import p000.wj9;
-import p000.wt0;
-import p000.x86;
-import p000.zk7;
+import p000.AbstractC0361gm;
+import p000.AbstractC1059mk;
+import p000.C0993ks;
+import p000.C1563t8;
+import p000.C1565ta;
+import p000.DialogC1643ve;
+import p000.a9a;
+import p000.ae2;
+import p000.bv0;
+import p000.c9a;
+import p000.c9c;
+import p000.cb6;
+import p000.cg6;
+import p000.d9c;
+import p000.dcd;
+import p000.dte;
+import p000.ecd;
+import p000.eve;
+import p000.f9c;
+import p000.fg6;
+import p000.fte;
+import p000.gmb;
+import p000.h9c;
+import p000.hx9;
+import p000.i0a;
+import p000.ic1;
+import p000.ioc;
+import p000.j9c;
+import p000.jia;
+import p000.joc;
+import p000.k9c;
+import p000.kjb;
+import p000.kx8;
+import p000.l11;
+import p000.lbb;
+import p000.m9c;
+import p000.mfd;
+import p000.mu0;
+import p000.nte;
+import p000.o59;
+import p000.o9c;
+import p000.ot7;
+import p000.p4e;
+import p000.pe2;
+import p000.q01;
+import p000.q42;
+import p000.ra7;
+import p000.rj5;
+import p000.sbd;
+import p000.sue;
+import p000.tj8;
+import p000.tm7;
+import p000.tre;
+import p000.tue;
+import p000.u68;
+import p000.uue;
+import p000.vue;
+import p000.wrc;
+import p000.wue;
+import p000.x96;
+import p000.xeb;
+import p000.xm7;
+import p000.xue;
+import p000.yeb;
+import p000.yf6;
+import p000.z26;
 import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public class UserInfoActivity extends r5c implements vk7 {
-
-    /* renamed from: F */
-    public String f54336F;
-
-    /* renamed from: G */
-    public String f54337G;
-
-    /* renamed from: H */
-    public String f54338H;
+public class UserInfoActivity extends fte implements tm7 {
 
     /* renamed from: I */
-    public TL_account.TL_birthday f54339I;
+    public String f56213I;
 
     /* renamed from: J */
-    public long f54340J;
+    public String f56214J;
 
     /* renamed from: K */
-    public TL_account.TL_birthday f54341K;
+    public String f56215K;
 
     /* renamed from: L */
-    public TLRPC.Chat f54342L;
+    public xeb f56216L;
 
     /* renamed from: M */
-    public boolean f54343M;
+    public long f56217M;
 
     /* renamed from: N */
-    public boolean f54344N;
+    public xeb f56218N;
+
+    /* renamed from: O */
+    public kjb f56219O;
 
     /* renamed from: P */
-    public boolean f54346P;
+    public boolean f56220P;
+
+    /* renamed from: Q */
+    public boolean f56221Q;
+
+    /* renamed from: S */
+    public boolean f56223S;
     public int addAccountRow;
     public int bioRow;
     public int birthdayRow;
     public int channelRow;
 
     /* renamed from: e */
-    public h7c f54349e;
+    public vue f56226e;
 
     /* renamed from: f */
-    public h7c f54350f;
+    public vue f56227f;
     public int firstNameRow;
 
     /* renamed from: h */
-    public h7c f54351h;
+    public vue f56228h;
     public int lastNameRow;
     public int logoutRow;
     public int numberRow;
 
     /* renamed from: r */
-    public CharSequence f54353r;
+    public CharSequence f56230r;
 
     /* renamed from: s */
-    public SpannableStringBuilder f54354s;
+    public SpannableStringBuilder f56231s;
     public int usernameRow;
 
     /* renamed from: x */
-    public wha f54356x;
+    public jia f56233x;
 
     /* renamed from: y */
-    public C1607ua f54357y;
+    public C1565ta f56234y;
 
     /* renamed from: n */
-    public int f54352n = TLObject.FLAG_31;
+    public int f56229n = TLObject.FLAG_31;
 
     /* renamed from: w */
-    public ArrayList f54355w = new ArrayList();
+    public ArrayList f56232w = new ArrayList();
 
-    /* renamed from: E */
-    public final ArrayList f54335E = new ArrayList();
-
-    /* renamed from: O */
-    public final i7c f54345O = new i7c(this.currentAccount);
-
-    /* renamed from: Q */
-    public boolean f54347Q = false;
+    /* renamed from: H */
+    public final ArrayList f56212H = new ArrayList();
 
     /* renamed from: R */
-    public int f54348R = -4;
+    public final wue f56222R = new wue(this.currentAccount);
 
-    /* renamed from: d0 */
-    public static String m20339d0(TL_account.TL_birthday tL_birthday) {
-        if (tL_birthday == null) {
+    /* renamed from: T */
+    public boolean f56224T = false;
+
+    /* renamed from: U */
+    public int f56225U = -4;
+
+    /* renamed from: k0 */
+    public static String m21366k0(xeb xebVar) {
+        if (xebVar == null) {
             return "—";
         }
-        if ((tL_birthday.flags & 1) == 0) {
+        if ((xebVar.flags & 1) == 0) {
             Calendar calendar = Calendar.getInstance();
-            calendar.set(2, tL_birthday.month - 1);
-            calendar.set(5, tL_birthday.day);
-            return s76.m24179D0().m24273p0().format(calendar.getTimeInMillis());
+            calendar.set(2, xebVar.month - 1);
+            calendar.set(5, xebVar.day);
+            return x96.m31716D0().m31810p0().format(calendar.getTimeInMillis());
         }
         Calendar calendar2 = Calendar.getInstance();
-        calendar2.set(1, tL_birthday.year);
-        calendar2.set(2, tL_birthday.month - 1);
-        calendar2.set(5, tL_birthday.day);
-        return s76.m24179D0().m24270n0().format(calendar2.getTimeInMillis());
+        calendar2.set(1, xebVar.year);
+        calendar2.set(2, xebVar.month - 1);
+        calendar2.set(5, xebVar.day);
+        return x96.m31716D0().m31807n0().format(calendar2.getTimeInMillis());
     }
 
-    /* renamed from: e0 */
-    public static boolean m20340e0(TL_account.TL_birthday tL_birthday, TL_account.TL_birthday tL_birthday2) {
-        return (tL_birthday == null) != (tL_birthday2 != null) && (tL_birthday == null || (tL_birthday.day == tL_birthday2.day && tL_birthday.month == tL_birthday2.month && tL_birthday.year == tL_birthday2.year));
+    /* renamed from: m0 */
+    public static boolean m21367m0(xeb xebVar, xeb xebVar2) {
+        return (xebVar == null) != (xebVar2 != null) && (xebVar == null || (xebVar.day == xebVar2.day && xebVar.month == xebVar2.month && xebVar.year == xebVar2.year));
     }
 
-    @Override // p000.r5c
-    /* renamed from: Z */
-    public final void mo803Z(ArrayList arrayList, p5c p5cVar) {
+    @Override // p000.fte, org.telegram.p006ui.ActionBar.AbstractC1224e
+    public final View createView(Context context) {
+        byte b = 1;
+        setHasOwnBackground(true);
+        vue vueVar = new vue(this, context, x96.m31732M0(2131751151, null), this.resourceProvider, (byte) 0);
+        this.f56226e = vueVar;
+        vueVar.setDivider(true);
+        vue vueVar2 = this.f56226e;
+        vueVar2.getClass();
+        vueVar2.m31265d(new q42(vueVar2, (byte) 1));
+        vue vueVar3 = new vue(this, context, x96.m31732M0(2131751149, null), this.resourceProvider, (byte) 1);
+        this.f56227f = vueVar3;
+        vueVar3.m31265d(new q42(vueVar3, (byte) 1));
+        String m31732M0 = x96.m31732M0(2131751177, null);
+        ra7 messagesController = getMessagesController();
+        boolean m27352p = messagesController.getUserConfig().m27352p();
+        C0993ks c0993ks = messagesController.f65581r4;
+        vue vueVar4 = new vue(this, context, m31732M0, (m27352p ? c0993ks.f38515C1 : c0993ks.f38510B1).m28055f(), this.resourceProvider);
+        this.f56228h = vueVar4;
+        vueVar4.setShowLimitWhenEmpty(true);
+        m21372r0();
+        this.f56230r = AbstractC0361gm.m8829S2(x96.m31732M0(2131751176, null), -1, 0, new tue(this, (byte) 0), null);
+        super.createView(context);
+        C1565ta c1565ta = this.f19252a;
+        this.f56234y = c1565ta;
+        c1565ta.m18302z1();
+        this.f56234y.setSectionsDrawBackground(true);
+        this.f56234y.setClipToPadding(false);
+        rj5 rj5Var = this.parentLayout;
+        if (rj5Var != null && ((ActionBarLayout) rj5Var).f52207X0) {
+            this.simpleActionBar.setBackButtonImage(R.drawable.ic_ab_close);
+        }
+        this.simpleActionBar.setActionBarMenuOnItemClick(new nte(this, b));
+        this.f56233x = this.simpleActionBar.m8574E(1, x96.m31732M0(2131745508, null), null, null);
+        m21368n0(false);
+        m21371q0();
+        return this.fragmentView;
+    }
+
+    @Override // p000.tm7
+    public final void didReceivedNotification(int i, int i2, Object... objArr) {
+        ArrayList<gmb> arrayList;
+        if (i == xm7.f86513F0) {
+            m21371q0();
+            return;
+        }
+        if (i == 2) {
+            C1565ta c1565ta = this.f56234y;
+            if (c1565ta != null) {
+                c1565ta.f31238j3.mo5498O(true);
+                return;
+            }
+            return;
+        }
+        if (i == xm7.f86731l0) {
+            m21372r0();
+            C1565ta c1565ta2 = this.f56234y;
+            if (c1565ta2 != null) {
+                c1565ta2.f31238j3.mo5498O(true);
+                return;
+            }
+            return;
+        }
+        if (i == xm7.f86711h4) {
+            wrc wrcVar = l11.m15083a(this.currentAccount).f39318c;
+            if (wrcVar == null || (arrayList = wrcVar.connected_bots) == null) {
+                arrayList = new ArrayList<>();
+            }
+            this.f56232w = arrayList;
+            C1565ta c1565ta3 = this.f56234y;
+            if (c1565ta3 != null) {
+                c1565ta3.f31238j3.mo5498O(true);
+            }
+        }
+    }
+
+    @Override // p000.fte
+    /* renamed from: g0 */
+    public final void mo1877g0(ArrayList arrayList, dte dteVar) {
         ArrayList arrayList2;
-        ArrayList m28563v;
+        ArrayList m31340v;
         this.addAccountRow = -1;
         this.numberRow = -1;
-        ArrayList arrayList3 = this.f54335E;
+        ArrayList arrayList3 = this.f56212H;
         arrayList3.clear();
         for (int i = 0; i < 4; i++) {
-            if (e7c.m6212h(i).m6226o() && this.currentAccount != i) {
+            if (sue.m27337h(i).m27351o() && this.currentAccount != i) {
                 arrayList3.add(Integer.valueOf(i));
             }
         }
-        Collections.sort(arrayList3, new fta((byte) 11));
-        arrayList.add(g4c.m8348v(s76.m24195M0(2131751182, null)));
+        Collections.sort(arrayList3, new hx9((byte) 20));
+        arrayList.add(tre.m28157v(x96.m31732M0(2131751147, null)));
         this.firstNameRow = arrayList.size();
-        arrayList.add(g4c.m8337k(this.f54349e));
+        arrayList.add(tre.m28146k(this.f56226e));
         this.lastNameRow = arrayList.size();
-        arrayList.add(g4c.m8337k(this.f54350f));
-        arrayList.add(g4c.m8321C(-1, null));
+        arrayList.add(tre.m28146k(this.f56227f));
+        arrayList.add(tre.m28130D(-1, null));
         this.bioRow = arrayList.size();
-        arrayList.add(g4c.m8337k(this.f54351h));
-        arrayList.add(g4c.m8322D(this.f54353r));
-        TLRPC.User m6220f = getUserConfig().m6220f();
-        arrayList.add(g4c.m8348v(s76.m24195M0(2131751291, null)));
-        if (m6220f != null) {
+        arrayList.add(tre.m28146k(this.f56228h));
+        arrayList.add(tre.m28131E(this.f56230r));
+        ioc m27345f = getUserConfig().m27345f();
+        arrayList.add(tre.m28157v(x96.m31732M0(2131751256, null)));
+        if (m27345f != null) {
             this.numberRow = arrayList.size();
-            arrayList.add(c8a.m3701i(7, -11154873, -14175180, R.drawable.settings_calls, eqb.m6861k(new StringBuilder("+"), m6220f.phone, v48.m27310g()), s76.m24195M0(2131743788, null), null));
+            arrayList.add(c9a.m3263i(7, -11154873, -14175180, R.drawable.settings_calls, lbb.m15366k(new StringBuilder("+"), m27345f.phone, u68.m28640g()), x96.m31732M0(2131743642, null), null));
         }
         this.usernameRow = arrayList.size();
-        if (r7c.m23391p(m6220f) != null) {
-            arrayList.add(c8a.m3701i(8, -1007845, -1996271, R.drawable.filled_chatlist_mention, "@" + r7c.m23391p(m6220f), s76.m24195M0(2131743204, null), null));
+        if (eve.m6525p(m27345f) != null) {
+            arrayList.add(c9a.m3263i(8, -1007845, -1996271, R.drawable.filled_chatlist_mention, "@" + eve.m6525p(m27345f), x96.m31732M0(2131743056, null), null));
         } else {
-            arrayList.add(c8a.m3701i(8, -1007845, -1996271, R.drawable.filled_chatlist_mention, s76.m24195M0(2131754356, null), null, null));
+            arrayList.add(c9a.m3263i(8, -1007845, -1996271, R.drawable.filled_chatlist_mention, x96.m31732M0(2131754356, null), null, null));
         }
         this.birthdayRow = arrayList.size();
-        TL_account.TL_birthday tL_birthday = this.f54341K;
-        if (tL_birthday != null) {
-            arrayList.add(c8a.m3701i(9, -14899731, -15431455, R.drawable.filled_birthday, m20339d0(tL_birthday), s76.m24195M0(2131751761, null), null));
+        xeb xebVar = this.f56218N;
+        if (xebVar != null) {
+            arrayList.add(c9a.m3263i(9, -14899731, -15431455, R.drawable.filled_birthday, m21366k0(xebVar), x96.m31732M0(2131751726, null), null));
         } else {
-            arrayList.add(c8a.m3701i(9, -14899731, -15431455, R.drawable.filled_birthday, s76.m24195M0(2131754457, null), null, null));
+            arrayList.add(c9a.m3263i(9, -14899731, -15431455, R.drawable.filled_birthday, x96.m31732M0(2131754457, null), null, null));
         }
         byte b = 2;
-        if (!getContactsController().m28562t(11) && (m28563v = getContactsController().m28563v(11)) != null && this.f54354s == null) {
-            String m24195M0 = s76.m24195M0(2131751199, null);
-            if (!m28563v.isEmpty()) {
+        if (!getContactsController().m31339t(11) && (m31340v = getContactsController().m31340v(11)) != null && this.f56231s == null) {
+            String m31732M0 = x96.m31732M0(2131751164, null);
+            if (!m31340v.isEmpty()) {
                 int i2 = 0;
                 while (true) {
-                    if (i2 >= m28563v.size()) {
+                    if (i2 >= m31340v.size()) {
                         break;
                     }
-                    if (m28563v.get(i2) instanceof TLRPC.TL_privacyValueAllowContacts) {
-                        m24195M0 = s76.m24195M0(2131751199, null);
+                    if (m31340v.get(i2) instanceof h9c) {
+                        m31732M0 = x96.m31732M0(2131751164, null);
                         break;
                     }
-                    if ((m28563v.get(i2) instanceof TLRPC.TL_privacyValueAllowAll) || (m28563v.get(i2) instanceof TLRPC.TL_privacyValueDisallowAll)) {
-                        m24195M0 = s76.m24195M0(2131751200, null);
+                    if ((m31340v.get(i2) instanceof d9c) || (m31340v.get(i2) instanceof k9c)) {
+                        m31732M0 = x96.m31732M0(2131751165, null);
                     }
                     i2++;
                 }
             }
-            this.f54354s = AbstractC1097nl.m16613F2(AbstractC1097nl.m16663P2(m24195M0, -1, 0, new f7c(this, b), null), true);
+            this.f56231s = AbstractC0361gm.m8779I2(AbstractC0361gm.m8829S2(m31732M0, -1, 0, new tue(this, b), null), true);
         }
-        arrayList.add(g4c.m8322D(this.f54354s));
+        arrayList.add(tre.m28131E(this.f56231s));
         this.channelRow = arrayList.size();
-        if (this.f54342L == null) {
-            arrayList.add(c8a.m3701i(3, -1007845, -1996271, R.drawable.msg_filled_menu_channels, s76.m24195M0(2131751189, null), null, s76.m24195M0(2131751194, null)));
+        if (this.f56219O == null) {
+            arrayList.add(c9a.m3263i(3, -1007845, -1996271, R.drawable.msg_filled_menu_channels, x96.m31732M0(2131751154, null), null, x96.m31732M0(2131751159, null)));
         } else {
-            arrayList.add(c8a.m3701i(3, -1007845, -1996271, R.drawable.msg_filled_menu_channels, s76.m24195M0(2131751189, null), this.f54342L.title, null));
+            arrayList.add(c9a.m3263i(3, -1007845, -1996271, R.drawable.msg_filled_menu_channels, x96.m31732M0(2131751154, null), this.f56219O.title, null));
         }
-        if (this.f54343M) {
-            arrayList.add(c8a.m3701i(4, -881871, -1940716, R.drawable.filled_premium_hours, s76.m24195M0(2131751185, null), null, null));
+        if (this.f56220P) {
+            arrayList.add(c9a.m3263i(4, -881871, -1940716, R.drawable.filled_premium_hours, x96.m31732M0(2131751150, null), null, null));
         }
-        if (this.f54344N) {
-            arrayList.add(c8a.m3701i(5, -765355, -2148011, R.drawable.filled_location, s76.m24195M0(2131751183, null), null, null));
+        if (this.f56221Q) {
+            arrayList.add(c9a.m3263i(5, -765355, -2148011, R.drawable.filled_location, x96.m31732M0(2131751148, null), null, null));
         }
-        ArrayList arrayList4 = this.f54355w;
+        ArrayList arrayList4 = this.f56232w;
         if (arrayList4 == null || arrayList4.isEmpty()) {
             arrayList2 = arrayList3;
-            arrayList.add(c8a.m3701i(6, -3903756, -6335009, R.drawable.premium_ai_editor, ahb.m946b(s76.m24195M0(2131751188, null)), null, null));
+            arrayList.add(c9a.m3263i(6, -3903756, -6335009, R.drawable.premium_ai_editor, p4e.m22381b(x96.m31732M0(2131751153, null)), null, null));
         } else {
             StringBuilder sb = new StringBuilder();
-            ArrayList arrayList5 = this.f54355w;
+            ArrayList arrayList5 = this.f56232w;
             int size = arrayList5.size();
             int i3 = 0;
             while (i3 < size) {
                 Object obj = arrayList5.get(i3);
                 i3++;
                 ArrayList arrayList6 = arrayList3;
-                TLRPC.User m5272X1 = d97.m5125s1(this.currentAccount).m5272X1(Long.valueOf(((TL_account.TL_connectedBot) obj).bot_id));
-                if (m5272X1 != null) {
+                ioc m25713b2 = ra7.m25539w1(this.currentAccount).m25713b2(Long.valueOf(((gmb) obj).bot_id));
+                if (m25713b2 != null) {
                     if (sb.length() > 0) {
                         sb.append(", ");
                     }
-                    sb.append(r7c.m23393r(m5272X1));
+                    sb.append(eve.m6527r(m25713b2));
                 }
                 arrayList3 = arrayList6;
             }
             arrayList2 = arrayList3;
-            arrayList.add(c8a.m3701i(6, -3903756, -6335009, R.drawable.premium_ai_editor, s76.m24195M0(2131751188, null), sb, null));
+            arrayList.add(c9a.m3263i(6, -3903756, -6335009, R.drawable.premium_ai_editor, x96.m31732M0(2131751153, null), sb, null));
         }
-        arrayList.add(g4c.m8321C(-3, s76.m24195M0(2131751187, null)));
-        boolean z = e7c.m6211c() < 4;
+        arrayList.add(tre.m28130D(-3, x96.m31732M0(2131751152, null)));
+        boolean z = sue.m27336c() < 4;
         if (z) {
             this.addAccountRow = arrayList.size();
-            String m24195M02 = s76.m24195M0(2131754477, null);
-            int i4 = j7c.f33432b;
-            g4c m8327L = g4c.m8327L(j7c.class);
-            m8327L.f20493d = 10;
-            m8327L.f20500k = R.drawable.outline_add_account;
-            m8327L.f20502m = m24195M02;
-            m8327L.f20503n = null;
-            m8327L.f20482A = 0;
-            m8327L.f20507r = true;
-            arrayList.add(m8327L);
+            String m31732M02 = x96.m31732M0(2131754477, null);
+            int i4 = xue.f87556b;
+            tre m28136M = tre.m28136M(xue.class);
+            m28136M.f73111d = 10;
+            m28136M.f73118k = R.drawable.outline_add_account;
+            m28136M.f73120m = m31732M02;
+            m28136M.f73121n = null;
+            m28136M.f73100A = 0;
+            m28136M.f73125r = true;
+            arrayList.add(m28136M);
         }
         if (!arrayList2.isEmpty()) {
             if (!z) {
-                arrayList.add(g4c.m8348v(s76.m24195M0(2131745165, null)));
+                arrayList.add(tre.m28157v(x96.m31732M0(2131745048, null)));
             }
             for (int i5 = 0; i5 < arrayList2.size(); i5++) {
                 int intValue = ((Integer) arrayList2.get(i5)).intValue();
-                int i6 = a8a.f758b;
-                g4c m8327L2 = g4c.m8327L(a8a.class);
-                m8327L2.f20493d = i5;
-                m8327L2.f20482A = intValue;
-                arrayList.add(m8327L2);
+                int i6 = a9a.f924b;
+                tre m28136M2 = tre.m28136M(a9a.class);
+                m28136M2.f73111d = i5;
+                m28136M2.f73100A = intValue;
+                arrayList.add(m28136M2);
             }
-            if (e7c.m6214n()) {
-                arrayList.add(g4c.m8322D(null));
+            if (sue.m27339n()) {
+                arrayList.add(tre.m28131E(null));
             } else {
                 byte b2 = 3;
-                int max = Math.max(0, (e7c.m6214n() ? 5 : 3) - e7c.m6211c());
-                arrayList.add(g4c.m8322D(TextUtils.concat(max > 0 ? s76.m24184H(',', "AddAccountInfo1", max).concat(" ") : "", AbstractC1097nl.m16663P2(s76.m24184H(',', "AddAccountInfo2", e7c.m6214n() ? 5 : 3), -1, 0, new f7c(this, b2), null))));
+                int max = Math.max(0, (sue.m27339n() ? 5 : 3) - sue.m27336c());
+                arrayList.add(tre.m28131E(TextUtils.concat(max > 0 ? x96.m31721H(',', "AddAccountInfo1", max).concat(" ") : "", AbstractC0361gm.m8829S2(x96.m31721H(',', "AddAccountInfo2", sue.m27339n() ? 5 : 3), -1, 0, new tue(this, b2), null))));
             }
         }
         this.logoutRow = arrayList.size();
-        String m24195M03 = s76.m24195M0(2131748487, null);
-        int i7 = j7c.f33432b;
-        g4c m8327L3 = g4c.m8327L(j7c.class);
-        m8327L3.f20493d = 11;
-        m8327L3.f20500k = R.drawable.msg_leave;
-        m8327L3.f20502m = m24195M03;
-        m8327L3.f20503n = null;
-        m8327L3.f20482A = 0;
-        m8327L3.f20508s = true;
-        arrayList.add(m8327L3);
-        arrayList.add(g4c.m8321C(-4, null));
+        String m31732M03 = x96.m31732M0(2131748382, null);
+        int i7 = xue.f87556b;
+        tre m28136M3 = tre.m28136M(xue.class);
+        m28136M3.f73111d = 11;
+        m28136M3.f73118k = R.drawable.msg_leave;
+        m28136M3.f73120m = m31732M03;
+        m28136M3.f73121n = null;
+        m28136M3.f73100A = 0;
+        m28136M3.f73126s = true;
+        arrayList.add(m28136M3);
+        arrayList.add(tre.m28130D(-4, null));
     }
 
-    @Override // p000.r5c
-    /* renamed from: a0 */
-    public final CharSequence mo391a0() {
-        return s76.m24195M0(2131751292, null);
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
+    public final o59 getListViewForSimpleGlass() {
+        return this.f56234y;
+    }
+
+    @Override // p000.fte
+    /* renamed from: h0 */
+    public final CharSequence mo1878h0() {
+        return x96.m31732M0(2131751257, null);
     }
 
     /* JADX WARN: Multi-variable type inference failed */
-    @Override // p000.r5c
-    /* renamed from: b0 */
-    public final void mo392b0(g4c g4cVar, View view) {
+    @Override // p000.fte
+    /* renamed from: i0 */
+    public final void mo1879i0(tre treVar, View view) {
         int i = 0;
         Object[] objArr = 0;
         Integer num = null;
-        if (g4cVar.f20493d == 10) {
+        if (treVar.f73111d == 10) {
             for (int i2 = 3; i2 >= 0; i2--) {
-                if (!e7c.m6212h(i2).m6226o()) {
+                if (!sue.m27337h(i2).m27351o()) {
                     i++;
                     if (num == null) {
                         num = Integer.valueOf(i2);
                     }
                 }
             }
-            if (!e7c.m6214n()) {
+            if (!sue.m27339n()) {
                 i--;
             }
             if (i > 0 && num != null) {
-                presentFragment(new sd6(num.intValue()));
+                presentFragment(new cg6(num.intValue()));
                 return;
             } else {
-                if (e7c.m6214n()) {
+                if (sue.m27339n()) {
                     return;
                 }
-                showDialog(new q06(7, this.currentAccount, null, getParentActivity(), this));
+                showDialog(new z26(7, this.currentAccount, null, getParentActivity(), this));
                 return;
             }
         }
-        if (g4cVar.m8353I(a8a.class)) {
-            int i3 = g4cVar.f20482A;
-            LaunchActivity launchActivity = LaunchActivity.f52611F1;
+        if (treVar.m28162J(a9a.class)) {
+            int i3 = treVar.f73100A;
+            LaunchActivity launchActivity = LaunchActivity.f54488L1;
             if (launchActivity != null) {
-                launchActivity.m19512N0(i3);
+                launchActivity.m20536P0(i3);
                 return;
             }
             return;
         }
-        int i4 = g4cVar.f20493d;
+        int i4 = treVar.f73111d;
         byte b = 1;
         if (i4 == 1 || i4 == 9) {
             Activity parentActivity = getParentActivity();
-            String m24195M0 = s76.m24195M0(2131751196, null);
-            String m24195M02 = s76.m24195M0(2131751201, null);
-            TL_account.TL_birthday tL_birthday = this.f54341K;
-            showDialog((lu0) AbstractC1579tj.m25884l(parentActivity, m24195M0, m24195M02, tL_birthday, new g7c(this, objArr == true ? 1 : 0), null, false, tL_birthday != null, getResourceProvider()).f62989b);
+            String m31732M0 = x96.m31732M0(2131751161, null);
+            String m31732M02 = x96.m31732M0(2131751166, null);
+            xeb xebVar = this.f56218N;
+            showDialog((bv0) AbstractC1059mk.m16827l(parentActivity, m31732M0, m31732M02, xebVar, new uue(this, objArr == true ? 1 : 0), null, false, xebVar != null, getResourceProvider()).f64265b);
             return;
         }
         if (i4 == 2) {
-            this.f54341K = null;
-            C1607ua c1607ua = this.f54357y;
-            if (c1607ua != null) {
-                c1607ua.f72326h3.mo21494O(true);
+            this.f56218N = null;
+            C1565ta c1565ta = this.f56234y;
+            if (c1565ta != null) {
+                c1565ta.f31238j3.mo5498O(true);
             }
-            m20341f0(true);
+            m21368n0(true);
             return;
         }
         if (i4 == 3) {
-            TLRPC.Chat chat = this.f54342L;
-            presentFragment(new me2(this.f54345O, chat == null ? 0L : chat.f50260id, new g7c(this, b)));
+            kjb kjbVar = this.f56219O;
+            presentFragment(new pe2(this.f56222R, kjbVar == null ? 0L : kjbVar.f37727id, new uue(this, b)));
             return;
         }
         if (i4 == 5) {
-            presentFragment(new x86());
+            presentFragment(new cb6());
             return;
         }
         if (i4 == 4) {
-            presentFragment(new hr7());
+            presentFragment(new ot7());
             return;
         }
         if (i4 == 6) {
-            presentFragment(new wd2());
+            presentFragment(new ae2());
             return;
         }
         if (i4 == 7) {
-            presentFragment(new C1605u8(3));
+            presentFragment(new C1563t8(3));
         } else if (i4 == 8) {
-            presentFragment(new vb1(null));
+            presentFragment(new ic1(null));
         } else if (i4 == 11) {
-            presentFragment(new vd6(null));
+            presentFragment(new fg6(null));
         }
     }
 
-    @Override // p000.r5c
-    /* renamed from: c0 */
-    public final boolean mo393c0(g4c g4cVar, View view) {
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
+    public final boolean isSupportEdgeToEdge() {
+        return true;
+    }
+
+    @Override // p000.fte
+    /* renamed from: j0 */
+    public final boolean mo1880j0(tre treVar, View view) {
         return false;
     }
 
-    @Override // p000.r5c, org.telegram.p006ui.ActionBar.AbstractC1227e
-    public final View createView(Context context) {
-        setHasOwnBackground(true);
-        h7c h7cVar = new h7c(this, context, s76.m24195M0(2131751186, null), this.resourceProvider, (byte) 0);
-        this.f54349e = h7cVar;
-        h7cVar.setDivider(true);
-        h7c h7cVar2 = this.f54349e;
-        h7cVar2.getClass();
-        s42 s42Var = new s42(h7cVar2, (byte) 1);
-        hp3 hp3Var = h7cVar2.f30740d;
-        hp3Var.setImeOptions(6);
-        hp3Var.setOnEditorActionListener(new qu1(s42Var, (byte) 2));
-        h7c h7cVar3 = new h7c(this, context, s76.m24195M0(2131751184, null), this.resourceProvider, (byte) 1);
-        this.f54350f = h7cVar3;
-        s42 s42Var2 = new s42(h7cVar3, (byte) 1);
-        hp3 hp3Var2 = h7cVar3.f30740d;
-        hp3Var2.setImeOptions(6);
-        hp3Var2.setOnEditorActionListener(new qu1(s42Var2, (byte) 2));
-        String m24195M0 = s76.m24195M0(2131751212, null);
-        d97 messagesController = getMessagesController();
-        boolean m6227p = messagesController.getUserConfig().m6227p();
-        C1474qr c1474qr = messagesController.f11979n4;
-        h7c h7cVar4 = new h7c(this, context, m24195M0, (m6227p ? c1474qr.f60736w1 : c1474qr.f60731v1).m16924f(), this.resourceProvider);
-        this.f54351h = h7cVar4;
-        h7cVar4.setShowLimitWhenEmpty(true);
-        m20345j0();
-        this.f54353r = AbstractC1097nl.m16663P2(s76.m24195M0(2131751211, null), -1, 0, new f7c(this, (byte) 0), null);
-        super.createView(context);
-        C1607ua c1607ua = this.f62290a;
-        this.f54357y = c1607ua;
-        c1607ua.m10133y1();
-        this.f54357y.setSectionsDrawBackground(true);
-        this.f54357y.setClipToPadding(false);
-        jh5 jh5Var = this.parentLayout;
-        if (jh5Var != null && ((ActionBarLayout) jh5Var).f50552U0) {
-            this.simpleActionBar.setBackButtonImage(R.drawable.ic_ab_close);
-        }
-        this.simpleActionBar.setActionBarMenuOnItemClick(new ll8(this, (byte) 25));
-        this.f54356x = this.simpleActionBar.m25749C(1, s76.m24195M0(2131745619, null), null, null);
-        m20341f0(false);
-        m20344i0();
-        return this.fragmentView;
-    }
-
-    @Override // p000.vk7
-    public final void didReceivedNotification(int i, int i2, Object... objArr) {
-        ArrayList<TL_account.TL_connectedBot> arrayList;
-        if (i == zk7.f90533F0) {
-            m20344i0();
-            return;
-        }
-        if (i == 2) {
-            C1607ua c1607ua = this.f54357y;
-            if (c1607ua != null) {
-                c1607ua.f72326h3.mo21494O(true);
-                return;
-            }
-            return;
-        }
-        if (i == zk7.f90747l0) {
-            m20345j0();
-            C1607ua c1607ua2 = this.f54357y;
-            if (c1607ua2 != null) {
-                c1607ua2.f72326h3.mo21494O(true);
-                return;
-            }
-            return;
-        }
-        if (i == zk7.f90703d4) {
-            TL_account.connectedBots connectedbots = v01.m27233a(this.currentAccount).f74868c;
-            if (connectedbots == null || (arrayList = connectedbots.connected_bots) == null) {
-                arrayList = new ArrayList<>();
-            }
-            this.f54355w = arrayList;
-            C1607ua c1607ua3 = this.f54357y;
-            if (c1607ua3 != null) {
-                c1607ua3.f72326h3.mo21494O(true);
-            }
-        }
-    }
-
-    /* renamed from: f0 */
-    public final void m20341f0(boolean z) {
+    /* renamed from: n0 */
+    public final void m21368n0(boolean z) {
         boolean z2;
-        if (this.f54356x == null) {
+        if (this.f56233x == null) {
             return;
         }
-        String str = this.f54336F;
+        String str = this.f56213I;
         if (str == null) {
             str = "";
         }
-        if (TextUtils.equals(str, this.f54349e.getText().toString())) {
-            String str2 = this.f54337G;
+        if (TextUtils.equals(str, this.f56226e.getText().toString())) {
+            String str2 = this.f56214J;
             if (str2 == null) {
                 str2 = "";
             }
-            if (TextUtils.equals(str2, this.f54350f.getText().toString())) {
-                String str3 = this.f54338H;
-                if (TextUtils.equals(str3 != null ? str3 : "", this.f54351h.getText().toString()) && m20340e0(this.f54339I, this.f54341K)) {
-                    long j = this.f54340J;
-                    TLRPC.Chat chat = this.f54342L;
-                    if (j == (chat != null ? chat.f50260id : 0L)) {
+            if (TextUtils.equals(str2, this.f56227f.getText().toString())) {
+                String str3 = this.f56215K;
+                if (TextUtils.equals(str3 != null ? str3 : "", this.f56228h.getText().toString()) && m21367m0(this.f56216L, this.f56218N)) {
+                    long j = this.f56217M;
+                    kjb kjbVar = this.f56219O;
+                    if (j == (kjbVar != null ? kjbVar.f37727id : 0L)) {
                         z2 = false;
-                        this.f54356x.m29547a(z2, z);
+                        this.f56233x.m13387a(z2, z);
                     }
                 }
             }
         }
         z2 = true;
-        this.f54356x.m29547a(z2, z);
+        this.f56233x.m13387a(z2, z);
     }
 
-    /* renamed from: g0 */
-    public final void m20342g0(TLRPC.TL_error tL_error, TLObject tLObject, TL_account.TL_birthday tL_birthday, TLRPC.UserFull userFull, TLObject tLObject2, int[] iArr, ArrayList arrayList) {
+    /* renamed from: o0 */
+    public final void m21369o0(TLRPC.TL_error tL_error, TLMethod tLMethod, xeb xebVar, joc jocVar, TLObject tLObject, int[] iArr, ArrayList arrayList) {
         String str;
         if (tL_error == null) {
-            if (tLObject2 instanceof TLRPC.TL_boolFalse) {
-                this.f54356x.m29548b(false);
-                bi8.m2834w(null, 2131743409, a01.m10b0(this), null);
+            if (lbb.m15359d(yeb.boolFalse, tLObject)) {
+                this.f56233x.m13388b(false);
+                tj8.m27908x(null, 2131743261, q01.m24279b0(this), null);
                 return;
             }
-            this.f54347Q = true;
+            this.f56224T = true;
             int i = iArr[0] + 1;
             iArr[0] = i;
             if (i == arrayList.size()) {
@@ -548,114 +570,148 @@ public class UserInfoActivity extends r5c implements vk7 {
             }
             return;
         }
-        this.f54356x.m29548b(false);
-        boolean z = tLObject instanceof TL_account.updateBirthday;
+        this.f56233x.m13388b(false);
+        boolean z = tLMethod instanceof sbd;
         if (!z || (str = tL_error.text) == null || !str.startsWith("FLOOD_WAIT_")) {
-            a01.m14e0(tL_error);
+            q01.m24283e0(tL_error);
         } else if (getParentActivity() != null) {
             AlertDialog$Builder alertDialog$Builder = new AlertDialog$Builder(0, this.resourceProvider, getParentActivity());
-            String m24195M0 = s76.m24195M0(2131746529, null);
-            DialogC1536sd dialogC1536sd = alertDialog$Builder.f50649a;
-            dialogC1536sd.f66220S = m24195M0;
-            dialogC1536sd.f66224U = s76.m24195M0(2131746530, null);
-            alertDialog$Builder.m18800j(s76.m24195M0(2131747506, null), null);
-            showDialog(dialogC1536sd);
+            String m31732M0 = x96.m31732M0(2131746418, null);
+            DialogC1643ve dialogC1643ve = alertDialog$Builder.f52302a;
+            dialogC1643ve.f78612V = m31732M0;
+            dialogC1643ve.f78616X = x96.m31732M0(2131746419, null);
+            alertDialog$Builder.m19728j(x96.m31732M0(2131747396, null), null);
+            showDialog(dialogC1643ve);
         }
         if (z) {
-            int i2 = userFull.flags;
-            if (tL_birthday != null) {
-                userFull.flags = i2 | 32;
+            int i2 = jocVar.flags;
+            if (xebVar != null) {
+                jocVar.flags = i2 | 32;
             } else {
-                userFull.flags = i2 & (-33);
+                jocVar.flags = i2 & (-33);
             }
-            userFull.birthday = tL_birthday;
-            getMessagesStorage().m24482m2(userFull, false);
+            jocVar.birthday = xebVar;
+            getMessagesStorage().m10527q2(jocVar, false);
         }
     }
 
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
-    public final h49 getListViewForSimpleGlass() {
-        return this.f54357y;
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
+    public final boolean onFragmentCreate() {
+        getNotificationCenter().m32095b(this, xm7.f86513F0);
+        getNotificationCenter().m32095b(this, xm7.f86731l0);
+        getNotificationCenter().m32095b(this, 2);
+        getNotificationCenter().m32095b(this, xm7.f86711h4);
+        getContactsController().m31315D(false);
+        l11.m15083a(this.currentAccount).m15085c(null);
+        return super.onFragmentCreate();
     }
 
-    /* renamed from: h0 */
-    public final void m20343h0(boolean z) {
-        if (this.f54356x.f80576y.f34298f) {
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
+    public final void onFragmentDestroy() {
+        getNotificationCenter().m32104n(this, xm7.f86513F0);
+        getNotificationCenter().m32104n(this, xm7.f86731l0);
+        getNotificationCenter().m32104n(this, 2);
+        getNotificationCenter().m32104n(this, xm7.f86711h4);
+        super.onFragmentDestroy();
+        if (this.f56224T) {
             return;
         }
-        if (z && TextUtils.isEmpty(this.f54349e.getText())) {
-            wt0.APP_ERROR.m29790a();
-            h7c h7cVar = this.f54349e;
-            int i = -this.f54348R;
-            this.f54348R = i;
-            AbstractC1097nl.m16599C3(i, h7cVar, null);
+        m21370p0(false);
+    }
+
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
+    public final void onResume() {
+        super.onResume();
+        wue wueVar = this.f56222R;
+        wueVar.f83971b = false;
+        wueVar.f83974e.add(new tue(this, (byte) 1));
+        if (!wueVar.f83971b && !wueVar.f83972c) {
+            wueVar.f83972c = true;
+            mfd mfdVar = new mfd();
+            mfdVar.for_personal = true;
+            ConnectionsManager.getInstance(wueVar.f83970a).sendRequest(mfdVar, new i0a(wueVar, (byte) 21));
+        }
+        this.f56231s = null;
+        C1565ta c1565ta = this.f56234y;
+        if (c1565ta != null) {
+            c1565ta.f31238j3.mo5498O(true);
+        }
+    }
+
+    /* renamed from: p0 */
+    public final void m21370p0(boolean z) {
+        if (this.f56233x.f34313y.f30665f) {
             return;
         }
-        this.f54356x.m29548b(true);
-        TLRPC.User m6220f = getUserConfig().m6220f();
-        TLRPC.UserFull m5277Y1 = getMessagesController().m5277Y1(getUserConfig().m6219e());
-        if (m6220f == null || m5277Y1 == null) {
+        if (z && TextUtils.isEmpty(this.f56226e.getText())) {
+            mu0.APP_ERROR.m17124a();
+            vue vueVar = this.f56226e;
+            int i = -this.f56225U;
+            this.f56225U = i;
+            AbstractC0361gm.m8765F3(i, vueVar, null);
+            return;
+        }
+        this.f56233x.m13388b(true);
+        ioc m27345f = getUserConfig().m27345f();
+        joc m25719c2 = getMessagesController().m25719c2(getUserConfig().m27344e());
+        if (m27345f == null || m25719c2 == null) {
             return;
         }
         ArrayList arrayList = new ArrayList();
-        if (!TextUtils.isEmpty(this.f54349e.getText()) && (!TextUtils.equals(this.f54336F, this.f54349e.getText().toString()) || !TextUtils.equals(this.f54337G, this.f54350f.getText().toString()) || !TextUtils.equals(this.f54338H, this.f54351h.getText().toString()))) {
-            TL_account.updateProfile updateprofile = new TL_account.updateProfile();
-            updateprofile.flags |= 1;
-            String charSequence = this.f54349e.getText().toString();
-            m6220f.first_name = charSequence;
-            updateprofile.first_name = charSequence;
-            updateprofile.flags |= 2;
-            String charSequence2 = this.f54350f.getText().toString();
-            m6220f.last_name = charSequence2;
-            updateprofile.last_name = charSequence2;
-            updateprofile.flags |= 4;
-            String charSequence3 = this.f54351h.getText().toString();
-            m5277Y1.about = charSequence3;
-            updateprofile.about = charSequence3;
+        if (!TextUtils.isEmpty(this.f56226e.getText()) && (!TextUtils.equals(this.f56213I, this.f56226e.getText().toString()) || !TextUtils.equals(this.f56214J, this.f56227f.getText().toString()) || !TextUtils.equals(this.f56215K, this.f56228h.getText().toString()))) {
+            ecd ecdVar = new ecd();
+            String charSequence = this.f56226e.getText().toString();
+            m27345f.first_name = charSequence;
+            ecdVar.first_name = charSequence;
+            String charSequence2 = this.f56227f.getText().toString();
+            m27345f.last_name = charSequence2;
+            ecdVar.last_name = charSequence2;
+            String charSequence3 = this.f56228h.getText().toString();
+            m25719c2.about = charSequence3;
+            ecdVar.about = charSequence3;
             boolean isEmpty = TextUtils.isEmpty(charSequence3);
-            int i2 = m5277Y1.flags;
-            m5277Y1.flags = isEmpty ? i2 & (-3) : i2 | 2;
-            arrayList.add(updateprofile);
+            int i2 = m25719c2.flags;
+            m25719c2.flags = isEmpty ? i2 & (-3) : i2 | 2;
+            arrayList.add(ecdVar);
         }
-        TL_account.TL_birthday tL_birthday = m5277Y1.birthday;
-        if (!m20340e0(this.f54339I, this.f54341K)) {
-            TL_account.updateBirthday updatebirthday = new TL_account.updateBirthday();
-            TL_account.TL_birthday tL_birthday2 = this.f54341K;
-            int i3 = m5277Y1.flags2;
-            if (tL_birthday2 != null) {
-                m5277Y1.flags2 = i3 | 32;
-                m5277Y1.birthday = tL_birthday2;
-                updatebirthday.flags |= 1;
-                updatebirthday.birthday = tL_birthday2;
+        xeb xebVar = m25719c2.birthday;
+        if (!m21367m0(this.f56216L, this.f56218N)) {
+            sbd sbdVar = new sbd();
+            xeb xebVar2 = this.f56218N;
+            int i3 = m25719c2.flags2;
+            if (xebVar2 != null) {
+                m25719c2.flags2 = i3 | 32;
+                m25719c2.birthday = xebVar2;
+                sbdVar.birthday = xebVar2;
             } else {
-                m5277Y1.flags2 = i3 & (-33);
-                m5277Y1.birthday = null;
+                m25719c2.flags2 = i3 & (-33);
+                m25719c2.birthday = null;
             }
-            arrayList.add(updatebirthday);
-            getMessagesController().m5345j2();
-            zk7.m32464f(this.currentAccount).m32473k(zk7.f90752l5, new Object[0]);
+            arrayList.add(sbdVar);
+            getMessagesController().m25786n2();
+            xm7.m32092f(this.currentAccount).m32101k(xm7.f86760p5, new Object[0]);
         }
-        long j = this.f54340J;
-        TLRPC.Chat chat = this.f54342L;
-        if (j != (chat != null ? chat.f50260id : 0L)) {
-            TL_account.updatePersonalChannel updatepersonalchannel = new TL_account.updatePersonalChannel();
-            updatepersonalchannel.channel = d97.m5116i1(this.f54342L);
-            TLRPC.Chat chat2 = this.f54342L;
-            int i4 = m5277Y1.flags;
-            if (chat2 != null) {
-                m5277Y1.flags = i4 | 64;
-                long j2 = m5277Y1.personal_channel_id;
-                long j3 = chat2.f50260id;
+        long j = this.f56217M;
+        kjb kjbVar = this.f56219O;
+        if (j != (kjbVar != null ? kjbVar.f37727id : 0L)) {
+            dcd dcdVar = new dcd();
+            dcdVar.channel = ra7.m25526k1(this.f56219O);
+            kjb kjbVar2 = this.f56219O;
+            int i4 = m25719c2.flags;
+            if (kjbVar2 != null) {
+                m25719c2.flags = i4 | 64;
+                long j2 = m25719c2.personal_channel_id;
+                long j3 = kjbVar2.f37727id;
                 if (j2 != j3) {
-                    m5277Y1.personal_channel_message = 0;
+                    m25719c2.personal_channel_message = 0;
                 }
-                m5277Y1.personal_channel_id = j3;
+                m25719c2.personal_channel_id = j3;
             } else {
-                m5277Y1.flags = i4 & (-65);
-                m5277Y1.personal_channel_message = 0;
-                m5277Y1.personal_channel_id = 0L;
+                m25719c2.flags = i4 & (-65);
+                m25719c2.personal_channel_message = 0;
+                m25719c2.personal_channel_id = 0L;
             }
-            arrayList.add(updatepersonalchannel);
+            arrayList.add(dcdVar);
         }
         if (arrayList.isEmpty()) {
             finishFragment();
@@ -664,135 +720,130 @@ public class UserInfoActivity extends r5c implements vk7 {
         int[] iArr = {0};
         int i5 = 0;
         while (i5 < arrayList.size()) {
-            TLObject tLObject = (TLObject) arrayList.get(i5);
+            TLMethod<?> tLMethod = (TLMethod) arrayList.get(i5);
             UserInfoActivity userInfoActivity = this;
-            this.getConnectionsManager().sendRequest(tLObject, new o77(userInfoActivity, tLObject, tL_birthday, m5277Y1, iArr, arrayList, (byte) 3), 1024);
+            this.getConnectionsManager().sendRequest(tLMethod, new yf6(userInfoActivity, tLMethod, xebVar, m25719c2, iArr, arrayList), 1024);
             i5++;
             this = userInfoActivity;
         }
         UserInfoActivity userInfoActivity2 = this;
-        userInfoActivity2.getMessagesStorage().m24482m2(m5277Y1, false);
-        userInfoActivity2.getUserConfig().m6231u(true);
-        zk7.m32464f(userInfoActivity2.currentAccount).m32473k(zk7.f90741k0, new Object[0]);
-        zk7 m32464f = zk7.m32464f(userInfoActivity2.currentAccount);
-        int i6 = d97.f11733w5;
-        m32464f.m32473k(2, 1);
+        userInfoActivity2.getMessagesStorage().m10527q2(m25719c2, false);
+        userInfoActivity2.getUserConfig().m27356u(true);
+        xm7.m32092f(userInfoActivity2.currentAccount).m32101k(xm7.f86725k0, new Object[0]);
+        xm7 m32092f = xm7.m32092f(userInfoActivity2.currentAccount);
+        int i6 = ra7.f65311A5;
+        m32092f.m32101k(2, 1);
     }
 
-    /* renamed from: i0 */
-    public final void m20344i0() {
-        p5c p5cVar;
-        if (this.f54346P) {
+    /* renamed from: q0 */
+    public final void m21371q0() {
+        dte dteVar;
+        if (this.f56223S) {
             return;
         }
-        TLRPC.UserFull m5277Y1 = getMessagesController().m5277Y1(getUserConfig().m6219e());
-        if (m5277Y1 == null) {
-            getMessagesController().m5377o3(getClassGuid(), getUserConfig().m6220f(), true);
+        joc m25719c2 = getMessagesController().m25719c2(getUserConfig().m27344e());
+        if (m25719c2 == null) {
+            getMessagesController().m25823t3(getClassGuid(), getUserConfig().m27345f(), true);
             return;
         }
-        TLRPC.User user = m5277Y1.user;
-        if (user == null) {
-            user = getUserConfig().m6220f();
+        ioc iocVar = m25719c2.user;
+        if (iocVar == null) {
+            iocVar = getUserConfig().m27345f();
         }
-        if (user == null) {
+        if (iocVar == null) {
             return;
         }
-        h7c h7cVar = this.f54349e;
-        String str = user.first_name;
-        this.f54336F = str;
-        h7cVar.setText(str);
-        h7c h7cVar2 = this.f54350f;
-        String str2 = user.last_name;
-        this.f54337G = str2;
-        h7cVar2.setText(str2);
-        h7c h7cVar3 = this.f54351h;
-        String str3 = m5277Y1.about;
-        this.f54338H = str3;
-        h7cVar3.setText(str3);
-        TL_account.TL_birthday tL_birthday = m5277Y1.birthday;
-        this.f54339I = tL_birthday;
-        this.f54341K = tL_birthday;
-        if ((m5277Y1.flags2 & 64) != 0) {
-            this.f54340J = m5277Y1.personal_channel_id;
-            this.f54342L = getMessagesController().m5212M0(Long.valueOf(this.f54340J));
+        vue vueVar = this.f56226e;
+        String str = iocVar.first_name;
+        this.f56213I = str;
+        vueVar.setText(str);
+        vue vueVar2 = this.f56227f;
+        String str2 = iocVar.last_name;
+        this.f56214J = str2;
+        vueVar2.setText(str2);
+        vue vueVar3 = this.f56228h;
+        String str3 = m25719c2.about;
+        this.f56215K = str3;
+        vueVar3.setText(str3);
+        xeb xebVar = m25719c2.birthday;
+        this.f56216L = xebVar;
+        this.f56218N = xebVar;
+        if ((m25719c2.flags2 & 64) != 0) {
+            this.f56217M = m25719c2.personal_channel_id;
+            this.f56219O = getMessagesController().m25636O0(Long.valueOf(this.f56217M));
         } else {
-            this.f54340J = 0L;
-            this.f54342L = null;
+            this.f56217M = 0L;
+            this.f56219O = null;
         }
-        this.f54343M = m5277Y1.business_work_hours != null;
-        this.f54344N = m5277Y1.business_location != null;
-        m20341f0(true);
-        C1607ua c1607ua = this.f54357y;
-        if (c1607ua != null && (p5cVar = c1607ua.f72326h3) != null) {
-            p5cVar.mo21494O(true);
+        this.f56220P = m25719c2.business_work_hours != null;
+        this.f56221Q = m25719c2.business_location != null;
+        m21368n0(true);
+        C1565ta c1565ta = this.f56234y;
+        if (c1565ta != null && (dteVar = c1565ta.f31238j3) != null) {
+            dteVar.mo5498O(true);
         }
-        this.f54346P = true;
-    }
-
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
-    public final boolean isSupportEdgeToEdge() {
-        return true;
+        this.f56223S = true;
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:65:0x00dc, code lost:
     
         if (r11 == false) goto L48;
      */
-    /* renamed from: j0 */
+    /* renamed from: r0 */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
     */
-    public final void m20345j0() {
+    public final void m21372r0() {
         int hash;
-        C1607ua c1607ua;
-        int i = this.f54352n;
-        h7c h7cVar = this.f54351h;
+        C1565ta c1565ta;
+        int i = this.f56229n;
+        vue vueVar = this.f56228h;
         byte b = 0;
-        if (h7cVar == null || TextUtils.isEmpty(h7cVar.getText())) {
-            this.f54353r = s76.m24195M0(2131751211, null);
+        if (vueVar == null || TextUtils.isEmpty(vueVar.getText())) {
+            this.f56230r = x96.m31732M0(2131751176, null);
             hash = Objects.hash(0);
-            this.f54352n = hash;
+            this.f56229n = hash;
         } else {
-            ArrayList m28563v = getContactsController().m28563v(9);
-            if (m28563v == null) {
-                this.f54353r = s76.m24195M0(2131748523, null);
+            ArrayList m31340v = getContactsController().m31340v(9);
+            if (m31340v == null) {
+                this.f56230r = x96.m31732M0(2131748418, null);
                 hash = Objects.hash(1);
-                this.f54352n = hash;
+                this.f56229n = hash;
             } else {
                 int i2 = 0;
                 int i3 = 0;
                 boolean z = false;
                 char c = 65535;
-                for (int i4 = 0; i4 < m28563v.size(); i4++) {
-                    TLRPC.PrivacyRule privacyRule = (TLRPC.PrivacyRule) m28563v.get(i4);
-                    if (privacyRule instanceof TLRPC.TL_privacyValueAllowChatParticipants) {
-                        TLRPC.TL_privacyValueAllowChatParticipants tL_privacyValueAllowChatParticipants = (TLRPC.TL_privacyValueAllowChatParticipants) privacyRule;
-                        int size = tL_privacyValueAllowChatParticipants.chats.size();
+                for (int i4 = 0; i4 < m31340v.size(); i4++) {
+                    c9c c9cVar = (c9c) m31340v.get(i4);
+                    if (c9cVar instanceof f9c) {
+                        f9c f9cVar = (f9c) c9cVar;
+                        int size = f9cVar.chats.size();
                         for (int i5 = 0; i5 < size; i5++) {
-                            TLRPC.Chat m5212M0 = getMessagesController().m5212M0(tL_privacyValueAllowChatParticipants.chats.get(i5));
-                            if (m5212M0 != null) {
-                                i3 = Math.max(0, m5212M0.participants_count - 1) + i3;
+                            kjb m25636O0 = getMessagesController().m25636O0(f9cVar.chats.get(i5));
+                            if (m25636O0 != null) {
+                                i3 = Math.max(0, m25636O0.participants_count - 1) + i3;
                             }
                         }
-                    } else if (privacyRule instanceof TLRPC.TL_privacyValueDisallowChatParticipants) {
-                        TLRPC.TL_privacyValueDisallowChatParticipants tL_privacyValueDisallowChatParticipants = (TLRPC.TL_privacyValueDisallowChatParticipants) privacyRule;
-                        int size2 = tL_privacyValueDisallowChatParticipants.chats.size();
+                    } else if (c9cVar instanceof m9c) {
+                        m9c m9cVar = (m9c) c9cVar;
+                        int size2 = m9cVar.chats.size();
                         for (int i6 = 0; i6 < size2; i6++) {
-                            TLRPC.Chat m5212M02 = getMessagesController().m5212M0(tL_privacyValueDisallowChatParticipants.chats.get(i6));
-                            if (m5212M02 != null) {
-                                i2 = Math.max(0, m5212M02.participants_count - 1) + i2;
+                            kjb m25636O02 = getMessagesController().m25636O0(m9cVar.chats.get(i6));
+                            if (m25636O02 != null) {
+                                i2 = Math.max(0, m25636O02.participants_count - 1) + i2;
                             }
                         }
-                    } else if (privacyRule instanceof TLRPC.TL_privacyValueAllowUsers) {
-                        i3 += ((TLRPC.TL_privacyValueAllowUsers) privacyRule).users.size();
-                    } else if (privacyRule instanceof TLRPC.TL_privacyValueDisallowUsers) {
-                        i2 += ((TLRPC.TL_privacyValueDisallowUsers) privacyRule).users.size();
+                    } else if (c9cVar instanceof j9c) {
+                        i3 += ((j9c) c9cVar).users.size();
+                    } else if (c9cVar instanceof o9c) {
+                        i2 += ((o9c) c9cVar).users.size();
                     } else {
-                        boolean z2 = privacyRule instanceof TLRPC.TL_privacyValueAllowAll;
+                        boolean z2 = c9cVar instanceof d9c;
                         if (!z2) {
-                            boolean z3 = privacyRule instanceof TLRPC.TL_privacyValueDisallowAll;
+                            boolean z3 = c9cVar instanceof k9c;
                             if (!z3 || z) {
-                                if (privacyRule instanceof TLRPC.TL_privacyValueAllowContacts) {
+                                if (c9cVar instanceof h9c) {
                                     z = true;
                                 } else if (c == 65535) {
                                     if (!z2) {
@@ -810,84 +861,41 @@ public class UserInfoActivity extends r5c implements vk7 {
                 int i7 = (c == 0 || (c == 65535 && i2 > 0)) ? 0 : (c == 2 || (c == 65535 && i2 > 0 && i3 > 0)) ? 2 : (c == 1 || (c == 65535 && i3 > 0)) ? 1 : -1;
                 if (i7 == 0) {
                     if (i2 <= 0) {
-                        this.f54353r = AbstractC1097nl.m16613F2(AbstractC1097nl.m16663P2(s76.m24195M0(2131751208, null), -1, 0, new f7c(this, b), null), true);
+                        this.f56230r = AbstractC0361gm.m8779I2(AbstractC0361gm.m8829S2(x96.m31732M0(2131751173, null), -1, 0, new tue(this, b), null), true);
                     } else {
-                        this.f54353r = AbstractC1097nl.m16613F2(AbstractC1097nl.m16663P2(s76.m24215a0(null, null, 2131751207, Integer.valueOf(i2)), -1, 0, new f7c(this, b), null), true);
+                        this.f56230r = AbstractC0361gm.m8779I2(AbstractC0361gm.m8829S2(x96.m31752a0(null, null, 2131751172, Integer.valueOf(i2)), -1, 0, new tue(this, b), null), true);
                     }
                 } else if (i7 == 2) {
                     if (i2 > 0 || i3 > 0) {
-                        String m26550j = i3 > 0 ? ug9.m26550j(i3, "+") : "";
+                        String m14955m = i3 > 0 ? kx8.m14955m(i3, "+") : "";
                         if (i2 > 0) {
-                            if (m26550j.length() > 0) {
-                                m26550j = m26550j.concat(", ");
+                            if (m14955m.length() > 0) {
+                                m14955m = m14955m.concat(", ");
                             }
-                            m26550j = m26550j + "-" + i2;
+                            m14955m = m14955m + "-" + i2;
                         }
-                        this.f54353r = AbstractC1097nl.m16613F2(AbstractC1097nl.m16663P2(s76.m24215a0(null, null, 2131751209, m26550j), -1, 0, new f7c(this, b), null), true);
+                        this.f56230r = AbstractC0361gm.m8779I2(AbstractC0361gm.m8829S2(x96.m31752a0(null, null, 2131751174, m14955m), -1, 0, new tue(this, b), null), true);
                     } else {
-                        this.f54353r = AbstractC1097nl.m16613F2(AbstractC1097nl.m16663P2(s76.m24195M0(2131751210, null), -1, 0, new f7c(this, b), null), true);
+                        this.f56230r = AbstractC0361gm.m8779I2(AbstractC0361gm.m8829S2(x96.m31732M0(2131751175, null), -1, 0, new tue(this, b), null), true);
                     }
                 } else if (i7 != 0) {
-                    this.f54353r = AbstractC1097nl.m16663P2(s76.m24195M0(2131751204, null), -1, 0, new f7c(this, b), null);
+                    this.f56230r = AbstractC0361gm.m8829S2(x96.m31732M0(2131751169, null), -1, 0, new tue(this, b), null);
                 } else if (i3 <= 0) {
-                    this.f54353r = AbstractC1097nl.m16613F2(AbstractC1097nl.m16663P2(s76.m24195M0(2131751206, null), -1, 0, new f7c(this, b), null), true);
+                    this.f56230r = AbstractC0361gm.m8779I2(AbstractC0361gm.m8829S2(x96.m31732M0(2131751171, null), -1, 0, new tue(this, b), null), true);
                 } else {
-                    this.f54353r = AbstractC1097nl.m16613F2(AbstractC1097nl.m16663P2(s76.m24215a0(null, null, 2131751205, Integer.valueOf(i3)), -1, 0, new f7c(this, b), null), true);
+                    this.f56230r = AbstractC0361gm.m8779I2(AbstractC0361gm.m8829S2(x96.m31752a0(null, null, 2131751170, Integer.valueOf(i3)), -1, 0, new tue(this, b), null), true);
                 }
                 hash = Objects.hash(Integer.valueOf(i7 + 10), Integer.valueOf(i3), Integer.valueOf(i2));
-                this.f54352n = hash;
+                this.f56229n = hash;
             }
         }
-        if (i == hash || (c1607ua = this.f54357y) == null) {
+        if (i == hash || (c1565ta = this.f56234y) == null) {
             return;
         }
-        c1607ua.f72326h3.mo21494O(true);
+        c1565ta.f31238j3.mo5498O(true);
     }
 
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
-    public final boolean onFragmentCreate() {
-        getNotificationCenter().m32467b(this, zk7.f90533F0);
-        getNotificationCenter().m32467b(this, zk7.f90747l0);
-        getNotificationCenter().m32467b(this, 2);
-        getNotificationCenter().m32467b(this, zk7.f90703d4);
-        getContactsController().m28538D(false);
-        v01.m27233a(this.currentAccount).m27235c(null);
-        return super.onFragmentCreate();
-    }
-
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
-    public final void onFragmentDestroy() {
-        getNotificationCenter().m32476n(this, zk7.f90533F0);
-        getNotificationCenter().m32476n(this, zk7.f90747l0);
-        getNotificationCenter().m32476n(this, 2);
-        getNotificationCenter().m32476n(this, zk7.f90703d4);
-        super.onFragmentDestroy();
-        if (this.f54347Q) {
-            return;
-        }
-        m20343h0(false);
-    }
-
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
-    public final void onResume() {
-        super.onResume();
-        i7c i7cVar = this.f54345O;
-        i7cVar.f29335b = false;
-        i7cVar.f29338e.add(new f7c(this, (byte) 1));
-        if (!i7cVar.f29335b && !i7cVar.f29336c) {
-            i7cVar.f29336c = true;
-            TLRPC.TL_channels_getAdminedPublicChannels tL_channels_getAdminedPublicChannels = new TLRPC.TL_channels_getAdminedPublicChannels();
-            tL_channels_getAdminedPublicChannels.for_personal = true;
-            ConnectionsManager.getInstance(i7cVar.f29334a).sendRequest(tL_channels_getAdminedPublicChannels, new wj9(i7cVar, (byte) 23));
-        }
-        this.f54354s = null;
-        C1607ua c1607ua = this.f54357y;
-        if (c1607ua != null) {
-            c1607ua.f72326h3.mo21494O(true);
-        }
-    }
-
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
     public final boolean useSimpleActionBar() {
         return true;
     }

@@ -1,21 +1,29 @@
 package p000;
 
-import android.content.Context;
-import android.content.ContextWrapper;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class bpb extends ContextWrapper {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class bpb extends yob {
+    public ArrayList<TLRPC.Message> messages;
 
-    /* renamed from: a */
-    public static final Object f6387a = null;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "feedItemMessageGroup";
+    }
 
-    /* renamed from: a */
-    public static void m3131a(Context context) {
-        if (context.getResources() instanceof cpb) {
-            return;
-        }
-        context.getResources();
-        int i = w9c.f79937a;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.messages = Vector.deserialize(inputSerializedData, new r1e((byte) 4), z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1697598577);
+        Vector.serialize(outputSerializedData, this.messages);
     }
 }

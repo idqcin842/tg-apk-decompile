@@ -1,163 +1,124 @@
 package p000;
 
-import android.graphics.Canvas;
-import android.graphics.RectF;
-import android.os.Build;
-import android.text.SpannableStringBuilder;
-import android.view.ContextThemeWrapper;
-import android.view.View;
-import org.telegram.messenger.web.R;
-import org.telegram.tgnet.TLObject;
+import android.animation.ValueAnimator;
+import android.text.TextUtils;
+import android.view.ViewGroup;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public abstract class eza extends a21 {
+public final class eza extends n59 {
 
-    /* renamed from: m0 */
-    public final cj0 f16976m0;
+    /* renamed from: c */
+    public int f16709c;
 
-    /* renamed from: n0 */
-    public final RectF f16977n0;
+    /* renamed from: d */
+    public final /* synthetic */ mza f16710d;
 
-    /* renamed from: o0 */
-    public byte f16978o0;
-
-    /* renamed from: p0 */
-    public final uza f16979p0;
-
-    /* renamed from: q0 */
-    public final ckb f16980q0;
-
-    /* renamed from: r0 */
-    public int f16981r0;
-
-    /* renamed from: s0 */
-    public boolean f16982s0;
-
-    public eza(uza uzaVar, ContextThemeWrapper contextThemeWrapper, ckb ckbVar, yi0 yi0Var) {
-        super(ckbVar, contextThemeWrapper, false);
-        this.f16977n0 = new RectF();
-        this.f16981r0 = 8;
-        this.f16980q0 = ckbVar;
-        this.f16979p0 = uzaVar;
-        this.f16976m0 = new cj0(yi0Var, this, 0, true);
-        setWillNotDraw(false);
-        setTextColor(-1);
-        setFlickeringLoading(true);
-        this.f145d.m24843x(AbstractC1097nl.m16785o());
-        removeView(this.f159r);
-        setForeground(gkb.m9582Y(gkb.m9639r1(0.08f, -1), 8, 8));
-        setPadding(AbstractC1097nl.m16645M(24.0f), 0, AbstractC1097nl.m16645M(24.0f), 0);
+    public eza(mza mzaVar) {
+        this.f16710d = mzaVar;
     }
 
-    @Override // p000.a21, android.view.View
-    public void onDraw(Canvas canvas) {
-        boolean z = this.f154i0;
-        RectF rectF = this.f16977n0;
-        if (z) {
-            float m24823c = this.f145d.m24823c() + getPaddingLeft() + getPaddingRight();
-            rectF.set((getMeasuredWidth() - m24823c) / 2.0f, 0.0f, (getMeasuredWidth() + m24823c) / 2.0f, getMeasuredHeight());
+    @Override // p000.n59
+    /* renamed from: D */
+    public final boolean mo88D(o69 o69Var) {
+        return o69Var.f49582f == 1;
+    }
+
+    @Override // p000.s59
+    /* renamed from: b */
+    public final int mo91b() {
+        mza mzaVar = this.f16710d;
+        jza[] jzaVarArr = mzaVar.f45417j3;
+        int length = (jzaVarArr == null ? 0 : jzaVarArr.length) + 1;
+        if (length != this.f16709c) {
+            al8 al8Var = mzaVar.f45430w3;
+            if (al8Var != null) {
+                al8Var.requestLayout();
+            }
+            this.f16709c = length;
+        }
+        return length;
+    }
+
+    @Override // p000.s59
+    /* renamed from: d */
+    public final int mo92d(int i) {
+        return i == 0 ? 0 : 1;
+    }
+
+    @Override // p000.s59
+    /* renamed from: t */
+    public final void mo93t(o69 o69Var, int i) {
+        mza mzaVar;
+        jza[] jzaVarArr;
+        if (o69Var.f49582f != 1 || (jzaVarArr = (mzaVar = this.f16710d).f45417j3) == null) {
+            return;
+        }
+        int i2 = i - 1;
+        jza jzaVar = jzaVarArr[i2];
+        final iza izaVar = (iza) o69Var.f49577a;
+        boolean z = mzaVar.f45431x3 == i2;
+        izaVar.getClass();
+        if (!TextUtils.isEmpty(jzaVar.f35701d)) {
+            izaVar.setContentDescription(jzaVar.f35701d);
+        } else if (TextUtils.isEmpty(jzaVar.f35698a)) {
+            izaVar.setContentDescription(null);
         } else {
-            rectF.set(0.0f, 0.0f, getMeasuredWidth(), getMeasuredHeight());
+            izaVar.setContentDescription(jzaVar.f35698a);
         }
-        super.onDraw(canvas);
-    }
-
-    @Override // p000.a21, android.widget.FrameLayout, android.view.View
-    public final void onMeasure(int i, int i2) {
-        if (this.f16982s0) {
-            i = View.MeasureSpec.makeMeasureSpec(getPaddingRight() + getPaddingLeft() + ((int) this.f145d.m24823c()), TLObject.FLAG_30);
+        ValueAnimator valueAnimator = izaVar.f31798K;
+        if (valueAnimator != null) {
+            valueAnimator.cancel();
+            izaVar.f31798K = null;
         }
-        super.onMeasure(i, i2);
+        izaVar.setImageResource(0);
+        izaVar.m31479a();
+        final boolean mo17223K1 = izaVar.f31799L.mo17223K1();
+        izaVar.f31803x = false;
+        izaVar.f31795H = 1.0f;
+        C1651vm.m30184g(sue.f70479w0).m26249a(jzaVar.f35700c, new InterfaceC1540sm() { // from class: gza
+            @Override // p000.InterfaceC1540sm
+            /* renamed from: a */
+            public final void mo9523a(TLRPC.Document document) {
+                boolean z2 = !mo17223K1;
+                iza izaVar2 = iza.this;
+                izaVar2.setOnlyLastFrame(z2);
+                izaVar2.m31484g(24, 24, document);
+                izaVar2.m31481d();
+            }
+        });
+        AbstractC0361gm.m8914i3(new lqa((Object) izaVar, (byte) 14), 60L);
+        izaVar.m12232l(z, false);
+        izaVar.setAlpha(mzaVar.f45433z3);
+        izaVar.setScaleX(mzaVar.f45433z3);
+        izaVar.setScaleY(mzaVar.f45433z3);
+        izaVar.m12230j();
     }
 
-    @Override // android.view.View
-    public void setAlpha(float f) {
-        rza[] rzaVarArr;
-        uza uzaVar = this.f16979p0;
-        if (!uzaVar.f74804E || (rzaVarArr = uzaVar.f74808I) == null || rzaVarArr.length <= 0) {
-            f = 0.0f;
-        }
-        super.setAlpha(f);
-    }
-
-    public void setCancelState(boolean z) {
-        this.f16978o0 = (byte) 2;
-        m130i(s76.m24195M0(2131752563, null), z, true);
-    }
-
-    public void setCutOutState(boolean z) {
-        this.f16978o0 = (byte) 0;
-        SpannableStringBuilder spannableStringBuilder = new SpannableStringBuilder("d");
-        gk2 gk2Var = new gk2(R.drawable.media_magic_cut, 0);
-        gk2Var.m9510c(AbstractC1097nl.m16645M(22.0f));
-        gk2Var.f23022r = AbstractC1097nl.m16645M(1.0f);
-        gk2Var.f23023s = AbstractC1097nl.m16645M(2.0f);
-        gk2Var.f23009H = 1.2f;
-        spannableStringBuilder.setSpan(gk2Var, 0, 1, 0);
-        spannableStringBuilder.append((CharSequence) " ").append((CharSequence) s76.m24195M0(2131745353, null));
-        m130i(spannableStringBuilder, z, true);
-    }
-
-    public void setEraseState(boolean z) {
-        this.f16978o0 = (byte) 3;
-        SpannableStringBuilder spannableStringBuilder = new SpannableStringBuilder("d");
-        gk2 gk2Var = new gk2(R.drawable.media_button_erase, 0);
-        gk2Var.m9510c(AbstractC1097nl.m16645M(20.0f));
-        gk2Var.f23022r = AbstractC1097nl.m16645M(-3.0f);
-        spannableStringBuilder.setSpan(gk2Var, 0, 1, 0);
-        spannableStringBuilder.append((CharSequence) " ").append((CharSequence) s76.m24195M0(2131745351, null));
-        m130i(spannableStringBuilder, z, true);
-    }
-
-    public void setOutlineState(boolean z) {
-        this.f16978o0 = (byte) 6;
-        SpannableStringBuilder spannableStringBuilder = new SpannableStringBuilder("d");
-        gk2 gk2Var = new gk2(R.drawable.media_sticker_stroke, 0);
-        gk2Var.m9510c(AbstractC1097nl.m16645M(20.0f));
-        gk2Var.f23022r = AbstractC1097nl.m16645M(-3.0f);
-        spannableStringBuilder.setSpan(gk2Var, 0, 1, 0);
-        spannableStringBuilder.append((CharSequence) " ").append((CharSequence) s76.m24195M0(2131745350, null));
-        m130i(spannableStringBuilder, z, true);
-    }
-
-    public void setRad(int i) {
-        this.f16981r0 = i;
-        setForeground(gkb.m9582Y(gkb.m9653w0(gkb.f23861i6, this.f16980q0), i, i));
-    }
-
-    public void setRestoreState(boolean z) {
-        this.f16978o0 = (byte) 4;
-        SpannableStringBuilder spannableStringBuilder = new SpannableStringBuilder("d");
-        gk2 gk2Var = new gk2(R.drawable.media_button_restore, 0);
-        gk2Var.m9510c(AbstractC1097nl.m16645M(20.0f));
-        gk2Var.f23022r = AbstractC1097nl.m16645M(-3.0f);
-        spannableStringBuilder.setSpan(gk2Var, 0, 1, 0);
-        spannableStringBuilder.append((CharSequence) " ").append((CharSequence) s76.m24195M0(2131745349, null));
-        m130i(spannableStringBuilder, z, true);
-    }
-
-    public void setUndoCutState(boolean z) {
-        this.f16978o0 = (byte) 1;
-    }
-
-    public void setUndoState(boolean z) {
-        this.f16978o0 = (byte) 5;
-        SpannableStringBuilder spannableStringBuilder = new SpannableStringBuilder("d");
-        gk2 gk2Var = new gk2(R.drawable.photo_undo2, 0);
-        gk2Var.m9510c(AbstractC1097nl.m16645M(20.0f));
-        gk2Var.f23022r = AbstractC1097nl.m16645M(-3.0f);
-        spannableStringBuilder.setSpan(gk2Var, 0, 1, 0);
-        spannableStringBuilder.append((CharSequence) " ").append((CharSequence) s76.m24195M0(2131745347, null));
-        m130i(spannableStringBuilder, z, true);
-    }
-
-    @Override // android.view.View
-    public void setVisibility(int i) {
-        if (Build.VERSION.SDK_INT < 24) {
-            super.setVisibility(8);
+    /* JADX WARN: Multi-variable type inference failed */
+    @Override // p000.s59
+    /* renamed from: x */
+    public final o69 mo94x(ViewGroup viewGroup, int i) {
+        iza izaVar;
+        mza mzaVar = this.f16710d;
+        if (i == 0) {
+            al8 al8Var = new al8((byte) 12, mzaVar.getContext(), this);
+            mzaVar.f45430w3 = al8Var;
+            izaVar = al8Var;
         } else {
-            super.setVisibility(i);
+            izaVar = new iza(mzaVar, mzaVar.getContext());
+        }
+        return new y49(izaVar);
+    }
+
+    @Override // p000.s59
+    /* renamed from: y */
+    public final void mo95y(o69 o69Var) {
+        if (o69Var.f49582f == 1) {
+            iza izaVar = (iza) o69Var.f49577a;
+            izaVar.m12232l(this.f16710d.f45431x3 == o69Var.m18322b() - 1, false);
+            izaVar.m12230j();
         }
     }
 }

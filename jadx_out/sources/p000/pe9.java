@@ -1,115 +1,156 @@
 package p000;
 
-import android.text.Editable;
-import org.telegram.tgnet.p005tl.TL_iv;
-import org.telegram.tgnet.p005tl.TL_keyboard;
+import android.content.Context;
+import android.graphics.PorterDuff;
+import android.graphics.PorterDuffColorFilter;
+import android.view.ViewPropertyAnimator;
+import android.widget.ImageView;
+import java.util.HashSet;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
-public final /* synthetic */ class pe9 implements ui9, cd9 {
+public final class pe9 extends ImageView implements p7e {
 
     /* renamed from: a */
-    public final /* synthetic */ of9 f56910a;
+    public final int f58835a;
 
-    public /* synthetic */ pe9(of9 of9Var) {
-        this.f56910a = of9Var;
+    /* renamed from: b */
+    public int f58836b;
+
+    /* renamed from: c */
+    public boolean f58837c;
+
+    /* renamed from: d */
+    public boolean f58838d;
+
+    /* renamed from: e */
+    public byte f58839e;
+
+    /* renamed from: f */
+    public int f58840f;
+
+    /* renamed from: h */
+    public final s7e f58841h;
+
+    /* renamed from: n */
+    public boolean f58842n;
+
+    /* renamed from: r */
+    public boolean f58843r;
+
+    /* renamed from: s */
+    public boolean f58844s;
+
+    public pe9(int i, s7e s7eVar, Context context) {
+        super(context);
+        this.f58839e = (byte) 20;
+        this.f58840f = w7e.f81467X5;
+        this.f58842n = true;
+        this.f58844s = true;
+        this.f58836b = i;
+        this.f58835a = i;
+        this.f58841h = s7eVar;
+        if (i != 0) {
+            setImageResource(i);
+        }
+        setScaleType(ImageView.ScaleType.CENTER);
+        pjh.m23046a(this);
+        updateColors();
     }
 
-    /* JADX WARN: Removed duplicated region for block: B:19:0x0046  */
-    /* JADX WARN: Removed duplicated region for block: B:22:0x004f  */
-    /* JADX WARN: Removed duplicated region for block: B:25:0x0056  */
-    /* JADX WARN: Removed duplicated region for block: B:28:0x005d  */
-    /* JADX WARN: Removed duplicated region for block: B:46:0x005f  */
-    /* JADX WARN: Removed duplicated region for block: B:47:0x0058  */
-    /* JADX WARN: Removed duplicated region for block: B:48:0x0051  */
     /* renamed from: a */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public final void m21766a(ed9 ed9Var, cg9 cg9Var, boolean z) {
-        int spanEnd;
-        int i;
-        char c;
-        Editable text;
-        of9 of9Var = this.f56910a;
-        mf9 mf9Var = of9Var.f48839q3;
-        Editable text2 = ed9Var.getText();
-        if (text2 == null) {
-            i = -1;
-            spanEnd = -1;
+    public final void m22635a() {
+        m22639e(this.f58835a);
+    }
+
+    @Override // p000.p7e
+    public final void addColorKeys(HashSet hashSet) {
+        hashSet.add(Integer.valueOf(w7e.f82100xi));
+        hashSet.add(Integer.valueOf(w7e.f80937A6));
+        hashSet.add(Integer.valueOf(w7e.f81585c6));
+        hashSet.add(Integer.valueOf(this.f58840f));
+    }
+
+    /* renamed from: b */
+    public final void m22636b() {
+        if (this.f58844s) {
+            this.f58844s = false;
+            updateColors();
+        }
+    }
+
+    /* renamed from: c */
+    public final void m22637c(int i) {
+        if (this.f58840f == i) {
+            return;
+        }
+        this.f58840f = i;
+        updateColors();
+    }
+
+    /* renamed from: d */
+    public final void m22638d() {
+        this.f58837c = true;
+        re9 re9Var = new re9(getContext(), this.f58836b);
+        re9Var.f66019d = this.f58840f;
+        re9Var.m25991a(this.f58838d);
+        setImageDrawable(re9Var);
+    }
+
+    /* renamed from: e */
+    public final void m22639e(int i) {
+        if (this.f58836b == i) {
+            return;
+        }
+        this.f58836b = i;
+        if (!this.f58837c) {
+            AbstractC0361gm.m8820Q3(this, i);
+            return;
+        }
+        re9 re9Var = new re9(getContext(), i);
+        re9Var.f66019d = this.f58840f;
+        re9Var.m25991a(this.f58838d);
+        AbstractC0361gm.m8825R3(this, re9Var);
+    }
+
+    @Override // android.view.View
+    public void setEnabled(boolean z) {
+        if (this.f58842n == z) {
+            return;
+        }
+        setClickable(z);
+        ViewPropertyAnimator animate = animate();
+        this.f58842n = z;
+        animate.alpha(z ? 1.0f : 0.5f).setDuration(320L).setInterpolator(b03.f3708h).start();
+    }
+
+    public void setPremiumLocked(boolean z) {
+        this.f58838d = z;
+        if (getDrawable() instanceof re9) {
+            ((re9) getDrawable()).m25991a(z);
+        }
+    }
+
+    @Override // android.widget.ImageView, android.view.View
+    public void setSelected(boolean z) {
+        if (this.f58843r == z) {
+            return;
+        }
+        this.f58843r = z;
+        updateColors();
+    }
+
+    @Override // p000.p7e
+    public final void updateColors() {
+        boolean z = this.f58843r;
+        s7e s7eVar = this.f58841h;
+        if (!z) {
+            setBackground(w7e.m30828X(w7e.m30895u0(this.f58840f, s7eVar), w7e.m30895u0(w7e.f81585c6, s7eVar), AbstractC0361gm.m8796M(this.f58839e), AbstractC0361gm.m8796M(this.f58839e)));
+            setColorFilter(new PorterDuffColorFilter(w7e.m30895u0(w7e.f80937A6, s7eVar), PorterDuff.Mode.SRC_IN));
         } else {
-            int spanStart = text2.getSpanStart(cg9Var);
-            spanEnd = text2.getSpanEnd(cg9Var);
-            i = spanStart;
-        }
-        if (i < 0 || spanEnd <= i) {
-            return;
-        }
-        if (z) {
-            of9Var.m17623r3(false);
-            mf9Var.mo15616x1(new nf9(of9Var, ed9Var, i, spanEnd, cg9Var), ed9Var);
-            return;
-        }
-        TL_iv.textButton textbutton = cg9Var.f8420a;
-        if (textbutton != null) {
-            ce9 ce9Var = of9Var.f48813S3;
-            if (ce9Var != null) {
-                ce9Var.m4005d();
-            }
-            TL_keyboard.RichButtonStyle richButtonStyle = textbutton.style;
-            if (richButtonStyle != null) {
-                if (richButtonStyle.bg_primary) {
-                    c = 2;
-                } else if (richButtonStyle.bg_danger) {
-                    c = 3;
-                } else if (richButtonStyle.bg_success) {
-                    c = 0;
-                }
-                if (richButtonStyle == null) {
-                    richButtonStyle = new TL_keyboard.RichButtonStyle();
-                }
-                richButtonStyle.flags = 0;
-                richButtonStyle.bg_primary = c != 1;
-                richButtonStyle.bg_danger = c != 2;
-                richButtonStyle.bg_success = c != 3;
-                richButtonStyle.link = false;
-                textbutton.style = richButtonStyle;
-                text = ed9Var.getText();
-                if (text != null || text.getSpanStart(cg9Var) < 0) {
-                }
-                gh9 gh9Var = cg9Var.f8421b;
-                if (gh9Var != null && cg9Var.f8422c == ed9Var) {
-                    gh9Var.f22841h = null;
-                    gh9Var.f22835a.f15506a.mo9465h(ed9Var);
-                    cg9Var.f8422c = null;
-                }
-                text.removeSpan(cg9Var);
-                cg9 cg9Var2 = new cg9(textbutton);
-                cg9Var2.m4069a(of9Var.f48835o3, of9Var.f48837p3, ed9Var);
-                text.setSpan(cg9Var2, i, spanEnd, 33);
-                ep3 ep3Var = ed9Var.f24623U1;
-                if (ep3Var != null) {
-                    ep3Var.mo1767o();
-                }
-                ed9Var.f15261w2 = true;
-                ed9Var.invalidate();
-                ed9Var.requestLayout();
-                ed9Var.m14270f();
-                mf9Var.onContentChanged();
-                return;
-            }
-            c = 1;
-            if (richButtonStyle == null) {
-            }
-            richButtonStyle.flags = 0;
-            richButtonStyle.bg_primary = c != 1;
-            richButtonStyle.bg_danger = c != 2;
-            richButtonStyle.bg_success = c != 3;
-            richButtonStyle.link = false;
-            textbutton.style = richButtonStyle;
-            text = ed9Var.getText();
-            if (text != null) {
-            }
+            int m30898v0 = w7e.m30898v0(null, this.f58844s ? w7e.f82100xi : w7e.f80937A6, false);
+            setBackground(w7e.m30828X(w7e.m30888s(w7e.m30895u0(this.f58840f, s7eVar), w7e.m30884q1(0.1f, m30898v0)), w7e.m30884q1(0.1f, m30898v0), AbstractC0361gm.m8796M(this.f58839e), AbstractC0361gm.m8796M(this.f58839e)));
+            setColorFilter(new PorterDuffColorFilter(m30898v0, PorterDuff.Mode.SRC_IN));
         }
     }
 }

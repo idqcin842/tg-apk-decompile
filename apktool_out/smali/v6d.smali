@@ -1,41 +1,142 @@
-.class public final Lv6d;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Landroid/os/IInterface;
+.class public abstract Lv6d;
+.super Lorg/telegram/tgnet/TLObject;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final a:Landroid/os/IBinder;
+.field public chats:Ljava/util/ArrayList;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/ArrayList<",
+            "Lkjb;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public flags:I
+
+.field public isFinal:Z
+
+.field public messages:Ljava/util/ArrayList;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/ArrayList<",
+            "Lorg/telegram/tgnet/TLRPC$Message;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public new_messages:Ljava/util/ArrayList;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/ArrayList<",
+            "Lorg/telegram/tgnet/TLRPC$Message;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public other_updates:Ljava/util/ArrayList;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/ArrayList<",
+            "Lrhc;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public pts:I
+
+.field public timeout:I
+
+.field public users:Ljava/util/ArrayList;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/ArrayList<",
+            "Lioc;",
+            ">;"
+        }
+    .end annotation
+.end field
 
 
 # direct methods
-.method public constructor <init>(Landroid/os/IBinder;)V
-    .locals 0
+.method public constructor <init>()V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lv6d;->a:Landroid/os/IBinder;
+    new-instance v0, Ljava/util/ArrayList;
 
     .line 5
     .line 6
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    .line 7
+    .line 8
+    .line 9
+    iput-object v0, p0, Lv6d;->new_messages:Ljava/util/ArrayList;
+
+    .line 10
+    .line 11
+    new-instance v0, Ljava/util/ArrayList;
+
+    .line 12
+    .line 13
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    .line 14
+    .line 15
+    .line 16
+    iput-object v0, p0, Lv6d;->other_updates:Ljava/util/ArrayList;
+
+    .line 17
+    .line 18
+    new-instance v0, Ljava/util/ArrayList;
+
+    .line 19
+    .line 20
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    .line 21
+    .line 22
+    .line 23
+    iput-object v0, p0, Lv6d;->chats:Ljava/util/ArrayList;
+
+    .line 24
+    .line 25
+    new-instance v0, Ljava/util/ArrayList;
+
+    .line 26
+    .line 27
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    .line 28
+    .line 29
+    .line 30
+    iput-object v0, p0, Lv6d;->users:Ljava/util/ArrayList;
+
+    .line 31
+    .line 32
+    new-instance v0, Ljava/util/ArrayList;
+
+    .line 33
+    .line 34
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    .line 35
+    .line 36
+    .line 37
+    iput-object v0, p0, Lv6d;->messages:Ljava/util/ArrayList;
+
+    .line 38
+    .line 39
     return-void
-.end method
-
-
-# virtual methods
-.method public final asBinder()Landroid/os/IBinder;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lv6d;->a:Landroid/os/IBinder;
-
-    .line 2
-    .line 3
-    return-object p0
 .end method

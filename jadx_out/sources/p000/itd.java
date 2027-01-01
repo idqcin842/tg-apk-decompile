@@ -1,17 +1,28 @@
 package p000;
 
-import android.os.IInterface;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public interface itd extends IInterface {
-    boolean getBooleanFlagValue(String str, boolean z, int i);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class itd extends TLMethod {
+    public int offer_msg_id;
 
-    int getIntFlagValue(String str, int i, int i2);
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return k4d.m14104a(inputSerializedData, i, z);
+    }
 
-    long getLongFlagValue(String str, long j, int i);
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "payments.acceptStarGiftOnchainOffer";
+    }
 
-    String getStringFlagValue(String str, String str2, int i);
-
-    void init(nh5 nh5Var);
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-71655714);
+        outputSerializedData.writeInt32(this.offer_msg_id);
+    }
 }

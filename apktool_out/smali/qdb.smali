@@ -1,85 +1,178 @@
-.class public final synthetic Lqdb;
+.class public final Lqdb;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lorg/telegram/tgnet/Vector$TLDeserializer;
+.implements Lx06;
+.implements Ljava/io/Serializable;
 
 
 # instance fields
-.field public final synthetic a:B
+.field public a:Lfp4;
 
-.field public final synthetic b:Lorg/telegram/tgnet/TLRPC$TL_document_layer142;
+.field public volatile b:Ljava/lang/Object;
+
+.field public final c:Ljava/lang/Object;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lorg/telegram/tgnet/TLRPC$TL_document_layer142;B)V
+.method public constructor <init>(Lfp4;)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Lqdb;->a:B
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
     .line 3
-    iput-object p1, p0, Lqdb;->b:Lorg/telegram/tgnet/TLRPC$TL_document_layer142;
-
     .line 4
-    .line 5
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 5
     .line 6
     .line 7
+    iput-object p1, p0, Lqdb;->a:Lfp4;
+
     .line 8
+    .line 9
+    sget-object p1, Lbh2;->c:Lbh2;
+
+    .line 10
+    .line 11
+    iput-object p1, p0, Lqdb;->b:Ljava/lang/Object;
+
+    .line 12
+    .line 13
+    iput-object p0, p0, Lqdb;->c:Ljava/lang/Object;
+
+    .line 14
+    .line 15
     return-void
 .end method
 
 
 # virtual methods
-.method public final deserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
-    .locals 1
+.method public final a()Ljava/lang/Object;
+    .locals 3
 
     .line 1
-    iget-byte v0, p0, Lqdb;->a:B
+    iget-object v0, p0, Lqdb;->b:Ljava/lang/Object;
 
     .line 2
     .line 3
-    iget-object p0, p0, Lqdb;->b:Lorg/telegram/tgnet/TLRPC$TL_document_layer142;
+    sget-object v1, Lbh2;->c:Lbh2;
 
     .line 4
     .line 5
-    packed-switch v0, :pswitch_data_0
+    if-eq v0, v1, :cond_0
 
     .line 6
     .line 7
+    return-object v0
+
     .line 8
-    invoke-static {p0, p1, p2, p3}, Lorg/telegram/tgnet/TLRPC$TL_document_layer142;->c(Lorg/telegram/tgnet/TLRPC$TL_document_layer142;Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$VideoSize;
+    :cond_0
+    iget-object v0, p0, Lqdb;->c:Ljava/lang/Object;
 
     .line 9
     .line 10
+    monitor-enter v0
+
     .line 11
-    move-result-object p0
+    :try_start_0
+    iget-object v2, p0, Lqdb;->b:Ljava/lang/Object;
 
     .line 12
-    return-object p0
-
     .line 13
-    :pswitch_0
-    invoke-static {p0, p1, p2, p3}, Lorg/telegram/tgnet/TLRPC$TL_document_layer142;->d(Lorg/telegram/tgnet/TLRPC$TL_document_layer142;Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$PhotoSize;
+    if-ne v2, v1, :cond_1
 
     .line 14
     .line 15
-    .line 16
-    move-result-object p0
+    iget-object v1, p0, Lqdb;->a:Lfp4;
 
+    .line 16
     .line 17
-    return-object p0
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 18
-    nop
-
     .line 19
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    .line 20
+    invoke-interface {v1}, Lfp4;->invoke()Ljava/lang/Object;
+
+    .line 21
+    .line 22
+    .line 23
+    move-result-object v2
+
+    .line 24
+    iput-object v2, p0, Lqdb;->b:Ljava/lang/Object;
+
+    .line 25
+    .line 26
+    const/4 v1, 0x0
+
+    .line 27
+    iput-object v1, p0, Lqdb;->a:Lfp4;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 28
+    .line 29
+    :cond_1
+    monitor-exit v0
+
+    .line 30
+    return-object v2
+
+    .line 31
+    :catchall_0
+    move-exception p0
+
+    .line 32
+    monitor-exit v0
+
+    .line 33
+    throw p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lqdb;->b:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    sget-object v1, Lbh2;->c:Lbh2;
+
+    .line 4
+    .line 5
+    if-eq v0, v1, :cond_0
+
+    .line 6
+    .line 7
+    invoke-virtual {p0}, Lqdb;->a()Ljava/lang/Object;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object p0
+
+    .line 11
+    invoke-static {p0}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object p0
+
+    .line 15
+    return-object p0
+
+    .line 16
+    :cond_0
+    const-string p0, "Lazy value not initialized yet."
+
+    .line 17
+    .line 18
+    return-object p0
 .end method

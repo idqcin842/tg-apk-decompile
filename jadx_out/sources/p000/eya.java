@@ -1,43 +1,70 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.Canvas;
-import org.telegram.tgnet.p005tl.TL_stats;
+import org.telegram.tgnet.ConnectionsManager;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class eya extends qb0 {
+public final class eya {
 
-    /* renamed from: H */
-    public final /* synthetic */ ckb f16848H;
+    /* renamed from: a */
+    public boolean f16636a;
 
-    /* renamed from: I */
-    public final /* synthetic */ gya f16849I;
+    /* renamed from: b */
+    public String f16637b;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public eya(gya gyaVar, Context context, ckb ckbVar) {
-        super(context);
-        this.f16849I = gyaVar;
-        this.f16848H = ckbVar;
+    /* renamed from: c */
+    public long f16638c;
+
+    /* renamed from: d */
+    public wh1 f16639d;
+
+    /* renamed from: e */
+    public wh1 f16640e;
+
+    /* renamed from: f */
+    public String f16641f;
+
+    /* renamed from: g */
+    public String f16642g;
+
+    /* renamed from: h */
+    public boolean f16643h;
+
+    /* renamed from: i */
+    public final byte f16644i;
+
+    /* renamed from: j */
+    public final String f16645j;
+
+    /* renamed from: k */
+    public boolean f16646k;
+
+    /* renamed from: l */
+    public boolean f16647l;
+
+    /* renamed from: m */
+    public boolean f16648m;
+
+    /* renamed from: n */
+    public boolean f16649n;
+
+    /* renamed from: o */
+    public boolean f16650o;
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public eya(String str, int i) {
+        this.f16645j = str;
+        this.f16644i = i;
     }
 
-    @Override // p000.qb0, android.view.View
-    public final void onDraw(Canvas canvas) {
-        gya gyaVar = this.f16849I;
-        d3b d3bVar = gyaVar.f25372r;
-        aya ayaVar = gyaVar.f25374w;
-        if (ayaVar == null || !(ayaVar.f3939a instanceof TL_stats.TL_postInteractionCountersStory)) {
-            super.onDraw(canvas);
+    /* renamed from: a */
+    public final void m6588a(int i, int i2, int i3, lwe lweVar) {
+        if (this.f16646k) {
             return;
         }
-        float m16645M = AbstractC1097nl.m16645M(1.0f);
-        d3bVar.f11083F.set(m16645M, m16645M, getMeasuredWidth() - r0, getMeasuredHeight() - r0);
-        d3bVar.f11096a = false;
-        d3bVar.f11097b = false;
-        d3bVar.f11117v = true;
-        d3bVar.f11110o = false;
-        d3bVar.f11121z = 1;
-        d3bVar.f11087J = this.f16848H;
-        g3b.m8271h(0L, canvas, this.f59401a, d3bVar);
+        this.f16646k = true;
+        oyd oydVar = new oyd();
+        oydVar.token = this.f16641f;
+        ConnectionsManager.getInstance(i).bindRequestToGuid(ConnectionsManager.getInstance(i).sendRequest(oydVar, new naa(this, lweVar, (byte) 9), null, null, 0, i3, 1, true), i2);
     }
 }

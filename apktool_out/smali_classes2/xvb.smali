@@ -1,113 +1,96 @@
-.class public final synthetic Lxvb;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Lpd;
+.class public final Lxvb;
+.super Lwvb;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:Lzvb;
+.field public peer:Lgub;
 
-
-# direct methods
-.method public synthetic constructor <init>(Lzvb;)V
-    .locals 0
-
-    .line 1
-    iput-object p1, p0, Lxvb;->a:Lzvb;
-
-    .line 2
-    .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
+.field public saved_id:J
 
 
 # virtual methods
-.method public final p(Lsd;I)V
+.method public final getName()Ljava/lang/String;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lxvb;->a:Lzvb;
+    const-string p0, "inputSavedStarGiftChat"
 
     .line 2
     .line 3
-    iget-object p0, p0, Lzvb;->a:Lcwb;
+    return-object p0
+.end method
 
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 1
+
+    .line 1
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
+    .line 2
+    .line 3
     .line 4
+    move-result v0
+
     .line 5
-    iget-object p1, p0, Lcwb;->e:Ljava/util/HashSet;
+    invoke-static {p1, v0, p2}, Lgub;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lgub;
 
     .line 6
     .line 7
-    invoke-virtual {p1}, Ljava/util/HashSet;->iterator()Ljava/util/Iterator;
-
     .line 8
-    .line 9
-    .line 10
-    move-result-object p1
+    move-result-object v0
 
+    .line 9
+    iput-object v0, p0, Lxvb;->peer:Lgub;
+
+    .line 10
     .line 11
-    :goto_0
-    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt64(Z)J
 
     .line 12
     .line 13
     .line 14
-    move-result p2
+    move-result-wide p1
 
     .line 15
-    if-eqz p2, :cond_0
+    iput-wide p1, p0, Lxvb;->saved_id:J
 
     .line 16
     .line 17
-    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    return-void
+.end method
 
-    .line 18
-    .line 19
-    .line 20
-    move-result-object p2
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 2
 
-    .line 21
-    check-cast p2, Ljava/lang/Integer;
+    .line 1
+    const v0, -0xefe5581
 
-    .line 22
-    .line 23
-    invoke-virtual {p2}, Ljava/lang/Integer;->intValue()I
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
 
-    .line 24
-    .line 25
-    .line 26
-    move-result p2
+    .line 5
+    .line 6
+    .line 7
+    iget-object v0, p0, Lxvb;->peer:Lgub;
 
-    .line 27
-    invoke-virtual {p0, p2}, Lcwb;->Z(I)V
+    .line 8
+    .line 9
+    invoke-virtual {v0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
 
-    .line 28
-    .line 29
-    .line 30
-    goto :goto_0
+    .line 10
+    .line 11
+    .line 12
+    iget-wide v0, p0, Lxvb;->saved_id:J
 
-    .line 31
-    :cond_0
-    iget-object p1, p0, Lcwb;->e:Ljava/util/HashSet;
+    .line 13
+    .line 14
+    invoke-interface {p1, v0, v1}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt64(J)V
 
-    .line 32
-    .line 33
-    invoke-virtual {p1}, Ljava/util/HashSet;->clear()V
-
-    .line 34
-    .line 35
-    .line 36
-    invoke-virtual {p0}, Lcwb;->a0()V
-
-    .line 37
-    .line 38
-    .line 39
+    .line 15
+    .line 16
+    .line 17
     return-void
 .end method

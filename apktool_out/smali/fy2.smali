@@ -1,21 +1,21 @@
 .class public final synthetic Lfy2;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Lfp4;
 
 
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:Lgy2;
+.field public final synthetic b:Lhp4;
 
-.field public final synthetic c:Lzq4;
+.field public final synthetic c:Ly69;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lgy2;Lzq4;B)V
+.method public synthetic constructor <init>(Lhp4;Ly69;B)V
     .locals 0
 
     .line 1
@@ -23,11 +23,11 @@
 
     .line 2
     .line 3
-    iput-object p1, p0, Lfy2;->b:Lgy2;
+    iput-object p1, p0, Lfy2;->b:Lhp4;
 
     .line 4
     .line 5
-    iput-object p2, p0, Lfy2;->c:Lzq4;
+    iput-object p2, p0, Lfy2;->c:Ly69;
 
     .line 6
     .line 7
@@ -41,83 +41,61 @@
 
 
 # virtual methods
-.method public final run()V
-    .locals 2
+.method public final invoke()Ljava/lang/Object;
+    .locals 3
 
     .line 1
     iget-byte v0, p0, Lfy2;->a:B
 
     .line 2
     .line 3
-    iget-object v1, p0, Lfy2;->c:Lzq4;
+    sget-object v1, Lyse;->a:Lyse;
 
     .line 4
     .line 5
-    iget-object p0, p0, Lfy2;->b:Lgy2;
+    iget-object v2, p0, Lfy2;->c:Ly69;
 
     .line 6
     .line 7
-    packed-switch v0, :pswitch_data_0
+    iget-object p0, p0, Lfy2;->b:Lhp4;
 
     .line 8
     .line 9
-    .line 10
-    invoke-virtual {p0}, Lgy2;->e()Lzx2;
+    packed-switch v0, :pswitch_data_0
 
+    .line 10
     .line 11
     .line 12
-    .line 13
-    move-result-object p0
+    iget-object v0, v2, Ly69;->a:Ljava/lang/Object;
 
+    .line 13
     .line 14
-    invoke-interface {p0, v1}, Lzx2;->n(Ljava/lang/Object;)V
+    invoke-interface {p0, v0}, Lhp4;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 15
     .line 16
     .line 17
-    return-void
+    return-object v1
 
     .line 18
     :pswitch_0
-    invoke-virtual {p0}, Lgy2;->e()Lzx2;
+    iget-object v0, v2, Ly69;->a:Ljava/lang/Object;
 
     .line 19
     .line 20
+    invoke-interface {p0, v0}, Lhp4;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+
     .line 21
-    move-result-object p0
-
     .line 22
-    invoke-interface {p0, v1}, Lzx2;->n(Ljava/lang/Object;)V
-
     .line 23
+    return-object v1
+
     .line 24
-    .line 25
-    return-void
-
-    .line 26
-    :pswitch_1
-    invoke-virtual {p0}, Lgy2;->e()Lzx2;
-
-    .line 27
-    .line 28
-    .line 29
-    move-result-object p0
-
-    .line 30
-    invoke-interface {p0, v1}, Lzx2;->n(Ljava/lang/Object;)V
-
-    .line 31
-    .line 32
-    .line 33
-    return-void
-
-    .line 34
     nop
 
-    .line 35
+    .line 25
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

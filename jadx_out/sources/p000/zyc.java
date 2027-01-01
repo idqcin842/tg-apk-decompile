@@ -1,24 +1,31 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.Vector;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class zyc extends yyc {
-    public zyc() {
+    public int hash;
+    public ArrayList<ueb> reactions;
+
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.availableReactions";
     }
 
-    @Override // p000.yyc, p000.azc
-    /* renamed from: c */
-    public void mo2042c(int i, xm5 xm5Var) {
-        this.f85430c.setInsets(jzc.m13659a(i), xm5Var.m30783d());
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.hash = inputSerializedData.readInt32(z);
+        this.reactions = Vector.deserialize(inputSerializedData, new vyc((byte) 1), z);
     }
 
-    @Override // p000.yyc, p000.azc
-    /* renamed from: i */
-    public void mo2048i(int i, boolean z) {
-        this.f85430c.setVisible(jzc.m13659a(i), z);
-    }
-
-    public zyc(kzc kzcVar) {
-        super(kzcVar);
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1989032621);
+        outputSerializedData.writeInt32(this.hash);
+        Vector.serialize(outputSerializedData, this.reactions);
     }
 }

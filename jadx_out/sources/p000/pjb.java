@@ -1,112 +1,81 @@
 package p000;
 
-import android.content.Context;
-import android.os.Handler;
-import android.os.Looper;
-import android.view.TextureView;
-import android.view.View;
-import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class pjb extends TextureView {
-
-    /* renamed from: f */
-    public static Boolean f57333f;
-
-    /* renamed from: a */
-    public njb f57334a;
-
-    /* renamed from: b */
-    public final ChoreographerFrameCallbackC1768yn f57335b;
-
-    /* renamed from: c */
-    public final ArrayList f57336c;
-
-    /* renamed from: d */
-    public Runnable f57337d;
-
-    /* renamed from: e */
-    public boolean f57338e;
-
-    public pjb(Context context, Runnable runnable) {
-        super(context);
-        this.f57335b = new ChoreographerFrameCallbackC1768yn(this, (byte) 1);
-        this.f57336c = new ArrayList();
-        this.f57337d = runnable;
-        setOpaque(false);
-        setSurfaceTextureListener(new eo5(this, (byte) 5));
-    }
-
-    /* renamed from: b */
-    public static void m21883b(Runnable runnable) {
-        if (runnable == null) {
-            return;
+public final class pjb extends njb {
+    @Override // p000.njb, org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = (inputSerializedData.readInt32(z) & (-2130706433)) | TLObject.FLAG_23;
+        this.flags = readInt32;
+        this.can_view_participants = TLObject.hasFlag(readInt32, 8);
+        this.can_set_username = TLObject.hasFlag(this.flags, 64);
+        this.can_set_stickers = TLObject.hasFlag(this.flags, 128);
+        this.hidden_prehistory = TLObject.hasFlag(this.flags, 1024);
+        this.can_set_location = TLObject.hasFlag(this.flags, 65536);
+        this.has_scheduled = TLObject.hasFlag(this.flags, TLObject.FLAG_19);
+        this.can_view_stats = TLObject.hasFlag(this.flags, TLObject.FLAG_20);
+        this.blocked = TLObject.hasFlag(this.flags, TLObject.FLAG_22);
+        this.f44121id = inputSerializedData.readInt32(z);
+        this.about = inputSerializedData.readString(z);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.participants_count = inputSerializedData.readInt32(z);
         }
-        if (Thread.currentThread() != Looper.getMainLooper().getThread()) {
-            AbstractC1097nl.m16739e3(runnable);
-        } else {
-            runnable.run();
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.admins_count = inputSerializedData.readInt32(z);
         }
-    }
-
-    /* renamed from: c */
-    public static boolean m21884c() {
-        Boolean bool = f57333f;
-        if (bool == null) {
-            bool = Boolean.valueOf(d97.m5112e1().getBoolean("nothanos", false));
-            f57333f = bool;
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.kicked_count = inputSerializedData.readInt32(z);
+            this.banned_count = inputSerializedData.readInt32(z);
         }
-        return bool == null || !bool.booleanValue();
-    }
-
-    /* renamed from: a */
-    public final void m21885a(View view) {
-        int i = 0;
-        int i2 = 0;
-        boolean z = false;
-        while (true) {
-            ArrayList arrayList = this.f57336c;
-            if (i2 >= arrayList.size()) {
-                break;
-            }
-            ojb ojbVar = (ojb) arrayList.get(i2);
-            if (ojbVar.f49291a == view) {
-                Runnable runnable = ojbVar.f49294d;
-                if (runnable != null) {
-                    m21883b(runnable);
-                    ojbVar.f49294d = null;
-                }
-                arrayList.remove(i2);
-                i2--;
-                z = true;
-            }
-            i2++;
+        if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
+            this.online_count = inputSerializedData.readInt32(z);
         }
-        if (z) {
-            return;
+        this.read_inbox_max_id = inputSerializedData.readInt32(z);
+        this.read_outbox_max_id = inputSerializedData.readInt32(z);
+        this.unread_count = inputSerializedData.readInt32(z);
+        this.chat_photo = TLRPC.Photo.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.notify_settings = z6c.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.exported_invite = oob.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.bot_info = Vector.deserialize(inputSerializedData, new wod((byte) 14), z);
+        if (TLObject.hasFlag(this.flags, 16)) {
+            this.migrated_from_chat_id = inputSerializedData.readInt32(z);
+            this.migrated_from_max_id = inputSerializedData.readInt32(z);
         }
-        njb njbVar = this.f57334a;
-        ArrayList arrayList2 = njbVar.f45990X;
-        if (njbVar.f45992b.get()) {
-            Handler handler = njbVar.getHandler();
-            if (handler != null) {
-                handler.sendMessage(handler.obtainMessage(5, view));
-                return;
-            }
-            while (i < arrayList2.size()) {
-                mjb mjbVar = (mjb) arrayList2.get(i);
-                if (mjbVar.f42528a.contains(view)) {
-                    Runnable runnable2 = mjbVar.f42533f;
-                    if (runnable2 != null) {
-                        m21883b(runnable2);
-                        mjbVar.f42533f = null;
-                    }
-                    arrayList2.remove(i);
-                    i--;
-                }
-                i++;
-            }
+        if (TLObject.hasFlag(this.flags, 32)) {
+            this.pinned_msg_id = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 256)) {
+            this.stickerset = TLRPC.StickerSet.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags, 512)) {
+            this.available_min_id = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 2048)) {
+            this.folder_id = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, TLObject.FLAG_14)) {
+            this.linked_chat_id = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 32768)) {
+            this.location = zib.m34104a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags, 131072)) {
+            this.slowmode_seconds = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 262144)) {
+            this.slowmode_next_send_date = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, TLObject.FLAG_12)) {
+            this.stats_dc = inputSerializedData.readInt32(z);
+        }
+        this.pts = inputSerializedData.readInt32(z);
+        if (TLObject.hasFlag(this.flags, TLObject.FLAG_21)) {
+            this.call = ysb.m33214a(inputSerializedData, inputSerializedData.readInt32(z), z);
         }
     }
 }

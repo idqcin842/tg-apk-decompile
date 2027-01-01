@@ -1,314 +1,67 @@
-.class public final synthetic Lcr3;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Lv8c;
+.class public final Lcr3;
+.super Landroid/app/Dialog;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
-
-.field public final synthetic b:Lhs3;
+.field public final synthetic a:Lfs0;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lhs3;B)V
+.method public constructor <init>(Lfs0;Landroid/content/Context;)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Lcr3;->a:B
+    iput-object p1, p0, Lcr3;->a:Lfs0;
 
     .line 2
     .line 3
-    iput-object p1, p0, Lcr3;->b:Lhs3;
+    invoke-direct {p0, p2}, Landroid/app/Dialog;-><init>(Landroid/content/Context;)V
 
     .line 4
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
     .line 6
-    .line 7
-    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Ljava/lang/Object;)V
-    .locals 4
+.method public final dismiss()V
+    .locals 2
 
     .line 1
-    iget-byte v0, p0, Lcr3;->a:B
+    iget-object p0, p0, Lcr3;->a:Lfs0;
 
     .line 2
     .line 3
-    iget-object p0, p0, Lcr3;->b:Lhs3;
+    iget-object p0, p0, Lfs0;->b:Ljava/lang/Object;
 
     .line 4
     .line 5
-    check-cast p1, Ljava/lang/Integer;
+    check-cast p0, Ldr3;
 
     .line 6
     .line 7
-    packed-switch v0, :pswitch_data_0
+    iget-object v0, p0, Ldr3;->a:Lgr3;
 
     .line 8
     .line 9
+    const/4 v1, 0x0
+
     .line 10
-    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
+    invoke-virtual {v0, v1}, Lgr3;->m(Z)V
 
     .line 11
     .line 12
     .line 13
-    move-result p1
+    iget-object p0, p0, Ldr3;->a:Lgr3;
 
     .line 14
-    sget v0, Lhs3;->y1:I
-
     .line 15
-    .line 16
-    invoke-virtual {p0, p1}, Lhs3;->C0(I)V
+    invoke-virtual {p0}, Lgr3;->f()V
 
+    .line 16
     .line 17
     .line 18
-    .line 19
     return-void
-
-    .line 20
-    :pswitch_0
-    iget-object v0, p0, Lhs3;->l1:Ldo1;
-
-    .line 21
-    .line 22
-    invoke-virtual {v0}, Lzec;->s()Z
-
-    .line 23
-    .line 24
-    .line 25
-    move-result v1
-
-    .line 26
-    if-nez v1, :cond_0
-
-    .line 27
-    .line 28
-    invoke-virtual {v0}, Lzec;->getCurrentPosition()I
-
-    .line 29
-    .line 30
-    .line 31
-    move-result v1
-
-    .line 32
-    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
-
-    .line 33
-    .line 34
-    .line 35
-    move-result v2
-
-    .line 36
-    if-eq v1, v2, :cond_0
-
-    .line 37
-    .line 38
-    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
-
-    .line 39
-    .line 40
-    .line 41
-    move-result v1
-
-    .line 42
-    invoke-virtual {v0, v1}, Lzec;->E(I)Z
-
-    .line 43
-    .line 44
-    .line 45
-    iget-object p0, p0, Lhs3;->m1:Lgs3;
-
-    .line 46
-    .line 47
-    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
-
-    .line 48
-    .line 49
-    .line 50
-    move-result p1
-
-    .line 51
-    int-to-float p1, p1
-
-    .line 52
-    iput p1, p0, Lgs3;->G:F
-
-    .line 53
-    .line 54
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
-
-    .line 55
-    .line 56
-    .line 57
-    :cond_0
-    return-void
-
-    .line 58
-    :pswitch_1
-    iget-object p1, p0, Llu0;->c:Lcu0;
-
-    .line 59
-    .line 60
-    iget-boolean v0, p0, Lhs3;->q1:Z
-
-    .line 61
-    .line 62
-    iget-boolean v1, p0, Llu0;->d:Z
-
-    .line 63
-    .line 64
-    if-eq v0, v1, :cond_2
-
-    .line 65
-    .line 66
-    iput-boolean v1, p0, Lhs3;->q1:Z
-
-    .line 67
-    .line 68
-    invoke-virtual {p1}, Landroid/view/View;->clearAnimation()V
-
-    .line 69
-    .line 70
-    .line 71
-    iget-boolean v0, p0, Llu0;->d:Z
-
-    .line 72
-    .line 73
-    const/4 v1, 0x0
-
-    .line 74
-    if-eqz v0, :cond_1
-
-    .line 75
-    .line 76
-    sget-object v0, Lnl;->q:Landroid/graphics/Point;
-
-    .line 77
-    .line 78
-    iget v0, v0, Landroid/graphics/Point;->y:I
-
-    .line 79
-    .line 80
-    iget v2, p0, Llu0;->e:I
-
-    .line 81
-    .line 82
-    sub-int/2addr v0, v2
-
-    .line 83
-    int-to-float v0, v0
-
-    .line 84
-    const v3, 0x3e99999a    # 0.3f
-
-    .line 85
-    .line 86
-    .line 87
-    mul-float/2addr v0, v3
-
-    .line 88
-    iget p0, p0, Lhs3;->t1:F
-
-    .line 89
-    .line 90
-    sub-float/2addr v0, p0
-
-    .line 91
-    neg-int p0, v2
-
-    .line 92
-    int-to-float p0, p0
-
-    .line 93
-    const/high16 v2, 0x40400000    # 3.0f
-
-    .line 94
-    .line 95
-    div-float/2addr p0, v2
-
-    .line 96
-    invoke-static {v0, p0}, Ljava/lang/Math;->max(FF)F
-
-    .line 97
-    .line 98
-    .line 99
-    move-result p0
-
-    .line 100
-    invoke-static {v1, p0}, Ljava/lang/Math;->min(FF)F
-
-    .line 101
-    .line 102
-    .line 103
-    move-result v1
-
-    .line 104
-    :cond_1
-    invoke-virtual {p1}, Landroid/view/View;->animate()Landroid/view/ViewPropertyAnimator;
-
-    .line 105
-    .line 106
-    .line 107
-    move-result-object p0
-
-    .line 108
-    invoke-virtual {p0, v1}, Landroid/view/ViewPropertyAnimator;->translationY(F)Landroid/view/ViewPropertyAnimator;
-
-    .line 109
-    .line 110
-    .line 111
-    move-result-object p0
-
-    .line 112
-    const-wide/16 v0, 0xfa
-
-    .line 113
-    .line 114
-    invoke-virtual {p0, v0, v1}, Landroid/view/ViewPropertyAnimator;->setDuration(J)Landroid/view/ViewPropertyAnimator;
-
-    .line 115
-    .line 116
-    .line 117
-    move-result-object p0
-
-    .line 118
-    sget-object p1, Lfb;->w:Ld03;
-
-    .line 119
-    .line 120
-    invoke-virtual {p0, p1}, Landroid/view/ViewPropertyAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)Landroid/view/ViewPropertyAnimator;
-
-    .line 121
-    .line 122
-    .line 123
-    move-result-object p0
-
-    .line 124
-    invoke-virtual {p0}, Landroid/view/ViewPropertyAnimator;->start()V
-
-    .line 125
-    .line 126
-    .line 127
-    :cond_2
-    return-void
-
-    .line 128
-    nop
-
-    .line 129
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
 .end method

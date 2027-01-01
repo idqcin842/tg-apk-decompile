@@ -1,57 +1,50 @@
 package p000;
 
-import android.view.View;
+import com.google.android.gms.tasks.OnSuccessListener;
+import com.google.firebase.messaging.FirebaseMessaging;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class ng4 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final /* synthetic */ class ng4 implements OnSuccessListener {
 
     /* renamed from: a */
-    public final ai4 f45639a;
+    public final /* synthetic */ byte f46946a;
 
     /* renamed from: b */
-    public boolean f45640b;
+    public final /* synthetic */ FirebaseMessaging f46947b;
 
-    /* renamed from: c */
-    public boolean f45641c;
-
-    /* renamed from: d */
-    public boolean f45642d;
-
-    /* renamed from: e */
-    public boolean f45643e = true;
-
-    /* renamed from: f */
-    public boolean f45644f;
-
-    /* renamed from: g */
-    public long f45645g;
-
-    public ng4(ai4 ai4Var) {
-        this.f45639a = ai4Var;
+    public /* synthetic */ ng4(FirebaseMessaging firebaseMessaging, byte b) {
+        this.f46946a = b;
+        this.f46947b = firebaseMessaging;
     }
 
-    /* renamed from: a */
-    public final void m16463a() {
-        if (this.f45644f) {
-            boolean z = this.f45640b;
-            ai4 ai4Var = this.f45639a;
-            if (z || this.f45641c || this.f45642d || !this.f45643e) {
-                yh4 yh4Var = ai4Var.f2108b;
-                if (yh4Var.m31604e()) {
-                    yh4Var.f87215G = true;
-                    yh4Var.f87249x.start();
-                    yh4Var.f87212D.setEmpty();
+    @Override // com.google.android.gms.tasks.OnSuccessListener
+    public final void onSuccess(Object obj) {
+        boolean z;
+        byte b = this.f46946a;
+        FirebaseMessaging firebaseMessaging = this.f46947b;
+        switch (b) {
+            case 0:
+                jke jkeVar = (jke) obj;
+                if (!firebaseMessaging.f9520f.m26919A() || jkeVar.f34486g.m10809a() == null) {
+                    return;
+                }
+                synchronized (jkeVar) {
+                    z = jkeVar.f34485f;
+                }
+                if (z) {
+                    return;
+                }
+                jkeVar.m13461e(0L);
+                return;
+            default:
+                gh2 gh2Var = (gh2) obj;
+                if (gh2Var != null) {
+                    reh.m26055b(gh2Var.f22424a);
+                    firebaseMessaging.m4006e();
                     return;
                 }
                 return;
-            }
-            View view = ai4Var.f2107a;
-            nh4 nh4Var = ai4Var.f2118l;
-            view.removeOnLayoutChangeListener(nh4Var);
-            ai4Var.f2107a.addOnLayoutChangeListener(nh4Var);
-            ai4Var.m1025c();
-            this.f45645g = System.currentTimeMillis();
         }
     }
 }

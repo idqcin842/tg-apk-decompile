@@ -1,26 +1,26 @@
 .class public final Lnx1;
-.super Ltp3;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lgr3;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public d0:Z
+.field public g0:Z
 
-.field public e0:I
+.field public h0:I
 
-.field public f0:I
+.field public i0:I
 
-.field public g0:Landroid/animation/ValueAnimator;
+.field public j0:Landroid/animation/ValueAnimator;
 
-.field public final synthetic h0:Lqy1;
+.field public final synthetic k0:Lny1;
 
 
 # direct methods
-.method public constructor <init>(Lqy1;Landroid/content/Context;Lzx1;Lckb;)V
+.method public constructor <init>(Lny1;Landroid/content/Context;Lxx1;Ls7e;)V
     .locals 7
 
     .line 1
-    iput-object p1, p0, Lnx1;->h0:Lqy1;
+    iput-object p1, p0, Lnx1;->k0:Lny1;
 
     .line 2
     .line 3
@@ -45,7 +45,7 @@
     move-object v6, p4
 
     .line 10
-    invoke-direct/range {v0 .. v6}, Ltp3;-><init>(Landroid/content/Context;Lfja;Lorg/telegram/ui/ActionBar/e;IZLckb;)V
+    invoke-direct/range {v0 .. v6}, Lgr3;-><init>(Landroid/content/Context;Lvja;Lorg/telegram/ui/ActionBar/e;IZLs7e;)V
 
     .line 11
     .line 12
@@ -59,11 +59,11 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lnx1;->h0:Lqy1;
+    iget-object p0, p0, Lnx1;->k0:Lny1;
 
     .line 2
     .line 3
-    iget-object p0, p0, Lqy1;->M1:Lkx1;
+    iget-object p0, p0, Lny1;->P1:Lkx1;
 
     .line 4
     .line 5
@@ -79,7 +79,7 @@
     .locals 6
 
     .line 1
-    iget-boolean v0, p0, Lnx1;->d0:Z
+    iget-boolean v0, p0, Lnx1;->g0:Z
 
     .line 2
     .line 3
@@ -87,15 +87,15 @@
 
     .line 4
     .line 5
-    iget-object v0, p0, Lnx1;->h0:Lqy1;
+    iget-object v0, p0, Lnx1;->k0:Lny1;
 
     .line 6
     .line 7
-    iget-object v0, v0, Lqy1;->N1:Lnx1;
+    iget-object v0, v0, Lny1;->Q1:Lnx1;
 
     .line 8
     .line 9
-    invoke-virtual {v0}, Ltp3;->getEditText()Lgp3;
+    invoke-virtual {v0}, Lgr3;->getEditText()Luq3;
 
     .line 10
     .line 11
@@ -103,7 +103,7 @@
     move-result-object v0
 
     .line 13
-    iget v1, p0, Lnx1;->e0:I
+    iget v1, p0, Lnx1;->h0:I
 
     .line 14
     .line 15
@@ -118,7 +118,7 @@
     sub-int/2addr v1, v2
 
     .line 20
-    iget v2, p0, Lnx1;->f0:I
+    iget v2, p0, Lnx1;->i0:I
 
     .line 21
     .line 22
@@ -139,7 +139,7 @@
     int-to-float v1, v2
 
     .line 29
-    invoke-virtual {v0}, Lkp3;->getOffsetY()F
+    invoke-virtual {v0}, Lyq3;->getOffsetY()F
 
     .line 30
     .line 31
@@ -150,12 +150,12 @@
     sub-float/2addr v2, v1
 
     .line 34
-    invoke-virtual {v0, v2}, Lkp3;->setOffsetY(F)V
+    invoke-virtual {v0, v2}, Lyq3;->setOffsetY(F)V
 
     .line 35
     .line 36
     .line 37
-    invoke-virtual {v0}, Lkp3;->getOffsetY()F
+    invoke-virtual {v0}, Lyq3;->getOffsetY()F
 
     .line 38
     .line 39
@@ -195,7 +195,7 @@
     move-result-object v1
 
     .line 55
-    new-instance v2, Lsk;
+    new-instance v2, Lkl;
 
     .line 56
     .line 57
@@ -203,7 +203,7 @@
 
     .line 58
     .line 59
-    invoke-direct {v2, p0, v0, v4}, Lsk;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v2, p0, v0, v4}, Lkl;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 60
     .line 61
@@ -213,7 +213,7 @@
     .line 63
     .line 64
     .line 65
-    iget-object v0, p0, Lnx1;->g0:Landroid/animation/ValueAnimator;
+    iget-object v0, p0, Lnx1;->j0:Landroid/animation/ValueAnimator;
 
     .line 66
     .line 67
@@ -227,7 +227,7 @@
     .line 71
     .line 72
     :cond_0
-    iput-object v1, p0, Lnx1;->g0:Landroid/animation/ValueAnimator;
+    iput-object v1, p0, Lnx1;->j0:Landroid/animation/ValueAnimator;
 
     .line 73
     .line 74
@@ -240,7 +240,7 @@
     .line 77
     .line 78
     .line 79
-    sget-object v0, Ld03;->f:Ld03;
+    sget-object v0, Lb03;->f:Lb03;
 
     .line 80
     .line 81
@@ -254,7 +254,7 @@
     .line 85
     .line 86
     .line 87
-    iput-boolean v3, p0, Lnx1;->d0:Z
+    iput-boolean v3, p0, Lnx1;->g0:Z
 
     .line 88
     .line 89
@@ -271,11 +271,11 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lnx1;->h0:Lqy1;
+    iget-object p0, p0, Lnx1;->k0:Lny1;
 
     .line 2
     .line 3
-    invoke-static {p0}, Lqy1;->z(Lqy1;)V
+    invoke-static {p0}, Lny1;->y(Lny1;)V
 
     .line 4
     .line 5
@@ -287,12 +287,12 @@
     .locals 2
 
     .line 1
-    invoke-super {p0}, Ltp3;->g()V
+    invoke-super {p0}, Lgr3;->g()V
 
     .line 2
     .line 3
     .line 4
-    invoke-virtual {p0}, Ltp3;->getEmojiView()Lxx3;
+    invoke-virtual {p0}, Lgr3;->getEmojiView()Lbz3;
 
     .line 5
     .line 6
@@ -307,32 +307,32 @@
     const/4 v1, 0x0
 
     .line 11
-    iput-boolean v1, v0, Lxx3;->x0:Z
+    iput-boolean v1, v0, Lbz3;->A0:Z
 
     .line 12
     .line 13
-    iput-boolean v1, v0, Lxx3;->x2:Z
+    iput-boolean v1, v0, Lbz3;->z2:Z
 
     .line 14
     .line 15
-    invoke-virtual {v0, v1}, Lxx3;->setShouldDrawBackground(Z)V
+    invoke-virtual {v0, v1}, Lbz3;->setShouldDrawBackground(Z)V
 
     .line 16
     .line 17
     .line 18
-    iget-object p0, p0, Lnx1;->h0:Lqy1;
+    iget-object p0, p0, Lnx1;->k0:Lny1;
 
     .line 19
     .line 20
-    iget-object p0, p0, Lzy;->T:Lyy;
+    iget-object p0, p0, Ltz;->W:Lsz;
 
     .line 21
     .line 22
-    iget p0, p0, Lyy;->e:I
+    iget p0, p0, Lsz;->e:I
 
     .line 23
     .line 24
-    invoke-virtual {v0, p0}, Lxx3;->setBottomInset(I)V
+    invoke-virtual {v0, p0}, Lbz3;->setBottomInset(I)V
 
     .line 25
     .line 26
@@ -345,15 +345,15 @@
     .locals 6
 
     .line 1
-    iget-object p0, p0, Lnx1;->h0:Lqy1;
+    iget-object p0, p0, Lnx1;->k0:Lny1;
 
     .line 2
     .line 3
-    iget-object p0, p0, Lqy1;->k1:Lorg/telegram/ui/ActionBar/e;
+    iget-object p0, p0, Lny1;->n1:Lorg/telegram/ui/ActionBar/e;
 
     .line 4
     .line 5
-    instance-of p1, p0, Lvr1;
+    instance-of p1, p0, Lpr1;
 
     .line 6
     .line 7
@@ -361,11 +361,11 @@
 
     .line 8
     .line 9
-    check-cast p0, Lvr1;
+    check-cast p0, Lpr1;
 
     .line 10
     .line 11
-    iget-object v1, p0, Lvr1;->h:Lorg/telegram/tgnet/TLRPC$EncryptedChat;
+    iget-object v1, p0, Lpr1;->h:Lorg/telegram/tgnet/TLRPC$EncryptedChat;
 
     .line 12
     .line 13
@@ -384,7 +384,7 @@
     move-object v0, p2
 
     .line 18
-    invoke-static/range {v0 .. v5}, Lvr1;->E6(Landroid/view/Menu;Lorg/telegram/tgnet/TLRPC$EncryptedChat;ZZZZ)V
+    invoke-static/range {v0 .. v5}, Lpr1;->M6(Landroid/view/Menu;Lorg/telegram/tgnet/TLRPC$EncryptedChat;ZZZZ)V
 
     .line 19
     .line 20
@@ -397,15 +397,15 @@
     .locals 4
 
     .line 1
-    iget-object v0, p0, Lnx1;->h0:Lqy1;
+    iget-object v0, p0, Lnx1;->k0:Lny1;
 
     .line 2
     .line 3
-    iget-object v1, v0, Lqy1;->N1:Lnx1;
+    iget-object v1, v0, Lny1;->Q1:Lnx1;
 
     .line 4
     .line 5
-    iget-boolean v2, v0, Lqy1;->A2:Z
+    iget-boolean v2, v0, Lny1;->D2:Z
 
     .line 6
     .line 7
@@ -421,7 +421,7 @@
     move-result v2
 
     .line 13
-    invoke-virtual {v1}, Ltp3;->getEditText()Lgp3;
+    invoke-virtual {v1}, Lgr3;->getEditText()Luq3;
 
     .line 14
     .line 15
@@ -456,7 +456,7 @@
     move-result v2
 
     .line 30
-    invoke-virtual {v1}, Ltp3;->getEditText()Lgp3;
+    invoke-virtual {v1}, Lgr3;->getEditText()Luq3;
 
     .line 31
     .line 32
@@ -491,7 +491,7 @@
     move-result v2
 
     .line 47
-    invoke-virtual {v1}, Ltp3;->getEditText()Lgp3;
+    invoke-virtual {v1}, Lgr3;->getEditText()Luq3;
 
     .line 48
     .line 49
@@ -526,7 +526,7 @@
     move-result v2
 
     .line 64
-    invoke-virtual {v1}, Ltp3;->getEditText()Lgp3;
+    invoke-virtual {v1}, Lgr3;->getEditText()Luq3;
 
     .line 65
     .line 66
@@ -553,7 +553,7 @@
 
     .line 76
     .line 77
-    invoke-virtual {v1}, Ltp3;->getEditText()Lgp3;
+    invoke-virtual {v1}, Lgr3;->getEditText()Luq3;
 
     .line 78
     .line 79
@@ -564,7 +564,7 @@
     const/4 v2, 0x1
 
     .line 82
-    invoke-virtual {v0, v1, v2}, Lqy1;->A0(Lorg/telegram/ui/Components/EditTextBoldCursor;Z)V
+    invoke-virtual {v0, v1, v2}, Lny1;->A0(Lorg/telegram/ui/Components/EditTextBoldCursor;Z)V
 
     .line 83
     .line 84
@@ -573,7 +573,7 @@
 
     .line 86
     :cond_0
-    invoke-virtual {v1}, Ltp3;->getEditText()Lgp3;
+    invoke-virtual {v1}, Lgr3;->getEditText()Luq3;
 
     .line 87
     .line 88
@@ -584,7 +584,7 @@
     const/4 v2, 0x0
 
     .line 91
-    invoke-virtual {v0, v1, v2}, Lqy1;->A0(Lorg/telegram/ui/Components/EditTextBoldCursor;Z)V
+    invoke-virtual {v0, v1, v2}, Lny1;->A0(Lorg/telegram/ui/Components/EditTextBoldCursor;Z)V
 
     .line 92
     .line 93
@@ -611,11 +611,11 @@
     .line 2
     .line 3
     .line 4
-    iget-object p0, p0, Lnx1;->h0:Lqy1;
+    iget-object p0, p0, Lnx1;->k0:Lny1;
 
     .line 5
     .line 6
-    invoke-virtual {p0}, Lqy1;->l1()V
+    invoke-virtual {p0}, Lny1;->l1()V
 
     .line 7
     .line 8
@@ -627,11 +627,11 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lnx1;->h0:Lqy1;
+    iget-object p0, p0, Lnx1;->k0:Lny1;
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Lqy1;->i1()V
+    invoke-virtual {p0}, Lny1;->i1()V
 
     .line 4
     .line 5
@@ -643,15 +643,15 @@
     .locals 5
 
     .line 1
-    iget-object p1, p0, Lnx1;->h0:Lqy1;
+    iget-object p1, p0, Lnx1;->k0:Lny1;
 
     .line 2
     .line 3
-    iget-object v0, p1, Lqy1;->M1:Lkx1;
+    iget-object v0, p1, Lny1;->P1:Lkx1;
 
     .line 4
     .line 5
-    invoke-virtual {p0}, Ltp3;->getEditText()Lgp3;
+    invoke-virtual {p0}, Lgr3;->getEditText()Luq3;
 
     .line 6
     .line 7
@@ -685,11 +685,11 @@
 
     .line 20
     .line 21
-    iput-boolean v3, p0, Lnx1;->d0:Z
+    iput-boolean v3, p0, Lnx1;->g0:Z
 
     .line 22
     .line 23
-    invoke-virtual {p0}, Ltp3;->getEditText()Lgp3;
+    invoke-virtual {p0}, Lgr3;->getEditText()Luq3;
 
     .line 24
     .line 25
@@ -705,11 +705,11 @@
     move-result v1
 
     .line 31
-    iput v1, p0, Lnx1;->e0:I
+    iput v1, p0, Lnx1;->h0:I
 
     .line 32
     .line 33
-    invoke-virtual {p0}, Ltp3;->getEditText()Lgp3;
+    invoke-virtual {p0}, Lgr3;->getEditText()Luq3;
 
     .line 34
     .line 35
@@ -725,7 +725,7 @@
     move-result v1
 
     .line 41
-    iput v1, p0, Lnx1;->f0:I
+    iput v1, p0, Lnx1;->i0:I
 
     .line 42
     .line 43
@@ -738,7 +738,7 @@
 
     .line 47
     :cond_0
-    invoke-virtual {p0}, Ltp3;->getEditText()Lgp3;
+    invoke-virtual {p0}, Lgr3;->getEditText()Luq3;
 
     .line 48
     .line 49
@@ -759,7 +759,7 @@
     .line 56
     .line 57
     .line 58
-    invoke-virtual {p0}, Ltp3;->getEditText()Lgp3;
+    invoke-virtual {p0}, Lgr3;->getEditText()Luq3;
 
     .line 59
     .line 60
@@ -770,17 +770,17 @@
     const/4 v4, 0x0
 
     .line 63
-    invoke-virtual {v1, v4}, Lkp3;->setOffsetY(F)V
+    invoke-virtual {v1, v4}, Lyq3;->setOffsetY(F)V
 
     .line 64
     .line 65
     .line 66
-    iput-boolean v2, p0, Lnx1;->d0:Z
+    iput-boolean v2, p0, Lnx1;->g0:Z
 
     .line 67
     .line 68
     :goto_0
-    iget-boolean v1, p1, Lqy1;->h1:Z
+    iget-boolean v1, p1, Lny1;->k1:Z
 
     .line 69
     .line 70
@@ -795,7 +795,7 @@
 
     .line 74
     .line 75
-    invoke-virtual {p0}, Ltp3;->getEditText()Lgp3;
+    invoke-virtual {p0}, Lgr3;->getEditText()Luq3;
 
     .line 76
     .line 77
@@ -843,7 +843,7 @@
 
     .line 98
     :cond_1
-    invoke-virtual {p1, v2}, Lqy1;->Z0(Z)V
+    invoke-virtual {p1, v2}, Lny1;->Z0(Z)V
 
     .line 99
     .line 100
@@ -857,11 +857,11 @@
     move-result p0
 
     .line 105
-    iget-object p2, p1, Lqy1;->o3:Lmy1;
+    iget-object p2, p1, Lny1;->r3:Ljy1;
 
     .line 106
     .line 107
-    iget p2, p2, Lmy1;->a:I
+    iget p2, p2, Ljy1;->a:I
 
     .line 108
     .line 109
@@ -871,14 +871,14 @@
     int-to-float p0, p0
 
     .line 111
-    iget p2, p1, Lqy1;->Z2:F
+    iget p2, p1, Lny1;->c3:F
 
     .line 112
     .line 113
     add-float/2addr p0, p2
 
     .line 114
-    iput p0, p1, Lqy1;->a3:F
+    iput p0, p1, Lny1;->d3:F
 
     .line 115
     .line 116
@@ -887,7 +887,7 @@
     .line 117
     .line 118
     .line 119
-    invoke-virtual {p1}, Lqy1;->l1()V
+    invoke-virtual {p1}, Lny1;->l1()V
 
     .line 120
     .line 121
@@ -899,14 +899,14 @@
     .locals 1
 
     .line 1
-    iget-object p0, p0, Lnx1;->h0:Lqy1;
+    iget-object p0, p0, Lnx1;->k0:Lny1;
 
     .line 2
     .line 3
     const/4 v0, 0x1
 
     .line 4
-    iput-boolean v0, p0, Lqy1;->q3:Z
+    iput-boolean v0, p0, Lny1;->t3:Z
 
     .line 5
     .line 6

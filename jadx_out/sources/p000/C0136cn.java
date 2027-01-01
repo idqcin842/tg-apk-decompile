@@ -1,109 +1,48 @@
 package p000;
 
-import android.animation.ObjectAnimator;
-import android.text.Layout;
-import android.text.StaticLayout;
-import android.text.TextPaint;
 import java.util.ArrayList;
-import java.util.Locale;
+import java.util.HashMap;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: cn */
 /* loaded from: classes2.dex */
 public final class C0136cn {
 
-    /* renamed from: h */
-    public static final C0100bn f9090h = new C0100bn("progress", (byte) 0);
+    /* renamed from: a */
+    public ArrayList f8957a;
+
+    /* renamed from: b */
+    public HashMap f8958b;
 
     /* renamed from: c */
-    public final TextPaint f9093c;
-
-    /* renamed from: d */
-    public ObjectAnimator f9094d;
-
-    /* renamed from: g */
-    public final g92 f9097g;
+    public ArrayList f8959c;
 
     /* renamed from: a */
-    public final ArrayList f9091a = new ArrayList();
-
-    /* renamed from: b */
-    public final ArrayList f9092b = new ArrayList();
-
-    /* renamed from: e */
-    public float f9095e = 0.0f;
-
-    /* renamed from: f */
-    public int f9096f = 1;
-
-    public C0136cn(g92 g92Var, TextPaint textPaint) {
-        this.f9093c = textPaint;
-        this.f9097g = g92Var;
-    }
-
-    /* renamed from: a */
-    public final int m4262a() {
-        ArrayList arrayList = this.f9091a;
-        int size = arrayList.size();
-        float f = 0.0f;
-        for (int i = 0; i < size; i++) {
-            f += ((StaticLayout) arrayList.get(i)).getLineWidth(0);
+    public final void m3851a() {
+        ArrayList arrayList = this.f8957a;
+        for (int i = 0; i < arrayList.size(); i++) {
+            ((C0100bn) arrayList.get(i)).f5807d.spanDrawn = false;
         }
-        return (int) Math.ceil(f);
     }
 
     /* renamed from: b */
-    public final void m4263b(int i, boolean z) {
-        float f;
-        ArrayList arrayList;
-        int i2 = this.f9096f;
-        ArrayList arrayList2 = this.f9091a;
-        if (i2 != i || arrayList2.isEmpty()) {
-            ObjectAnimator objectAnimator = this.f9094d;
-            if (objectAnimator != null) {
-                objectAnimator.cancel();
-                this.f9094d = null;
-            }
-            ArrayList arrayList3 = this.f9092b;
-            arrayList3.clear();
-            arrayList3.addAll(arrayList2);
-            arrayList2.clear();
-            Locale locale = Locale.US;
-            String valueOf = String.valueOf(this.f9096f);
-            String valueOf2 = String.valueOf(i);
-            boolean z2 = i > this.f9096f;
-            this.f9096f = i;
-            float f2 = 0.0f;
-            this.f9095e = 0.0f;
-            int i3 = 0;
-            while (i3 < valueOf2.length()) {
-                int i4 = i3 + 1;
-                String substring = valueOf2.substring(i3, i4);
-                String substring2 = (arrayList3.isEmpty() || i3 >= valueOf.length()) ? null : valueOf.substring(i3, i4);
-                if (substring2 == null || !substring2.equals(substring)) {
-                    f = f2;
-                    arrayList = arrayList3;
-                    arrayList2.add(new StaticLayout(substring, this.f9093c, (int) Math.ceil(r14.measureText(substring)), Layout.Alignment.ALIGN_NORMAL, 1.0f, 0.0f, false));
-                } else {
-                    arrayList2.add((StaticLayout) arrayList3.get(i3));
-                    arrayList3.set(i3, null);
-                    f = f2;
-                    arrayList = arrayList3;
-                }
-                f2 = f;
-                i3 = i4;
-                arrayList3 = arrayList;
-            }
-            float f3 = f2;
-            ArrayList arrayList4 = arrayList3;
-            if (z && !arrayList4.isEmpty()) {
-                ObjectAnimator ofFloat = ObjectAnimator.ofFloat(this, f9090h, z2 ? -1.0f : 1.0f, f3);
-                this.f9094d = ofFloat;
-                ofFloat.setDuration(150L);
-                this.f9094d.addListener(new C0376h0(this, (byte) 7));
-                this.f9094d.start();
-            }
-            this.f9097g.invalidate();
+    public final void m3852b(int i) {
+        C0100bn c0100bn = (C0100bn) this.f8957a.remove(i);
+        HashMap hashMap = this.f8958b;
+        C0288en c0288en = (C0288en) hashMap.get(c0100bn.f5806c);
+        if (c0288en == null) {
+            ui4.m29127n("!!!");
+            return;
+        }
+        ArrayList arrayList = c0288en.f15889b;
+        arrayList.remove(c0100bn);
+        if (arrayList.isEmpty()) {
+            hashMap.remove(c0100bn.f5806c);
+            this.f8959c.remove(c0288en);
+        }
+        C1651vm c1651vm = c0100bn.f5809f;
+        if (c1651vm != null) {
+            c1651vm.m30198n(c0100bn);
         }
     }
 }

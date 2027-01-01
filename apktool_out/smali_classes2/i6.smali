@@ -1,131 +1,51 @@
 .class public final Li6;
-.super Landroid/animation/AnimatorListenerAdapter;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lfz3;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
-
-.field public final synthetic b:Lorg/telegram/ui/ActionBar/ActionBarLayout;
+.field public final synthetic a:Lorg/telegram/ui/ActionBar/ActionBarLayout;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lorg/telegram/ui/ActionBar/ActionBarLayout;B)V
+.method public constructor <init>(Lorg/telegram/ui/ActionBar/ActionBarLayout;)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Li6;->a:B
+    iput-object p1, p0, Li6;->a:Lorg/telegram/ui/ActionBar/ActionBarLayout;
 
     .line 2
     .line 3
-    iput-object p1, p0, Li6;->b:Lorg/telegram/ui/ActionBar/ActionBarLayout;
+    const/4 p1, 0x0
 
     .line 4
-    .line 5
-    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
+    invoke-direct {p0, p1}, Lorg/telegram/ui/ActionBar/e;-><init>(Landroid/os/Bundle;)V
 
+    .line 5
     .line 6
     .line 7
-    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final onAnimationEnd(Landroid/animation/Animator;)V
-    .locals 1
+.method public final updateSheetsVisibility()V
+    .locals 0
 
     .line 1
-    iget-byte p1, p0, Li6;->a:B
+    invoke-super {p0}, Lorg/telegram/ui/ActionBar/e;->updateSheetsVisibility()V
 
     .line 2
     .line 3
-    const/4 v0, 0x0
-
     .line 4
-    iget-object p0, p0, Li6;->b:Lorg/telegram/ui/ActionBar/ActionBarLayout;
+    iget-object p0, p0, Li6;->a:Lorg/telegram/ui/ActionBar/ActionBarLayout;
 
     .line 5
     .line 6
-    packed-switch p1, :pswitch_data_0
-
-    .line 7
-    .line 8
-    .line 9
-    sget-object p1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->v1:Landroid/graphics/drawable/Drawable;
-
-    .line 10
-    .line 11
-    invoke-virtual {p0, v0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->D(Z)V
-
-    .line 12
-    .line 13
-    .line 14
-    return-void
-
-    .line 15
-    :pswitch_0
-    sget-object p1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->v1:Landroid/graphics/drawable/Drawable;
-
-    .line 16
-    .line 17
-    invoke-virtual {p0, v0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->D(Z)V
-
-    .line 18
-    .line 19
-    .line 20
-    return-void
-
-    .line 21
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final onAnimationStart(Landroid/animation/Animator;)V
-    .locals 2
-
-    .line 1
-    iget-byte v0, p0, Li6;->a:B
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-super {p0, p1}, Landroid/animation/AnimatorListenerAdapter;->onAnimationStart(Landroid/animation/Animator;)V
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 
     .line 7
     .line 8
     .line 9
     return-void
-
-    .line 10
-    :pswitch_0
-    iget-object p0, p0, Li6;->b:Lorg/telegram/ui/ActionBar/ActionBarLayout;
-
-    .line 11
-    .line 12
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
-
-    .line 13
-    .line 14
-    .line 15
-    move-result-wide v0
-
-    .line 16
-    iput-wide v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->C0:J
-
-    .line 17
-    .line 18
-    return-void
-
-    .line 19
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
 .end method

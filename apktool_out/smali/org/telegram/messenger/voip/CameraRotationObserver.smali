@@ -1,6 +1,6 @@
 .class final Lorg/telegram/messenger/voip/CameraRotationObserver;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Lorg/webrtc/CapturerObserver;
@@ -299,7 +299,7 @@
 
     .line 14
     :try_start_0
-    sget-object v2, Lb66;->N:Lb66;
+    sget-object v2, Lh86;->Q:Lh86;
 
     .line 15
     .line 16

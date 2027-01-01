@@ -1,96 +1,63 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.Canvas;
-import android.graphics.Paint;
-import android.graphics.RectF;
-import android.view.View;
+import android.animation.ValueAnimator;
+import org.telegram.p006ui.ActionBar.C1220a;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class xt0 extends View {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class xt0 implements ValueAnimator.AnimatorUpdateListener {
 
     /* renamed from: a */
-    public final Paint f84767a;
+    public final /* synthetic */ boolean f87409a;
 
     /* renamed from: b */
-    public float f84768b;
+    public final /* synthetic */ float f87410b;
 
     /* renamed from: c */
-    public int f84769c;
+    public final /* synthetic */ float f87411c;
 
     /* renamed from: d */
-    public int f84770d;
+    public final /* synthetic */ float f87412d;
 
     /* renamed from: e */
-    public final RectF f84771e;
+    public final /* synthetic */ float f87413e;
 
     /* renamed from: f */
-    public final iec f84772f;
+    public final /* synthetic */ lu0 f87414f;
 
-    /* renamed from: h */
-    public final int f84773h;
-
-    /* renamed from: n */
-    public int f84774n;
-
-    /* renamed from: r */
-    public int f84775r;
-
-    public xt0(Context context, iec iecVar, int i) {
-        super(context);
-        this.f84767a = new Paint(1);
-        this.f84771e = new RectF();
-        this.f84774n = -1;
-        this.f84775r = -1;
-        this.f84772f = iecVar;
-        this.f84773h = i;
+    public xt0(lu0 lu0Var, boolean z, float f, float f2, float f3, float f4) {
+        this.f87414f = lu0Var;
+        this.f87409a = z;
+        this.f87410b = f;
+        this.f87411c = f2;
+        this.f87412d = f3;
+        this.f87413e = f4;
     }
 
-    @Override // android.view.View
-    public final void onDraw(Canvas canvas) {
-        RectF rectF;
-        AbstractC1097nl.m16645M(5.0f);
-        int i = this.f84774n;
-        Paint paint = this.f84767a;
-        if (i >= 0) {
-            paint.setColor((gkb.m9656x0(null, i, false) & 16777215) | (-1275068416));
-        } else {
-            paint.setColor(gkb.m9526C0().m7660o() ? -11184811 : -4473925);
+    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
+    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
+        lu0 lu0Var = this.f87414f;
+        cu0 cu0Var = lu0Var.f41605H;
+        iu0 iu0Var = lu0Var.f41647b0;
+        bu0 bu0Var = lu0Var.f41681x;
+        float floatValue = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+        lu0Var.f41665l0 = floatValue;
+        if (!this.f87409a) {
+            floatValue = 1.0f - floatValue;
         }
-        this.f84770d = this.f84772f.getCurrentItem();
-        int i2 = 0;
-        while (true) {
-            int i3 = this.f84773h;
-            rectF = this.f84771e;
-            if (i2 >= i3) {
-                break;
-            }
-            if (i2 != this.f84770d) {
-                rectF.set(AbstractC1097nl.m16645M(11.0f) * i2, 0.0f, AbstractC1097nl.m16645M(5.0f) + r5, AbstractC1097nl.m16645M(5.0f));
-                canvas.drawRoundRect(rectF, AbstractC1097nl.m16645M(2.5f), AbstractC1097nl.m16645M(2.5f), paint);
-            }
-            i2++;
-        }
-        int i4 = this.f84775r;
-        if (i4 >= 0) {
-            paint.setColor(gkb.m9656x0(null, i4, false));
-        } else {
-            paint.setColor(-14509328);
-        }
-        int m16645M = AbstractC1097nl.m16645M(11.0f) * this.f84770d;
-        if (this.f84768b == 0.0f) {
-            rectF.set(m16645M, 0.0f, AbstractC1097nl.m16645M(5.0f) + m16645M, AbstractC1097nl.m16645M(5.0f));
-        } else if (this.f84769c >= this.f84770d) {
-            rectF.set(m16645M, 0.0f, (AbstractC1097nl.m16645M(11.0f) * this.f84768b) + AbstractC1097nl.m16645M(5.0f) + m16645M, AbstractC1097nl.m16645M(5.0f));
-        } else {
-            rectF.set(ws6.m29768z(1.0f, this.f84768b, AbstractC1097nl.m16645M(11.0f), m16645M), 0.0f, AbstractC1097nl.m16645M(5.0f) + m16645M, AbstractC1097nl.m16645M(5.0f));
-        }
-        canvas.drawRoundRect(rectF, AbstractC1097nl.m16645M(2.5f), AbstractC1097nl.m16645M(2.5f), paint);
-    }
-
-    public void setCurrentPage(int i) {
-        this.f84770d = i;
-        invalidate();
+        lu0Var.f41664k0 = floatValue;
+        iu0Var.setAlpha(1.0f - floatValue);
+        iu0Var.setTranslationY((-C1220a.getCurrentActionBarHeight()) * lu0Var.f41664k0);
+        float f = this.f87410b;
+        float f2 = lu0Var.f41665l0;
+        float f3 = this.f87411c;
+        bu0Var.setTranslationY(AbstractC0361gm.m8848W1(f, f3, f2));
+        bu0Var.setTranslationX(AbstractC0361gm.m8848W1(this.f87412d, 0.0f, lu0Var.f41665l0));
+        lu0Var.f41671q0.setTranslationX(AbstractC0361gm.m8848W1(this.f87413e, 0.0f, lu0Var.f41665l0));
+        lu0Var.f41673r0.setAlpha(lu0Var.f41664k0);
+        lu0Var.f41657f.invalidate();
+        cu0Var.setViewPortHeightOffset(bu0Var.getTranslationY() - f3);
+        cu0Var.m6453l(false, false);
+        lu0Var.m15916H();
     }
 }

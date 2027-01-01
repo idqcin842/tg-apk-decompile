@@ -1,6 +1,6 @@
 .class public final synthetic Le30;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Ljava/lang/Runnable;
@@ -9,13 +9,13 @@
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:Lg30;
+.field public final synthetic b:Lg40;
 
-.field public final synthetic c:Ljava/lang/String;
+.field public final synthetic c:Lorg/telegram/tgnet/TLRPC$TL_error;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lg30;Ljava/lang/String;B)V
+.method public synthetic constructor <init>(Lg40;Lorg/telegram/tgnet/TLRPC$TL_error;B)V
     .locals 0
 
     .line 1
@@ -23,11 +23,11 @@
 
     .line 2
     .line 3
-    iput-object p1, p0, Le30;->b:Lg30;
+    iput-object p1, p0, Le30;->b:Lg40;
 
     .line 4
     .line 5
-    iput-object p2, p0, Le30;->c:Ljava/lang/String;
+    iput-object p2, p0, Le30;->c:Lorg/telegram/tgnet/TLRPC$TL_error;
 
     .line 6
     .line 7
@@ -42,110 +42,105 @@
 
 # virtual methods
 .method public final run()V
-    .locals 4
+    .locals 3
 
     .line 1
     iget-byte v0, p0, Le30;->a:B
 
     .line 2
     .line 3
-    packed-switch v0, :pswitch_data_0
+    const/4 v1, 0x0
 
     .line 4
+    iget-object v2, p0, Le30;->c:Lorg/telegram/tgnet/TLRPC$TL_error;
+
     .line 5
     .line 6
-    iget-object v0, p0, Le30;->b:Lg30;
+    iget-object p0, p0, Le30;->b:Lg40;
 
     .line 7
     .line 8
-    iget-object p0, p0, Le30;->c:Ljava/lang/String;
+    packed-switch v0, :pswitch_data_0
 
     .line 9
     .line 10
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     .line 11
+    iget-object v0, p0, Lbv0;->b:Landroid/view/ViewGroup;
+
     .line 12
     .line 13
-    new-instance v1, Ljava/util/ArrayList;
+    check-cast v0, Landroid/widget/FrameLayout;
 
     .line 14
     .line 15
-    iget-object v2, v0, Lg30;->n:Lh30;
+    iget-object p0, p0, Lbv0;->K0:Ls7e;
 
     .line 16
     .line 17
-    iget-object v2, v2, Lh30;->m2:Ljava/util/ArrayList;
+    :goto_0
+    invoke-static {v0, p0, v2, v1}, Ltj8;->t(Landroid/widget/FrameLayout;Ls7e;Lorg/telegram/tgnet/TLRPC$TL_error;Z)V
 
     .line 18
     .line 19
-    invoke-direct {v1, v2}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
-
     .line 20
-    .line 21
-    .line 22
-    sget-object v2, Lorg/telegram/messenger/Utilities;->g:Lhk3;
-
-    .line 23
-    .line 24
-    new-instance v3, Lf30;
-
-    .line 25
-    .line 26
-    invoke-direct {v3, v0, p0, v1}, Lf30;-><init>(Lg30;Ljava/lang/String;Ljava/util/ArrayList;)V
-
-    .line 27
-    .line 28
-    .line 29
-    invoke-virtual {v2, v3}, Lhk3;->b(Ljava/lang/Runnable;)V
-
-    .line 30
-    .line 31
-    .line 32
     return-void
 
-    .line 33
+    .line 21
     :pswitch_0
-    iget-object v0, p0, Le30;->b:Lg30;
+    iget-object v0, p0, Lbv0;->b:Landroid/view/ViewGroup;
 
+    .line 22
+    .line 23
+    check-cast v0, Landroid/widget/FrameLayout;
+
+    .line 24
+    .line 25
+    iget-object p0, p0, Lbv0;->K0:Ls7e;
+
+    .line 26
+    .line 27
+    goto :goto_0
+
+    .line 28
+    :pswitch_1
+    iget-object v0, p0, Lbv0;->b:Landroid/view/ViewGroup;
+
+    .line 29
+    .line 30
+    check-cast v0, Landroid/widget/FrameLayout;
+
+    .line 31
+    .line 32
+    iget-object p0, p0, Lbv0;->K0:Ls7e;
+
+    .line 33
     .line 34
+    goto :goto_0
+
     .line 35
-    iget-object p0, p0, Le30;->c:Ljava/lang/String;
+    :pswitch_2
+    iget-object v0, p0, Lbv0;->b:Landroid/view/ViewGroup;
 
     .line 36
     .line 37
-    const/4 v1, 0x0
+    check-cast v0, Landroid/widget/FrameLayout;
 
     .line 38
-    iput-object v1, v0, Lg30;->f:Le30;
-
     .line 39
+    iget-object p0, p0, Lbv0;->K0:Ls7e;
+
     .line 40
-    new-instance v1, Le30;
-
     .line 41
+    goto :goto_0
+
     .line 42
-    const/4 v2, 0x1
-
-    .line 43
-    invoke-direct {v1, v0, p0, v2}, Le30;-><init>(Lg30;Ljava/lang/String;B)V
-
-    .line 44
-    .line 45
-    .line 46
-    invoke-static {v1}, Lnl;->e3(Ljava/lang/Runnable;)V
-
-    .line 47
-    .line 48
-    .line 49
-    return-void
-
-    .line 50
     nop
 
-    .line 51
+    .line 43
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_2
+        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

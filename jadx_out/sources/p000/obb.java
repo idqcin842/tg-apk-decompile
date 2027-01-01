@@ -1,34 +1,16 @@
 package p000;
 
-import android.R;
-import android.view.View;
-import android.widget.ImageView;
-import android.widget.TextView;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class obb {
+public interface obb {
+    /* renamed from: M */
+    void mo5098M(byte[] bArr, int i, int i2, nbb nbbVar, cr2 cr2Var);
 
-    /* renamed from: a */
-    public final TextView f48547a;
+    /* renamed from: n0 */
+    int mo5126n0();
 
-    /* renamed from: b */
-    public final TextView f48548b;
+    /* renamed from: r */
+    cbb mo5129r(int i, int i2, byte[] bArr);
 
-    /* renamed from: c */
-    public final ImageView f48549c;
-
-    /* renamed from: d */
-    public final ImageView f48550d;
-
-    /* renamed from: e */
-    public final ImageView f48551e;
-
-    public obb(View view) {
-        this.f48547a = (TextView) view.findViewById(R.id.text1);
-        this.f48548b = (TextView) view.findViewById(R.id.text2);
-        this.f48549c = (ImageView) view.findViewById(R.id.icon1);
-        this.f48550d = (ImageView) view.findViewById(R.id.icon2);
-        this.f48551e = (ImageView) view.findViewById(org.telegram.messenger.web.R.id.edit_query);
-    }
+    void reset();
 }

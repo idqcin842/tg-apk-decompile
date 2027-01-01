@@ -1,42 +1,221 @@
 package p000;
 
-import org.telegram.p006ui.LaunchActivity;
-import org.telegram.tgnet.RequestDelegate;
-import org.telegram.tgnet.TLObject;
+import android.text.SpannableString;
+import android.text.Spanned;
+import android.view.KeyEvent;
+import android.view.View;
+import java.util.ArrayList;
+import org.telegram.p006ui.ActionBar.AlertDialog$Builder;
 import org.telegram.tgnet.TLRPC;
-import org.telegram.tgnet.p005tl.TL_account;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class fx5 implements RequestDelegate {
+public final class fx5 implements dy3 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f19938a;
+    public final /* synthetic */ nx5 f19534a;
 
-    /* renamed from: b */
-    public final /* synthetic */ LaunchActivity f19939b;
-
-    public /* synthetic */ fx5(LaunchActivity launchActivity, byte b) {
-        this.f19938a = b;
-        this.f19939b = launchActivity;
+    public fx5(nx5 nx5Var) {
+        this.f19534a = nx5Var;
     }
 
-    @Override // org.telegram.tgnet.RequestDelegate
-    public final void run(TLObject tLObject, TLRPC.TL_error tL_error) {
-        byte b = this.f19938a;
-        LaunchActivity launchActivity = this.f19939b;
-        switch (b) {
-            case 0:
-                String str = LaunchActivity.f52606A1;
-                if (tLObject != null) {
-                    AbstractC1097nl.m16739e3(new gd5(launchActivity, (TL_account.Password) tLObject, (byte) 21));
-                    break;
-                }
-                break;
-            default:
-                String str2 = LaunchActivity.f52606A1;
-                AbstractC1097nl.m16739e3(new gd5(launchActivity, tLObject, (byte) 27));
-                break;
+    @Override // p000.dy3
+    /* renamed from: A */
+    public final boolean mo2368A() {
+        return false;
+    }
+
+    @Override // p000.dy3
+    /* renamed from: a */
+    public final long mo2369a() {
+        return 0L;
+    }
+
+    @Override // p000.dy3
+    /* renamed from: b */
+    public final boolean mo2370b() {
+        return false;
+    }
+
+    @Override // p000.dy3
+    /* renamed from: d */
+    public final int mo2372d() {
+        return 0;
+    }
+
+    @Override // p000.dy3
+    /* renamed from: e */
+    public final boolean mo2373e() {
+        return false;
+    }
+
+    @Override // p000.dy3
+    /* renamed from: g */
+    public final boolean mo2375g() {
+        return false;
+    }
+
+    @Override // p000.dy3
+    /* renamed from: i */
+    public final boolean mo2377i() {
+        return false;
+    }
+
+    @Override // p000.dy3
+    /* renamed from: j */
+    public final boolean mo2378j() {
+        hr3 editText = ((p5e) this.f19534a.f48494w0).getEditText();
+        if (editText == null || editText.length() == 0) {
+            return false;
         }
+        editText.dispatchKeyEvent(new KeyEvent(0, 67));
+        return true;
+    }
+
+    @Override // p000.dy3
+    /* renamed from: k */
+    public final void mo2379k(String str) {
+        p5e p5eVar;
+        hr3 editText;
+        qs3[] qs3VarArr;
+        v04 v04Var = this.f19534a.f48494w0;
+        if (!(v04Var instanceof p5e) || (editText = (p5eVar = (p5e) v04Var).getEditText()) == null) {
+            return;
+        }
+        int selectionEnd = editText.getSelectionEnd();
+        if (selectionEnd < 0) {
+            selectionEnd = 0;
+        }
+        try {
+            CharSequence m28181m = ts3.m28181m(str, p5eVar.getFontMetricsInt(), false, null, 0);
+            if ((m28181m instanceof Spanned) && (qs3VarArr = (qs3[]) ((Spanned) m28181m).getSpans(0, m28181m.length(), qs3.class)) != null) {
+                for (qs3 qs3Var : qs3VarArr) {
+                    qs3Var.f63814b = 0.85f;
+                }
+            }
+            editText.setText(editText.getText().insert(selectionEnd, m28181m));
+            int length = selectionEnd + m28181m.length();
+            editText.setSelection(length, length);
+        } catch (Exception e) {
+            u94.m28732g(e);
+        }
+    }
+
+    @Override // p000.dy3
+    /* renamed from: n */
+    public final void mo2382n() {
+        nx5 nx5Var = this.f19534a;
+        AlertDialog$Builder alertDialog$Builder = new AlertDialog$Builder(0, nx5Var.f48493v1, nx5Var.getContext());
+        String m31732M0 = x96.m31732M0(2131751991, null);
+        DialogC1643ve dialogC1643ve = alertDialog$Builder.f52302a;
+        dialogC1643ve.f78612V = m31732M0;
+        dialogC1643ve.f78616X = x96.m31732M0(2131751992, null);
+        alertDialog$Builder.m19728j(x96.m31732M0(2131752022, null), new fx4((Object) this, (byte) 20));
+        alertDialog$Builder.m19725g(x96.m31732M0(2131752532, null), null);
+        alertDialog$Builder.m19733o();
+    }
+
+    @Override // p000.dy3
+    /* renamed from: o */
+    public final float mo2383o() {
+        return 0.0f;
+    }
+
+    @Override // p000.dy3
+    /* renamed from: v */
+    public final void mo2390v(long j, TLRPC.Document document, String str, boolean z) {
+        hr3 editText = ((p5e) this.f19534a.f48494w0).getEditText();
+        if (editText == null) {
+            return;
+        }
+        int selectionEnd = editText.getSelectionEnd();
+        if (selectionEnd < 0) {
+            selectionEnd = 0;
+        }
+        try {
+            SpannableString spannableString = new SpannableString(str);
+            spannableString.setSpan(document != null ? new C0362gn(document, editText.getPaint().getFontMetricsInt()) : new C0362gn(j, editText.getPaint().getFontMetricsInt()), 0, spannableString.length(), 33);
+            editText.setText(editText.getText().insert(selectionEnd, spannableString));
+            int length = selectionEnd + spannableString.length();
+            editText.setSelection(length, length);
+        } catch (Exception e) {
+            u94.m28732g(e);
+        }
+    }
+
+    @Override // p000.dy3
+    /* renamed from: y */
+    public final boolean mo2393y() {
+        return false;
+    }
+
+    @Override // p000.dy3
+    /* renamed from: p */
+    public final void mo2384p() {
+    }
+
+    @Override // p000.dy3
+    /* renamed from: s */
+    public final void mo2387s() {
+    }
+
+    @Override // p000.dy3
+    /* renamed from: u */
+    public final void mo2389u() {
+    }
+
+    @Override // p000.dy3
+    /* renamed from: f */
+    public final void mo2374f(xpe xpeVar) {
+    }
+
+    @Override // p000.dy3
+    /* renamed from: h */
+    public final void mo2376h(int i) {
+    }
+
+    @Override // p000.dy3
+    /* renamed from: m */
+    public final void mo2381m(kgc kgcVar) {
+    }
+
+    @Override // p000.dy3
+    /* renamed from: q */
+    public final void mo2385q(int i) {
+    }
+
+    @Override // p000.dy3
+    /* renamed from: r */
+    public final void mo2386r(ArrayList arrayList) {
+    }
+
+    @Override // p000.dy3
+    /* renamed from: x */
+    public final void mo2392x(long j) {
+    }
+
+    @Override // p000.dy3
+    /* renamed from: z */
+    public final void mo2394z(kgc kgcVar) {
+    }
+
+    @Override // p000.dy3
+    /* renamed from: c */
+    public final void mo2371c(Object obj, Object obj2) {
+    }
+
+    @Override // p000.dy3
+    /* renamed from: l */
+    public final void mo2380l(TLRPC.StickerSet stickerSet, owb owbVar, boolean z) {
+    }
+
+    @Override // p000.dy3
+    /* renamed from: t */
+    public final void mo2388t(View view, Object obj, String str, Object obj2, boolean z, int i, int i2) {
+    }
+
+    @Override // p000.dy3
+    /* renamed from: w */
+    public final void mo2391w(View view, TLRPC.Document document, String str, Object obj, d27 d27Var, boolean z, int i) {
     }
 }

@@ -1,125 +1,39 @@
 package p000;
 
-import java.nio.charset.Charset;
-import java.util.Arrays;
-import java.util.Collections;
-import java.util.LinkedHashMap;
-import java.util.Map;
-import java.util.Set;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* loaded from: classes.dex */
-public final class spd extends LinkedHashMap {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class spd extends TLMethod {
+    public boolean archived;
+    public owb stickerset;
 
-    /* renamed from: b */
-    public static final spd f67322b;
-
-    /* renamed from: a */
-    public boolean f67323a = true;
-
-    static {
-        spd spdVar = new spd();
-        f67322b = spdVar;
-        spdVar.f67323a = false;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        s2d s2dVar;
+        if (i != 904138920) {
+            s2dVar = i != 946083368 ? null : new u2d();
+        } else {
+            t2d t2dVar = new t2d();
+            t2dVar.sets = new ArrayList<>();
+            s2dVar = t2dVar;
+        }
+        return (s2d) TLObject.TLdeserialize("messages.StickerSetInstallResult", s2dVar, inputSerializedData, i, z);
     }
 
-    /* renamed from: b */
-    public static int m24888b(Object obj) {
-        if (!(obj instanceof byte[])) {
-            if (!(obj instanceof u7e)) {
-                return obj.hashCode();
-            }
-            p0d.m21363a();
-            return 0;
-        }
-        byte[] bArr = (byte[]) obj;
-        int length = bArr.length;
-        Charset charset = akd.f2260a;
-        int i = length;
-        for (byte b : bArr) {
-            i = (i * 31) + b;
-        }
-        if (i == 0) {
-            return 1;
-        }
-        return i;
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.installStickerSet";
     }
 
-    /* renamed from: a */
-    public final void m24889a() {
-        if (this.f67323a) {
-            return;
-        }
-        p0d.m21363a();
-    }
-
-    @Override // java.util.LinkedHashMap, java.util.HashMap, java.util.AbstractMap, java.util.Map
-    public final void clear() {
-        m24889a();
-        super.clear();
-    }
-
-    @Override // java.util.LinkedHashMap, java.util.HashMap, java.util.AbstractMap, java.util.Map
-    public final Set entrySet() {
-        return isEmpty() ? Collections.EMPTY_SET : super.entrySet();
-    }
-
-    @Override // java.util.AbstractMap, java.util.Map
-    public final boolean equals(Object obj) {
-        if (!(obj instanceof Map)) {
-            return false;
-        }
-        Map map = (Map) obj;
-        if (this == map) {
-            return true;
-        }
-        if (size() != map.size()) {
-            return false;
-        }
-        for (Map.Entry entry : entrySet()) {
-            if (!map.containsKey(entry.getKey())) {
-                return false;
-            }
-            Object value = entry.getValue();
-            Object obj2 = map.get(entry.getKey());
-            if (!(((value instanceof byte[]) && (obj2 instanceof byte[])) ? Arrays.equals((byte[]) value, (byte[]) obj2) : value.equals(obj2))) {
-                return false;
-            }
-        }
-        return true;
-    }
-
-    @Override // java.util.AbstractMap, java.util.Map
-    public final int hashCode() {
-        int i = 0;
-        for (Map.Entry entry : entrySet()) {
-            i += m24888b(entry.getKey()) ^ m24888b(entry.getValue());
-        }
-        return i;
-    }
-
-    @Override // java.util.HashMap, java.util.AbstractMap, java.util.Map
-    public final Object put(Object obj, Object obj2) {
-        m24889a();
-        Charset charset = akd.f2260a;
-        obj.getClass();
-        obj2.getClass();
-        return super.put(obj, obj2);
-    }
-
-    @Override // java.util.HashMap, java.util.AbstractMap, java.util.Map
-    public final void putAll(Map map) {
-        m24889a();
-        for (Object obj : map.keySet()) {
-            Charset charset = akd.f2260a;
-            obj.getClass();
-            map.get(obj).getClass();
-        }
-        super.putAll(map);
-    }
-
-    @Override // java.util.HashMap, java.util.AbstractMap, java.util.Map
-    public final Object remove(Object obj) {
-        m24889a();
-        return super.remove(obj);
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-946871200);
+        this.stickerset.serializeToStream(outputSerializedData);
+        outputSerializedData.writeBool(this.archived);
     }
 }

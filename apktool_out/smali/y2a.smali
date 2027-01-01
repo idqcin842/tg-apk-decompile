@@ -1,145 +1,91 @@
 .class public final synthetic Ly2a;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lhq4;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Lvp4;
 
 
-# instance fields
-.field public final synthetic a:B
-
-.field public final synthetic b:Lh5a;
-
-.field public final synthetic c:Lorg/telegram/tgnet/tl/TL_update$TL_updateNewChannelMessage;
+# static fields
+.field public static final a:Ly2a;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lh5a;Lorg/telegram/tgnet/tl/TL_update$TL_updateNewChannelMessage;B)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 6
 
     .line 1
-    iput-byte p3, p0, Ly2a;->a:B
+    new-instance v0, Ly2a;
 
     .line 2
     .line 3
-    iput-object p1, p0, Ly2a;->b:Lh5a;
+    const-string v4, "createSegment(JLkotlinx/coroutines/sync/SemaphoreSegment;)Lkotlinx/coroutines/sync/SemaphoreSegment;"
 
     .line 4
     .line 5
-    iput-object p2, p0, Ly2a;->c:Lorg/telegram/tgnet/tl/TL_update$TL_updateNewChannelMessage;
+    const/4 v5, 0x1
 
     .line 6
+    const/4 v1, 0x2
+
     .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const-class v2, La3a;
 
     .line 8
     .line 9
+    const-string v3, "createSegment"
+
     .line 10
+    .line 11
+    invoke-direct/range {v0 .. v5}, Lhq4;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+
+    .line 12
+    .line 13
+    .line 14
+    sput-object v0, Ly2a;->a:Ly2a;
+
+    .line 15
+    .line 16
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 5
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
 
     .line 1
-    iget-byte v0, p0, Ly2a;->a:B
+    check-cast p1, Ljava/lang/Number;
 
     .line 2
     .line 3
-    iget-object v1, p0, Ly2a;->c:Lorg/telegram/tgnet/tl/TL_update$TL_updateNewChannelMessage;
+    invoke-virtual {p1}, Ljava/lang/Number;->longValue()J
 
     .line 4
     .line 5
-    iget-object p0, p0, Ly2a;->b:Lh5a;
-
     .line 6
+    move-result-wide p0
+
     .line 7
-    packed-switch v0, :pswitch_data_0
+    check-cast p2, Lb3a;
 
     .line 8
     .line 9
-    .line 10
-    invoke-virtual {p0}, Ldd0;->getMessagesController()Ld97;
+    sget v0, La3a;->a:I
 
+    .line 10
     .line 11
+    new-instance v0, Lb3a;
+
     .line 12
     .line 13
-    move-result-object p0
+    const/4 v1, 0x0
 
     .line 14
-    iget v0, v1, Lorg/telegram/tgnet/tl/TL_update$TL_updateNewChannelMessage;->pts:I
+    invoke-direct {v0, p0, p1, p2, v1}, Lb3a;-><init>(JLb3a;I)V
 
     .line 15
     .line 16
-    iget v2, v1, Lorg/telegram/tgnet/tl/TL_update$TL_updateNewChannelMessage;->pts_count:I
-
     .line 17
-    .line 18
-    iget-object v1, v1, Lorg/telegram/tgnet/tl/TL_update$TL_updateNewChannelMessage;->message:Lorg/telegram/tgnet/TLRPC$Message;
-
-    .line 19
-    .line 20
-    iget-object v1, v1, Lorg/telegram/tgnet/TLRPC$Message;->peer_id:Lorg/telegram/tgnet/TLRPC$Peer;
-
-    .line 21
-    .line 22
-    iget-wide v3, v1, Lorg/telegram/tgnet/TLRPC$Peer;->channel_id:J
-
-    .line 23
-    .line 24
-    invoke-virtual {p0, v0, v2, v3, v4}, Ld97;->W3(IIJ)V
-
-    .line 25
-    .line 26
-    .line 27
-    return-void
-
-    .line 28
-    :pswitch_0
-    invoke-virtual {p0}, Ldd0;->getMessagesController()Ld97;
-
-    .line 29
-    .line 30
-    .line 31
-    move-result-object p0
-
-    .line 32
-    iget v0, v1, Lorg/telegram/tgnet/tl/TL_update$TL_updateNewChannelMessage;->pts:I
-
-    .line 33
-    .line 34
-    iget v2, v1, Lorg/telegram/tgnet/tl/TL_update$TL_updateNewChannelMessage;->pts_count:I
-
-    .line 35
-    .line 36
-    iget-object v1, v1, Lorg/telegram/tgnet/tl/TL_update$TL_updateNewChannelMessage;->message:Lorg/telegram/tgnet/TLRPC$Message;
-
-    .line 37
-    .line 38
-    iget-object v1, v1, Lorg/telegram/tgnet/TLRPC$Message;->peer_id:Lorg/telegram/tgnet/TLRPC$Peer;
-
-    .line 39
-    .line 40
-    iget-wide v3, v1, Lorg/telegram/tgnet/TLRPC$Peer;->channel_id:J
-
-    .line 41
-    .line 42
-    invoke-virtual {p0, v0, v2, v3, v4}, Ld97;->W3(IIJ)V
-
-    .line 43
-    .line 44
-    .line 45
-    return-void
-
-    .line 46
-    nop
-
-    .line 47
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    return-object v0
 .end method

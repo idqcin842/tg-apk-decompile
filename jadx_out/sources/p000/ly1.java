@@ -1,39 +1,59 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.Rect;
+import android.graphics.drawable.Drawable;
+import android.view.View;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class ly1 {
+public final class ly1 extends View {
 
     /* renamed from: a */
-    public CharSequence f40700a;
+    public final qy4 f41939a;
 
     /* renamed from: b */
-    public z12 f40701b;
+    public final ky1 f41940b;
 
-    /* renamed from: c */
-    public CharSequence f40702c;
+    public ly1(Context context, ny1 ny1Var, ky1 ky1Var) {
+        super(context);
+        this.f41940b = ky1Var;
+        qy4 m16452a = me0.m16452a(ny1Var.f73763e, ny1Var.f48606L4, ny1Var.f48611M4, this);
+        this.f41939a = m16452a;
+        m16452a.setCallback(this);
+        m16452a.setAlpha(0);
+        ny1Var.f48703j1.add(m16452a);
+        setVisibility(4);
+    }
 
-    /* renamed from: d */
-    public Runnable f40703d;
+    @Override // android.view.View
+    public final boolean hasOverlappingRendering() {
+        return false;
+    }
 
-    /* renamed from: e */
-    public byte f40704e;
+    @Override // android.view.View
+    public final void onDraw(Canvas canvas) {
+        int min = Math.min(getHeight(), (int) Math.ceil(this.f41940b.get() + AbstractC0361gm.m8796M(5.33f)));
+        qy4 qy4Var = this.f41939a;
+        Rect bounds = qy4Var.getBounds();
+        if (bounds.right != getWidth() || bounds.bottom != min || bounds.left != 0 || bounds.top != 0) {
+            qy4Var.setBounds(0, 0, getWidth(), min);
+        }
+        qy4Var.draw(canvas);
+    }
 
-    /* renamed from: f */
-    public int f40705f;
+    public void setFadeAlpha(float f) {
+        int i = (int) (f * 255.0f);
+        qy4 qy4Var = this.f41939a;
+        if (qy4Var.f3515c != i) {
+            qy4Var.setAlpha(i);
+        }
+        setVisibility(i > 0 ? 0 : 4);
+    }
 
-    /* renamed from: g */
-    public boolean f40706g;
-
-    /* renamed from: h */
-    public boolean f40707h;
-
-    /* renamed from: i */
-    public boolean f40708i;
-
-    /* renamed from: j */
-    public boolean f40709j;
-
-    /* renamed from: k */
-    public boolean f40710k;
+    @Override // android.view.View
+    public final boolean verifyDrawable(Drawable drawable) {
+        return drawable == this.f41939a || super.verifyDrawable(drawable);
+    }
 }

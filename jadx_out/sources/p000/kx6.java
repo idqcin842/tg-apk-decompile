@@ -1,22 +1,66 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class kx6 extends C1435pp {
+import android.os.Bundle;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
+import org.telegram.p006ui.LaunchActivity;
+import org.telegram.p006ui.ProfileActivity;
+import org.webrtc.JniCommon;
 
-    /* renamed from: g */
-    public final /* synthetic */ sx6 f37963g;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final /* synthetic */ class kx6 implements Runnable {
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public kx6(sx6 sx6Var, jx6 jx6Var) {
-        super(jx6Var);
-        this.f37963g = sx6Var;
+    /* renamed from: a */
+    public final /* synthetic */ byte f39110a;
+
+    /* renamed from: b */
+    public final /* synthetic */ long f39111b;
+
+    public /* synthetic */ kx6(byte b, long j) {
+        this.f39110a = b;
+        this.f39111b = j;
     }
 
-    @Override // p000.C1435pp
-    /* renamed from: q */
-    public final void mo14496q() {
-        super.mo14496q();
-        this.f37963g.f67931A0 = null;
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f39110a;
+        long j = this.f39111b;
+        switch (b) {
+            case 0:
+                JniCommon.nativeReleaseRef(j);
+                break;
+            case 1:
+                AbstractC1224e m20504S = LaunchActivity.m20504S();
+                if (m20504S != null) {
+                    m20504S.presentFragment(pr1.m23493ra(j));
+                    break;
+                }
+                break;
+            case 2:
+                AbstractC1224e m20504S2 = LaunchActivity.m20504S();
+                if (m20504S2 != null) {
+                    m20504S2.presentFragment(pr1.m23493ra(j));
+                    break;
+                }
+                break;
+            case 3:
+                AbstractC1224e m20504S3 = LaunchActivity.m20504S();
+                if (m20504S3 != null) {
+                    Bundle bundle = new Bundle();
+                    bundle.putLong("user_id", j);
+                    bundle.putBoolean("my_profile", true);
+                    bundle.putBoolean("open_gifts", true);
+                    m20504S3.presentFragment(new ProfileActivity(bundle, null));
+                    break;
+                }
+                break;
+            default:
+                AbstractC1224e m20504S4 = LaunchActivity.m20504S();
+                if (m20504S4 != null) {
+                    m20504S4.presentFragment(pr1.m23493ra(j));
+                    break;
+                }
+                break;
+        }
     }
 }

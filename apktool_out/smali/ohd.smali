@@ -1,127 +1,93 @@
-.class public abstract Lohd;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final Lohd;
+.super Lorg/telegram/tgnet/TLMethod;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# static fields
-.field public static final synthetic a:I
+# instance fields
+.field public collapsed:Z
+
+.field public community:Lyqb;
+
+.field private flags:I
 
 
-# direct methods
-.method static constructor <clinit>()V
-    .locals 1
-
-    .line 1
-    const-class v0, Lohd;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/lang/Class;->getClassLoader()Ljava/lang/ClassLoader;
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
-
-.method public static a(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Landroid/os/Parcelable;
-    .locals 1
-
-    .line 1
-    invoke-virtual {p0}, Landroid/os/Parcel;->readInt()I
-
-    .line 2
-    .line 3
-    .line 4
-    move-result v0
-
-    .line 5
-    if-nez v0, :cond_0
-
-    .line 6
-    .line 7
-    const/4 p0, 0x0
-
-    .line 8
-    return-object p0
-
-    .line 9
-    :cond_0
-    invoke-interface {p1, p0}, Landroid/os/Parcelable$Creator;->createFromParcel(Landroid/os/Parcel;)Ljava/lang/Object;
-
-    .line 10
-    .line 11
-    .line 12
-    move-result-object p0
-
-    .line 13
-    check-cast p0, Landroid/os/Parcelable;
-
-    .line 14
-    .line 15
-    return-object p0
-.end method
-
-.method public static b(Landroid/os/Parcel;)V
-    .locals 2
-
-    .line 1
-    invoke-virtual {p0}, Landroid/os/Parcel;->dataAvail()I
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    if-gtz p0, :cond_0
-
-    .line 6
-    .line 7
-    return-void
-
-    .line 8
-    :cond_0
-    new-instance v0, Landroid/os/BadParcelableException;
-
-    .line 9
-    .line 10
-    const-string v1, "Parcel data not fully consumed, unread size: "
-
-    .line 11
-    .line 12
-    invoke-static {p0, v1}, Lug9;->j(ILjava/lang/String;)Ljava/lang/String;
-
-    .line 13
-    .line 14
-    .line 15
-    move-result-object p0
-
-    .line 16
-    invoke-direct {v0, p0}, Landroid/os/BadParcelableException;-><init>(Ljava/lang/String;)V
-
-    .line 17
-    .line 18
-    .line 19
-    throw v0
-.end method
-
-.method public static c(Landroid/os/Parcel;Landroid/os/IInterface;)V
+# virtual methods
+.method public final deserializeResponseT(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
     .locals 0
 
     .line 1
-    invoke-interface {p1}, Landroid/os/IInterface;->asBinder()Landroid/os/IBinder;
+    invoke-static {p1, p2, p3}, Lwnc;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lwnc;
 
     .line 2
     .line 3
     .line 4
-    move-result-object p1
+    move-result-object p0
 
     .line 5
-    invoke-virtual {p0, p1}, Landroid/os/Parcel;->writeStrongBinder(Landroid/os/IBinder;)V
+    return-object p0
+.end method
 
+.method public final getName()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    const-string p0, "communities.toggleCommunityCollapsedInDialogs"
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 3
+
+    .line 1
+    const v0, -0x28991c16
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 5
     .line 6
     .line 7
+    iget v0, p0, Lohd;->flags:I
+
     .line 8
+    .line 9
+    const/4 v1, 0x1
+
+    .line 10
+    iget-boolean v2, p0, Lohd;->collapsed:Z
+
+    .line 11
+    .line 12
+    invoke-static {v0, v1, v2}, Lorg/telegram/tgnet/TLObject;->setFlag(IIZ)I
+
+    .line 13
+    .line 14
+    .line 15
+    move-result v0
+
+    .line 16
+    iput v0, p0, Lohd;->flags:I
+
+    .line 17
+    .line 18
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 19
+    .line 20
+    .line 21
+    iget-object p0, p0, Lohd;->community:Lyqb;
+
+    .line 22
+    .line 23
+    invoke-virtual {p0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+
+    .line 24
+    .line 25
+    .line 26
     return-void
 .end method

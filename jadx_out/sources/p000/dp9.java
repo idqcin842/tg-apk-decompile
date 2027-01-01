@@ -1,27 +1,76 @@
 package p000;
 
-import android.graphics.Paint;
+import android.graphics.Canvas;
+import android.graphics.RecordingCanvas;
+import android.graphics.RenderEffect;
+import android.graphics.RenderNode;
+import android.graphics.Shader;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class dp9 implements InterfaceC1423pd, yz5 {
+public final class dp9 implements cz4, oj0 {
 
     /* renamed from: a */
-    public final /* synthetic */ kp9 f13334a;
+    public final RenderNode f12845a;
 
-    public /* synthetic */ dp9(kp9 kp9Var) {
-        this.f13334a = kp9Var;
-    }
+    /* renamed from: b */
+    public final t99 f12846b;
 
-    @Override // p000.yz5
     /* renamed from: c */
-    public final Paint mo5858c(float f, float f2) {
-        return this.f13334a.m22987v0(f, f2);
+    public boolean f12847c;
+
+    public dp9(t99 t99Var) {
+        RenderNode renderNode = new RenderNode("rtmpStreamGlass");
+        this.f12845a = renderNode;
+        this.f12846b = t99Var;
+        float max = Math.max(0.0f, ((((AbstractC0361gm.m8806O(9.0f) * 0.57735f) + 0.5f) / 5.0f) - 0.5f) / 0.57735f);
+        renderNode.setRenderEffect(RenderEffect.createBlurEffect(max, max, Shader.TileMode.CLAMP));
+        renderNode.setPivotX(0.0f);
+        renderNode.setPivotY(0.0f);
+        renderNode.setScaleX(5.0f);
+        renderNode.setScaleY(5.0f);
     }
 
-    @Override // p000.InterfaceC1423pd
-    /* renamed from: p */
-    public final void mo879p(DialogC1536sd dialogC1536sd, int i) {
-        this.f13334a.m14295N0();
+    /* renamed from: a */
+    public final void m5172a(int i, int i2) {
+        if (this.f12847c || i <= 0 || i2 <= 0 || !ky4.m14975f().f7054a) {
+            return;
+        }
+        int i3 = (i + 4) / 5;
+        int i4 = (i2 + 4) / 5;
+        this.f12845a.setPosition(0, 0, i3, i4);
+        this.f12847c = true;
+        RecordingCanvas beginRecording = this.f12845a.beginRecording(i3, i4);
+        try {
+            beginRecording.scale(0.2f, 0.2f);
+            this.f12846b.m27637d(beginRecording);
+        } finally {
+            this.f12845a.endRecording();
+            this.f12847c = false;
+        }
+    }
+
+    @Override // p000.oj0
+    /* renamed from: b */
+    public final nj0 mo5173b() {
+        return new cp9(this);
+    }
+
+    @Override // p000.cz4
+    /* renamed from: i */
+    public final void mo4250i(float f, float f2, float f3, float f4, Canvas canvas) {
+        canvas.save();
+        canvas.clipRect(f, f2, f3, f4);
+        if (ky4.m14975f().f7054a && canvas.isHardwareAccelerated()) {
+            canvas.drawRenderNode(this.f12845a);
+        } else {
+            canvas.drawColor(-14933463);
+        }
+        canvas.restore();
+    }
+
+    @Override // p000.oj0
+    /* renamed from: c */
+    public final void mo5174c(nj0 nj0Var) {
     }
 }

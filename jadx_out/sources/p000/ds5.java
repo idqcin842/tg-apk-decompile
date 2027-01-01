@@ -1,28 +1,37 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final /* synthetic */ class ds5 extends fo4 implements vn4 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class ds5 implements Runnable {
 
     /* renamed from: a */
-    public static final ds5 f13516a = new ds5(3, es5.class, "registerSelectForOnJoin", "registerSelectForOnJoin(Lkotlinx/coroutines/selects/SelectInstance;Ljava/lang/Object;)V", 0);
+    public final /* synthetic */ byte f13141a;
 
-    @Override // p000.vn4
-    /* renamed from: a */
-    public final Object mo3232a(Object obj, Object obj2, Object obj3) {
-        Object m6918v;
-        es5 es5Var = (es5) obj;
-        if (obj2 != null) {
-            throw new ClassCastException();
+    /* renamed from: b */
+    public final /* synthetic */ C0935j7 f13142b;
+
+    public /* synthetic */ ds5(C0935j7 c0935j7, byte b) {
+        this.f13141a = b;
+        this.f13142b = c0935j7;
+    }
+
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f13141a;
+        C0935j7 c0935j7 = this.f13142b;
+        switch (b) {
+            case 0:
+                AbstractC0361gm.m8785J3(c0935j7);
+                break;
+            case 1:
+                AbstractC0361gm.m8785J3(c0935j7);
+                break;
+            case 2:
+                AbstractC0361gm.m8785J3(c0935j7);
+                break;
+            default:
+                AbstractC0361gm.m8785J3(c0935j7);
+                break;
         }
-        int i = es5.f16234c;
-        do {
-            m6918v = es5Var.m6918v();
-            if (!(m6918v instanceof tl5)) {
-                throw null;
-            }
-        } while (es5Var.m6902K(m6918v) < 0);
-        mle.m15767b(es5Var, true, new zr5());
-        throw null;
     }
 }

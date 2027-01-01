@@ -8,95 +8,95 @@ import java.util.List;
 import java.util.ListIterator;
 import java.util.RandomAccess;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: k3 */
 /* loaded from: classes.dex */
 public class C0968k3 extends AbstractCollection implements List {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f35705a = 1;
+    public final /* synthetic */ byte f35907a = 0;
 
     /* renamed from: b */
-    public final Object f35706b;
+    public final Object f35908b;
 
     /* renamed from: c */
-    public Collection f35707c;
+    public Collection f35909c;
 
     /* renamed from: d */
-    public final Collection f35708d;
+    public final Collection f35910d;
 
     /* renamed from: e */
-    public final AbstractCollection f35709e;
+    public final AbstractCollection f35911e;
 
     /* renamed from: f */
-    public final /* synthetic */ Serializable f35710f;
+    public final /* synthetic */ Serializable f35912f;
 
     /* renamed from: h */
-    public final /* synthetic */ Serializable f35711h;
+    public final /* synthetic */ Serializable f35913h;
 
-    public C0968k3(u8d u8dVar, Object obj, List list, C0968k3 c0968k3) {
-        this.f35711h = u8dVar;
-        this.f35710f = u8dVar;
-        this.f35706b = obj;
-        this.f35707c = list;
-        this.f35709e = c0968k3;
-        this.f35708d = c0968k3 == null ? null : c0968k3.f35707c;
+    public C0968k3(xxf xxfVar, Object obj, List list, C0968k3 c0968k3) {
+        this.f35913h = xxfVar;
+        this.f35912f = xxfVar;
+        this.f35908b = obj;
+        this.f35909c = list;
+        this.f35911e = c0968k3;
+        this.f35910d = c0968k3 == null ? null : c0968k3.f35909c;
     }
 
     @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
     public final boolean add(Object obj) {
-        byte b = this.f35705a;
-        Serializable serializable = this.f35710f;
+        byte b = this.f35907a;
+        Serializable serializable = this.f35912f;
         switch (b) {
             case 0:
-                m13716i();
-                boolean isEmpty = this.f35707c.isEmpty();
-                boolean add = this.f35707c.add(obj);
+                m13973g();
+                boolean isEmpty = this.f35909c.isEmpty();
+                boolean add = this.f35909c.add(obj);
                 if (add) {
-                    ((ye7) serializable).f86921f++;
+                    ((AbstractC1705x2) serializable).f84503f++;
                     if (isEmpty) {
-                        m13715h();
+                        m13972c();
                     }
                 }
                 return add;
             case 1:
                 zzb();
-                boolean isEmpty2 = this.f35707c.isEmpty();
-                boolean add2 = this.f35707c.add(obj);
+                boolean isEmpty2 = this.f35909c.isEmpty();
+                boolean add2 = this.f35909c.add(obj);
                 if (add2) {
-                    ((u8d) serializable).f72498d++;
+                    ((xxf) serializable).f87858d++;
                     if (isEmpty2) {
-                        m13718k();
+                        m13975k();
                         return true;
                     }
                 }
                 return add2;
             default:
                 zzb();
-                boolean isEmpty3 = this.f35707c.isEmpty();
-                boolean add3 = this.f35707c.add(obj);
+                boolean isEmpty3 = this.f35909c.isEmpty();
+                boolean add3 = this.f35909c.add(obj);
                 if (!add3 || !isEmpty3) {
                     return add3;
                 }
-                m13718k();
+                m13975k();
                 return true;
         }
     }
 
     @Override // java.util.List
     public final boolean addAll(int i, Collection collection) {
-        byte b = this.f35705a;
-        Serializable serializable = this.f35711h;
+        byte b = this.f35907a;
+        Serializable serializable = this.f35913h;
         boolean z = false;
         switch (b) {
             case 0:
                 if (!collection.isEmpty()) {
                     int size = size();
-                    z = ((List) this.f35707c).addAll(i, collection);
+                    z = ((List) this.f35909c).addAll(i, collection);
                     if (z) {
-                        ((ye7) serializable).f86921f += this.f35707c.size() - size;
+                        ((AbstractC1705x2) serializable).f84503f += this.f35909c.size() - size;
                         if (size == 0) {
-                            m13715h();
+                            m13972c();
                         }
                     }
                 }
@@ -106,11 +106,11 @@ public class C0968k3 extends AbstractCollection implements List {
                     return false;
                 }
                 int size2 = size();
-                boolean addAll = ((List) this.f35707c).addAll(i, collection);
+                boolean addAll = ((List) this.f35909c).addAll(i, collection);
                 if (addAll) {
-                    ((u8d) serializable).f72498d += this.f35707c.size() - size2;
+                    ((xxf) serializable).f87858d += this.f35909c.size() - size2;
                     if (size2 == 0) {
-                        m13718k();
+                        m13975k();
                         return true;
                     }
                 }
@@ -120,11 +120,11 @@ public class C0968k3 extends AbstractCollection implements List {
                     return false;
                 }
                 int size3 = size();
-                boolean addAll2 = ((List) this.f35707c).addAll(i, collection);
+                boolean addAll2 = ((List) this.f35909c).addAll(i, collection);
                 if (addAll2) {
-                    this.f35707c.size();
+                    this.f35909c.size();
                     if (size3 == 0) {
-                        m13718k();
+                        m13975k();
                         return true;
                     }
                 }
@@ -132,33 +132,43 @@ public class C0968k3 extends AbstractCollection implements List {
         }
     }
 
+    /* renamed from: c */
+    public final void m13972c() {
+        C0968k3 c0968k3 = (C0968k3) this.f35911e;
+        if (c0968k3 != null) {
+            c0968k3.m13972c();
+        } else {
+            ((AbstractC1705x2) this.f35912f).f84502e.put(this.f35908b, this.f35909c);
+        }
+    }
+
     @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
     public final void clear() {
-        byte b = this.f35705a;
-        Serializable serializable = this.f35710f;
+        byte b = this.f35907a;
+        Serializable serializable = this.f35912f;
         switch (b) {
             case 0:
                 int size = size();
                 if (size != 0) {
-                    this.f35707c.clear();
-                    ((ye7) serializable).f86921f -= size;
-                    m13717j();
+                    this.f35909c.clear();
+                    ((AbstractC1705x2) serializable).f84503f -= size;
+                    m13974h();
                     break;
                 }
                 break;
             case 1:
                 int size2 = size();
                 if (size2 != 0) {
-                    this.f35707c.clear();
-                    ((u8d) serializable).f72498d -= size2;
-                    m13719l();
+                    this.f35909c.clear();
+                    ((xxf) serializable).f87858d -= size2;
+                    m13976l();
                     break;
                 }
                 break;
             default:
                 if (size() != 0) {
-                    this.f35707c.clear();
-                    m13719l();
+                    this.f35909c.clear();
+                    m13976l();
                     break;
                 }
                 break;
@@ -167,9 +177,9 @@ public class C0968k3 extends AbstractCollection implements List {
 
     @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
     public final boolean contains(Object obj) {
-        switch (this.f35705a) {
+        switch (this.f35907a) {
             case 0:
-                m13716i();
+                m13973g();
                 break;
             case 1:
                 zzb();
@@ -178,14 +188,14 @@ public class C0968k3 extends AbstractCollection implements List {
                 zzb();
                 break;
         }
-        return this.f35707c.contains(obj);
+        return this.f35909c.contains(obj);
     }
 
     @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
     public final boolean containsAll(Collection collection) {
-        switch (this.f35705a) {
+        switch (this.f35907a) {
             case 0:
-                m13716i();
+                m13973g();
                 break;
             case 1:
                 zzb();
@@ -194,15 +204,15 @@ public class C0968k3 extends AbstractCollection implements List {
                 zzb();
                 break;
         }
-        return this.f35707c.containsAll(collection);
+        return this.f35909c.containsAll(collection);
     }
 
     @Override // java.util.Collection, java.util.List
     public final boolean equals(Object obj) {
-        switch (this.f35705a) {
+        switch (this.f35907a) {
             case 0:
                 if (obj != this) {
-                    m13716i();
+                    m13973g();
                     break;
                 }
                 break;
@@ -219,14 +229,32 @@ public class C0968k3 extends AbstractCollection implements List {
                 }
                 break;
         }
-        return this.f35707c.equals(obj);
+        return this.f35909c.equals(obj);
+    }
+
+    /* renamed from: g */
+    public final void m13973g() {
+        Collection collection;
+        C0968k3 c0968k3 = (C0968k3) this.f35911e;
+        if (c0968k3 != null) {
+            c0968k3.m13973g();
+            if (c0968k3.f35909c != this.f35910d) {
+                C1130oh.m18613b();
+                return;
+            }
+            return;
+        }
+        if (!this.f35909c.isEmpty() || (collection = (Collection) ((AbstractC1705x2) this.f35912f).f84502e.get(this.f35908b)) == null) {
+            return;
+        }
+        this.f35909c = collection;
     }
 
     @Override // java.util.List
     public final Object get(int i) {
-        switch (this.f35705a) {
+        switch (this.f35907a) {
             case 0:
-                m13716i();
+                m13973g();
                 break;
             case 1:
                 zzb();
@@ -235,24 +263,24 @@ public class C0968k3 extends AbstractCollection implements List {
                 zzb();
                 break;
         }
-        return ((List) this.f35707c).get(i);
+        return ((List) this.f35909c).get(i);
     }
 
     /* renamed from: h */
-    public final void m13715h() {
-        C0968k3 c0968k3 = (C0968k3) this.f35709e;
+    public final void m13974h() {
+        C0968k3 c0968k3 = (C0968k3) this.f35911e;
         if (c0968k3 != null) {
-            c0968k3.m13715h();
-        } else {
-            ((ye7) this.f35710f).f86920e.put(this.f35706b, this.f35707c);
+            c0968k3.m13974h();
+        } else if (this.f35909c.isEmpty()) {
+            ((AbstractC1705x2) this.f35912f).f84502e.remove(this.f35908b);
         }
     }
 
     @Override // java.util.Collection, java.util.List
     public final int hashCode() {
-        switch (this.f35705a) {
+        switch (this.f35907a) {
             case 0:
-                m13716i();
+                m13973g();
                 break;
             case 1:
                 zzb();
@@ -261,32 +289,14 @@ public class C0968k3 extends AbstractCollection implements List {
                 zzb();
                 break;
         }
-        return this.f35707c.hashCode();
-    }
-
-    /* renamed from: i */
-    public final void m13716i() {
-        Collection collection;
-        C0968k3 c0968k3 = (C0968k3) this.f35709e;
-        if (c0968k3 != null) {
-            c0968k3.m13716i();
-            if (c0968k3.f35707c != this.f35708d) {
-                C1018lg.m14849d();
-                return;
-            }
-            return;
-        }
-        if (!this.f35707c.isEmpty() || (collection = (Collection) ((ye7) this.f35710f).f86920e.get(this.f35706b)) == null) {
-            return;
-        }
-        this.f35707c = collection;
+        return this.f35909c.hashCode();
     }
 
     @Override // java.util.List
     public final int indexOf(Object obj) {
-        switch (this.f35705a) {
+        switch (this.f35907a) {
             case 0:
-                m13716i();
+                m13973g();
                 break;
             case 1:
                 zzb();
@@ -295,14 +305,14 @@ public class C0968k3 extends AbstractCollection implements List {
                 zzb();
                 break;
         }
-        return ((List) this.f35707c).indexOf(obj);
+        return ((List) this.f35909c).indexOf(obj);
     }
 
     @Override // java.util.AbstractCollection, java.util.Collection, java.lang.Iterable, java.util.List
     public final Iterator iterator() {
-        switch (this.f35705a) {
+        switch (this.f35907a) {
             case 0:
-                m13716i();
+                m13973g();
                 return new C0080b3(this);
             case 1:
                 zzb();
@@ -313,72 +323,62 @@ public class C0968k3 extends AbstractCollection implements List {
         }
     }
 
-    /* renamed from: j */
-    public final void m13717j() {
-        C0968k3 c0968k3 = (C0968k3) this.f35709e;
-        if (c0968k3 != null) {
-            c0968k3.m13717j();
-        } else if (this.f35707c.isEmpty()) {
-            ((ye7) this.f35710f).f86920e.remove(this.f35706b);
-        }
-    }
-
     /* renamed from: k */
-    public final void m13718k() {
-        byte b = this.f35705a;
-        Object obj = this.f35706b;
-        Serializable serializable = this.f35710f;
-        AbstractCollection abstractCollection = this.f35709e;
+    public final void m13975k() {
+        byte b = this.f35907a;
+        Object obj = this.f35908b;
+        Serializable serializable = this.f35912f;
+        AbstractCollection abstractCollection = this.f35911e;
         switch (b) {
             case 1:
                 C0968k3 c0968k3 = (C0968k3) abstractCollection;
                 if (c0968k3 == null) {
-                    ((u8d) serializable).f72497c.put(obj, this.f35707c);
+                    ((xxf) serializable).f87857c.put(obj, this.f35909c);
                     break;
                 } else {
-                    c0968k3.m13718k();
+                    c0968k3.m13975k();
                     break;
                 }
             default:
                 C0968k3 c0968k32 = (C0968k3) abstractCollection;
                 if (c0968k32 == null) {
-                    ((yhf) serializable).f87278c.put(obj, this.f35707c);
+                    ((z6i) serializable).f92581c.put(obj, this.f35909c);
                     break;
                 } else {
-                    c0968k32.m13718k();
+                    c0968k32.m13975k();
                     break;
                 }
         }
     }
 
     /* renamed from: l */
-    public final void m13719l() {
-        byte b = this.f35705a;
-        Object obj = this.f35706b;
-        Serializable serializable = this.f35710f;
-        AbstractCollection abstractCollection = this.f35709e;
+    public final void m13976l() {
+        byte b = this.f35907a;
+        Object obj = this.f35908b;
+        Serializable serializable = this.f35912f;
+        AbstractCollection abstractCollection = this.f35911e;
         switch (b) {
             case 1:
                 C0968k3 c0968k3 = (C0968k3) abstractCollection;
                 if (c0968k3 == null) {
-                    if (this.f35707c.isEmpty()) {
-                        ((u8d) serializable).f72497c.remove(obj);
+                    if (this.f35909c.isEmpty()) {
+                        ((xxf) serializable).f87857c.remove(obj);
                         break;
                     }
                 } else {
-                    c0968k3.m13719l();
+                    c0968k3.m13976l();
                     break;
                 }
                 break;
             default:
                 C0968k3 c0968k32 = (C0968k3) abstractCollection;
                 if (c0968k32 == null) {
-                    if (this.f35707c.isEmpty()) {
-                        ((yhf) serializable).f87278c.remove(obj);
+                    if (this.f35909c.isEmpty()) {
+                        ((z6i) serializable).f92581c.remove(obj);
                         break;
                     }
                 } else {
-                    c0968k32.m13719l();
+                    c0968k32.m13976l();
                     break;
                 }
                 break;
@@ -387,9 +387,9 @@ public class C0968k3 extends AbstractCollection implements List {
 
     @Override // java.util.List
     public final int lastIndexOf(Object obj) {
-        switch (this.f35705a) {
+        switch (this.f35907a) {
             case 0:
-                m13716i();
+                m13973g();
                 break;
             case 1:
                 zzb();
@@ -398,64 +398,64 @@ public class C0968k3 extends AbstractCollection implements List {
                 zzb();
                 break;
         }
-        return ((List) this.f35707c).lastIndexOf(obj);
+        return ((List) this.f35909c).lastIndexOf(obj);
     }
 
     @Override // java.util.List
     public final ListIterator listIterator() {
-        switch (this.f35705a) {
+        switch (this.f35907a) {
             case 0:
-                m13716i();
+                m13973g();
                 return new C0931j3(this);
             case 1:
                 zzb();
-                return new v7d(this);
+                return new ywf(this);
             default:
                 zzb();
-                return new kff(this);
+                return new l4i(this);
         }
     }
 
     @Override // java.util.List
     public final Object remove(int i) {
-        byte b = this.f35705a;
-        Serializable serializable = this.f35711h;
+        byte b = this.f35907a;
+        Serializable serializable = this.f35913h;
         switch (b) {
             case 0:
-                m13716i();
-                Object remove = ((List) this.f35707c).remove(i);
-                ye7 ye7Var = (ye7) serializable;
-                ye7Var.f86921f--;
-                m13717j();
+                m13973g();
+                Object remove = ((List) this.f35909c).remove(i);
+                AbstractC1705x2 abstractC1705x2 = (AbstractC1705x2) serializable;
+                abstractC1705x2.f84503f--;
+                m13974h();
                 return remove;
             case 1:
                 zzb();
-                Object remove2 = ((List) this.f35707c).remove(i);
-                u8d u8dVar = (u8d) serializable;
-                u8dVar.f72498d--;
-                m13719l();
+                Object remove2 = ((List) this.f35909c).remove(i);
+                xxf xxfVar = (xxf) serializable;
+                xxfVar.f87858d--;
+                m13976l();
                 return remove2;
             default:
                 zzb();
-                Object remove3 = ((List) this.f35707c).remove(i);
-                m13719l();
+                Object remove3 = ((List) this.f35909c).remove(i);
+                m13976l();
                 return remove3;
         }
     }
 
     @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
     public final boolean removeAll(Collection collection) {
-        byte b = this.f35705a;
-        Serializable serializable = this.f35710f;
+        byte b = this.f35907a;
+        Serializable serializable = this.f35912f;
         boolean z = false;
         switch (b) {
             case 0:
                 if (!collection.isEmpty()) {
                     int size = size();
-                    z = this.f35707c.removeAll(collection);
+                    z = this.f35909c.removeAll(collection);
                     if (z) {
-                        ((ye7) serializable).f86921f += this.f35707c.size() - size;
-                        m13717j();
+                        ((AbstractC1705x2) serializable).f84503f += this.f35909c.size() - size;
+                        m13974h();
                         break;
                     }
                 }
@@ -463,10 +463,10 @@ public class C0968k3 extends AbstractCollection implements List {
             case 1:
                 if (!collection.isEmpty()) {
                     int size2 = size();
-                    z = this.f35707c.removeAll(collection);
+                    z = this.f35909c.removeAll(collection);
                     if (z) {
-                        ((u8d) serializable).f72498d += this.f35707c.size() - size2;
-                        m13719l();
+                        ((xxf) serializable).f87858d += this.f35909c.size() - size2;
+                        m13976l();
                         break;
                     }
                 }
@@ -474,10 +474,10 @@ public class C0968k3 extends AbstractCollection implements List {
             default:
                 if (!collection.isEmpty()) {
                     size();
-                    z = this.f35707c.removeAll(collection);
+                    z = this.f35909c.removeAll(collection);
                     if (z) {
-                        this.f35707c.size();
-                        m13719l();
+                        this.f35909c.size();
+                        m13976l();
                         break;
                     }
                 }
@@ -488,34 +488,34 @@ public class C0968k3 extends AbstractCollection implements List {
 
     @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
     public final boolean retainAll(Collection collection) {
-        byte b = this.f35705a;
-        Serializable serializable = this.f35710f;
+        byte b = this.f35907a;
+        Serializable serializable = this.f35912f;
         switch (b) {
             case 0:
                 collection.getClass();
                 int size = size();
-                boolean retainAll = this.f35707c.retainAll(collection);
+                boolean retainAll = this.f35909c.retainAll(collection);
                 if (retainAll) {
-                    ((ye7) serializable).f86921f += this.f35707c.size() - size;
-                    m13717j();
+                    ((AbstractC1705x2) serializable).f84503f += this.f35909c.size() - size;
+                    m13974h();
                 }
                 return retainAll;
             case 1:
                 collection.getClass();
                 int size2 = size();
-                boolean retainAll2 = this.f35707c.retainAll(collection);
+                boolean retainAll2 = this.f35909c.retainAll(collection);
                 if (retainAll2) {
-                    ((u8d) serializable).f72498d += this.f35707c.size() - size2;
-                    m13719l();
+                    ((xxf) serializable).f87858d += this.f35909c.size() - size2;
+                    m13976l();
                 }
                 return retainAll2;
             default:
                 collection.getClass();
                 size();
-                boolean retainAll3 = this.f35707c.retainAll(collection);
+                boolean retainAll3 = this.f35909c.retainAll(collection);
                 if (retainAll3) {
-                    this.f35707c.size();
-                    m13719l();
+                    this.f35909c.size();
+                    m13976l();
                 }
                 return retainAll3;
         }
@@ -523,9 +523,9 @@ public class C0968k3 extends AbstractCollection implements List {
 
     @Override // java.util.List
     public final Object set(int i, Object obj) {
-        switch (this.f35705a) {
+        switch (this.f35907a) {
             case 0:
-                m13716i();
+                m13973g();
                 break;
             case 1:
                 zzb();
@@ -534,14 +534,14 @@ public class C0968k3 extends AbstractCollection implements List {
                 zzb();
                 break;
         }
-        return ((List) this.f35707c).set(i, obj);
+        return ((List) this.f35909c).set(i, obj);
     }
 
     @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
     public final int size() {
-        switch (this.f35705a) {
+        switch (this.f35907a) {
             case 0:
-                m13716i();
+                m13973g();
                 break;
             case 1:
                 zzb();
@@ -550,51 +550,51 @@ public class C0968k3 extends AbstractCollection implements List {
                 zzb();
                 break;
         }
-        return this.f35707c.size();
+        return this.f35909c.size();
     }
 
     @Override // java.util.List
     public final List subList(int i, int i2) {
-        byte b = this.f35705a;
-        Serializable serializable = this.f35711h;
-        Object obj = this.f35706b;
-        AbstractCollection abstractCollection = this.f35709e;
+        byte b = this.f35907a;
+        Serializable serializable = this.f35913h;
+        Object obj = this.f35908b;
+        AbstractCollection abstractCollection = this.f35911e;
         switch (b) {
             case 0:
-                m13716i();
-                ye7 ye7Var = (ye7) serializable;
-                List subList = ((List) this.f35707c).subList(i, i2);
+                m13973g();
+                AbstractC1705x2 abstractC1705x2 = (AbstractC1705x2) serializable;
+                List subList = ((List) this.f35909c).subList(i, i2);
                 C0968k3 c0968k3 = (C0968k3) abstractCollection;
                 if (c0968k3 != null) {
                     this = c0968k3;
                 }
-                return subList instanceof RandomAccess ? new C0342g3(ye7Var, obj, subList, this) : new C0968k3(ye7Var, obj, subList, this);
+                return subList instanceof RandomAccess ? new C0342g3(abstractC1705x2, obj, subList, this) : new C0968k3(abstractC1705x2, obj, subList, this);
             case 1:
                 zzb();
-                u8d u8dVar = (u8d) serializable;
-                List subList2 = ((List) this.f35707c).subList(i, i2);
+                xxf xxfVar = (xxf) serializable;
+                List subList2 = ((List) this.f35909c).subList(i, i2);
                 C0968k3 c0968k32 = (C0968k3) abstractCollection;
                 if (c0968k32 != null) {
                     this = c0968k32;
                 }
-                return subList2 instanceof RandomAccess ? new y6d(u8dVar, obj, subList2, this) : new C0968k3(u8dVar, obj, subList2, this);
+                return subList2 instanceof RandomAccess ? new bwf(xxfVar, obj, subList2, this) : new C0968k3(xxfVar, obj, subList2, this);
             default:
                 zzb();
-                List subList3 = ((List) this.f35707c).subList(i, i2);
+                List subList3 = ((List) this.f35909c).subList(i, i2);
                 C0968k3 c0968k33 = (C0968k3) abstractCollection;
                 if (c0968k33 != null) {
                     this = c0968k33;
                 }
-                yhf yhfVar = (yhf) serializable;
-                return subList3 instanceof RandomAccess ? new hbf(yhfVar, obj, subList3, this) : new C0968k3(yhfVar, obj, subList3, this);
+                z6i z6iVar = (z6i) serializable;
+                return subList3 instanceof RandomAccess ? new i0i(z6iVar, obj, subList3, this) : new C0968k3(z6iVar, obj, subList3, this);
         }
     }
 
     @Override // java.util.AbstractCollection
     public final String toString() {
-        switch (this.f35705a) {
+        switch (this.f35907a) {
             case 0:
-                m13716i();
+                m13973g();
                 break;
             case 1:
                 zzb();
@@ -603,29 +603,29 @@ public class C0968k3 extends AbstractCollection implements List {
                 zzb();
                 break;
         }
-        return this.f35707c.toString();
+        return this.f35909c.toString();
     }
 
     public final void zzb() {
         Collection collection;
         Collection collection2;
-        byte b = this.f35705a;
-        Object obj = this.f35706b;
-        Serializable serializable = this.f35710f;
-        Collection collection3 = this.f35708d;
-        AbstractCollection abstractCollection = this.f35709e;
+        byte b = this.f35907a;
+        Object obj = this.f35908b;
+        Serializable serializable = this.f35912f;
+        Collection collection3 = this.f35910d;
+        AbstractCollection abstractCollection = this.f35911e;
         switch (b) {
             case 1:
                 C0968k3 c0968k3 = (C0968k3) abstractCollection;
                 if (c0968k3 == null) {
-                    if (this.f35707c.isEmpty() && (collection = (Collection) ((u8d) serializable).f72497c.get(obj)) != null) {
-                        this.f35707c = collection;
+                    if (this.f35909c.isEmpty() && (collection = (Collection) ((xxf) serializable).f87857c.get(obj)) != null) {
+                        this.f35909c = collection;
                         break;
                     }
                 } else {
                     c0968k3.zzb();
-                    if (c0968k3.f35707c != collection3) {
-                        C1018lg.m14849d();
+                    if (c0968k3.f35909c != collection3) {
+                        C1130oh.m18613b();
                         break;
                     }
                 }
@@ -633,14 +633,14 @@ public class C0968k3 extends AbstractCollection implements List {
             default:
                 C0968k3 c0968k32 = (C0968k3) abstractCollection;
                 if (c0968k32 == null) {
-                    if (this.f35707c.isEmpty() && (collection2 = (Collection) ((yhf) serializable).f87278c.get(obj)) != null) {
-                        this.f35707c = collection2;
+                    if (this.f35909c.isEmpty() && (collection2 = (Collection) ((z6i) serializable).f92581c.get(obj)) != null) {
+                        this.f35909c = collection2;
                         break;
                     }
                 } else {
                     c0968k32.zzb();
-                    if (c0968k32.f35707c != collection3) {
-                        C1018lg.m14849d();
+                    if (c0968k32.f35909c != collection3) {
+                        C1130oh.m18613b();
                         break;
                     }
                 }
@@ -648,67 +648,67 @@ public class C0968k3 extends AbstractCollection implements List {
         }
     }
 
-    public C0968k3(yhf yhfVar, Object obj, List list, C0968k3 c0968k3) {
-        this.f35711h = yhfVar;
-        this.f35710f = yhfVar;
-        this.f35706b = obj;
-        this.f35707c = list;
-        this.f35709e = c0968k3;
-        this.f35708d = c0968k3 == null ? null : c0968k3.f35707c;
+    public C0968k3(z6i z6iVar, Object obj, List list, C0968k3 c0968k3) {
+        this.f35913h = z6iVar;
+        this.f35912f = z6iVar;
+        this.f35908b = obj;
+        this.f35909c = list;
+        this.f35911e = c0968k3;
+        this.f35910d = c0968k3 == null ? null : c0968k3.f35909c;
     }
 
-    public C0968k3(ye7 ye7Var, Object obj, List list, C0968k3 c0968k3) {
-        this.f35711h = ye7Var;
-        this.f35710f = ye7Var;
-        this.f35706b = obj;
-        this.f35707c = list;
-        this.f35709e = c0968k3;
-        this.f35708d = c0968k3 == null ? null : c0968k3.f35707c;
+    public C0968k3(AbstractC1705x2 abstractC1705x2, Object obj, List list, C0968k3 c0968k3) {
+        this.f35913h = abstractC1705x2;
+        this.f35912f = abstractC1705x2;
+        this.f35908b = obj;
+        this.f35909c = list;
+        this.f35911e = c0968k3;
+        this.f35910d = c0968k3 == null ? null : c0968k3.f35909c;
     }
 
     @Override // java.util.List
     public final ListIterator listIterator(int i) {
-        switch (this.f35705a) {
+        switch (this.f35907a) {
             case 0:
-                m13716i();
+                m13973g();
                 return new C0931j3(this, i);
             case 1:
                 zzb();
-                return new v7d(this, i);
+                return new ywf(this, i);
             default:
                 zzb();
-                return new kff(this, i);
+                return new l4i(this, i);
         }
     }
 
     @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
     public final boolean remove(Object obj) {
-        byte b = this.f35705a;
-        Serializable serializable = this.f35710f;
+        byte b = this.f35907a;
+        Serializable serializable = this.f35912f;
         switch (b) {
             case 0:
-                m13716i();
-                boolean remove = this.f35707c.remove(obj);
+                m13973g();
+                boolean remove = this.f35909c.remove(obj);
                 if (remove) {
-                    ye7 ye7Var = (ye7) serializable;
-                    ye7Var.f86921f--;
-                    m13717j();
+                    AbstractC1705x2 abstractC1705x2 = (AbstractC1705x2) serializable;
+                    abstractC1705x2.f84503f--;
+                    m13974h();
                 }
                 return remove;
             case 1:
                 zzb();
-                boolean remove2 = this.f35707c.remove(obj);
+                boolean remove2 = this.f35909c.remove(obj);
                 if (remove2) {
-                    u8d u8dVar = (u8d) serializable;
-                    u8dVar.f72498d--;
-                    m13719l();
+                    xxf xxfVar = (xxf) serializable;
+                    xxfVar.f87858d--;
+                    m13976l();
                 }
                 return remove2;
             default:
                 zzb();
-                boolean remove3 = this.f35707c.remove(obj);
+                boolean remove3 = this.f35909c.remove(obj);
                 if (remove3) {
-                    m13719l();
+                    m13976l();
                 }
                 return remove3;
         }
@@ -716,35 +716,35 @@ public class C0968k3 extends AbstractCollection implements List {
 
     @Override // java.util.List
     public final void add(int i, Object obj) {
-        byte b = this.f35705a;
-        Serializable serializable = this.f35711h;
+        byte b = this.f35907a;
+        Serializable serializable = this.f35913h;
         switch (b) {
             case 0:
-                m13716i();
-                boolean isEmpty = this.f35707c.isEmpty();
-                ((List) this.f35707c).add(i, obj);
-                ((ye7) serializable).f86921f++;
+                m13973g();
+                boolean isEmpty = this.f35909c.isEmpty();
+                ((List) this.f35909c).add(i, obj);
+                ((AbstractC1705x2) serializable).f84503f++;
                 if (isEmpty) {
-                    m13715h();
+                    m13972c();
                     break;
                 }
                 break;
             case 1:
                 zzb();
-                boolean isEmpty2 = this.f35707c.isEmpty();
-                ((List) this.f35707c).add(i, obj);
-                ((u8d) serializable).f72498d++;
+                boolean isEmpty2 = this.f35909c.isEmpty();
+                ((List) this.f35909c).add(i, obj);
+                ((xxf) serializable).f87858d++;
                 if (isEmpty2) {
-                    m13718k();
+                    m13975k();
                     break;
                 }
                 break;
             default:
                 zzb();
-                boolean isEmpty3 = this.f35707c.isEmpty();
-                ((List) this.f35707c).add(i, obj);
+                boolean isEmpty3 = this.f35909c.isEmpty();
+                ((List) this.f35909c).add(i, obj);
                 if (isEmpty3) {
-                    m13718k();
+                    m13975k();
                     break;
                 }
                 break;
@@ -753,18 +753,18 @@ public class C0968k3 extends AbstractCollection implements List {
 
     @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
     public final boolean addAll(Collection collection) {
-        byte b = this.f35705a;
-        Serializable serializable = this.f35710f;
+        byte b = this.f35907a;
+        Serializable serializable = this.f35912f;
         boolean z = false;
         switch (b) {
             case 0:
                 if (!collection.isEmpty()) {
                     int size = size();
-                    z = this.f35707c.addAll(collection);
+                    z = this.f35909c.addAll(collection);
                     if (z) {
-                        ((ye7) serializable).f86921f += this.f35707c.size() - size;
+                        ((AbstractC1705x2) serializable).f84503f += this.f35909c.size() - size;
                         if (size == 0) {
-                            m13715h();
+                            m13972c();
                         }
                     }
                 }
@@ -774,11 +774,11 @@ public class C0968k3 extends AbstractCollection implements List {
                     return false;
                 }
                 int size2 = size();
-                boolean addAll = this.f35707c.addAll(collection);
+                boolean addAll = this.f35909c.addAll(collection);
                 if (addAll) {
-                    ((u8d) serializable).f72498d += this.f35707c.size() - size2;
+                    ((xxf) serializable).f87858d += this.f35909c.size() - size2;
                     if (size2 == 0) {
-                        m13718k();
+                        m13975k();
                         return true;
                     }
                 }
@@ -788,11 +788,11 @@ public class C0968k3 extends AbstractCollection implements List {
                     return false;
                 }
                 int size3 = size();
-                boolean addAll2 = this.f35707c.addAll(collection);
+                boolean addAll2 = this.f35909c.addAll(collection);
                 if (addAll2) {
-                    this.f35707c.size();
+                    this.f35909c.size();
                     if (size3 == 0) {
-                        m13718k();
+                        m13975k();
                         return true;
                     }
                 }

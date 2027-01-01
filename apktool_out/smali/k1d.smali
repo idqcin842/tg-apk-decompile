@@ -1,54 +1,61 @@
-.class public abstract Lk1d;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final Lk1d;
+.super Lh1d;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# static fields
-.field public static final a:Llo;
-
-
-# direct methods
-.method static constructor <clinit>()V
-    .locals 4
+# virtual methods
+.method public final getName()Ljava/lang/String;
+    .locals 0
 
     .line 1
-    new-instance v0, Ljo;
+    const-string p0, "messages.messagesNotModified"
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    return-object p0
+.end method
 
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 0
+
+    .line 1
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
+    .line 2
+    .line 3
     .line 4
+    move-result p1
+
+    .line 5
+    iput p1, p0, Lh1d;->count:I
+
+    .line 6
+    .line 7
+    return-void
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 1
+
+    .line 1
+    const v0, 0x74535f21
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
     .line 5
     .line 6
-    new-instance v1, Lzn5;
-
     .line 7
-    .line 8
-    const/4 v2, 0x1
+    iget p0, p0, Lh1d;->count:I
 
+    .line 8
     .line 9
-    invoke-direct {v1, v2}, Lzn5;-><init>(B)V
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
 
     .line 10
     .line 11
     .line 12
-    new-instance v2, Llo;
-
-    .line 13
-    .line 14
-    const-string v3, "Fpnv.API"
-
-    .line 15
-    .line 16
-    invoke-direct {v2, v3, v1, v0}, Llo;-><init>(Ljava/lang/String;Lzn5;Ljo;)V
-
-    .line 17
-    .line 18
-    .line 19
-    sput-object v2, Lk1d;->a:Llo;
-
-    .line 20
-    .line 21
     return-void
 .end method

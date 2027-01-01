@@ -1,16 +1,16 @@
 .class public final Landroidx/media3/decoder/SimpleDecoderOutputBuffer;
-.super Lk53;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lp53;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final a:Lnt3;
+.field public final a:Ljr3;
 
 .field public b:Ljava/nio/ByteBuffer;
 
 
 # direct methods
-.method public constructor <init>(Lnt3;)V
+.method public constructor <init>(Ljr3;)V
     .locals 0
 
     .line 1
@@ -19,7 +19,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Landroidx/media3/decoder/SimpleDecoderOutputBuffer;->a:Lnt3;
+    iput-object p1, p0, Landroidx/media3/decoder/SimpleDecoderOutputBuffer;->a:Ljr3;
 
     .line 5
     .line 6
@@ -32,7 +32,7 @@
     .locals 0
 
     .line 1
-    invoke-super {p0}, Lk53;->clear()V
+    invoke-super {p0}, Lp53;->clear()V
 
     .line 2
     .line 3
@@ -58,11 +58,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Landroidx/media3/decoder/SimpleDecoderOutputBuffer;->a:Lnt3;
+    iget-object v0, p0, Landroidx/media3/decoder/SimpleDecoderOutputBuffer;->a:Ljr3;
 
     .line 2
     .line 3
-    invoke-virtual {v0, p0}, Lnt3;->b(Lk53;)V
+    invoke-virtual {v0, p0}, Ljr3;->a(Lp53;)V
 
     .line 4
     .line 5

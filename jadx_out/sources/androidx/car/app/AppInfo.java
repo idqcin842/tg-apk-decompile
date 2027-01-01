@@ -4,12 +4,12 @@ import android.content.Context;
 import android.content.pm.PackageManager;
 import android.os.Bundle;
 import org.telegram.messenger.web.R;
-import p000.ix5;
-import p000.k91;
-import p000.ug9;
+import p000.kp5;
+import p000.lbb;
+import p000.x91;
 import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class AppInfo {
     public static final String MIN_API_LEVEL_METADATA_KEY = "androidx.car.app.minCarApiLevel";
@@ -25,13 +25,13 @@ public final class AppInfo {
 
     public static AppInfo create(Context context) {
         int retrieveMinCarAppApiLevel = retrieveMinCarAppApiLevel(context);
-        if (retrieveMinCarAppApiLevel >= 1 && retrieveMinCarAppApiLevel <= k91.m13817b()) {
-            return new AppInfo(retrieveMinCarAppApiLevel, k91.m13817b(), context.getResources().getString(R.string.car_app_library_version));
+        if (retrieveMinCarAppApiLevel >= 1 && retrieveMinCarAppApiLevel <= x91.m31695b()) {
+            return new AppInfo(retrieveMinCarAppApiLevel, x91.m31695b(), context.getResources().getString(R.string.car_app_library_version));
         }
-        StringBuilder m26552l = ug9.m26552l(retrieveMinCarAppApiLevel, "Min API level (androidx.car.app.minCarApiLevel=", ") is out of range (1-");
-        m26552l.append(k91.m13817b());
-        m26552l.append(")");
-        throw new IllegalArgumentException(m26552l.toString());
+        StringBuilder m15367l = lbb.m15367l(retrieveMinCarAppApiLevel, "Min API level (androidx.car.app.minCarApiLevel=", ") is out of range (1-");
+        m15367l.append(x91.m31695b());
+        m15367l.append(")");
+        throw new IllegalArgumentException(m15367l.toString());
     }
 
     public static int retrieveMinCarAppApiLevel(Context context) {
@@ -43,7 +43,7 @@ public final class AppInfo {
             }
             throw new IllegalArgumentException("Min API level not declared in manifest (androidx.car.app.minCarApiLevel)");
         } catch (PackageManager.NameNotFoundException unused) {
-            ix5.m12226k("Unable to read min API level from manifest");
+            kp5.m14729j("Unable to read min API level from manifest");
             return 0;
         }
     }

@@ -1,35 +1,45 @@
 package p000;
 
-import android.animation.Animator;
-import android.animation.AnimatorListenerAdapter;
+import org.telegram.p006ui.Components.C1258s;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class sp5 extends AnimatorListenerAdapter {
+public final /* synthetic */ class sp5 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f67289a;
+    public final /* synthetic */ byte f70214a;
 
     /* renamed from: b */
-    public final /* synthetic */ tp5 f67290b;
+    public final /* synthetic */ C1258s f70215b;
 
-    public /* synthetic */ sp5(tp5 tp5Var, byte b) {
-        this.f67289a = b;
-        this.f67290b = tp5Var;
+    /* renamed from: c */
+    public final /* synthetic */ int f70216c;
+
+    public /* synthetic */ sp5(C1258s c1258s, int i, byte b) {
+        this.f70214a = b;
+        this.f70215b = c1258s;
+        this.f70216c = i;
     }
 
-    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
-    public final void onAnimationEnd(Animator animator) {
-        byte b = this.f67289a;
-        tp5 tp5Var = this.f67290b;
+    @Override // java.lang.Runnable
+    public final void run() {
+        cq5 cq5Var;
+        byte b = this.f70214a;
+        int i = this.f70216c;
+        C1258s c1258s = this.f70215b;
         switch (b) {
             case 0:
-                tp5Var.f71070e.f73940T1 = null;
-                tp5Var.requestLayout();
+                if (i == c1258s.f54161K1 && (cq5Var = c1258s.f27777a) != null) {
+                    ((ji1) cq5Var).f34237b.f60286Md.m11910a(false, true);
+                    break;
+                }
                 break;
             default:
-                tp5Var.f71070e.f73940T1 = null;
-                tp5Var.f71066a = false;
+                if (i == c1258s.f54161K1) {
+                    c1258s.m20305v();
+                    c1258s.setVisibility(4);
+                    break;
+                }
                 break;
         }
     }

@@ -1,74 +1,64 @@
 package p000;
 
-import android.text.InputFilter;
-import android.text.Selection;
-import android.text.Spannable;
-import android.widget.TextView;
-import java.lang.ref.WeakReference;
+import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class us3 extends ls3 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class us3 implements Runnable {
 
     /* renamed from: a */
-    public final WeakReference f74192a;
+    public final /* synthetic */ int f76411a;
 
     /* renamed from: b */
-    public final WeakReference f74193b;
+    public final /* synthetic */ int f76412b;
 
-    public us3(TextView textView, vs3 vs3Var) {
-        this.f74192a = new WeakReference(textView);
-        this.f74193b = new WeakReference(vs3Var);
+    /* renamed from: c */
+    public final /* synthetic */ xs3 f76413c;
+
+    public us3(xs3 xs3Var, int i, int i2) {
+        this.f76413c = xs3Var;
+        this.f76411a = i;
+        this.f76412b = i2;
     }
 
-    @Override // p000.ls3
-    /* renamed from: a */
-    public final void mo13548a() {
-        InputFilter[] filters;
-        int length;
-        TextView textView = (TextView) this.f74192a.get();
-        InputFilter inputFilter = (InputFilter) this.f74193b.get();
-        if (inputFilter == null || textView == null || (filters = textView.getFilters()) == null) {
-            return;
-        }
-        for (InputFilter inputFilter2 : filters) {
-            if (inputFilter2 == inputFilter) {
-                if (textView.isAttachedToWindow()) {
-                    CharSequence text = textView.getText();
-                    os3 m21142a = os3.m21142a();
-                    if (text == null) {
-                        length = 0;
-                    } else {
-                        m21142a.getClass();
-                        length = text.length();
-                    }
-                    CharSequence m21146e = m21142a.m21146e(0, length, text);
-                    if (text != m21146e) {
-                        int selectionStart = Selection.getSelectionStart(m21146e);
-                        int selectionEnd = Selection.getSelectionEnd(m21146e);
-                        textView.setText(m21146e);
-                        if (m21146e instanceof Spannable) {
-                            Spannable spannable = (Spannable) m21146e;
-                            if (selectionStart < 0) {
-                                if (selectionEnd >= 0) {
-                                    Selection.setSelection(spannable, selectionEnd);
-                                    return;
-                                }
-                                return;
-                            } else if (selectionEnd >= 0) {
-                                Selection.setSelection(spannable, selectionStart, selectionEnd);
-                                return;
-                            } else {
-                                Selection.setSelection(spannable, selectionStart);
-                                return;
-                            }
-                        }
-                        return;
-                    }
-                    return;
+    @Override // java.lang.Runnable
+    public final void run() {
+        g92 g92Var;
+        pr1 pr1Var;
+        xs3 xs3Var = this.f76413c;
+        un1 un1Var = xs3Var.f87343L;
+        if (xs3Var.f87354n) {
+            int i = 0;
+            while (true) {
+                if (i >= un1Var.getChildCount()) {
+                    g92Var = null;
+                    break;
                 }
+                View childAt = un1Var.getChildAt(i);
+                if (childAt instanceof g92) {
+                    g92Var = (g92) childAt;
+                    String m9898d2 = g92Var.getMessageObject().m9898d2();
+                    if (m9898d2 == null) {
+                        m9898d2 = g92Var.getMessageObject().f25345k.message;
+                    }
+                    if (g92Var.getPhotoImage().m18877D() && m9898d2 != null && g92Var.getMessageObject().m9922j1() == this.f76411a) {
+                        break;
+                    }
+                }
+                i++;
+            }
+            if (g92Var == null || (pr1Var = xs3Var.f87347a) == null) {
                 return;
             }
+            pr1Var.m23957tb(g92Var);
+            String m9898d22 = g92Var.getMessageObject().m9898d2();
+            if (!ku3.m14853a(m9898d22) && !"🍑".equals(m9898d22) && !"⚰".equals(m9898d22) && !g92Var.getMessageObject().m9919i4() && !g92Var.getMessageObject().m9843Q2()) {
+                try {
+                    g92Var.performHapticFeedback(3);
+                } catch (Exception unused) {
+                }
+            }
+            xs3Var.m32299n(g92Var, this.f76412b, false, true);
         }
     }
 }

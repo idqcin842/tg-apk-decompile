@@ -1,189 +1,173 @@
 package p000;
 
 import android.content.Context;
-import android.os.SystemClock;
-import android.view.MotionEvent;
-import android.view.ScaleGestureDetector;
-import android.view.VelocityTracker;
-import android.view.ViewConfiguration;
+import android.graphics.Bitmap;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.graphics.Path;
+import android.graphics.RectF;
+import android.view.View;
+import org.telegram.p006ui.BubbleActivity;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class gz2 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class gz2 extends View {
 
     /* renamed from: a */
-    public final ScaleGestureDetector f25402a;
+    public final Paint f24376a;
 
     /* renamed from: b */
-    public uz2 f25403b;
+    private final Path f24377b;
 
     /* renamed from: c */
-    public float f25404c;
+    public final RectF f24378c;
 
     /* renamed from: d */
-    public float f25405d;
+    public final /* synthetic */ hz2 f24379d;
 
-    /* renamed from: f */
-    public final float f25407f;
-
-    /* renamed from: g */
-    public VelocityTracker f25408g;
-
-    /* renamed from: h */
-    public boolean f25409h;
-
-    /* renamed from: k */
-    public long f25412k;
-
-    /* renamed from: l */
-    public boolean f25413l;
-
-    /* renamed from: e */
-    public final float f25406e = AbstractC1097nl.m16645M(1.0f);
-
-    /* renamed from: i */
-    public int f25410i = -1;
-
-    /* renamed from: j */
-    public int f25411j = 0;
-
-    public gz2(Context context) {
-        this.f25407f = ViewConfiguration.get(context).getScaledMinimumFlingVelocity();
-        this.f25402a = new ScaleGestureDetector(context, new fz2(this, (byte) 0));
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public gz2(hz2 hz2Var, Context context) {
+        super(context);
+        this.f24379d = hz2Var;
+        this.f24376a = new Paint(1);
+        this.f24377b = new Path();
+        this.f24378c = new RectF();
     }
 
-    /* renamed from: a */
-    public final void m9951a(MotionEvent motionEvent) {
-        float x;
-        float y;
-        float x2;
-        float y2;
-        float x3;
-        float y3;
-        tz2 tz2Var;
-        this.f25402a.onTouchEvent(motionEvent);
-        int action = motionEvent.getAction() & zk7.f90703d4;
-        if (action == 0) {
-            this.f25410i = motionEvent.getPointerId(0);
-            this.f25412k = SystemClock.elapsedRealtime();
-        } else if (action == 1 || action == 3) {
-            if (!this.f25409h && SystemClock.elapsedRealtime() - this.f25412k < 800 && (tz2Var = this.f25403b.f74760N) != null) {
-                tz2Var.mo1109P();
-            }
-            this.f25410i = -1;
-        } else if (action == 6) {
-            int action2 = (motionEvent.getAction() & 65280) >> 8;
-            if (motionEvent.getPointerId(action2) == this.f25410i) {
-                int i = action2 == 0 ? 1 : 0;
-                this.f25410i = motionEvent.getPointerId(i);
-                this.f25404c = motionEvent.getX(i);
-                this.f25405d = motionEvent.getY(i);
-            }
-        }
-        int i2 = this.f25410i;
-        if (i2 == -1) {
-            i2 = 0;
-        }
-        this.f25411j = motionEvent.findPointerIndex(i2);
-        int action3 = motionEvent.getAction();
-        if (action3 != 0) {
-            if (action3 == 1) {
-                if (this.f25409h) {
-                    if (this.f25408g != null) {
-                        try {
-                            x3 = motionEvent.getX(this.f25411j);
-                        } catch (Exception unused) {
-                            x3 = motionEvent.getX();
-                        }
-                        this.f25404c = x3;
-                        try {
-                            y3 = motionEvent.getY(this.f25411j);
-                        } catch (Exception unused2) {
-                            y3 = motionEvent.getY();
-                        }
-                        this.f25405d = y3;
-                        this.f25408g.addMovement(motionEvent);
-                        this.f25408g.computeCurrentVelocity(1000);
-                        if (Math.max(Math.abs(this.f25408g.getXVelocity()), Math.abs(this.f25408g.getYVelocity())) >= this.f25407f) {
-                            this.f25403b.getClass();
-                        }
-                    }
-                    this.f25409h = false;
-                }
-                VelocityTracker velocityTracker = this.f25408g;
-                if (velocityTracker != null) {
-                    velocityTracker.recycle();
-                    this.f25408g = null;
-                }
-                this.f25413l = false;
-                return;
-            }
-            if (action3 != 2) {
-                if (action3 == 3) {
-                    VelocityTracker velocityTracker2 = this.f25408g;
-                    if (velocityTracker2 != null) {
-                        velocityTracker2.recycle();
-                        this.f25408g = null;
-                    }
-                    this.f25413l = false;
-                    this.f25409h = false;
-                    return;
-                }
-                return;
-            }
-        }
-        if (!this.f25413l) {
-            VelocityTracker obtain = VelocityTracker.obtain();
-            this.f25408g = obtain;
-            if (obtain != null) {
-                obtain.addMovement(motionEvent);
-            }
-            try {
-                x2 = motionEvent.getX(this.f25411j);
-            } catch (Exception unused3) {
-                x2 = motionEvent.getX();
-            }
-            this.f25404c = x2;
-            try {
-                y2 = motionEvent.getY(this.f25411j);
-            } catch (Exception unused4) {
-                y2 = motionEvent.getY();
-            }
-            this.f25405d = y2;
-            this.f25409h = false;
-            this.f25413l = true;
+    private float getContainerHeight() {
+        boolean z = getContext() instanceof BubbleActivity;
+        zy2 zy2Var = this.f24379d.f28597h;
+        return ((getHeight() - (zy2Var.f70746I + (!z ? AbstractC0361gm.f23072m : 0))) - zy2Var.f70745H) - AbstractC0361gm.m8796M(32.0f);
+    }
+
+    private float getContainerWidth() {
+        return getWidth() - AbstractC0361gm.m8796M(32.0f);
+    }
+
+    @Override // android.view.View
+    public final void dispatchDraw(Canvas canvas) {
+        int currentWidth;
+        int currentHeight;
+        boolean z;
+        zl6 zl6Var;
+        float f;
+        float f2;
+        float f3;
+        float f4;
+        hz2 hz2Var = this.f24379d;
+        zy2 zy2Var = hz2Var.f28597h;
+        int[] iArr = hz2Var.f28603y;
+        g8b g8bVar = hz2Var.f28591a;
+        if (hz2Var.f28592b == null) {
             return;
         }
-        try {
-            x = motionEvent.getX(this.f25411j);
-        } catch (Exception unused5) {
-            x = motionEvent.getX();
+        canvas.save();
+        Paint paint = this.f24376a;
+        paint.setColor(-16777216);
+        paint.setAlpha((int) (hz2Var.f28600s * 255.0f));
+        canvas.drawRect(0.0f, 0.0f, getWidth(), getHeight(), paint);
+        if (hz2Var.f28600s < 1.0f) {
+            this.f24377b.rewind();
+            float width = g8bVar.getWidth();
+            float height = g8bVar.getHeight();
+            RectF rectF = this.f24378c;
+            rectF.set(0.0f, 0.0f, width, height);
+            int[] iArr2 = hz2Var.f28602x;
+            rectF.offset(iArr2[0], iArr2[1]);
+            RectF rectF2 = AbstractC0361gm.f23037P;
+            rectF2.set(0.0f, 0.0f, getWidth(), getHeight());
+            AbstractC0361gm.m8869a2(hz2Var.f28600s, rectF, rectF2, rectF);
+            float m8863Z1 = AbstractC0361gm.m8863Z1(hz2Var.f28600s, AbstractC0361gm.m8796M(12.0f), 0);
+            this.f24377b.addRoundRect(rectF, m8863Z1, m8863Z1, Path.Direction.CW);
+            canvas.clipPath(this.f24377b);
         }
-        try {
-            y = motionEvent.getY(this.f25411j);
-        } catch (Exception unused6) {
-            y = motionEvent.getY();
-        }
-        float f = x - this.f25404c;
-        float f2 = y - this.f25405d;
-        boolean z = this.f25409h;
-        if (!z) {
-            boolean z2 = ((float) Math.sqrt((double) ((f2 * f2) + (f * f)))) >= this.f25406e;
-            this.f25409h = z2;
-            z = z2;
-        }
-        if (z) {
-            uz2 uz2Var = this.f25403b;
-            if (!uz2Var.f74753G) {
-                uz2Var.f74759M.m25323g(f, f2);
-                uz2Var.m27212r(false);
+        float f5 = hz2Var.f28600s;
+        float f6 = 1.0f - f5;
+        int[] iArr3 = hz2Var.f28601w;
+        canvas.translate((-iArr3[0]) * f6, (-iArr3[1]) * f6);
+        if (f6 > 0.0f) {
+            if (hz2Var.f28590I) {
+                hz2Var.f28592b.getLocationOnScreen(iArr);
             }
-            this.f25404c = x;
-            this.f25405d = y;
-            VelocityTracker velocityTracker3 = this.f25408g;
-            if (velocityTracker3 != null) {
-                velocityTracker3.addMovement(motionEvent);
+            canvas.translate(iArr[0] * f6, iArr[1] * f6);
+            zl6 zl6Var2 = hz2Var.f28592b.f17854M0;
+            if (zl6Var2 != null) {
+                f4 = zl6Var2.f93621e;
+                f3 = zl6Var2.f93622f;
+            } else {
+                f3 = 1.0f;
+                f4 = 1.0f;
             }
+            float m8848W1 = AbstractC0361gm.m8848W1(1.0f, (hz2Var.f28592b.getScaleX() * (r9.getWidth() / f4)) / g8bVar.getWidth(), f6);
+            canvas.scale(m8848W1, m8848W1);
+            canvas.rotate(hz2Var.f28592b.getRotation() * f6);
+            canvas.translate(((hz2Var.f28592b.getContentWidth() * f4) / 2.0f) * f6, ((hz2Var.f28592b.getContentHeight() * f3) / 2.0f) * f6);
         }
+        canvas.translate(((getContainerWidth() / 2.0f) + AbstractC0361gm.m8796M(16.0f)) * f5, (((getContainerHeight() + AbstractC0361gm.m8796M(32.0f)) / 2.0f) + zy2Var.f70746I + (!(getContext() instanceof BubbleActivity) ? AbstractC0361gm.f23072m : 0)) * f5);
+        if (f6 > 0.0f) {
+            float contentWidth = hz2Var.f28592b.getContentWidth();
+            float contentHeight = hz2Var.f28592b.getContentHeight();
+            zl6 zl6Var3 = hz2Var.f28592b.f17854M0;
+            if (zl6Var3 != null) {
+                f2 = zl6Var3.f93621e;
+                f = zl6Var3.f93622f;
+            } else {
+                f = 1.0f;
+                f2 = 1.0f;
+            }
+            float m8848W12 = (AbstractC0361gm.m8848W1(1.0f, f2, f6) * contentWidth) / 2.0f;
+            float m8848W13 = (AbstractC0361gm.m8848W1(1.0f, f, f6) * contentHeight) / 2.0f;
+            float m8848W14 = AbstractC0361gm.m8848W1(1.0f, 4.0f, f5);
+            canvas.clipRect((-m8848W12) * m8848W14, (-m8848W13) * m8848W14, m8848W12 * m8848W14, m8848W13 * m8848W14);
+        }
+        currentWidth = hz2Var.getCurrentWidth();
+        lz2 lz2Var = hz2Var.f28589H;
+        currentHeight = hz2Var.getCurrentHeight();
+        int i = lz2Var.f42056i;
+        if (i == 90 || i == 270) {
+            currentHeight = currentWidth;
+            currentWidth = currentHeight;
+        }
+        float m10316A = hb4.m10316A(lz2Var.f42059l, 1.0f, f6, 1.0f);
+        float f7 = currentWidth;
+        float containerWidth = getContainerWidth() / f7;
+        float f8 = currentHeight;
+        if (containerWidth * f8 > getContainerHeight()) {
+            containerWidth = getContainerHeight() / f8;
+        }
+        canvas.translate(lz2Var.f42051d * 1.0f, lz2Var.f42052e * 1.0f);
+        float f9 = (lz2Var.f42053f / m10316A) * containerWidth;
+        f98 f98Var = hz2Var.f28592b;
+        float m8848W15 = (f98Var == null || (zl6Var = f98Var.f17854M0) == null) ? AbstractC0361gm.m8848W1(1.0f, f9, f5) : AbstractC0361gm.m8848W1(zl6Var.f93619c, f9, f5);
+        canvas.scale(m8848W15, m8848W15);
+        canvas.translate(lz2Var.f42049b * f7 * 1.0f, lz2Var.f42050c * f8 * 1.0f);
+        float m15744f = hz2Var.f28594d.m15744f(false, i) + hz2Var.f28592b.getOrientation() + lz2Var.f42054g;
+        zl6 zl6Var4 = hz2Var.f28592b.f17854M0;
+        canvas.rotate(zl6Var4 == null ? AbstractC0361gm.m8848W1(0.0f, m15744f, hz2Var.f28600s) : AbstractC0361gm.m8848W1(zl6Var4.f93620d + zl6Var4.f93625k, m15744f, hz2Var.f28600s));
+        canvas.rotate(hz2Var.f28592b.getOrientation());
+        C1025ln c1025ln = hz2Var.f28593c;
+        if (hz2Var.f28590I) {
+            zl6 zl6Var5 = hz2Var.f28592b.f17854M0;
+            if (zl6Var5 != null && zl6Var5.f93626l) {
+                z = true;
+            }
+            z = false;
+        } else {
+            qz2 qz2Var = zy2Var.f70753P;
+            if (qz2Var != null) {
+                z = qz2Var.f64256j;
+            }
+            z = false;
+        }
+        canvas.scale(AbstractC0361gm.m8848W1(1.0f, -1.0f, c1025ln.m15743e(z)), 1.0f);
+        canvas.translate((-hz2Var.f28592b.getContentWidth()) / 2.0f, (-hz2Var.f28592b.getContentHeight()) / 2.0f);
+        f98 f98Var2 = hz2Var.f28592b;
+        Paint paint2 = f98Var2.f17852K0;
+        Bitmap bitmap = f98Var2.f17847F0;
+        if (bitmap != null) {
+            paint2.setAlpha(xm7.f86684d4);
+            canvas.drawBitmap(bitmap, 0.0f, 0.0f, paint2);
+        }
+        canvas.restore();
     }
 }

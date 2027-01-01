@@ -1,32 +1,52 @@
 package p000;
 
 import android.content.Context;
+import android.text.SpannableStringBuilder;
+import android.view.View;
+import android.widget.TextView;
+import org.telegram.p006ui.Wallet.C1268c;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class bff implements qef {
-
-    /* renamed from: a */
-    public final oy5 f5684a;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class bff extends sre {
 
     /* renamed from: b */
-    public final lef f5685b;
+    public static final /* synthetic */ int f5186b = 0;
 
-    public bff(Context context, lef lefVar) {
-        this.f5685b = lefVar;
-        o21 o21Var = o21.f47564e;
-        k1c.m13692b(context);
-        i1c m13693c = k1c.m13691a().m13693c(o21Var);
-        if (o21.f47563d.contains(new wy3("json"))) {
-            new oy5(new uye(m13693c, (byte) 6));
-        }
-        this.f5684a = new oy5(new uye(m13693c, (byte) 7));
+    static {
+        sre.m27314h(new bff());
     }
 
-    @Override // p000.qef
-    /* renamed from: a */
-    public final void mo2738a(C0336fy c0336fy) {
-        this.f5685b.getClass();
-        ((j1c) this.f5684a.get()).m12924a(c0336fy.f19981b ? new n70(null, c0336fy.m8093k(), ik8.f30263a, null) : new n70(null, c0336fy.m8093k(), ik8.f30264b, null));
+    @Override // p000.sre
+    /* renamed from: b */
+    public final void mo181b(View view, tre treVar, boolean z, dte dteVar, ite iteVar) {
+        cff cffVar = (cff) view;
+        String charSequence = treVar.f73120m.toString();
+        long j = treVar.f73102C;
+        int i = treVar.f73100A;
+        boolean z2 = treVar.f73125r;
+        TextView textView = cffVar.f8343c;
+        TextView textView2 = cffVar.f8342b;
+        textView2.setText(vef.m30073h0(charSequence));
+        SpannableStringBuilder spannableStringBuilder = new SpannableStringBuilder();
+        if (j < 0) {
+            spannableStringBuilder.append((CharSequence) x96.m31732M0(2131748418, null));
+            spannableStringBuilder.setSpan(new i96(AbstractC0361gm.m8796M(35.0f), textView), 0, spannableStringBuilder.length(), 33);
+        } else {
+            spannableStringBuilder.append((CharSequence) C1268c.m21486y(j, false));
+        }
+        if (i > 0) {
+            spannableStringBuilder = new SpannableStringBuilder(x96.m31745V(null, null, 2131742406, spannableStringBuilder, x96.m31737Q(i)));
+        }
+        textView.setText(spannableStringBuilder);
+        textView2.setAlpha(z2 ? 0.5f : 1.0f);
+        textView.setAlpha(z2 ? 0.5f : 1.0f);
+        cffVar.f8344d.setAlpha(z2 ? 0.5f : 1.0f);
+    }
+
+    @Override // p000.sre
+    /* renamed from: d */
+    public final View mo182d(Context context, o59 o59Var, int i, s7e s7eVar) {
+        return new cff(context, s7eVar);
     }
 }

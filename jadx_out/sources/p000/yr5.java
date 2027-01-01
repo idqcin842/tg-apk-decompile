@@ -1,26 +1,19 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class yr5 extends ur5 {
+import android.view.View;
+import android.widget.FrameLayout;
+import android.widget.TextView;
+import org.telegram.tgnet.TLObject;
 
-    /* renamed from: e */
-    public final /* synthetic */ es5 f88091e;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class yr5 extends FrameLayout {
 
-    public yr5(es5 es5Var) {
-        this.f88091e = es5Var;
-    }
+    /* renamed from: a */
+    public TextView f90706a;
 
-    @Override // p000.ur5
-    /* renamed from: k */
-    public final boolean mo8943k() {
-        return false;
-    }
-
-    @Override // p000.ur5
-    /* renamed from: l */
-    public final void mo8944l(Throwable th) {
-        this.f88091e.m6918v();
-        throw null;
+    @Override // android.widget.FrameLayout, android.view.View
+    public final void onMeasure(int i, int i2) {
+        super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(AbstractC0361gm.m8796M(84.0f), TLObject.FLAG_30));
     }
 }

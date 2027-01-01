@@ -1,118 +1,51 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.text.TextUtils;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final /* synthetic */ class r53 implements e46 {
+public final class r53 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f62224a;
+    public final String f64806a;
 
-    public /* synthetic */ r53(C0133ck c0133ck, int i, long j, long j2) {
-        this.f62224a = (byte) 19;
+    /* renamed from: b */
+    public final nl4 f64807b;
+
+    /* renamed from: c */
+    public final nl4 f64808c;
+
+    /* renamed from: d */
+    public final byte f64809d;
+
+    /* renamed from: e */
+    public final int f64810e;
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public r53(String str, nl4 nl4Var, nl4 nl4Var2, int i, int i2) {
+        fhh.m7046f(i == 0 || i2 == 0);
+        fhh.m7046f(!TextUtils.isEmpty(str));
+        this.f64806a = str;
+        nl4Var.getClass();
+        this.f64807b = nl4Var;
+        nl4Var2.getClass();
+        this.f64808c = nl4Var2;
+        this.f64809d = i;
+        this.f64810e = i2;
     }
 
-    @Override // p000.e46
-    public final void invoke(Object obj) {
-        InterfaceC0249dk interfaceC0249dk = (InterfaceC0249dk) obj;
-        switch (this.f62224a) {
-            case 0:
-                interfaceC0249dk.getClass();
-                break;
-            case 1:
-                interfaceC0249dk.getClass();
-                break;
-            case 2:
-                interfaceC0249dk.getClass();
-                break;
-            case 3:
-                interfaceC0249dk.getClass();
-                break;
-            case 4:
-                interfaceC0249dk.getClass();
-                break;
-            case 5:
-                interfaceC0249dk.getClass();
-                break;
-            case 6:
-                interfaceC0249dk.getClass();
-                break;
-            case 7:
-                interfaceC0249dk.getClass();
-                break;
-            case 8:
-                interfaceC0249dk.getClass();
-                break;
-            case 9:
-                interfaceC0249dk.getClass();
-                break;
-            case 10:
-                interfaceC0249dk.getClass();
-                break;
-            case 11:
-                interfaceC0249dk.getClass();
-                break;
-            case 12:
-                interfaceC0249dk.getClass();
-                break;
-            case 13:
-                interfaceC0249dk.getClass();
-                break;
-            case 14:
-                interfaceC0249dk.getClass();
-                break;
-            case 15:
-                interfaceC0249dk.getClass();
-                break;
-            case 16:
-                interfaceC0249dk.getClass();
-                break;
-            case 17:
-                interfaceC0249dk.getClass();
-                break;
-            case 18:
-                interfaceC0249dk.getClass();
-                break;
-            case 19:
-                interfaceC0249dk.getClass();
-                break;
-            case 20:
-                interfaceC0249dk.getClass();
-                break;
-            case 21:
-                interfaceC0249dk.getClass();
-                break;
-            case 22:
-                interfaceC0249dk.getClass();
-                break;
-            case 23:
-                interfaceC0249dk.getClass();
-                break;
-            case 24:
-                interfaceC0249dk.getClass();
-                break;
-            case 25:
-                interfaceC0249dk.getClass();
-                break;
-            case 26:
-                interfaceC0249dk.getClass();
-                break;
-            case 27:
-                interfaceC0249dk.getClass();
-                break;
-            case 28:
-                interfaceC0249dk.getClass();
-                break;
-            default:
-                interfaceC0249dk.getClass();
-                break;
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
+        if (obj == null || r53.class != obj.getClass()) {
+            return false;
+        }
+        r53 r53Var = (r53) obj;
+        return this.f64809d == r53Var.f64809d && this.f64810e == r53Var.f64810e && this.f64806a.equals(r53Var.f64806a) && this.f64807b.equals(r53Var.f64807b) && this.f64808c.equals(r53Var.f64808c);
     }
 
-    public /* synthetic */ r53(C0133ck c0133ck, long j) {
-        this.f62224a = (byte) 21;
-    }
-
-    public /* synthetic */ r53(C0133ck c0133ck, Object obj, Object obj2, byte b) {
-        this.f62224a = b;
+    public final int hashCode() {
+        return this.f64808c.hashCode() + ((this.f64807b.hashCode() + pp2.m23205k((((527 + this.f64809d) * 31) + this.f64810e) * 31, 31, this.f64806a)) * 31);
     }
 }

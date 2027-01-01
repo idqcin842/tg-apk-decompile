@@ -1,161 +1,129 @@
 package p000;
 
-import android.animation.ObjectAnimator;
-import android.util.Property;
 import android.view.View;
-import android.widget.FrameLayout;
-import androidx.recyclerview.widget.RecyclerView;
+import java.util.ArrayList;
+import java.util.HashMap;
 import org.telegram.p006ui.Components.ChatAttachAlertPhotoLayout;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class s22 extends z49 {
+public abstract class s22 extends jc8 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f65218a;
+    public final /* synthetic */ ChatAttachAlertPhotoLayout f68034a;
 
-    /* renamed from: b */
-    public boolean f65219b;
-
-    /* renamed from: c */
-    public final /* synthetic */ Object f65220c;
-
-    public s22(ymc ymcVar) {
-        this.f65218a = (byte) 1;
-        this.f65220c = ymcVar;
-        this.f65219b = false;
+    public s22(ChatAttachAlertPhotoLayout chatAttachAlertPhotoLayout) {
+        this.f68034a = chatAttachAlertPhotoLayout;
     }
 
-    @Override // p000.z49
-    /* renamed from: a */
-    public final void mo1967a(RecyclerView recyclerView, int i) {
-        r39 r39Var;
-        int topScrollOffset;
-        int topScrollOffset2;
-        byte b = this.f65218a;
-        boolean z = false;
-        Object obj = this.f65220c;
-        switch (b) {
-            case 0:
-                ChatAttachAlertPhotoLayout chatAttachAlertPhotoLayout = (ChatAttachAlertPhotoLayout) obj;
-                m22 m22Var = chatAttachAlertPhotoLayout.f51449Q;
-                qy1 qy1Var = chatAttachAlertPhotoLayout.f16819d;
-                if (i == 0) {
-                    int m23083q0 = qy1Var.m23083q0();
-                    int i2 = qy1Var.f91729s;
-                    if (((qy1Var.f61585f3.f3974b[0] - i2) - m23083q0) + i2 < qy1Var.m23025N0() && (r39Var = (r39) m22Var.m1556L(0)) != null) {
-                        View view = r39Var.f33188a;
-                        int top = view.getTop();
-                        topScrollOffset = chatAttachAlertPhotoLayout.getTopScrollOffset();
-                        if (top > topScrollOffset) {
-                            int top2 = view.getTop();
-                            topScrollOffset2 = chatAttachAlertPhotoLayout.getTopScrollOffset();
-                            m22Var.m1540A0(0, top2 - topScrollOffset2, null);
+    @Override // p000.jc8, p000.pc8
+    /* renamed from: D */
+    public final int mo3120D(int i, rye ryeVar) {
+        boolean z;
+        ChatAttachAlertPhotoLayout chatAttachAlertPhotoLayout = this.f68034a;
+        i22 i22Var = chatAttachAlertPhotoLayout.f53180N;
+        i22 i22Var2 = chatAttachAlertPhotoLayout.f53198T;
+        ny1 ny1Var = chatAttachAlertPhotoLayout.f6810d;
+        if (ny1Var.f48665Z2 < 0 || ChatAttachAlertPhotoLayout.f53149V1.size() < ny1Var.f48665Z2 || mo3128w(i)) {
+            boolean z2 = ChatAttachAlertPhotoLayout.f53147T1;
+            gm6 m20078x0 = chatAttachAlertPhotoLayout.m20078x0(i);
+            if (m20078x0 != null && !chatAttachAlertPhotoLayout.m20069o0(m20078x0)) {
+                if (ChatAttachAlertPhotoLayout.f53149V1.size() + 1 <= chatAttachAlertPhotoLayout.m20039E0()) {
+                    int m20062e0 = chatAttachAlertPhotoLayout.m20062e0(m20078x0, -1);
+                    if (m20062e0 == -1) {
+                        m20062e0 = ChatAttachAlertPhotoLayout.f53150W1.indexOf(Integer.valueOf(m20078x0.f23102C));
+                        z = true;
+                    } else {
+                        m20078x0.f1999s = null;
+                        z = false;
+                    }
+                    m20078x0.f1999s = ryeVar;
+                    int childCount = i22Var2.getChildCount();
+                    int i2 = 0;
+                    while (true) {
+                        if (i2 >= childCount) {
                             break;
                         }
+                        View childAt = i22Var2.getChildAt(i2);
+                        if (!(childAt instanceof n78) || ((Integer) childAt.getTag()).intValue() != i) {
+                            i2++;
+                        } else if ((ny1Var.f48719n1 instanceof pr1) && ny1Var.f48669a3) {
+                            ((n78) childAt).m17440e(m20062e0, z, false);
+                        } else {
+                            ((n78) childAt).m17440e(-1, z, false);
+                        }
                     }
-                }
-                break;
-            case 1:
-                if (i == 0 && this.f65219b) {
-                    this.f65219b = false;
-                    ((ymc) obj).m31769g();
-                    break;
-                }
-                break;
-            default:
-                e6b e6bVar = (e6b) obj;
-                h49 h49Var = e6bVar.f14616f;
-                if (i == 1) {
-                    j6b j6bVar = e6bVar.f14611a0;
-                    int i3 = j6b.f33289T1;
-                    if (j6bVar.f40352d && e6bVar.f14623y != null) {
-                        j6bVar.m13045A0();
+                    int childCount2 = i22Var.getChildCount();
+                    int i3 = 0;
+                    while (true) {
+                        if (i3 >= childCount2) {
+                            break;
+                        }
+                        View childAt2 = i22Var.getChildAt(i3);
+                        if (!(childAt2 instanceof n78) || ((Integer) childAt2.getTag()).intValue() != i) {
+                            i3++;
+                        } else if ((ny1Var.f48719n1 instanceof pr1) && ny1Var.f48669a3) {
+                            ((n78) childAt2).m17440e(m20062e0, z, false);
+                        } else {
+                            ((n78) childAt2).m17440e(-1, z, false);
+                        }
                     }
+                    ny1Var.m18162m1(z ? 1 : 2);
+                    return m20062e0;
                 }
-                if (i == 0) {
-                    e6bVar.f14606T = !h49Var.canScrollVertically(-1);
-                    h49Var.canScrollVertically(1);
-                } else {
-                    z = true;
-                }
-                e6bVar.f14600N = z;
-                break;
+            }
         }
+        return -1;
     }
 
-    @Override // p000.z49
-    /* renamed from: b */
-    public final void mo1931b(RecyclerView recyclerView, int i, int i2) {
-        byte b = this.f65218a;
-        Object obj = this.f65220c;
-        switch (b) {
-            case 0:
-                ChatAttachAlertPhotoLayout chatAttachAlertPhotoLayout = (ChatAttachAlertPhotoLayout) obj;
-                b32 b32Var = chatAttachAlertPhotoLayout.f51453S;
-                qy1 qy1Var = chatAttachAlertPhotoLayout.f16819d;
-                m22 m22Var = chatAttachAlertPhotoLayout.f51449Q;
-                if (m22Var.getChildCount() > 0) {
-                    qy1Var.m23084q1(chatAttachAlertPhotoLayout, i2);
-                    if (b32Var.mo408b() > 30) {
-                        boolean z = this.f65219b;
-                        boolean z2 = qy1Var.f61531S0;
-                        if (z != z2) {
-                            this.f65219b = z2;
-                            float f = z2 ? 1.0f : 0.0f;
-                            ObjectAnimator objectAnimator = chatAttachAlertPhotoLayout.f51418A1;
-                            if (objectAnimator != null) {
-                                objectAnimator.cancel();
-                            }
-                            o39 fastScroll = m22Var.getFastScroll();
-                            if (f > 0.0f) {
-                                fastScroll.setIsVisible(b32Var.mo2201E(m22Var));
-                            }
-                            ObjectAnimator ofFloat = ObjectAnimator.ofFloat(fastScroll, (Property<o39, Float>) View.ALPHA, fastScroll.getAlpha(), f);
-                            chatAttachAlertPhotoLayout.f51418A1 = ofFloat;
-                            ofFloat.setDuration(100L);
-                            chatAttachAlertPhotoLayout.f51418A1.start();
-                        }
-                    } else {
-                        ObjectAnimator objectAnimator2 = chatAttachAlertPhotoLayout.f51418A1;
-                        if (objectAnimator2 != null) {
-                            objectAnimator2.cancel();
-                        }
-                        m22Var.getFastScroll().setAlpha(0.0f);
-                    }
-                    if (i2 != 0) {
-                        chatAttachAlertPhotoLayout.m19102k0();
-                        break;
-                    }
-                }
-                break;
-            case 1:
-                if (i != 0 || i2 != 0) {
-                    this.f65219b = true;
-                    break;
-                }
-            default:
-                e6b e6bVar = (e6b) obj;
-                j6b j6bVar = e6bVar.f14611a0;
-                h49 h49Var = e6bVar.f14616f;
-                boolean canScrollVertically = h49Var.canScrollVertically(1);
-                if (canScrollVertically != this.f65219b) {
-                    e6bVar.f14619r.invalidate();
-                    this.f65219b = canScrollVertically;
-                }
-                e6bVar.f14615e.invalidate();
-                int i3 = j6b.f33289T1;
-                j6bVar.f40346b.invalidate();
-                if (e6bVar.f14610a == 6 && h49Var.getChildCount() > 0 && RecyclerView.m1530S(h49Var.getChildAt(0)) >= d97.m5125s1(j6bVar.f40343a).m5225O1().f55984L.size()) {
-                    d97.m5125s1(j6bVar.f40343a).m5225O1().m21412R();
-                    break;
-                }
-                break;
-        }
+    @Override // p000.jc8, p000.pc8
+    /* renamed from: G */
+    public final int mo3121G() {
+        return ChatAttachAlertPhotoLayout.f53149V1.size();
     }
 
-    public /* synthetic */ s22(FrameLayout frameLayout, byte b) {
-        this.f65218a = b;
-        this.f65220c = frameLayout;
+    @Override // p000.jc8, p000.pc8
+    /* renamed from: O */
+    public final boolean mo11136O() {
+        ny1 ny1Var = this.f68034a.f6810d;
+        return ny1Var != null && ny1Var.f48735r1;
+    }
+
+    @Override // p000.jc8, p000.pc8
+    /* renamed from: S */
+    public final int mo3123S(int i) {
+        boolean z = ChatAttachAlertPhotoLayout.f53147T1;
+        gm6 m20078x0 = this.f68034a.m20078x0(i);
+        if (m20078x0 == null) {
+            return -1;
+        }
+        return ChatAttachAlertPhotoLayout.f53150W1.indexOf(Integer.valueOf(m20078x0.f23102C));
+    }
+
+    @Override // p000.jc8, p000.pc8
+    /* renamed from: d */
+    public final ArrayList mo3125d() {
+        return ChatAttachAlertPhotoLayout.f53150W1;
+    }
+
+    @Override // p000.jc8, p000.pc8
+    /* renamed from: m */
+    public final void mo11154m() {
+        boolean z = ChatAttachAlertPhotoLayout.f53147T1;
+        this.f68034a.m20057X0();
+    }
+
+    @Override // p000.jc8, p000.pc8
+    /* renamed from: u */
+    public final HashMap mo3127u() {
+        return ChatAttachAlertPhotoLayout.f53149V1;
+    }
+
+    @Override // p000.jc8, p000.pc8
+    /* renamed from: w */
+    public final boolean mo3128w(int i) {
+        boolean z = ChatAttachAlertPhotoLayout.f53147T1;
+        gm6 m20078x0 = this.f68034a.m20078x0(i);
+        return m20078x0 != null && ChatAttachAlertPhotoLayout.f53149V1.containsKey(Integer.valueOf(m20078x0.f23102C));
     }
 }

@@ -1,755 +1,605 @@
 .class public final Ld76;
-.super Landroid/text/style/ReplacementSpan;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
 .field public final a:I
 
-.field public b:Landroid/view/View;
+.field public final b:[B
 
-.field public final c:La76;
+.field public c:I
 
-.field public final d:I
+.field public d:Lsj3;
 
-.field public e:F
+.field public e:J
 
-.field public f:F
+.field public f:J
 
-.field public h:F
+.field public g:I
 
-.field public n:Z
+.field public h:I
 
-.field public r:Z
+.field public i:Z
+
+.field public j:Ljava/lang/String;
+
+.field public k:Ljava/lang/String;
+
+.field public l:I
+
+.field public m:Ljava/lang/String;
+
+.field public n:I
+
+.field public o:I
+
+.field public final p:Ljava/io/ByteArrayOutputStream;
+
+.field public final q:Ljava/io/ByteArrayOutputStream;
+
+.field public r:I
+
+.field public s:I
+
+.field public t:I
+
+.field public u:Z
+
+.field public v:Z
+
+.field public w:I
+
+.field public final synthetic x:Le76;
 
 
 # direct methods
-.method public constructor <init>(ILandroid/view/View;)V
-    .locals 2
-
-    const/high16 v0, 0x40000000    # 2.0f
-
-    .line 36
-    invoke-static {v0}, Lnl;->M(F)I
-
-    move-result v0
-
-    const/4 v1, 0x0
-
-    .line 37
-    invoke-direct {p0, p2, p1, v0, v1}, Ld76;-><init>(Landroid/view/View;IILckb;)V
-
-    return-void
-.end method
-
-.method public constructor <init>(Landroid/view/View;IILckb;)V
-    .locals 2
+.method public constructor <init>(Le76;I)V
+    .locals 0
 
     .line 1
-    invoke-direct {p0}, Landroid/text/style/ReplacementSpan;-><init>()V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    const/high16 v0, 0x3f800000    # 1.0f
+    iput-object p1, p0, Ld76;->x:Le76;
 
     .line 5
     .line 6
-    iput v0, p0, Ld76;->e:F
+    const/16 p1, 0x3e80
 
     .line 7
     .line 8
-    const/high16 v1, -0x40800000    # -1.0f
+    new-array p1, p1, [B
 
     .line 9
     .line 10
-    iput v1, p0, Ld76;->f:F
+    iput-object p1, p0, Ld76;->b:[B
 
     .line 11
     .line 12
-    iput v0, p0, Ld76;->h:F
+    const-string p1, ""
 
     .line 13
     .line 14
-    const/4 v0, 0x0
+    iput-object p1, p0, Ld76;->j:Ljava/lang/String;
 
     .line 15
-    iput-boolean v0, p0, Ld76;->n:Z
-
     .line 16
+    new-instance p1, Ljava/io/ByteArrayOutputStream;
+
     .line 17
-    iput-object p1, p0, Ld76;->b:Landroid/view/View;
-
     .line 18
-    .line 19
-    iput p2, p0, Ld76;->a:I
+    invoke-direct {p1}, Ljava/io/ByteArrayOutputStream;-><init>()V
 
+    .line 19
     .line 20
     .line 21
-    iput p3, p0, Ld76;->d:I
+    iput-object p1, p0, Ld76;->p:Ljava/io/ByteArrayOutputStream;
 
     .line 22
     .line 23
-    new-instance p1, La76;
+    new-instance p1, Ljava/io/ByteArrayOutputStream;
 
     .line 24
     .line 25
-    invoke-direct {p1, p4}, La76;-><init>(Lckb;)V
+    invoke-direct {p1}, Ljava/io/ByteArrayOutputStream;-><init>()V
 
     .line 26
     .line 27
     .line 28
-    iput-object p1, p0, Ld76;->c:La76;
+    iput-object p1, p0, Ld76;->q:Ljava/io/ByteArrayOutputStream;
 
     .line 29
     .line 30
-    const/high16 p0, 0x40800000    # 4.0f
+    iput p2, p0, Ld76;->a:I
 
     .line 31
     .line 32
-    invoke-virtual {p1, p0}, La76;->j(F)V
-
-    .line 33
-    .line 34
-    .line 35
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(II)V
-    .locals 1
+.method public final a()V
+    .locals 5
+
+    .line 1
+    iget-object v0, p0, Ld76;->p:Ljava/io/ByteArrayOutputStream;
+
+    .line 2
+    .line 3
+    iget v1, p0, Ld76;->s:I
+
+    .line 4
+    .line 5
+    if-ltz v1, :cond_0
+
+    .line 6
+    .line 7
+    iget-boolean v1, p0, Ld76;->u:Z
+
+    .line 8
+    .line 9
+    if-nez v1, :cond_0
+
+    .line 10
+    .line 11
+    iget-object v1, p0, Ld76;->d:Lsj3;
+
+    .line 12
+    .line 13
+    if-eqz v1, :cond_0
+
+    .line 14
+    .line 15
+    sget-wide v1, Lorg/telegram/ui/Dictation/DictationLid;->c:J
+
+    .line 16
+    .line 17
+    const-wide/16 v3, 0x0
+
+    .line 18
+    .line 19
+    cmp-long v1, v1, v3
+
+    .line 20
+    .line 21
+    if-eqz v1, :cond_0
+
+    .line 22
+    .line 23
+    invoke-virtual {v0}, Ljava/io/ByteArrayOutputStream;->size()I
+
+    .line 24
+    .line 25
+    .line 26
+    move-result v1
+
+    .line 27
+    iget v2, p0, Ld76;->t:I
+
+    .line 28
+    .line 29
+    sub-int v2, v1, v2
+
+    .line 30
+    .line 31
+    const/16 v3, 0x3e80
+
+    .line 32
+    .line 33
+    if-lt v2, v3, :cond_0
+
+    .line 34
+    .line 35
+    iput v1, p0, Ld76;->t:I
+
+    .line 36
+    .line 37
+    const/4 v1, 0x1
+
+    .line 38
+    iput-boolean v1, p0, Ld76;->u:Z
+
+    .line 39
+    .line 40
+    iget v1, p0, Ld76;->r:I
+
+    .line 41
+    .line 42
+    invoke-virtual {v0}, Ljava/io/ByteArrayOutputStream;->toByteArray()[B
+
+    .line 43
+    .line 44
+    .line 45
+    move-result-object v0
+
+    .line 46
+    sget-object v2, Lorg/telegram/ui/Dictation/DictationLid;->m:[I
+
+    .line 47
+    .line 48
+    iget v3, p0, Ld76;->s:I
+
+    .line 49
+    .line 50
+    aget v2, v2, v3
+
+    .line 51
+    .line 52
+    new-instance v3, Lki;
+
+    .line 53
+    .line 54
+    const/16 v4, 0xc
+
+    .line 55
+    .line 56
+    invoke-direct {v3, p0, v1, v4}, Lki;-><init>(Ljava/lang/Object;IB)V
+
+    .line 57
+    .line 58
+    .line 59
+    const/4 p0, 0x0
+
+    .line 60
+    invoke-static {v2, v3, p0, v0}, Lorg/telegram/ui/Dictation/DictationLid;->j(ILnk3;Ljava/lang/String;[B)V
+
+    .line 61
+    .line 62
+    .line 63
+    :cond_0
+    return-void
+.end method
+
+.method public final b()V
+    .locals 8
+
+    .line 1
+    iget-object v0, p0, Ld76;->j:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/String;->isEmpty()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    if-nez v0, :cond_0
+
+    .line 8
+    .line 9
+    iget-wide v3, p0, Ld76;->f:J
+
+    .line 10
+    .line 11
+    iget-object v5, p0, Ld76;->j:Ljava/lang/String;
+
+    .line 12
+    .line 13
+    new-instance v1, Lx31;
+
+    .line 14
+    .line 15
+    const/4 v7, 0x2
+
+    .line 16
+    const/4 v6, 0x1
+
+    .line 17
+    move-object v2, p0
+
+    .line 18
+    invoke-direct/range {v1 .. v7}, Lx31;-><init>(Ljava/lang/Object;JLjava/lang/Object;ZB)V
+
+    .line 19
+    .line 20
+    .line 21
+    invoke-static {v1}, Lgm;->h3(Ljava/lang/Runnable;)V
+
+    .line 22
+    .line 23
+    .line 24
+    const-string p0, ""
+
+    .line 25
+    .line 26
+    iput-object p0, v2, Ld76;->j:Ljava/lang/String;
+
+    .line 27
+    .line 28
+    goto :goto_0
+
+    .line 29
+    :cond_0
+    move-object v2, p0
+
+    .line 30
+    :goto_0
+    iget-object p0, v2, Ld76;->x:Le76;
+
+    .line 31
+    .line 32
+    iget-wide v0, p0, Le76;->f:J
+
+    .line 33
+    .line 34
+    const-wide/16 v3, 0x1
+
+    .line 35
+    .line 36
+    add-long/2addr v3, v0
+
+    .line 37
+    iput-wide v3, p0, Le76;->f:J
+
+    .line 38
+    .line 39
+    iput-wide v0, v2, Ld76;->f:J
+
+    .line 40
+    .line 41
+    iget-object p0, v2, Ld76;->q:Ljava/io/ByteArrayOutputStream;
+
+    .line 42
+    .line 43
+    invoke-virtual {p0}, Ljava/io/ByteArrayOutputStream;->reset()V
+
+    .line 44
+    .line 45
+    .line 46
+    return-void
+.end method
+
+.method public final c(II[B)V
+    .locals 6
+
+    .line 1
+    iget-object v0, p0, Ld76;->q:Ljava/io/ByteArrayOutputStream;
+
+    .line 2
+    .line 3
+    iget-object v1, p0, Ld76;->p:Ljava/io/ByteArrayOutputStream;
+
+    .line 4
+    .line 5
+    iget v2, p0, Ld76;->s:I
+
+    .line 6
+    .line 7
+    if-ltz v2, :cond_1
+
+    .line 8
+    .line 9
+    sget-wide v2, Lorg/telegram/ui/Dictation/DictationLid;->c:J
+
+    .line 10
+    .line 11
+    const-wide/16 v4, 0x0
+
+    .line 12
+    .line 13
+    cmp-long v2, v2, v4
+
+    .line 14
+    .line 15
+    if-eqz v2, :cond_1
+
+    .line 16
+    .line 17
+    invoke-virtual {v1}, Ljava/io/ByteArrayOutputStream;->size()I
+
+    .line 18
+    .line 19
+    .line 20
+    move-result v2
+
+    .line 21
+    const v3, 0x1d4c00
+
+    .line 22
+    .line 23
+    .line 24
+    if-le v2, v3, :cond_0
+
+    .line 25
+    .line 26
+    const/4 p1, -0x1
+
+    .line 27
+    iput p1, p0, Ld76;->s:I
+
+    .line 28
+    .line 29
+    invoke-virtual {v1}, Ljava/io/ByteArrayOutputStream;->reset()V
+
+    .line 30
+    .line 31
+    .line 32
+    invoke-virtual {v0}, Ljava/io/ByteArrayOutputStream;->reset()V
+
+    .line 33
+    .line 34
+    .line 35
+    return-void
+
+    .line 36
+    :cond_0
+    invoke-virtual {v1, p3, p1, p2}, Ljava/io/ByteArrayOutputStream;->write([BII)V
+
+    .line 37
+    .line 38
+    .line 39
+    invoke-virtual {v0, p3, p1, p2}, Ljava/io/ByteArrayOutputStream;->write([BII)V
+
+    .line 40
+    .line 41
+    .line 42
+    :cond_1
+    return-void
+.end method
+
+.method public final d(II[B)V
+    .locals 4
 
     .line 1
     const/4 v0, 0x0
 
     .line 2
-    iput-boolean v0, p0, Ld76;->r:Z
+    iget-object v1, p0, Ld76;->b:[B
 
     .line 3
     .line 4
-    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    const/16 v2, 0x3e80
 
     .line 5
     .line 6
-    .line 7
-    move-result-object p1
+    if-lt p2, v2, :cond_0
 
+    .line 7
     .line 8
-    iget-object p0, p0, Ld76;->c:La76;
+    add-int/2addr p1, p2
 
     .line 9
+    sub-int/2addr p1, v2
+
     .line 10
-    iput-object p1, p0, La76;->o:Ljava/lang/Integer;
+    invoke-static {p3, p1, v1, v0, v2}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
 
     .line 11
     .line 12
-    invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
     .line 13
+    iput v2, p0, Ld76;->c:I
+
     .line 14
     .line 15
-    move-result-object p1
-
-    .line 16
-    iput-object p1, p0, La76;->p:Ljava/lang/Integer;
-
-    .line 17
-    .line 18
     return-void
-.end method
-
-.method public final draw(Landroid/graphics/Canvas;Ljava/lang/CharSequence;IIFIIILandroid/graphics/Paint;)V
-    .locals 3
-
-    .line 1
-    iget-boolean p2, p0, Ld76;->n:Z
-
-    .line 2
-    .line 3
-    iget p3, p0, Ld76;->a:I
-
-    .line 4
-    .line 5
-    if-eqz p2, :cond_0
-
-    .line 6
-    .line 7
-    iget-object p2, p0, Ld76;->b:Landroid/view/View;
-
-    .line 8
-    .line 9
-    if-eqz p2, :cond_0
-
-    .line 10
-    .line 11
-    invoke-virtual {p2}, Landroid/view/View;->getMeasuredWidth()I
-
-    .line 12
-    .line 13
-    .line 14
-    move-result p2
-
-    .line 15
-    if-lez p2, :cond_0
 
     .line 16
+    :cond_0
+    iget v2, p0, Ld76;->c:I
+
     .line 17
-    iget-object p2, p0, Ld76;->b:Landroid/view/View;
-
     .line 18
-    .line 19
-    invoke-virtual {p2}, Landroid/view/View;->getMeasuredWidth()I
+    rsub-int v3, p2, 0x3e80
 
+    .line 19
     .line 20
+    invoke-static {v2, v3}, Ljava/lang/Math;->min(II)I
+
     .line 21
     .line 22
-    move-result p2
-
     .line 23
-    iget-object p4, p0, Ld76;->b:Landroid/view/View;
+    move-result v2
 
     .line 24
+    iget v3, p0, Ld76;->c:I
+
     .line 25
-    invoke-virtual {p4}, Landroid/view/View;->getPaddingLeft()I
-
     .line 26
+    sub-int/2addr v3, v2
+
     .line 27
+    invoke-static {v1, v3, v1, v0, v2}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
     .line 28
-    move-result p4
-
     .line 29
-    sub-int/2addr p2, p4
-
     .line 30
-    iget-object p4, p0, Ld76;->b:Landroid/view/View;
+    invoke-static {p3, p1, v1, v2, p2}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
 
     .line 31
     .line 32
-    invoke-virtual {p4}, Landroid/view/View;->getPaddingRight()I
-
     .line 33
+    add-int/2addr v2, p2
+
     .line 34
+    iput v2, p0, Ld76;->c:I
+
     .line 35
-    move-result p4
-
     .line 36
-    sub-int/2addr p2, p4
+    return-void
+.end method
 
-    .line 37
-    sub-int p3, p2, p3
+.method public final e()V
+    .locals 2
 
-    .line 38
-    .line 39
-    :cond_0
-    iget p2, p0, Ld76;->f:F
+    .line 1
+    iget v0, p0, Ld76;->r:I
 
-    .line 40
-    .line 41
-    const/4 p4, 0x0
+    .line 2
+    .line 3
+    add-int/lit8 v0, v0, 0x1
 
-    .line 42
-    cmpl-float p4, p2, p4
+    .line 4
+    .line 5
+    iput v0, p0, Ld76;->r:I
 
-    .line 43
-    .line 44
-    iget-object p7, p0, Ld76;->c:La76;
+    .line 6
+    .line 7
+    iget-object v0, p0, Ld76;->p:Ljava/io/ByteArrayOutputStream;
 
-    .line 45
-    .line 46
-    const/high16 v0, 0x40000000    # 2.0f
+    .line 8
+    .line 9
+    invoke-virtual {v0}, Ljava/io/ByteArrayOutputStream;->reset()V
 
-    .line 47
-    .line 48
-    if-lez p4, :cond_1
+    .line 10
+    .line 11
+    .line 12
+    iget-object v0, p0, Ld76;->q:Ljava/io/ByteArrayOutputStream;
 
-    .line 49
-    .line 50
-    add-int/2addr p6, p8
+    .line 13
+    .line 14
+    invoke-virtual {v0}, Ljava/io/ByteArrayOutputStream;->reset()V
 
-    .line 51
-    int-to-float p4, p6
+    .line 15
+    .line 16
+    .line 17
+    iget-object v0, p0, Ld76;->x:Le76;
 
-    .line 52
-    div-float/2addr p4, v0
+    .line 18
+    .line 19
+    iget-boolean v0, v0, Le76;->c:Z
 
-    .line 53
-    float-to-int p5, p5
+    .line 20
+    .line 21
+    const/4 v1, 0x0
 
-    .line 54
-    div-float/2addr p2, v0
+    .line 22
+    if-eqz v0, :cond_0
 
-    .line 55
-    sub-float p6, p4, p2
+    .line 23
+    .line 24
+    move v0, v1
 
-    .line 56
-    .line 57
-    float-to-int p6, p6
-
-    .line 58
-    add-int/2addr p3, p5
-
-    .line 59
-    add-float/2addr p2, p4
-
-    .line 60
-    float-to-int p2, p2
-
-    .line 61
-    invoke-virtual {p7, p5, p6, p3, p2}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
-
-    .line 62
-    .line 63
-    .line 64
+    .line 25
     goto :goto_0
 
-    .line 65
-    :cond_1
-    float-to-int p2, p5
-
-    .line 66
-    int-to-float p4, p6
-
-    .line 67
-    invoke-static {v0, p8, p6}, Lws6;->x(FII)I
-
-    .line 68
-    .line 69
-    .line 70
-    move-result p5
-
-    .line 71
-    int-to-float p5, p5
-
-    .line 72
-    div-float/2addr p5, v0
-
-    .line 73
-    iget v1, p0, Ld76;->e:F
-
-    .line 74
-    .line 75
-    const/high16 v2, 0x3f800000    # 1.0f
-
-    .line 76
-    .line 77
-    invoke-static {v2, v1, p5, p4}, Lxf4;->z(FFFF)F
-
-    .line 78
-    .line 79
-    .line 80
-    move-result p4
-
-    .line 81
-    iget p5, p0, Ld76;->d:I
-
-    .line 82
-    .line 83
-    int-to-float p5, p5
-
-    .line 84
-    add-float/2addr p4, p5
-
-    .line 85
-    float-to-int p4, p4
-
-    .line 86
-    add-int/2addr p3, p2
-
-    .line 87
-    invoke-static {v0}, Lnl;->M(F)I
-
-    .line 88
-    .line 89
-    .line 90
-    move-result v1
-
-    .line 91
-    sub-int v1, p8, v1
-
-    .line 92
-    .line 93
-    int-to-float v1, v1
-
-    .line 94
-    invoke-static {v0, p8, p6}, Lws6;->x(FII)I
-
-    .line 95
-    .line 96
-    .line 97
-    move-result p6
-
-    .line 98
-    int-to-float p6, p6
-
-    .line 99
-    div-float/2addr p6, v0
-
-    .line 100
-    iget p8, p0, Ld76;->e:F
-
-    .line 101
-    .line 102
-    sub-float/2addr v2, p8
-
-    .line 103
-    mul-float/2addr v2, p6
-
-    .line 104
-    sub-float/2addr v1, v2
-
-    .line 105
-    add-float/2addr v1, p5
-
-    .line 106
-    float-to-int p5, v1
-
-    .line 107
-    invoke-virtual {p7, p2, p4, p3, p5}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
-
-    .line 108
-    .line 109
-    .line 110
-    :goto_0
-    iget-boolean p2, p0, Ld76;->r:Z
-
-    .line 111
-    .line 112
-    if-eqz p2, :cond_2
-
-    .line 113
-    .line 114
-    if-eqz p9, :cond_2
-
-    .line 115
-    .line 116
-    invoke-virtual {p9}, Landroid/graphics/Paint;->getColor()I
-
-    .line 117
-    .line 118
-    .line 119
-    move-result p2
-
-    .line 120
-    const p3, 0x3dcccccd    # 0.1f
-
-    .line 121
-    .line 122
-    .line 123
-    invoke-static {p3, p2}, Lgkb;->r1(FI)I
-
-    .line 124
-    .line 125
-    .line 126
-    move-result p3
-
-    .line 127
-    const/high16 p4, 0x3e800000    # 0.25f
-
-    .line 128
-    .line 129
-    invoke-static {p4, p2}, Lgkb;->r1(FI)I
-
-    .line 130
-    .line 131
-    .line 132
-    move-result p2
-
-    .line 133
-    invoke-virtual {p7, p3, p2}, La76;->f(II)V
-
-    .line 134
-    .line 135
-    .line 136
-    :cond_2
-    if-nez p9, :cond_3
-
-    .line 137
-    .line 138
-    const/16 p2, 0xff
-
-    .line 139
-    .line 140
-    goto :goto_1
-
-    .line 141
-    :cond_3
-    invoke-virtual {p9}, Landroid/graphics/Paint;->getAlpha()I
-
-    .line 142
-    .line 143
-    .line 144
-    move-result p2
-
-    .line 145
-    :goto_1
-    int-to-float p2, p2
-
-    .line 146
-    iget p3, p0, Ld76;->h:F
-
-    .line 147
-    .line 148
-    mul-float/2addr p2, p3
-
-    .line 149
-    float-to-int p2, p2
-
-    .line 150
-    invoke-virtual {p7, p2}, La76;->setAlpha(I)V
-
-    .line 151
-    .line 152
-    .line 153
-    invoke-virtual {p7, p1}, La76;->draw(Landroid/graphics/Canvas;)V
-
-    .line 154
-    .line 155
-    .line 156
-    iget-object p0, p0, Ld76;->b:Landroid/view/View;
-
-    .line 157
-    .line 158
-    if-eqz p0, :cond_4
-
-    .line 159
-    .line 160
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
-
-    .line 161
-    .line 162
-    .line 163
-    :cond_4
-    return-void
-.end method
-
-.method public final getSize(Landroid/graphics/Paint;Ljava/lang/CharSequence;IILandroid/graphics/Paint$FontMetricsInt;)I
-    .locals 0
-
-    .line 1
-    invoke-virtual {p1}, Landroid/graphics/Paint;->getFontMetrics()Landroid/graphics/Paint$FontMetrics;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p2
-
-    .line 5
-    if-eqz p5, :cond_0
-
-    .line 6
-    .line 7
-    iget p3, p2, Landroid/graphics/Paint$FontMetrics;->ascent:F
-
-    .line 8
-    .line 9
-    float-to-int p3, p3
-
-    .line 10
-    iput p3, p5, Landroid/graphics/Paint$FontMetricsInt;->ascent:I
-
-    .line 11
-    .line 12
-    iget p3, p2, Landroid/graphics/Paint$FontMetrics;->bottom:F
-
-    .line 13
-    .line 14
-    float-to-int p3, p3
-
-    .line 15
-    iput p3, p5, Landroid/graphics/Paint$FontMetricsInt;->bottom:I
-
-    .line 16
-    .line 17
-    iget p3, p2, Landroid/graphics/Paint$FontMetrics;->descent:F
-
-    .line 18
-    .line 19
-    float-to-int p3, p3
-
-    .line 20
-    iput p3, p5, Landroid/graphics/Paint$FontMetricsInt;->descent:I
-
-    .line 21
-    .line 22
-    iget p3, p2, Landroid/graphics/Paint$FontMetrics;->leading:F
-
-    .line 23
-    .line 24
-    float-to-int p3, p3
-
-    .line 25
-    iput p3, p5, Landroid/graphics/Paint$FontMetricsInt;->leading:I
-
     .line 26
+    :cond_0
+    const/4 v0, -0x1
+
     .line 27
-    iget p2, p2, Landroid/graphics/Paint$FontMetrics;->top:F
+    :goto_0
+    iput v0, p0, Ld76;->s:I
 
     .line 28
     .line 29
-    float-to-int p2, p2
+    iput v1, p0, Ld76;->t:I
 
     .line 30
-    iput p2, p5, Landroid/graphics/Paint$FontMetricsInt;->top:I
-
     .line 31
+    iput v1, p0, Ld76;->o:I
+
     .line 32
-    :cond_0
-    iget-boolean p2, p0, Ld76;->r:Z
-
     .line 33
+    iput-boolean v1, p0, Ld76;->v:Z
+
     .line 34
-    iget-object p3, p0, Ld76;->c:La76;
-
     .line 35
-    .line 36
-    if-nez p2, :cond_1
-
-    .line 37
-    .line 38
-    iget-object p2, p3, La76;->o:Ljava/lang/Integer;
-
-    .line 39
-    .line 40
-    if-nez p2, :cond_2
-
-    .line 41
-    .line 42
-    iget-object p2, p3, La76;->p:Ljava/lang/Integer;
-
-    .line 43
-    .line 44
-    if-nez p2, :cond_2
-
-    .line 45
-    .line 46
-    :cond_1
-    const/4 p2, 0x1
-
-    .line 47
-    iput-boolean p2, p0, Ld76;->r:Z
-
-    .line 48
-    .line 49
-    invoke-virtual {p1}, Landroid/graphics/Paint;->getColor()I
-
-    .line 50
-    .line 51
-    .line 52
-    move-result p1
-
-    .line 53
-    const p2, 0x3dcccccd    # 0.1f
-
-    .line 54
-    .line 55
-    .line 56
-    invoke-static {p2, p1}, Lgkb;->r1(FI)I
-
-    .line 57
-    .line 58
-    .line 59
-    move-result p2
-
-    .line 60
-    const/high16 p4, 0x3e800000    # 0.25f
-
-    .line 61
-    .line 62
-    invoke-static {p4, p1}, Lgkb;->r1(FI)I
-
-    .line 63
-    .line 64
-    .line 65
-    move-result p1
-
-    .line 66
-    invoke-virtual {p3, p2, p1}, La76;->f(II)V
-
-    .line 67
-    .line 68
-    .line 69
-    :cond_2
-    iget-boolean p1, p0, Ld76;->n:Z
-
-    .line 70
-    .line 71
-    iget p2, p0, Ld76;->a:I
-
-    .line 72
-    .line 73
-    if-eqz p1, :cond_3
-
-    .line 74
-    .line 75
-    iget-object p1, p0, Ld76;->b:Landroid/view/View;
-
-    .line 76
-    .line 77
-    if-eqz p1, :cond_3
-
-    .line 78
-    .line 79
-    invoke-virtual {p1}, Landroid/view/View;->getMeasuredWidth()I
-
-    .line 80
-    .line 81
-    .line 82
-    move-result p1
-
-    .line 83
-    if-lez p1, :cond_3
-
-    .line 84
-    .line 85
-    iget-object p1, p0, Ld76;->b:Landroid/view/View;
-
-    .line 86
-    .line 87
-    invoke-virtual {p1}, Landroid/view/View;->getMeasuredWidth()I
-
-    .line 88
-    .line 89
-    .line 90
-    move-result p1
-
-    .line 91
-    iget-object p3, p0, Ld76;->b:Landroid/view/View;
-
-    .line 92
-    .line 93
-    invoke-virtual {p3}, Landroid/view/View;->getPaddingLeft()I
-
-    .line 94
-    .line 95
-    .line 96
-    move-result p3
-
-    .line 97
-    sub-int/2addr p1, p3
-
-    .line 98
-    iget-object p0, p0, Ld76;->b:Landroid/view/View;
-
-    .line 99
-    .line 100
-    invoke-virtual {p0}, Landroid/view/View;->getPaddingRight()I
-
-    .line 101
-    .line 102
-    .line 103
-    move-result p0
-
-    .line 104
-    sub-int/2addr p1, p0
-
-    .line 105
-    sub-int/2addr p1, p2
-
-    .line 106
-    return p1
-
-    .line 107
-    :cond_3
-    return p2
+    return-void
 .end method

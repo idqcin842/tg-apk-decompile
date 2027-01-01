@@ -1,46 +1,52 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class ax8 implements Runnable {
+import android.os.Parcel;
+import android.os.Parcelable;
+
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class ax8 implements Parcelable {
+
+    /* JADX INFO: Fake field, exist only in values array */
+    ax8 EF5;
 
     /* renamed from: a */
-    public final /* synthetic */ byte f3890a;
+    public static final /* synthetic */ ax8[] f3483a = {new ax8("PUBLIC_KEY", 0)};
+    public static final Parcelable.Creator<ax8> CREATOR = new tzf((byte) 1);
 
-    /* renamed from: b */
-    public final /* synthetic */ ex8 f3891b;
-
-    public /* synthetic */ ax8(ex8 ex8Var, byte b) {
-        this.f3890a = b;
-        this.f3891b = ex8Var;
+    /* renamed from: a */
+    public static ax8 m1739a(String str) {
+        for (ax8 ax8Var : values()) {
+            ax8Var.getClass();
+            if (str.equals("public-key")) {
+                return ax8Var;
+            }
+        }
+        throw new zw8(fk6.m7175o("PublicKeyCredentialType ", str, " not supported"));
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f3890a;
-        ex8 ex8Var = this.f3891b;
-        switch (b) {
-            case 0:
-                if (ex8Var.f16776h == null && ex8Var.f16769d != null && !ex8Var.isFinished && ex8Var.getParentActivity() != null) {
-                    ex8Var.m7042g0(ex8Var.f16769d.m25071H0(), 0.0f, true);
-                    ex8Var.f16776h.setVisibility(4);
-                    vt3 vt3Var = ex8Var.f16794y;
-                    if (vt3Var != null) {
-                        vt3Var.setVisibility(4);
-                        break;
-                    }
-                }
-                break;
-            case 1:
-                vt3 vt3Var2 = ex8Var.f16794y;
-                if (vt3Var2 != null) {
-                    vt3Var2.invalidate();
-                }
-                ex8Var.m7048n0();
-                break;
-            default:
-                ex8Var.m7046l0();
-                break;
-        }
+    public static ax8 valueOf(String str) {
+        return (ax8) Enum.valueOf(ax8.class, str);
+    }
+
+    public static ax8[] values() {
+        return (ax8[]) f3483a.clone();
+    }
+
+    @Override // android.os.Parcelable
+    public final int describeContents() {
+        return 0;
+    }
+
+    @Override // java.lang.Enum
+    public final String toString() {
+        return "public-key";
+    }
+
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        parcel.writeString("public-key");
     }
 }

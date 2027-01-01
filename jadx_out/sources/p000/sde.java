@@ -1,22 +1,19 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class sde implements lo7 {
+public abstract class sde {
+
+    /* renamed from: b */
+    public static final eja f69180b = new eja(null, 0, 0);
 
     /* renamed from: a */
-    public static final sde f66440a = new sde();
+    public final sde f69181a;
 
-    static {
-        eqb.m6874x(eqb.m6864n(r8d.class, eqb.m6868r(eqb.m6864n(r8d.class, eqb.m6868r(eqb.m6864n(r8d.class, new q7d(1)), 2)), 3)));
+    public sde(sde sdeVar) {
+        this.f69181a = sdeVar;
     }
 
-    @Override // p000.uy3
     /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
-        }
-        throw null;
-    }
+    public abstract void mo6088a(rh0 rh0Var, byte[] bArr);
 }

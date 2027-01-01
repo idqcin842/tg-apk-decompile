@@ -1,94 +1,108 @@
 package p000;
 
-import android.view.KeyEvent;
-import java.util.HashSet;
-import org.telegram.p006ui.TwoStepVerificationActivity;
-import org.telegram.tgnet.RequestDelegate;
-import org.telegram.tgnet.TLObject;
-import org.telegram.tgnet.TLRPC;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class tf1 implements RequestDelegate {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class tf1 extends ucb implements vp4 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f70118a;
+    public final /* synthetic */ byte f72146a;
 
     /* renamed from: b */
-    public final /* synthetic */ boolean f70119b;
+    public boolean f72147b;
 
     /* renamed from: c */
-    public final /* synthetic */ Object f70120c;
+    public /* synthetic */ Object f72148c;
 
     /* renamed from: d */
-    public final /* synthetic */ Object f70121d;
+    public final /* synthetic */ uf1 f72149d;
 
-    /* renamed from: e */
-    public final /* synthetic */ Object f70122e;
-
-    public /* synthetic */ tf1(nr3 nr3Var, boolean z, TLRPC.TL_messages_getInlineBotResults tL_messages_getInlineBotResults, String str) {
-        this.f70118a = (byte) 4;
-        this.f70120c = nr3Var;
-        this.f70119b = z;
-        this.f70121d = tL_messages_getInlineBotResults;
-        this.f70122e = str;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ tf1(uf1 uf1Var, ju2 ju2Var, byte b) {
+        super(2, ju2Var);
+        this.f72146a = b;
+        this.f72149d = uf1Var;
     }
 
-    @Override // org.telegram.tgnet.RequestDelegate
-    public final void run(TLObject tLObject, TLRPC.TL_error tL_error) {
-        byte b = this.f70118a;
-        Object obj = this.f70121d;
-        Object obj2 = this.f70122e;
-        Object obj3 = this.f70120c;
+    @Override // p000.xd0
+    public final ju2 create(Object obj, ju2 ju2Var) {
+        byte b = this.f72146a;
+        uf1 uf1Var = this.f72149d;
         switch (b) {
             case 0:
-                AbstractC1097nl.m16739e3(new o4a((KeyEvent.Callback) obj3, tL_error, obj, obj2, this.f70119b, tLObject, (byte) 2));
-                break;
-            case 1:
-                AbstractC1097nl.m16739e3(new b77(obj3, obj, (Object) tLObject, obj2, this.f70119b, (byte) 7));
-                break;
-            case 2:
-                AbstractC1097nl.m16739e3(new o4a((b72) obj3, (TLRPC.TL_channels_toggleUsername) obj, tLObject, (TLRPC.TL_username) obj2, this.f70119b, tL_error));
-                break;
-            case 3:
-                AbstractC1097nl.m16739e3(new o4a((cx2) obj3, tLObject, (a21) obj, this.f70119b, (HashSet) obj2, tL_error));
-                break;
-            case 4:
-                AbstractC1097nl.m16739e3(new b77(obj3, (Object) tLObject, this.f70119b, obj, obj2, (byte) 11));
-                break;
-            case 5:
-                AbstractC1097nl.m16739e3(new b77(obj3, obj, this.f70119b, obj2, (Object) tLObject, (byte) 12));
-                break;
-            case 6:
-                AbstractC1097nl.m16739e3(new b77(obj3, (Object) tLObject, obj, this.f70119b, obj2, (byte) 13));
-                break;
+                tf1 tf1Var = new tf1(uf1Var, ju2Var, (byte) 0);
+                tf1Var.f72148c = obj;
+                return tf1Var;
             default:
-                AbstractC1097nl.m16739e3(new o4a((KeyEvent.Callback) obj3, tL_error, obj2, obj, this.f70119b, tLObject, (byte) 14));
-                break;
+                tf1 tf1Var2 = new tf1(uf1Var, ju2Var, (byte) 1);
+                tf1Var2.f72148c = obj;
+                return tf1Var2;
         }
     }
 
-    public /* synthetic */ tf1(fra fraVar, e15 e15Var, TwoStepVerificationActivity twoStepVerificationActivity, boolean z) {
-        this.f70118a = (byte) 7;
-        this.f70120c = fraVar;
-        this.f70122e = e15Var;
-        this.f70121d = twoStepVerificationActivity;
-        this.f70119b = z;
+    @Override // p000.vp4
+    public final Object invoke(Object obj, Object obj2) {
+        byte b = this.f72146a;
+        yse yseVar = yse.f90766a;
+        switch (b) {
+            case 0:
+                return ((tf1) create((tn8) obj, (ju2) obj2)).invokeSuspend(yseVar);
+            default:
+                return ((tf1) create((uj4) obj, (ju2) obj2)).invokeSuspend(yseVar);
+        }
     }
 
-    public /* synthetic */ tf1(Object obj, Object obj2, Object obj3, boolean z, byte b) {
-        this.f70118a = b;
-        this.f70120c = obj;
-        this.f70121d = obj2;
-        this.f70122e = obj3;
-        this.f70119b = z;
-    }
-
-    public /* synthetic */ tf1(Object obj, Object obj2, boolean z, Object obj3, byte b) {
-        this.f70118a = b;
-        this.f70120c = obj;
-        this.f70121d = obj2;
-        this.f70119b = z;
-        this.f70122e = obj3;
+    @Override // p000.xd0
+    public final Object invokeSuspend(Object obj) {
+        byte b = this.f72146a;
+        uf1 uf1Var = this.f72149d;
+        fv2 fv2Var = fv2.f19384a;
+        yse yseVar = yse.f90766a;
+        switch (b) {
+            case 0:
+                boolean z = this.f72147b;
+                if (!z) {
+                    qih.m24862b(obj);
+                    tn8 tn8Var = (tn8) this.f72148c;
+                    this.f72147b = true;
+                    Object mo11249j = uf1Var.f75361d.mo11249j(new s6a(tn8Var), this);
+                    if (mo11249j != fv2Var) {
+                        mo11249j = yseVar;
+                    }
+                    if (mo11249j != fv2Var) {
+                        mo11249j = yseVar;
+                    }
+                    if (mo11249j == fv2Var) {
+                        return fv2Var;
+                    }
+                } else {
+                    if (!z) {
+                        t1e.m27432h("call to 'resume' before 'invoke' with coroutine");
+                        return null;
+                    }
+                    qih.m24862b(obj);
+                }
+                return yseVar;
+            default:
+                boolean z2 = this.f72147b;
+                if (!z2) {
+                    qih.m24862b(obj);
+                    uj4 uj4Var = (uj4) this.f72148c;
+                    this.f72147b = true;
+                    Object mo11249j2 = uf1Var.f75361d.mo11249j(uj4Var, this);
+                    if (mo11249j2 != fv2Var) {
+                        mo11249j2 = yseVar;
+                    }
+                    if (mo11249j2 == fv2Var) {
+                        return fv2Var;
+                    }
+                } else {
+                    if (!z2) {
+                        t1e.m27432h("call to 'resume' before 'invoke' with coroutine");
+                        return null;
+                    }
+                    qih.m24862b(obj);
+                }
+                return yseVar;
+        }
     }
 }

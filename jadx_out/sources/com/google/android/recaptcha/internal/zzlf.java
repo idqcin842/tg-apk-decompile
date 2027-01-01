@@ -1,17 +1,17 @@
 package com.google.android.recaptcha.internal;
 
 import android.webkit.WebView;
-import p000.bse;
 import p000.ev2;
 import p000.fv2;
-import p000.hcb;
 import p000.ju2;
-import p000.k5c;
-import p000.tn4;
+import p000.qih;
+import p000.ucb;
+import p000.vp4;
+import p000.yse;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-final class zzlf extends hcb implements tn4 {
+final class zzlf extends ucb implements vp4 {
     Object zza;
     int zzb;
     final /* synthetic */ zzly zzc;
@@ -22,14 +22,14 @@ final class zzlf extends hcb implements tn4 {
         this.zzc = zzlyVar;
     }
 
-    @Override // p000.cd0
+    @Override // p000.xd0
     public final ju2 create(Object obj, ju2 ju2Var) {
         return new zzlf(this.zzc, ju2Var);
     }
 
-    @Override // p000.tn4
+    @Override // p000.vp4
     public final /* bridge */ /* synthetic */ Object invoke(Object obj, Object obj2) {
-        return ((zzlf) create((ev2) obj, (ju2) obj2)).invokeSuspend(k5c.f35904a);
+        return ((zzlf) create((ev2) obj, (ju2) obj2)).invokeSuspend(yse.f90766a);
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:11:0x0069, code lost:
@@ -38,7 +38,7 @@ final class zzlf extends hcb implements tn4 {
      */
     /* JADX WARN: Code restructure failed: missing block: B:12:0x0077, code lost:
     
-        return p000.k5c.f35904a;
+        return p000.yse.f90766a;
      */
     /* JADX WARN: Code restructure failed: missing block: B:15:0x0053, code lost:
     
@@ -71,24 +71,24 @@ final class zzlf extends hcb implements tn4 {
     
         return r5;
      */
-    @Override // p000.cd0
+    @Override // p000.xd0
     /*
         Code decompiled incorrectly, please refer to instructions dump.
     */
     public final Object invokeSuspend(Object obj) {
         int i = this.zzb;
-        fv2 fv2Var = fv2.f19799a;
+        fv2 fv2Var = fv2.f19384a;
         if (i == 0) {
-            bse.m3238b(obj);
+            qih.m24862b(obj);
             zzly zzlyVar = this.zzc;
             this.zzb = 1;
             obj = zzlyVar.zzv(this);
         } else if (i == 1) {
-            bse.m3238b(obj);
+            qih.m24862b(obj);
         } else if (i != 2) {
-            bse.m3238b(obj);
+            qih.m24862b(obj);
         } else {
-            bse.m3238b(obj);
+            qih.m24862b(obj);
             ((WebView) obj).getSettings().setJavaScriptEnabled(true);
             zzly zzlyVar2 = this.zzc;
             this.zza = null;

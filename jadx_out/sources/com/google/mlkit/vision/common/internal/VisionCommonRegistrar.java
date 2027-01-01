@@ -2,35 +2,35 @@ package com.google.mlkit.vision.common.internal;
 
 import com.google.firebase.components.ComponentRegistrar;
 import java.util.List;
-import p000.c3f;
-import p000.da3;
-import p000.kn2;
-import p000.ln2;
-import p000.o7f;
-import p000.off;
-import p000.re7;
-import p000.rwc;
-import p000.se7;
-import p000.sze;
-import p000.ug9;
+import p000.dsh;
+import p000.jg7;
+import p000.kg7;
+import p000.kx8;
+import p000.omf;
+import p000.on2;
+import p000.owh;
+import p000.p4i;
+import p000.pn2;
+import p000.qb3;
+import p000.xuh;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class VisionCommonRegistrar implements ComponentRegistrar {
     @Override // com.google.firebase.components.ComponentRegistrar
     public final List getComponents() {
-        kn2 m15026b = ln2.m15026b(se7.class);
-        m15026b.m14246a(new da3(2, 0, re7.class));
-        m15026b.f37218f = sze.f68851e;
-        Object[] objArr = {m15026b.m14247b()};
+        on2 m23123b = pn2.m23123b(kg7.class);
+        m23123b.m18743a(new qb3(2, 0, jg7.class));
+        m23123b.f51321f = xuh.f87561d;
+        Object[] objArr = {m23123b.m18744b()};
         for (int i = 0; i < 1; i++) {
-            c3f c3fVar = o7f.f48125f;
+            dsh dshVar = owh.f57375f;
             if (objArr[i] == null) {
-                rwc.m23952c(ug9.m26550j(i, "at index "));
+                omf.m18727j(kx8.m14955m(i, "at index "));
                 return null;
             }
         }
-        c3f c3fVar2 = o7f.f48125f;
-        return new off(1, objArr);
+        dsh dshVar2 = owh.f57375f;
+        return new p4i(1, objArr);
     }
 }

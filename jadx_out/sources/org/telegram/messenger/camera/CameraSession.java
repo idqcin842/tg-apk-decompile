@@ -12,13 +12,13 @@ import java.util.ArrayList;
 import java.util.List;
 import org.telegram.messenger.AbstractApplicationC1159a;
 import org.telegram.messenger.voip.CallAudioDevice;
-import p000.cy0;
-import p000.f84;
-import p000.l71;
-import p000.wdb;
-import p000.zk7;
+import p000.t1e;
+import p000.u94;
+import p000.uy0;
+import p000.xm7;
+import p000.y71;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class CameraSession {
     public static final int ORIENTATION_HYSTERESIS = 5;
@@ -48,7 +48,7 @@ public class CameraSession {
     public ArrayList<String> availableFlashModes = new ArrayList<>();
     private int infoCameraId = -1;
     Camera.CameraInfo info = new Camera.CameraInfo();
-    private Camera.AutoFocusCallback autoFocusCallback = new l71();
+    private Camera.AutoFocusCallback autoFocusCallback = new y71();
 
     public CameraSession(CameraInfo cameraInfo, Size size, Size size2, int i, boolean z) {
         this.previewSize = size;
@@ -56,8 +56,8 @@ public class CameraSession {
         this.pictureFormat = i;
         this.cameraInfo = cameraInfo;
         this.isRound = z;
-        this.currentFlashMode = AbstractApplicationC1159a.f50188b.getSharedPreferences("camera", 0).getString(this.cameraInfo.frontCamera != 0 ? "flashMode_front" : "flashMode", "off");
-        OrientationEventListener orientationEventListener = new OrientationEventListener(AbstractApplicationC1159a.f50188b) { // from class: org.telegram.messenger.camera.CameraSession.1
+        this.currentFlashMode = AbstractApplicationC1159a.f52044b.getSharedPreferences("camera", 0).getString(this.cameraInfo.frontCamera != 0 ? "flashMode_front" : "flashMode", "off");
+        OrientationEventListener orientationEventListener = new OrientationEventListener(AbstractApplicationC1159a.f52044b) { // from class: org.telegram.messenger.camera.CameraSession.1
             @Override // android.view.OrientationEventListener
             public void onOrientationChanged(int i2) {
                 if (CameraSession.this.orientationEventListener == null || !CameraSession.this.initied || i2 == -1) {
@@ -65,7 +65,7 @@ public class CameraSession {
                 }
                 CameraSession cameraSession = CameraSession.this;
                 cameraSession.jpegOrientation = cameraSession.roundOrientation(i2, cameraSession.jpegOrientation);
-                int rotation = ((WindowManager) AbstractApplicationC1159a.f50188b.getSystemService("window")).getDefaultDisplay().getRotation();
+                int rotation = ((WindowManager) AbstractApplicationC1159a.f52044b.getSystemService("window")).getDefaultDisplay().getRotation();
                 if (CameraSession.this.lastOrientation == CameraSession.this.jpegOrientation && rotation == CameraSession.this.lastDisplayOrientation) {
                     return;
                 }
@@ -89,13 +89,13 @@ public class CameraSession {
     }
 
     private int getDisplayOrientation(Camera.CameraInfo cameraInfo, boolean z) {
-        int rotation = ((WindowManager) AbstractApplicationC1159a.f50188b.getSystemService("window")).getDefaultDisplay().getRotation();
+        int rotation = ((WindowManager) AbstractApplicationC1159a.f52044b.getSystemService("window")).getDefaultDisplay().getRotation();
         int i = 0;
         if (rotation != 0) {
             if (rotation == 1) {
                 i = 90;
             } else if (rotation == 2) {
-                i = zk7.f90556I2;
+                i = xm7.f86536I2;
             } else if (rotation == 3) {
                 i = 270;
             }
@@ -147,7 +147,7 @@ public class CameraSession {
             configureRoundCamera(false);
         } else {
             configurePhotoCamera();
-            AbstractApplicationC1159a.f50188b.getSharedPreferences("camera", 0).edit().putString(this.cameraInfo.frontCamera != 0 ? "flashMode_front" : "flashMode", str).commit();
+            AbstractApplicationC1159a.f52044b.getSharedPreferences("camera", 0).edit().putString(this.cameraInfo.frontCamera != 0 ? "flashMode_front" : "flashMode", str).commit();
         }
     }
 
@@ -160,7 +160,7 @@ public class CameraSession {
                 try {
                     parameters = camera.getParameters();
                 } catch (Exception e) {
-                    f84.m7252g(e);
+                    u94.m28732g(e);
                     parameters = null;
                 }
                 updateCameraInfo();
@@ -218,7 +218,7 @@ public class CameraSession {
                 }
             }
         } catch (Throwable th) {
-            f84.m7252g(th);
+            u94.m28732g(th);
         }
     }
 
@@ -240,7 +240,7 @@ public class CameraSession {
             mediaRecorder.setProfile(CamcorderProfile.get(this.cameraInfo.cameraId, high));
         } else {
             if (!hasProfile2) {
-                wdb.m29485b("cannot find valid CamcorderProfile");
+                t1e.m27432h("cannot find valid CamcorderProfile");
                 return;
             }
             mediaRecorder.setProfile(CamcorderProfile.get(this.cameraInfo.cameraId, 0));
@@ -258,18 +258,18 @@ public class CameraSession {
                 try {
                     parameters = camera.getParameters();
                 } catch (Exception e) {
-                    f84.m7252g(e);
+                    u94.m28732g(e);
                     parameters = null;
                 }
                 updateCameraInfo();
                 updateRotation();
                 if (parameters != null) {
-                    if (z && cy0.f10488a) {
-                        f84.m7247b("set preview size = " + this.previewSize.getWidth() + " " + this.previewSize.getHeight());
+                    if (z && uy0.f76835a) {
+                        u94.m28727b("set preview size = " + this.previewSize.getWidth() + " " + this.previewSize.getHeight());
                     }
                     parameters.setPreviewSize(this.previewSize.getWidth(), this.previewSize.getHeight());
-                    if (z && cy0.f10488a) {
-                        f84.m7247b("set picture size = " + this.pictureSize.getWidth() + " " + this.pictureSize.getHeight());
+                    if (z && uy0.f76835a) {
+                        u94.m28727b("set picture size = " + this.pictureSize.getWidth() + " " + this.pictureSize.getHeight());
                     }
                     parameters.setPictureSize(this.pictureSize.getWidth(), this.pictureSize.getHeight());
                     parameters.setPictureFormat(this.pictureFormat);
@@ -314,7 +314,7 @@ public class CameraSession {
             }
             return true;
         } catch (Throwable th) {
-            f84.m7252g(th);
+            u94.m28732g(th);
             return false;
         }
     }
@@ -338,7 +338,7 @@ public class CameraSession {
                 try {
                     parameters = camera.getParameters();
                 } catch (Exception e) {
-                    f84.m7252g(e);
+                    u94.m28732g(e);
                     parameters = null;
                 }
                 if (parameters != null) {
@@ -355,12 +355,12 @@ public class CameraSession {
                         camera.setParameters(parameters);
                         camera.autoFocus(this.autoFocusCallback);
                     } catch (Exception e2) {
-                        f84.m7252g(e2);
+                        u94.m28732g(e2);
                     }
                 }
             }
         } catch (Exception e3) {
-            f84.m7252g(e3);
+            u94.m28732g(e3);
         }
     }
 
@@ -422,7 +422,7 @@ public class CameraSession {
             configureRoundCamera(false);
         } else {
             configurePhotoCamera();
-            AbstractApplicationC1159a.f50188b.getSharedPreferences("camera", 0).edit().putString(this.cameraInfo.frontCamera != 0 ? "flashMode_front" : "flashMode", str).commit();
+            AbstractApplicationC1159a.f52044b.getSharedPreferences("camera", 0).edit().putString(this.cameraInfo.frontCamera != 0 ? "flashMode_front" : "flashMode", str).commit();
         }
     }
 
@@ -469,7 +469,7 @@ public class CameraSession {
                 configurePhotoCamera();
             }
         } catch (Exception e) {
-            f84.m7252g(e);
+            u94.m28732g(e);
         }
     }
 
@@ -513,9 +513,9 @@ public class CameraSession {
                         if (i4 == 1) {
                             i = 90;
                         } else if (i4 == 2) {
-                            i = zk7.f90556I2;
+                            i = xm7.f86536I2;
                         } else if (i4 == 3) {
-                            i = zk7.f90796s4;
+                            i = xm7.f86780s4;
                         }
                         Camera.CameraInfo cameraInfo = this.info;
                         i2 = cameraInfo.orientation;
@@ -547,7 +547,7 @@ public class CameraSession {
                     this.diffOrientation = i5 + 360;
                 }
             } catch (Throwable th) {
-                f84.m7252g(th);
+                u94.m28732g(th);
             }
         }
     }
@@ -561,7 +561,7 @@ public class CameraSession {
             updateCameraInfo();
             return getDisplayOrientation(this.info, true);
         } catch (Exception e) {
-            f84.m7252g(e);
+            u94.m28732g(e);
             return 0;
         }
     }

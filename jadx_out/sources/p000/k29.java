@@ -1,104 +1,167 @@
 package p000;
 
 import android.content.Context;
-import android.text.SpannableStringBuilder;
-import android.text.TextUtils;
-import android.view.View;
-import android.view.ViewGroup;
-import android.widget.TextView;
-import org.telegram.tgnet.TLRPC;
-import org.telegram.tgnet.p005tl.TL_stories;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.graphics.RectF;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class k29 extends g49 {
+public final class k29 extends u04 {
 
-    /* renamed from: c */
-    public final /* synthetic */ o29 f35677c;
+    /* renamed from: n */
+    public final /* synthetic */ byte f35895n;
 
-    public k29(o29 o29Var) {
-        this.f35677c = o29Var;
+    /* renamed from: r */
+    public RectF f35896r;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public k29(xn9 xn9Var, Context context) {
+        super(xn9Var, context);
+        this.f35895n = (byte) 1;
+        this.f35896r = new RectF();
     }
 
-    @Override // p000.g49
-    /* renamed from: D */
-    public final boolean mo407D(j59 j59Var) {
-        return j59Var.f33193f == 3;
+    @Override // p000.u04
+    /* renamed from: a */
+    public final int mo2141a(float f, float f2) {
+        switch (this.f35895n) {
+            case 0:
+                float m8796M = AbstractC0361gm.m8796M(1.0f);
+                float m8796M2 = AbstractC0361gm.m8796M(19.5f);
+                float f3 = m8796M + m8796M2;
+                float f4 = f3 * 2.0f;
+                float m27715x = tc1.m27715x(getMeasuredHeight(), f4, 2.0f, f3);
+                if (f <= f3 - m8796M2 || f2 <= m27715x - m8796M2 || f >= f3 + m8796M2 || f2 >= m27715x + m8796M2) {
+                    if (f <= ((getMeasuredWidth() - f4) + f3) - m8796M2 || f2 <= m27715x - m8796M2 || f >= (getMeasuredWidth() - f4) + f3 + m8796M2 || f2 >= m27715x + m8796M2) {
+                        if (Math.pow(f2 - r6, 2.0d) + Math.pow(f - r6, 2.0d) < Math.pow(getMeasuredWidth() / 2.0f, 2.0d)) {
+                        }
+                    }
+                }
+                break;
+            case 1:
+                float m8796M3 = AbstractC0361gm.m8796M(1.0f);
+                float m8796M4 = AbstractC0361gm.m8796M(19.5f);
+                float f5 = m8796M3 + m8796M4;
+                float f6 = f5 * 2.0f;
+                float m27715x2 = tc1.m27715x(getMeasuredHeight(), f6, 2.0f, f5);
+                if (f <= f5 - m8796M4 || f2 <= m27715x2 - m8796M4 || f >= f5 + m8796M4 || f2 >= m27715x2 + m8796M4) {
+                    if (f <= ((getMeasuredWidth() - f6) + f5) - m8796M4 || f2 <= m27715x2 - m8796M4 || f >= (getMeasuredWidth() - f6) + f5 + m8796M4 || f2 >= m27715x2 + m8796M4) {
+                        if (Math.pow(f2 - r6, 2.0d) + Math.pow(f - r6, 2.0d) < Math.pow(getMeasuredWidth() / 2.0f, 2.0d)) {
+                        }
+                    }
+                }
+                break;
+            default:
+                float m8796M5 = AbstractC0361gm.m8796M(1.0f);
+                float m8796M6 = AbstractC0361gm.m8796M(19.5f);
+                float f7 = m8796M5 + m8796M6;
+                float f8 = f7 * 2.0f;
+                float m27715x3 = tc1.m27715x(getMeasuredHeight(), f8, 2.0f, f7);
+                if (f <= f7 - m8796M6 || f2 <= m27715x3 - m8796M6 || f >= f7 + m8796M6 || f2 >= m27715x3 + m8796M6) {
+                    if (f <= ((getMeasuredWidth() - f8) + f7) - m8796M6 || f2 <= m27715x3 - m8796M6 || f >= (getMeasuredWidth() - f8) + f7 + m8796M6 || f2 >= m27715x3 + m8796M6) {
+                        if (Math.pow(f2 - r6, 2.0d) + Math.pow(f - r6, 2.0d) < Math.pow(getMeasuredWidth() / 2.0f, 2.0d)) {
+                        }
+                    }
+                }
+                break;
+        }
+        return 0;
     }
 
-    @Override // p000.m49
-    /* renamed from: b */
-    public final int mo408b() {
-        return this.f35677c.f47592P1.size() + 3;
+    @Override // android.view.View
+    public final void onDraw(Canvas canvas) {
+        byte b = this.f35895n;
+        Paint paint = this.f73867c;
+        Paint paint2 = this.f73866b;
+        switch (b) {
+            case 0:
+                RectF rectF = this.f35896r;
+                super.onDraw(canvas);
+                int saveCount = canvas.getSaveCount();
+                float showAlpha = getShowAlpha();
+                if (showAlpha > 0.0f) {
+                    if (showAlpha < 1.0f) {
+                        canvas.saveLayerAlpha(0.0f, 0.0f, getWidth(), getHeight(), (int) (showAlpha * 255.0f), 31);
+                    }
+                    float m8796M = AbstractC0361gm.m8796M(1.0f);
+                    float m8806O = AbstractC0361gm.m8806O(5.66f);
+                    float m8796M2 = m8796M + m8806O + AbstractC0361gm.m8796M(15.0f);
+                    float measuredWidth = (getMeasuredWidth() / 2) - m8796M2;
+                    float f = (2.0f * measuredWidth) + m8796M2;
+                    rectF.set(m8796M2, m8796M2, f, f);
+                    Paint paint3 = this.f73865a;
+                    canvas.drawArc(rectF, 0.0f, 180.0f, false, paint3);
+                    canvas.drawArc(rectF, 180.0f, 180.0f, false, paint3);
+                    float f2 = measuredWidth + m8796M2;
+                    canvas.drawCircle(m8796M2, f2, m8806O, paint);
+                    canvas.drawCircle(m8796M2, f2, m8806O - AbstractC0361gm.m8796M(1.0f), paint2);
+                    canvas.drawCircle(f, f2, m8806O, paint);
+                    canvas.drawCircle(f, f2, m8806O - AbstractC0361gm.m8796M(1.0f), paint2);
+                    canvas.restoreToCount(saveCount);
+                    break;
+                }
+                break;
+            case 1:
+                RectF rectF2 = this.f35896r;
+                super.onDraw(canvas);
+                int saveCount2 = canvas.getSaveCount();
+                float showAlpha2 = getShowAlpha();
+                if (showAlpha2 > 0.0f) {
+                    if (showAlpha2 < 1.0f) {
+                        canvas.saveLayerAlpha(0.0f, 0.0f, getWidth(), getHeight(), (int) (showAlpha2 * 255.0f), 31);
+                    }
+                    float m8796M3 = AbstractC0361gm.m8796M(1.0f);
+                    float m8806O2 = AbstractC0361gm.m8806O(5.66f);
+                    float m8796M4 = m8796M3 + m8806O2 + AbstractC0361gm.m8796M(15.0f);
+                    float measuredWidth2 = (getMeasuredWidth() / 2.0f) - m8796M4;
+                    float f3 = (2.0f * measuredWidth2) + m8796M4;
+                    rectF2.set(m8796M4, m8796M4, f3, f3);
+                    Paint paint4 = this.f73865a;
+                    canvas.drawArc(rectF2, 0.0f, 180.0f, false, paint4);
+                    canvas.drawArc(rectF2, 180.0f, 180.0f, false, paint4);
+                    float f4 = measuredWidth2 + m8796M4;
+                    canvas.drawCircle(m8796M4, f4, m8806O2, paint);
+                    canvas.drawCircle(m8796M4, f4, m8806O2 - AbstractC0361gm.m8796M(1.0f), paint2);
+                    canvas.drawCircle(f3, f4, m8806O2, paint);
+                    canvas.drawCircle(f3, f4, m8806O2 - AbstractC0361gm.m8796M(1.0f), paint2);
+                    canvas.restoreToCount(saveCount2);
+                    break;
+                }
+                break;
+            default:
+                RectF rectF3 = this.f35896r;
+                super.onDraw(canvas);
+                int saveCount3 = canvas.getSaveCount();
+                float showAlpha3 = getShowAlpha();
+                if (showAlpha3 > 0.0f) {
+                    if (showAlpha3 < 1.0f) {
+                        canvas.saveLayerAlpha(0.0f, 0.0f, getWidth(), getHeight(), (int) (showAlpha3 * 255.0f), 31);
+                    }
+                    float m8796M5 = AbstractC0361gm.m8796M(1.0f);
+                    float m8806O3 = AbstractC0361gm.m8806O(5.66f);
+                    float m8796M6 = m8796M5 + m8806O3 + AbstractC0361gm.m8796M(15.0f);
+                    float measuredWidth3 = (getMeasuredWidth() / 2) - m8796M6;
+                    float f5 = (2.0f * measuredWidth3) + m8796M6;
+                    rectF3.set(m8796M6, m8796M6, f5, f5);
+                    Paint paint5 = this.f73865a;
+                    canvas.drawArc(rectF3, 0.0f, 180.0f, false, paint5);
+                    canvas.drawArc(rectF3, 180.0f, 180.0f, false, paint5);
+                    float f6 = measuredWidth3 + m8796M6;
+                    canvas.drawCircle(m8796M6, f6, m8806O3, paint);
+                    canvas.drawCircle(m8796M6, f6, m8806O3 - AbstractC0361gm.m8796M(1.0f), paint2);
+                    canvas.drawCircle(f5, f6, m8806O3, paint);
+                    canvas.drawCircle(f5, f6, m8806O3 - AbstractC0361gm.m8796M(1.0f), paint2);
+                    canvas.restoreToCount(saveCount3);
+                    break;
+                }
+                break;
+        }
     }
 
-    @Override // p000.m49
-    /* renamed from: d */
-    public final int mo409d(int i) {
-        if (i == 0) {
-            return 0;
-        }
-        if (i != 1) {
-            return i != 2 ? 3 : 2;
-        }
-        return 1;
-    }
-
-    @Override // p000.m49
-    /* renamed from: t */
-    public final void mo410t(j59 j59Var, int i) {
-        int i2 = j59Var.f33193f;
-        View view = j59Var.f33188a;
-        o29 o29Var = this.f35677c;
-        if (i2 == 3) {
-            TL_stories.TL_myBoost tL_myBoost = (TL_stories.TL_myBoost) o29Var.f47592P1.get(i - 3);
-            t0a t0aVar = (t0a) view;
-            t0aVar.setBoost(tL_myBoost);
-            t0aVar.mo13678c(o29Var.f47591O1.contains(tL_myBoost), false);
-            return;
-        }
-        if (i2 == 2) {
-            yb5 yb5Var = (yb5) view;
-            yb5Var.setTextSize(15.0f);
-            yb5Var.setPadding(0, 0, 0, AbstractC1097nl.m16645M(2.0f));
-            yb5Var.setText(s76.m24195M0(2131753281, null));
-            return;
-        }
-        if (i2 == 0) {
-            n29 n29Var = (n29) view;
-            o29Var.f47595S1 = n29Var;
-            TLRPC.Chat chat = o29Var.f47593Q1;
-            u26 u26Var = n29Var.f44228e;
-            try {
-                SpannableStringBuilder m16688U2 = AbstractC1097nl.m16688U2(s76.m24183G(mk0.m15696b(), "BoostingReassignBoostTextPluralWithLink", chat == null ? "" : chat.title, "%3$s"));
-                SpannableStringBuilder m16663P2 = AbstractC1097nl.m16663P2(s76.m24195M0(2131753306, "BoostingReassignBoostTextLink"), gkb.f23606Xc, 2, new yt0(o29Var, (byte) 4), null);
-                int indexOf = TextUtils.indexOf(m16688U2, "%3$s");
-                m16688U2.replace(indexOf, indexOf + 4, (CharSequence) m16663P2);
-                u26Var.setText(m16688U2, TextView.BufferType.EDITABLE);
-                u26Var.post(new qa7(n29Var, indexOf, (byte) 16));
-            } catch (Exception e) {
-                f84.m7252g(e);
-            }
-        }
-    }
-
-    @Override // p000.m49
-    /* renamed from: x */
-    public final j59 mo411x(ViewGroup viewGroup, int i) {
-        View view;
-        Context context = viewGroup.getContext();
-        o29 o29Var = this.f35677c;
-        if (i == 0) {
-            n29 n29Var = new n29(context);
-            n29Var.m16082a(o29Var.f47591O1, o29Var.f47593Q1);
-            view = n29Var;
-        } else if (i != 1) {
-            view = i != 2 ? i != 3 ? new View(context) : new t0a(context, true, false, o29Var.f40306H0, true) : new yb5(context, 22);
-        } else {
-            int i2 = gkb.f23670a7;
-            view = new y8a(context, gkb.m9656x0(null, i2, false), 0);
-            elb.m6707h(i2, null, view);
-        }
-        return ws6.m29750h(view, view, -1, -2);
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ k29(v04 v04Var, Context context, byte b) {
+        super(v04Var, context);
+        this.f35895n = b;
     }
 }

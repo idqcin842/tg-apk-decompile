@@ -1,144 +1,186 @@
-.class public abstract Lce0;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Lei6;
+.class public final Lce0;
+.super Lee0;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final a:J
-
-.field public final b:J
-
-.field public c:J
+.field public final e:[C
 
 
 # direct methods
-.method public constructor <init>(JJ)V
-    .locals 0
+.method public constructor <init>(Lbe0;)V
+    .locals 4
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const/4 v0, 0x0
 
     .line 2
+    invoke-direct {p0, p1, v0}, Lee0;-><init>(Lbe0;Ljava/lang/Character;)V
+
     .line 3
     .line 4
-    iput-wide p1, p0, Lce0;->a:J
-
     .line 5
+    const/16 v0, 0x200
+
     .line 6
-    iput-wide p3, p0, Lce0;->b:J
-
     .line 7
+    new-array v0, v0, [C
+
     .line 8
-    const-wide/16 p3, 0x1
-
     .line 9
-    .line 10
-    sub-long/2addr p1, p3
+    iput-object v0, p0, Lce0;->e:[C
 
+    .line 10
     .line 11
-    iput-wide p1, p0, Lce0;->c:J
+    iget-object p1, p1, Lbe0;->b:[C
 
     .line 12
     .line 13
+    array-length v0, p1
+
+    .line 14
+    const/16 v1, 0x10
+
+    .line 15
+    .line 16
+    const/4 v2, 0x0
+
+    .line 17
+    if-ne v0, v1, :cond_0
+
+    .line 18
+    .line 19
+    const/4 v0, 0x1
+
+    .line 20
+    goto :goto_0
+
+    .line 21
+    :cond_0
+    move v0, v2
+
+    .line 22
+    :goto_0
+    invoke-static {v0}, Lfhh;->f(Z)V
+
+    .line 23
+    .line 24
+    .line 25
+    :goto_1
+    const/16 v0, 0x100
+
+    .line 26
+    .line 27
+    if-ge v2, v0, :cond_1
+
+    .line 28
+    .line 29
+    iget-object v0, p0, Lce0;->e:[C
+
+    .line 30
+    .line 31
+    ushr-int/lit8 v1, v2, 0x4
+
+    .line 32
+    .line 33
+    aget-char v1, p1, v1
+
+    .line 34
+    .line 35
+    aput-char v1, v0, v2
+
+    .line 36
+    .line 37
+    or-int/lit16 v1, v2, 0x100
+
+    .line 38
+    .line 39
+    and-int/lit8 v3, v2, 0xf
+
+    .line 40
+    .line 41
+    aget-char v3, p1, v3
+
+    .line 42
+    .line 43
+    aput-char v3, v0, v1
+
+    .line 44
+    .line 45
+    add-int/lit8 v2, v2, 0x1
+
+    .line 46
+    .line 47
+    goto :goto_1
+
+    .line 48
+    :cond_1
     return-void
 .end method
 
 
 # virtual methods
-.method public final b()V
+.method public final b(Ljava/lang/StringBuilder;[BI)V
     .locals 4
 
     .line 1
-    iget-wide v0, p0, Lce0;->c:J
+    array-length v0, p2
 
     .line 2
+    const/4 v1, 0x0
+
     .line 3
-    iget-wide v2, p0, Lce0;->a:J
+    invoke-static {v1, p3, v0}, Lfhh;->n(III)V
 
     .line 4
     .line 5
-    cmp-long v2, v0, v2
-
     .line 6
+    :goto_0
+    if-ge v1, p3, :cond_0
+
     .line 7
-    if-ltz v2, :cond_0
-
     .line 8
+    aget-byte v0, p2, v1
+
     .line 9
-    iget-wide v2, p0, Lce0;->b:J
-
     .line 10
+    and-int/lit16 v0, v0, 0xff
+
     .line 11
-    cmp-long p0, v0, v2
-
     .line 12
+    iget-object v2, p0, Lce0;->e:[C
+
     .line 13
-    if-gtz p0, :cond_0
-
     .line 14
-    .line 15
-    return-void
+    aget-char v3, v2, v0
 
+    .line 15
     .line 16
-    :cond_0
-    invoke-static {}, Lix5;->g()V
+    invoke-virtual {p1, v3}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/Appendable;
 
     .line 17
     .line 18
     .line 19
-    return-void
-.end method
+    or-int/lit16 v0, v0, 0x100
 
-.method public final next()Z
-    .locals 4
+    .line 20
+    .line 21
+    aget-char v0, v2, v0
 
-    .line 1
-    iget-wide v0, p0, Lce0;->c:J
+    .line 22
+    .line 23
+    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/Appendable;
 
-    .line 2
-    .line 3
-    const-wide/16 v2, 0x1
+    .line 24
+    .line 25
+    .line 26
+    add-int/lit8 v1, v1, 0x1
 
-    .line 4
-    .line 5
-    add-long/2addr v0, v2
-
-    .line 6
-    iput-wide v0, p0, Lce0;->c:J
-
-    .line 7
-    .line 8
-    iget-wide v2, p0, Lce0;->b:J
-
-    .line 9
-    .line 10
-    cmp-long p0, v0, v2
-
-    .line 11
-    .line 12
-    const/4 v0, 0x1
-
-    .line 13
-    if-lez p0, :cond_0
-
-    .line 14
-    .line 15
-    move p0, v0
-
-    .line 16
+    .line 27
+    .line 28
     goto :goto_0
 
-    .line 17
+    .line 29
     :cond_0
-    const/4 p0, 0x0
-
-    .line 18
-    :goto_0
-    xor-int/2addr p0, v0
-
-    .line 19
-    return p0
+    return-void
 .end method

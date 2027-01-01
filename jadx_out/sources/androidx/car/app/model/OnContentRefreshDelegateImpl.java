@@ -4,23 +4,23 @@ import android.os.RemoteException;
 import androidx.car.app.IOnDoneCallback;
 import androidx.car.app.model.IOnContentRefreshListener;
 import androidx.car.app.utils.AbstractC0060e;
-import p000.np7;
-import p000.op7;
-import p000.pp7;
-import p000.xub;
+import p000.or7;
+import p000.pr7;
+import p000.qr7;
+import p000.t1e;
 import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public class OnContentRefreshDelegateImpl implements np7 {
+public class OnContentRefreshDelegateImpl implements or7 {
     private final IOnContentRefreshListener mListener;
 
     /* JADX INFO: Access modifiers changed from: private */
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     static class OnContentRefreshListenerStub extends IOnContentRefreshListener.Stub {
-        private final op7 mOnContentRefreshListener;
+        private final pr7 mOnContentRefreshListener;
 
-        public OnContentRefreshListenerStub(op7 op7Var) {
+        public OnContentRefreshListenerStub(pr7 pr7Var) {
         }
 
         /* JADX INFO: Access modifiers changed from: private */
@@ -30,25 +30,25 @@ public class OnContentRefreshDelegateImpl implements np7 {
 
         @Override // androidx.car.app.model.IOnContentRefreshListener
         public void onContentRefreshRequested(IOnDoneCallback iOnDoneCallback) {
-            AbstractC0060e.m1417c(iOnDoneCallback, "onClick", new C0047a(this, (byte) 2));
+            AbstractC0060e.m1152c(iOnDoneCallback, "onClick", new C0047a(this, (byte) 2));
         }
     }
 
-    private OnContentRefreshDelegateImpl(op7 op7Var) {
-        this.mListener = new OnContentRefreshListenerStub(op7Var);
+    private OnContentRefreshDelegateImpl(pr7 pr7Var) {
+        this.mListener = new OnContentRefreshListenerStub(pr7Var);
     }
 
-    public static np7 create(op7 op7Var) {
-        return new OnContentRefreshDelegateImpl(op7Var);
+    public static or7 create(pr7 pr7Var) {
+        return new OnContentRefreshDelegateImpl(pr7Var);
     }
 
-    public void sendContentRefreshRequested(pp7 pp7Var) {
+    public void sendContentRefreshRequested(qr7 qr7Var) {
         try {
             IOnContentRefreshListener iOnContentRefreshListener = this.mListener;
             Objects.requireNonNull(iOnContentRefreshListener);
-            iOnContentRefreshListener.onContentRefreshRequested(AbstractC0060e.m1415a());
+            iOnContentRefreshListener.onContentRefreshRequested(AbstractC0060e.m1150a());
         } catch (RemoteException e) {
-            xub.m31024m(e);
+            t1e.m27433i(e);
         }
     }
 

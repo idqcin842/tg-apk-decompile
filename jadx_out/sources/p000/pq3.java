@@ -1,22 +1,34 @@
 package p000;
 
-import android.webkit.JavascriptInterface;
+import android.text.Editable;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class pq3 {
+public final /* synthetic */ class pq3 implements twe {
 
     /* renamed from: a */
-    public final /* synthetic */ qq3 f57695a;
+    public final /* synthetic */ uq3 f60019a;
 
-    public pq3(qq3 qq3Var) {
-        this.f57695a = qq3Var;
+    /* renamed from: b */
+    public final /* synthetic */ int f60020b;
+
+    /* renamed from: c */
+    public final /* synthetic */ int f60021c;
+
+    public /* synthetic */ pq3(uq3 uq3Var, int i, int i2) {
+        this.f60019a = uq3Var;
+        this.f60020b = i;
+        this.f60021c = i2;
     }
 
-    @JavascriptInterface
-    public void postEvent(String str, String str2) {
-        if ("loaded".equals(str)) {
-            AbstractC1097nl.m16739e3(new mc3(this, (byte) 26));
-        }
+    @Override // p000.twe
+    /* renamed from: a */
+    public final void mo153a(Object obj) {
+        CharSequence charSequence = (CharSequence) obj;
+        uq3 uq3Var = this.f60019a;
+        Editable text = uq3Var.getText();
+        int i = this.f60020b;
+        text.replace(i, this.f60021c, charSequence);
+        uq3Var.setSelection(i, charSequence.length() + i);
     }
 }

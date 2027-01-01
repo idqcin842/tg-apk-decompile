@@ -1,70 +1,73 @@
 package p000;
 
-import android.content.Context;
-import android.text.SpannableStringBuilder;
-import android.widget.TextView;
-import org.telegram.messenger.web.R;
+import org.telegram.messenger.ImageReceiver;
 import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class gl2 extends mv0 {
+public final class gl2 extends jc8 {
 
-    /* renamed from: O1 */
-    public final ce2 f24322O1;
+    /* renamed from: a */
+    public final /* synthetic */ il2 f22953a;
 
-    /* renamed from: P1 */
-    public p5c f24323P1;
-
-    public gl2(Context context, TLRPC.Chat chat, Runnable runnable) {
-        super((ckb) null, context, false);
-        this.f43450A1 = AbstractC1097nl.m16645M(30.0f);
-        h49 h49Var = this.f43465j1;
-        int i = this.f40377s0;
-        h49Var.setPadding(i, 0, i, AbstractC1097nl.m16645M(130.0f) + AbstractC1097nl.f46113n);
-        this.f43465j1.setClipToPadding(false);
-        a21 a21Var = new a21(this.f40306H0, context, true);
-        a21Var.setText(s76.m24195M0(2131752563, null));
-        a21Var.m126e();
-        a21Var.m127f();
-        a21Var.setOnClickListener(new q51(this, (byte) 18));
-        boolean m10349V = ha2.m10349V(chat);
-        a21 a21Var2 = new a21(this.f40306H0, context, true);
-        a21Var2.setText(s76.m24195M0(m10349V ? 2131751882 : 2131751880, null));
-        a21Var2.m127f();
-        a21Var2.setOnClickListener(new q81((Object) this, (Object) runnable, (byte) 23));
-        ce2 ce2Var = new ce2(context, (byte) 3);
-        TextView textView = (TextView) ce2Var.f8184d;
-        TextView textView2 = (TextView) ce2Var.f8183c;
-        this.f24322O1 = ce2Var;
-        ce2Var.setPadding(AbstractC1097nl.m16645M(20.0f), 0, AbstractC1097nl.m16645M(20.0f), AbstractC1097nl.m16645M(17.0f));
-        ((qb0) ce2Var.f8182b).m22579g(chat, new e90(chat));
-        textView2.setText(ib3.m11604l(chat));
-        int i2 = gkb.f23207G6;
-        elb.m6694W(textView2, i2, this.f40306H0);
-        SpannableStringBuilder spannableStringBuilder = new SpannableStringBuilder();
-        spannableStringBuilder.append((CharSequence) "* ");
-        spannableStringBuilder.setSpan(new gk2(R.drawable.mini_ephemeral_hidden_14, 0), 0, 1, 33);
-        spannableStringBuilder.append((CharSequence) s76.m24195M0(m10349V ? 2131751883 : 2131751881, null));
-        elb.m6694W(textView, i2, this.f40306H0);
-        textView.setText(spannableStringBuilder);
-        this.f40346b.addView(a21Var2, ame.m1239f(48.0f, -1, 80, AbstractC1097nl.m16645M(12.0f) + this.f40377s0, 0, AbstractC1097nl.m16645M(12.0f) + this.f40377s0, AbstractC1097nl.m16645M(70.0f) + AbstractC1097nl.f46113n));
-        this.f40346b.addView(a21Var, ame.m1239f(48.0f, -1, 80, AbstractC1097nl.m16645M(12.0f) + this.f40377s0, 0, AbstractC1097nl.m16645M(12.0f) + this.f40377s0, AbstractC1097nl.m16645M(12.0f) + AbstractC1097nl.f46113n));
-        this.f24323P1.mo21494O(false);
+    public gl2(il2 il2Var) {
+        this.f22953a = il2Var;
     }
 
-    @Override // p000.mv0
-    /* renamed from: B0 */
-    public final g49 mo702B0(h49 h49Var) {
-        p5c p5cVar = new p5c(this.f43465j1, getContext(), this.f40343a, 0, true, new v52(this, (byte) 8), this.f40306H0);
-        this.f24323P1 = p5cVar;
-        p5cVar.f56200r = false;
-        return p5cVar;
+    @Override // p000.jc8, p000.pc8
+    /* renamed from: F */
+    public final void mo8700F() {
+        this.f22953a.f30736x.getImageReceiver().m18938t0(true, true);
     }
 
-    @Override // p000.mv0
-    /* renamed from: E0 */
-    public final CharSequence mo703E0() {
+    @Override // p000.jc8, p000.pc8
+    /* renamed from: M */
+    public final qc8 mo19M(h27 h27Var, TLRPC.FileLocation fileLocation, int i, boolean z, boolean z2) {
+        TLRPC.FileLocation fileLocation2;
+        TLRPC.ChatPhoto chatPhoto;
+        if (fileLocation != null) {
+            il2 il2Var = this.f22953a;
+            kjb m25636O0 = il2Var.getMessagesController().m25636O0(Long.valueOf(il2Var.f30727c));
+            if (m25636O0 == null || (chatPhoto = m25636O0.photo) == null || (fileLocation2 = chatPhoto.photo_big) == null) {
+                fileLocation2 = null;
+            }
+            if (fileLocation2 != null && fileLocation2.local_id == fileLocation.local_id && fileLocation2.volume_id == fileLocation.volume_id && fileLocation2.dc_id == fileLocation.dc_id) {
+                int[] iArr = new int[2];
+                il2Var.f30736x.getLocationInWindow(iArr);
+                qc8 qc8Var = new qc8();
+                qc8Var.f62590b = iArr[0];
+                qc8Var.f62591c = iArr[1];
+                mc0 mc0Var = il2Var.f30736x;
+                qc8Var.f62592d = mc0Var;
+                ImageReceiver imageReceiver = mc0Var.getImageReceiver();
+                qc8Var.f62589a = imageReceiver;
+                qc8Var.f62594f = -il2Var.f30727c;
+                qc8Var.f62593e = imageReceiver.m18927o();
+                qc8Var.f62595g = -1L;
+                qc8Var.f62596h = il2Var.f30736x.getImageReceiver().m18946y();
+                qc8Var.f62599k = 1.0f;
+                qc8Var.f62604p = true;
+                return qc8Var;
+            }
+        }
         return null;
+    }
+
+    @Override // p000.jc8, p000.pc8
+    /* renamed from: g */
+    public final void mo8701g(String str, String str2, boolean z) {
+        this.f22953a.f30718J.m30222p(str, str2, z);
+    }
+
+    @Override // p000.jc8, p000.pc8
+    /* renamed from: s */
+    public final boolean mo8702s() {
+        return false;
+    }
+
+    @Override // p000.jc8, p000.pc8
+    /* renamed from: x */
+    public final int mo6958x() {
+        return 1;
     }
 }

@@ -1,27 +1,53 @@
 package p000;
 
-import android.app.AppOpsManager;
-import android.os.Process;
-import android.text.TextUtils;
-import org.telegram.messenger.AbstractApplicationC1159a;
+import android.os.Parcel;
+import android.os.Parcelable;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class xxe {
+public final class xxe extends AbstractC0005a4 {
+    public static final Parcelable.Creator<xxe> CREATOR = new dv6((byte) 23);
+
     /* renamed from: a */
-    public static boolean m31127a() {
-        try {
-            AppOpsManager appOpsManager = (AppOpsManager) AbstractApplicationC1159a.f50188b.getSystemService("appops");
-            Class cls = Integer.TYPE;
-            return ((Integer) AppOpsManager.class.getMethod("checkOpNoThrow", cls, cls, String.class).invoke(appOpsManager, 10020, Integer.valueOf(Process.myUid()), AbstractApplicationC1159a.f50188b.getPackageName())).intValue() == 0;
-        } catch (Exception e) {
-            f84.m7252g(e);
-            return true;
-        }
-    }
+    public final int f87854a;
 
     /* renamed from: b */
-    public static boolean m31128b() {
-        return !TextUtils.isEmpty(AbstractC1097nl.m16772l1("ro.miui.ui.version.name"));
+    public final String f87855b;
+
+    /* renamed from: c */
+    public final int f87856c;
+
+    public xxe(int i, int i2, String str) {
+        str.getClass();
+        this.f87854a = i;
+        this.f87855b = str;
+        this.f87856c = i2;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof xxe)) {
+            return false;
+        }
+        xxe xxeVar = (xxe) obj;
+        return this.f87854a == xxeVar.f87854a && xq5.m32173a(this.f87855b, xxeVar.f87855b) && this.f87856c == xxeVar.f87856c;
+    }
+
+    public final int hashCode() {
+        return pp2.m23205k(this.f87854a * 31, 31, this.f87855b) + this.f87856c;
+    }
+
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        parcel.getClass();
+        int m14530r = kjh.m14530r(parcel, 20293);
+        kjh.m14529q(parcel, 1, 4);
+        parcel.writeInt(this.f87854a);
+        kjh.m14524l(parcel, 2, this.f87855b);
+        kjh.m14529q(parcel, 3, 4);
+        parcel.writeInt(this.f87856c);
+        kjh.m14531s(parcel, m14530r);
     }
 }

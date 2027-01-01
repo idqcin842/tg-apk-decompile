@@ -1,63 +1,128 @@
 package p000;
 
-import org.telegram.tgnet.p005tl.TL_stories;
-import p003j$.util.Objects;
+import android.content.Context;
+import android.graphics.drawable.ShapeDrawable;
+import android.text.SpannableStringBuilder;
+import android.view.View;
+import android.widget.ImageView;
+import android.widget.TextView;
+import org.telegram.messenger.web.R;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class td1 extends AbstractC0423ia {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class td1 extends sre {
 
-    /* renamed from: c */
-    public final String f69981c;
+    /* renamed from: b */
+    public static final /* synthetic */ int f71939b = 0;
 
+    static {
+        sre.m27314h(new td1());
+    }
+
+    @Override // p000.sre
+    /* renamed from: b */
+    public final void mo181b(View view, tre treVar, boolean z, dte dteVar, ite iteVar) {
+        Object obj = treVar.f73107H;
+        if (!(obj instanceof hmb)) {
+            if (obj instanceof dfc) {
+                ud1 ud1Var = (ud1) view;
+                dfc dfcVar = (dfc) obj;
+                boolean z2 = treVar.f73126s;
+                ioc m25713b2 = ra7.m25539w1(ud1Var.f75194a).m25713b2(Long.valueOf(dfcVar.bot_id));
+                ca0 ca0Var = new ca0((s7e) null);
+                ca0Var.m3281p(m25713b2);
+                ud1Var.f75196c.m16312g(m25713b2, ca0Var);
+                ud1Var.f75200h.setText(eve.m6527r(m25713b2));
+                SpannableStringBuilder spannableStringBuilder = new SpannableStringBuilder();
+                if (dfcVar.commission_permille > 0) {
+                    spannableStringBuilder.append((CharSequence) " d");
+                    ed4 ed4Var = new ed4();
+                    int i = w7e.f81623dk;
+                    ed4Var.f15199f = w7e.m30895u0(i, null);
+                    ed4Var.f15202r = i;
+                    ed4Var.f15203s = null;
+                    ed4Var.f15201n = true;
+                    ed4Var.f15204w = C1789zb.m33936R0(dfcVar.commission_permille);
+                    if (ed4Var.f15196c != null) {
+                        ed4Var.f15196c = null;
+                        ed4Var.m5976a();
+                    }
+                    spannableStringBuilder.setSpan(ed4Var, 1, 2, 33);
+                }
+                int i2 = dfcVar.duration_months;
+                if (i2 == 0) {
+                    spannableStringBuilder.append((CharSequence) x96.m31732M0(2131748625, null));
+                } else if (i2 < 12 || i2 % 12 != 0) {
+                    spannableStringBuilder.append((CharSequence) x96.m31720G(i2, "Months", new Object[0]));
+                } else {
+                    spannableStringBuilder.append((CharSequence) x96.m31720G(i2 / 12, "Years", new Object[0]));
+                }
+                ud1Var.f75201n.setText(spannableStringBuilder);
+                ud1Var.f75202r.setVisibility(z2 ? 0 : 8);
+                ud1Var.f75197d.setVisibility(8);
+                ud1Var.f75199f.setVisibility(8);
+                ud1Var.f75198e.setVisibility(8);
+                ud1Var.f75203s = z;
+                ud1Var.setWillNotDraw(!z);
+                return;
+            }
+            return;
+        }
+        ud1 ud1Var2 = (ud1) view;
+        hmb hmbVar = (hmb) obj;
+        boolean z3 = treVar.f73126s;
+        s7e s7eVar = ud1Var2.f75195b;
+        View view2 = ud1Var2.f75198e;
+        ImageView imageView = ud1Var2.f75199f;
+        ioc m25713b22 = ra7.m25539w1(ud1Var2.f75194a).m25713b2(Long.valueOf(hmbVar.bot_id));
+        ca0 ca0Var2 = new ca0((s7e) null);
+        ca0Var2.m3281p(m25713b22);
+        ud1Var2.f75196c.m16312g(m25713b22, ca0Var2);
+        TextView textView = ud1Var2.f75200h;
+        textView.setText(ts3.m28181m(eve.m6527r(m25713b22), textView.getPaint().getFontMetricsInt(), false, null, 0));
+        SpannableStringBuilder spannableStringBuilder2 = new SpannableStringBuilder();
+        if (hmbVar.commission_permille > 0) {
+            spannableStringBuilder2.append((CharSequence) " d");
+            ed4 ed4Var2 = new ed4();
+            int i3 = w7e.f81623dk;
+            ed4Var2.f15199f = w7e.m30895u0(i3, null);
+            ed4Var2.f15202r = i3;
+            ed4Var2.f15203s = null;
+            ed4Var2.f15201n = true;
+            ed4Var2.f15204w = C1789zb.m33936R0(hmbVar.commission_permille);
+            if (ed4Var2.f15196c != null) {
+                ed4Var2.f15196c = null;
+                ed4Var2.m5976a();
+            }
+            spannableStringBuilder2.setSpan(ed4Var2, 1, 2, 33);
+        }
+        int i4 = hmbVar.duration_months;
+        if (i4 == 0) {
+            spannableStringBuilder2.append((CharSequence) x96.m31732M0(2131748625, null));
+        } else if (i4 < 12 || i4 % 12 != 0) {
+            spannableStringBuilder2.append((CharSequence) x96.m31720G(i4, "Months", new Object[0]));
+        } else {
+            spannableStringBuilder2.append((CharSequence) x96.m31720G(i4 / 12, "Years", new Object[0]));
+        }
+        ud1Var2.f75201n.setText(spannableStringBuilder2);
+        ud1Var2.f75202r.setVisibility(z3 ? 0 : 8);
+        ud1Var2.f75197d.setVisibility(0);
+        imageView.setVisibility(0);
+        view2.setVisibility(0);
+        ShapeDrawable m30791I = w7e.m30791I(AbstractC0361gm.m8796M(9.665f), w7e.m30895u0(hmbVar.revoked ? w7e.f81671fk : w7e.f81623dk, s7eVar));
+        v8e m33876L = z8e.m33876L(hmbVar.revoked ? w7e.f81671fk : w7e.f81623dk);
+        view2.setBackground(m30791I);
+        z8e.m33902j(view2, m30791I, m33876L, null, s7eVar);
+        imageView.setImageResource(hmbVar.revoked ? R.drawable.msg_link_2 : R.drawable.msg_limit_links);
+        imageView.setScaleX(hmbVar.revoked ? 0.8f : 0.6f);
+        imageView.setScaleY(hmbVar.revoked ? 0.8f : 0.6f);
+        ud1Var2.f75203s = z;
+        ud1Var2.setWillNotDraw(!z);
+    }
+
+    @Override // p000.sre
     /* renamed from: d */
-    public final TL_stories.Boost f69982d;
-
-    /* renamed from: e */
-    public TL_stories.PrepaidGiveaway f69983e;
-
-    /* renamed from: f */
-    public boolean f69984f;
-
-    /* renamed from: g */
-    public final int f69985g;
-
-    public td1(TL_stories.Boost boost, boolean z, int i) {
-        super(5, true);
-        this.f69982d = boost;
-        this.f69984f = z;
-        this.f69985g = i;
-    }
-
-    public final boolean equals(Object obj) {
-        TL_stories.PrepaidGiveaway prepaidGiveaway;
-        boolean z = this.f69984f;
-        if (this == obj) {
-            return true;
-        }
-        if (obj == null || td1.class != obj.getClass()) {
-            return false;
-        }
-        td1 td1Var = (td1) obj;
-        TL_stories.Boost boost = td1Var.f69982d;
-        boolean z2 = td1Var.f69984f;
-        TL_stories.PrepaidGiveaway prepaidGiveaway2 = this.f69983e;
-        if (prepaidGiveaway2 != null && (prepaidGiveaway = td1Var.f69983e) != null) {
-            return prepaidGiveaway2.f50485id == prepaidGiveaway.f50485id && z == z2;
-        }
-        TL_stories.Boost boost2 = this.f69982d;
-        if (boost2 == null || boost == null) {
-            return true;
-        }
-        return boost2.f50480id.hashCode() == boost.f50480id.hashCode() && z == z2 && this.f69985g == td1Var.f69985g;
-    }
-
-    public final int hashCode() {
-        return Objects.hash(this.f69981c, this.f69982d, this.f69983e, Boolean.valueOf(this.f69984f), Integer.valueOf(this.f69985g));
-    }
-
-    public td1(int i, String str) {
-        super(i, false);
-        this.f69981c = str;
+    public final View mo182d(Context context, o59 o59Var, int i, s7e s7eVar) {
+        return new ud1(i, s7eVar, context);
     }
 }

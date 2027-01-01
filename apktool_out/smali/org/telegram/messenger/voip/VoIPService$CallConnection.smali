@@ -1,6 +1,6 @@
 .class public Lorg/telegram/messenger/voip/VoIPService$CallConnection;
 .super Landroid/telecom/Connection;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -74,7 +74,7 @@
     .locals 2
 
     .line 1
-    sget-boolean v0, Lcy0;->a:Z
+    sget-boolean v0, Luy0;->a:Z
 
     .line 2
     .line 3
@@ -108,7 +108,7 @@
     move-result-object p1
 
     .line 19
-    invoke-static {p1}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {p1}, Lu94;->b(Ljava/lang/String;)V
 
     .line 20
     .line 21
@@ -179,7 +179,7 @@
     .line 2
     .line 3
     .line 4
-    sget-boolean p0, Lcy0;->a:Z
+    sget-boolean p0, Luy0;->a:Z
 
     .line 5
     .line 6
@@ -213,7 +213,7 @@
     move-result-object p0
 
     .line 22
-    invoke-static {p0}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {p0}, Lu94;->b(Ljava/lang/String;)V
 
     .line 23
     .line 24
@@ -226,7 +226,7 @@
     .locals 2
 
     .line 1
-    sget-boolean v0, Lcy0;->a:Z
+    sget-boolean v0, Luy0;->a:Z
 
     .line 2
     .line 3
@@ -238,7 +238,7 @@
 
     .line 6
     .line 7
-    invoke-static {v0}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {v0}, Lu94;->b(Ljava/lang/String;)V
 
     .line 8
     .line 9
@@ -338,7 +338,7 @@
     .locals 1
 
     .line 1
-    sget-boolean v0, Lcy0;->a:Z
+    sget-boolean v0, Luy0;->a:Z
 
     .line 2
     .line 3
@@ -350,7 +350,7 @@
 
     .line 6
     .line 7
-    invoke-static {v0}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {v0}, Lu94;->b(Ljava/lang/String;)V
 
     .line 8
     .line 9
@@ -377,7 +377,7 @@
     .line 2
     .line 3
     .line 4
-    sget-boolean v0, Lcy0;->a:Z
+    sget-boolean v0, Luy0;->a:Z
 
     .line 5
     .line 6
@@ -419,7 +419,7 @@
     move-result-object v0
 
     .line 26
-    invoke-static {v0}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {v0}, Lu94;->b(Ljava/lang/String;)V
 
     .line 27
     .line 28
@@ -444,7 +444,7 @@
     move-result p1
 
     .line 38
-    invoke-static {p1}, Lvs2;->r(I)Lvs2;
+    invoke-static {p1}, Lws2;->r(I)Lws2;
 
     .line 39
     .line 40
@@ -452,7 +452,7 @@
     move-result-object p1
 
     .line 42
-    invoke-virtual {p1}, Lvs2;->h()V
+    invoke-virtual {p1}, Lws2;->h()V
 
     .line 43
     .line 44

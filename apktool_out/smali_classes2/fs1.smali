@@ -1,81 +1,95 @@
-.class public final Lfs1;
-.super Landroid/widget/LinearLayout;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final synthetic Lfs1;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Ltwe;
 
 
 # instance fields
-.field public final a:[Lgs1;
+.field public final synthetic a:Lorg/telegram/ui/Components/ChatActivityEnterView;
+
+.field public final synthetic b:Z
+
+.field public final synthetic c:I
+
+.field public final synthetic d:I
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;)V
+.method public synthetic constructor <init>(Lorg/telegram/ui/Components/ChatActivityEnterView;ZII)V
     .locals 0
 
     .line 1
-    invoke-direct {p0, p1}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;)V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    const/4 p1, 0x2
+    iput-object p1, p0, Lfs1;->a:Lorg/telegram/ui/Components/ChatActivityEnterView;
 
     .line 5
-    new-array p1, p1, [Lgs1;
-
     .line 6
-    .line 7
-    iput-object p1, p0, Lfs1;->a:[Lgs1;
+    iput-boolean p2, p0, Lfs1;->b:Z
 
+    .line 7
     .line 8
+    iput p3, p0, Lfs1;->c:I
+
     .line 9
+    .line 10
+    iput p4, p0, Lfs1;->d:I
+
+    .line 11
+    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Lko1;Landroid/widget/LinearLayout$LayoutParams;)V
-    .locals 2
+.method public final a(Ljava/lang/Object;)V
+    .locals 8
 
     .line 1
-    invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
+    check-cast p1, Ljava/lang/Long;
 
     .line 2
     .line 3
-    .line 4
-    move-result v0
+    sget v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->s9:F
 
+    .line 4
     .line 5
-    const/4 v1, 0x2
+    invoke-virtual {p1}, Ljava/lang/Long;->longValue()J
 
     .line 6
-    if-ge v0, v1, :cond_0
-
     .line 7
     .line 8
-    iget-object v1, p0, Lfs1;->a:[Lgs1;
+    move-result-wide v5
 
     .line 9
+    const/4 v7, 0x0
+
     .line 10
-    aput-object p1, v1, v0
+    iget-object v1, p0, Lfs1;->a:Lorg/telegram/ui/Components/ChatActivityEnterView;
 
     .line 11
     .line 12
-    invoke-virtual {p0, p1, p2}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+    iget-boolean v2, p0, Lfs1;->b:Z
 
     .line 13
     .line 14
+    iget v3, p0, Lfs1;->c:I
+
     .line 15
-    :cond_0
+    .line 16
+    iget v4, p0, Lfs1;->d:I
+
+    .line 17
+    .line 18
+    invoke-virtual/range {v1 .. v7}, Lorg/telegram/ui/Components/ChatActivityEnterView;->L1(ZIIJZ)Z
+
+    .line 19
+    .line 20
+    .line 21
     return-void
-.end method
-
-.method public getButtons()[Lgs1;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lfs1;->a:[Lgs1;
-
-    .line 2
-    .line 3
-    return-object p0
 .end method

@@ -1,142 +1,181 @@
 package p000;
 
-import android.content.Context;
-import android.content.Intent;
-import android.os.Handler;
-import android.os.Looper;
+import android.animation.ValueAnimator;
 import android.view.View;
-import java.util.ArrayList;
-import org.telegram.p006ui.LaunchActivity;
+import android.view.ViewGroup;
+import android.widget.TextView;
+import org.telegram.messenger.Utilities;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class b40 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class b40 implements ValueAnimator.AnimatorUpdateListener {
 
     /* renamed from: a */
-    public boolean f4478a;
+    public final /* synthetic */ byte f4117a;
 
     /* renamed from: b */
-    public Object f4479b;
+    public final /* synthetic */ boolean f4118b;
 
     /* renamed from: c */
-    public Object f4480c;
+    public final /* synthetic */ Object f4119c;
 
-    /* renamed from: d */
-    public Object f4481d;
+    public /* synthetic */ b40(byte b, Object obj, boolean z) {
+        this.f4117a = b;
+        this.f4119c = obj;
+        this.f4118b = z;
+    }
 
-    /* renamed from: e */
-    public Object f4482e;
-
-    /* renamed from: f */
-    public Object f4483f;
-
-    /* renamed from: g */
-    public Object f4484g;
-
-    public b40(Context context, byte b) {
+    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
+    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
+        ViewGroup viewGroup;
+        yw9 yw9Var;
+        byte b = this.f4117a;
+        boolean z = this.f4118b;
+        Object obj = this.f4119c;
         switch (b) {
+            case 0:
+                mc0 mc0Var = (mc0) obj;
+                float floatValue = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                mc0Var.setScaleX(floatValue);
+                mc0Var.setScaleY(floatValue);
+                if (!z) {
+                    mc0Var.setAlpha(valueAnimator.getAnimatedFraction());
+                    break;
+                }
+                break;
+            case 1:
+                aa0 aa0Var = (aa0) obj;
+                float floatValue2 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                aa0Var.m414x0(false, floatValue2);
+                if (z) {
+                    r90 r90Var = aa0Var.f955a;
+                    r90Var.f92834x = floatValue2;
+                    r90Var.invalidate();
+                    break;
+                }
+                break;
             case 2:
-                this.f4479b = context;
-                this.f4480c = t00.f68869f;
+                g92 g92Var = (g92) obj;
+                g92Var.f20952Rb = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                g92Var.invalidate();
+                if (z && g92Var.getParent() != null) {
+                    ((View) g92Var.getParent()).invalidate();
+                    break;
+                }
+                break;
+            case 3:
+                v03 v03Var = (v03) obj;
+                v03Var.f77074y = null;
+                v03Var.f77059j = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                v03Var.m29526k();
+                v03Var.m29527l();
+                v03Var.f77063n.setCustomEmojiEnterProgress(Utilities.m19083i(v03Var.f77059j, 1.0f, 0.0f));
+                v03Var.f77050a.invalidate();
+                v03Var.f77062m.invalidateOutline();
+                if (v03Var.f77073x) {
+                    v03Var.m29525j(z, v03Var.f77059j);
+                    break;
+                }
+                break;
+            case 4:
+                lx5 lx5Var = (lx5) obj;
+                float floatValue3 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                lx5Var.f41920e = floatValue3;
+                if (!z) {
+                    lx5Var.f41918c.setAlpha(1.0f - floatValue3);
+                }
+                lx5Var.f41917b.invalidate();
+                break;
+            case 5:
+                e17 e17Var = (e17) obj;
+                e17Var.f14058Q = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                e17Var.invalidate();
+                if (z) {
+                    e17Var.requestLayout();
+                    break;
+                }
+                break;
+            case 6:
+                f47 f47Var = (f47) obj;
+                float floatValue4 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                f47Var.f17201H = floatValue4;
+                f47Var.f17204K.setAlpha(floatValue4);
+                f47Var.f17207N.setAlpha(f47Var.f17201H);
+                if (!z && (viewGroup = f47Var.f17225c0) != null) {
+                    viewGroup.setAlpha(f47Var.f17201H);
+                }
+                f47Var.f17202I.invalidate();
+                f47Var.f17203J.invalidate();
+                break;
+            case 7:
+                ww7 ww7Var = (ww7) obj;
+                float floatValue5 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                ww7Var.f84118e = floatValue5;
+                if (!z) {
+                    ww7Var.f84116c.setAlpha(1.0f - floatValue5);
+                }
+                ww7Var.f84115b.invalidate();
+                break;
+            case 8:
+                zw9 zw9Var = (zw9) obj;
+                zw9Var.f94470s = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                zw9Var.f94453b.invalidate();
+                zw9Var.f94455c.invalidate();
+                if (zw9Var.f94447W) {
+                    zw9Var.f94442R.invalidate();
+                }
+                zw9Var.m34336e();
+                TextView textView = zw9Var.f94432H;
+                if (textView != null) {
+                    textView.setAlpha(zw9Var.f94470s);
+                }
+                if (!zw9Var.f94447W && (yw9Var = zw9Var.f94442R) != null && yw9Var.getSeekBarWaveform() != null) {
+                    px9 seekBarWaveform = zw9Var.f94442R.getSeekBarWaveform();
+                    seekBarWaveform.f61295L = (z ? b03.f3707g : b03.f3709i).getInterpolation(Utilities.m19083i(zw9Var.f94470s * 1.25f, 1.0f, 0.0f));
+                    g92 g92Var2 = seekBarWaveform.f61310n;
+                    if (g92Var2 != null) {
+                        g92Var2.invalidate();
+                        break;
+                    }
+                }
+                break;
+            case 9:
+                u4b u4bVar = (u4b) obj;
+                u4bVar.f74397H = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                u4bVar.invalidate();
+                if (z) {
+                    u4bVar.requestLayout();
+                    break;
+                }
+                break;
+            case 10:
+                z5e z5eVar = (z5e) obj;
+                z5eVar.f36283U = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                j6e j6eVar = z5eVar.f36265C;
+                if (j6eVar != null) {
+                    j6eVar.invalidate();
+                }
+                f6e f6eVar = z5eVar.f36285W;
+                if (f6eVar != null && ((g92) f6eVar).getCurrentMessagesGroup() == null && z) {
+                    ((g92) z5eVar.f36285W).setSelectedBackgroundProgress(1.0f - z5eVar.f36283U);
+                    break;
+                }
                 break;
             default:
-                this.f4481d = d40.f11131a;
-                this.f4478a = true;
-                this.f4484g = g40.f20400H;
-                this.f4479b = context;
+                x7f x7fVar = (x7f) obj;
+                TextView[] textViewArr = x7fVar.f85175h;
+                x7fVar.f85178s = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                x7fVar.invalidate();
+                if (z) {
+                    textViewArr[0].setAlpha(1.0f - x7fVar.f85178s);
+                    textViewArr[0].setScaleX(1.0f - x7fVar.f85178s);
+                    textViewArr[0].setScaleY(1.0f - x7fVar.f85178s);
+                    textViewArr[1].setAlpha(x7fVar.f85178s);
+                    textViewArr[1].setScaleX(x7fVar.f85178s);
+                    textViewArr[1].setScaleY(x7fVar.f85178s);
+                    break;
+                }
                 break;
         }
-    }
-
-    /* renamed from: c */
-    public static void m2238c(y54 y54Var) {
-        b40 b40Var = new b40();
-        b40Var.f4479b = new xs2(b40Var, (byte) 0);
-        b40Var.f4481d = y54Var;
-        int i = e7c.f14729t0;
-        b40Var.f4484g = new gb2(b40Var, (byte) 15);
-        b40Var.f4483f = vs2.m28531r(i);
-        b40Var.f4482e = zk7.m32464f(i);
-        b40Var.f4480c = new Handler(Looper.myLooper());
-        if (b40Var.m2241d(false)) {
-            return;
-        }
-        ((zk7) b40Var.f4482e).m32466a((xs2) b40Var.f4479b, zk7.f90581M);
-        ((Handler) b40Var.f4480c).postDelayed((gb2) b40Var.f4484g, 1000L);
-    }
-
-    /* renamed from: a */
-    public final z53 m2239a() {
-        Context context = (Context) this.f4479b;
-        yqe.m31874p(!this.f4478a);
-        this.f4478a = true;
-        if (((ot6) this.f4481d) == null) {
-            this.f4481d = new ot6(new o30[0]);
-        }
-        l50 l50Var = (l50) this.f4483f;
-        v53 v53Var = (v53) this.f4484g;
-        if (l50Var == null) {
-            if (v53Var == null) {
-                this.f4484g = new v53(context);
-            }
-            if (((xc7) this.f4482e) == null) {
-                this.f4482e = xc7.f83430b;
-            }
-            ivc ivcVar = new ivc();
-            ivcVar.f31352a = context != null ? context.getApplicationContext() : null;
-            ivcVar.f31354c = xc7.f83430b;
-            if (context == null) {
-                ivcVar.f31355d = t00.f68869f;
-            }
-            t00 t00Var = context == null ? (t00) this.f4480c : null;
-            Context context2 = (Context) ivcVar.f31352a;
-            if (context2 == null) {
-                ivcVar.f31355d = t00Var;
-            }
-            v53 v53Var2 = (v53) this.f4484g;
-            ivcVar.f31353b = v53Var2;
-            ivcVar.f31354c = (xc7) this.f4482e;
-            if (v53Var2 == null) {
-                ivcVar.f31353b = new v53(context2);
-            }
-            this.f4483f = new l50(ivcVar);
-        } else {
-            yqe.m31874p(v53Var == null);
-            yqe.m31874p(((xc7) this.f4482e) == null);
-        }
-        return new z53(this);
-    }
-
-    /* renamed from: b */
-    public final void m2240b() {
-        ArrayList arrayList = (ArrayList) this.f4484g;
-        for (int i = 0; i < arrayList.size(); i++) {
-            ((View) arrayList.get(i)).invalidate();
-        }
-    }
-
-    /* renamed from: d */
-    public final boolean m2241d(boolean z) {
-        if (this.f4478a) {
-            return false;
-        }
-        if (!((vs2) this.f4483f).f77646h && !z) {
-            return false;
-        }
-        zk7 zk7Var = (zk7) this.f4482e;
-        if (zk7Var != null) {
-            zk7Var.m32476n((xs2) this.f4479b, zk7.f90581M);
-        }
-        Handler handler = (Handler) this.f4480c;
-        if (handler != null) {
-            handler.removeCallbacks((gb2) this.f4484g);
-        }
-        this.f4478a = true;
-        y54 y54Var = (y54) this.f4481d;
-        LaunchActivity launchActivity = (LaunchActivity) y54Var.f85822b;
-        Intent intent = (Intent) y54Var.f85823c;
-        String str = LaunchActivity.f52606A1;
-        launchActivity.m19517U(intent, true, false, false, null, true, false);
-        return true;
     }
 }

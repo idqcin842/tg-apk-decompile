@@ -1,34 +1,54 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class ld7 implements Runnable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class ld7 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f39126a;
+    public final long f40333a;
 
     /* renamed from: b */
-    public final /* synthetic */ nd7 f39127b;
+    public final String f40334b;
 
-    public /* synthetic */ ld7(nd7 nd7Var, byte b) {
-        this.f39126a = b;
-        this.f39127b = nd7Var;
-    }
+    /* renamed from: c */
+    public final String f40335c;
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f39126a;
-        nd7 nd7Var = this.f39127b;
-        switch (b) {
-            case 0:
-                nd7Var.m16299z();
-                break;
-            case 1:
-                nd7Var.m16276a();
-                break;
-            default:
-                nd7Var.m16288o(true);
-                break;
-        }
+    /* renamed from: d */
+    public final jd7 f40336d;
+
+    /* renamed from: e */
+    public final String f40337e;
+
+    /* renamed from: f */
+    public final String f40338f;
+
+    /* renamed from: g */
+    public final byte f40339g;
+
+    /* renamed from: h */
+    public final int f40340h;
+
+    /* renamed from: i */
+    public final String f40341i;
+
+    /* renamed from: j */
+    public final String f40342j;
+
+    /* renamed from: k */
+    public final String f40343k;
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public ld7(long j, String str, String str2, jd7 jd7Var, String str3, String str4, int i, int i2, String str5, String str6, String str7) {
+        this.f40333a = j;
+        this.f40334b = str;
+        this.f40335c = str2;
+        this.f40336d = jd7Var;
+        this.f40337e = str3;
+        this.f40338f = str4;
+        this.f40339g = i;
+        this.f40340h = i2;
+        this.f40341i = str5;
+        this.f40342j = str6;
+        this.f40343k = str7;
     }
 }

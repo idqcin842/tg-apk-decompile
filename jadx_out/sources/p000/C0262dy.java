@@ -1,49 +1,25 @@
 package p000;
 
-import android.media.MediaCodec;
-import android.os.Build;
-import android.os.Handler;
-import android.os.Message;
+import java.util.ArrayList;
+import org.telegram.tgnet.p005tl.TL_iv;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: dy */
-/* loaded from: classes.dex */
-public final /* synthetic */ class C0262dy implements MediaCodec.OnFrameRenderedListener {
+/* loaded from: classes2.dex */
+public final class C0262dy extends TL_iv.PageBlock {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f13881a;
+    public final ArrayList f13659a = new ArrayList();
 
     /* renamed from: b */
-    public final /* synthetic */ xi6 f13882b;
+    public int f13660b;
 
-    public /* synthetic */ C0262dy(hi6 hi6Var, xi6 xi6Var, byte b) {
-        this.f13881a = b;
-        this.f13882b = xi6Var;
-    }
+    /* renamed from: c */
+    public int f13661c;
 
-    @Override // android.media.MediaCodec.OnFrameRenderedListener
-    public final void onFrameRendered(MediaCodec mediaCodec, long j, long j2) {
-        byte b = this.f13881a;
-        xi6 xi6Var = this.f13882b;
-        switch (b) {
-            case 0:
-                Handler handler = xi6Var.f83881a;
-                if (Build.VERSION.SDK_INT >= 30) {
-                    xi6Var.m30682a(j);
-                    break;
-                } else {
-                    handler.sendMessageAtFrontOfQueue(Message.obtain(handler, 0, (int) (j >> 32), (int) j));
-                    break;
-                }
-            default:
-                Handler handler2 = xi6Var.f83881a;
-                if (Build.VERSION.SDK_INT >= 30) {
-                    xi6Var.m30682a(j);
-                    break;
-                } else {
-                    handler2.sendMessageAtFrontOfQueue(Message.obtain(handler2, 0, (int) (j >> 32), (int) j));
-                    break;
-                }
-        }
-    }
+    /* renamed from: d */
+    public int f13662d;
+
+    /* renamed from: e */
+    public int f13663e;
 }

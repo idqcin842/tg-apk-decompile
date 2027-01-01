@@ -1,87 +1,45 @@
 package p000;
 
-import android.graphics.Canvas;
-import android.graphics.ColorFilter;
-import android.graphics.Rect;
-import android.graphics.drawable.Drawable;
+import android.media.MediaCodec;
+import android.os.Build;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class xz2 extends Drawable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class xz2 {
 
     /* renamed from: a */
-    public final Drawable f85444a;
+    public byte[] f88004a;
 
     /* renamed from: b */
-    public final Drawable f85445b;
+    public byte[] f88005b;
 
     /* renamed from: c */
-    public float f85446c;
+    public byte f88006c;
 
     /* renamed from: d */
-    public float f85447d = 255.0f;
+    public int[] f88007d;
 
-    public xz2(Drawable drawable, Drawable drawable2) {
-        this.f85444a = drawable;
-        this.f85445b = drawable2;
-        if (drawable != null) {
-            drawable.setCallback(new wz2(this, (byte) 0));
-        }
-        if (drawable2 != null) {
-            drawable2.setCallback(new wz2(this, (byte) 1));
-        }
-    }
+    /* renamed from: e */
+    public int[] f88008e;
 
-    /* renamed from: a */
-    public final void m31206a(float f) {
-        this.f85446c = f;
-        invalidateSelf();
-    }
+    /* renamed from: f */
+    public int f88009f;
 
-    @Override // android.graphics.drawable.Drawable
-    public final void draw(Canvas canvas) {
-        int i = (int) ((1.0f - this.f85446c) * this.f85447d);
-        Drawable drawable = this.f85444a;
-        drawable.setAlpha(i);
-        int i2 = (int) (this.f85447d * this.f85446c);
-        Drawable drawable2 = this.f85445b;
-        drawable2.setAlpha(i2);
-        if (i > 0) {
-            drawable.draw(canvas);
-        }
-        if (i2 > 0) {
-            drawable2.draw(canvas);
-        }
-    }
+    /* renamed from: g */
+    public int f88010g;
 
-    @Override // android.graphics.drawable.Drawable
-    public final int getIntrinsicHeight() {
-        return this.f85444a.getIntrinsicHeight();
-    }
+    /* renamed from: h */
+    public int f88011h;
 
-    @Override // android.graphics.drawable.Drawable
-    public final int getIntrinsicWidth() {
-        return this.f85444a.getIntrinsicWidth();
-    }
+    /* renamed from: i */
+    public final MediaCodec.CryptoInfo f88012i;
 
-    @Override // android.graphics.drawable.Drawable
-    public final int getOpacity() {
-        return -3;
-    }
+    /* renamed from: j */
+    public final wz2 f88013j;
 
-    @Override // android.graphics.drawable.Drawable
-    public final void onBoundsChange(Rect rect) {
-        this.f85444a.setBounds(rect);
-        this.f85445b.setBounds(rect);
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setAlpha(int i) {
-        this.f85447d = i;
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setColorFilter(ColorFilter colorFilter) {
-        this.f85444a.setColorFilter(colorFilter);
+    public xz2() {
+        MediaCodec.CryptoInfo cryptoInfo = new MediaCodec.CryptoInfo();
+        this.f88012i = cryptoInfo;
+        this.f88013j = Build.VERSION.SDK_INT >= 24 ? new wz2(cryptoInfo) : null;
     }
 }

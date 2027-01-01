@@ -1,82 +1,60 @@
 package p000;
 
-import java.util.List;
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.HashSet;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class fme {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class fme {
+
     /* renamed from: a */
-    public static void m7711a(rab rabVar, int i, yq2 yq2Var) {
-        long mo5474b = rabVar.mo5474b(i);
-        List mo5475c = rabVar.mo5475c(mo5474b);
-        if (mo5475c.isEmpty()) {
-            return;
+    public final HashSet f18798a = new HashSet();
+
+    /* renamed from: b */
+    public final HashMap f18799b = new HashMap();
+
+    /* renamed from: c */
+    public static String m7272c(int i, String str) {
+        if (str.length() <= (i << 1) + 1) {
+            return str;
         }
-        if (i == rabVar.mo5476d() - 1) {
-            wdb.m29484a();
-            return;
-        }
-        long mo5474b2 = rabVar.mo5474b(i + 1) - rabVar.mo5474b(i);
-        if (mo5474b2 > 0) {
-            yq2Var.accept(new i03(mo5474b, mo5474b2, mo5475c));
-        }
+        return str.substring(0, i) + "…" + str.substring(str.length() - i);
     }
 
-    /* JADX WARN: Removed duplicated region for block: B:16:0x0059 A[LOOP:0: B:14:0x0053->B:16:0x0059, LOOP_END] */
-    /* JADX WARN: Removed duplicated region for block: B:20:0x0063  */
-    /* JADX WARN: Removed duplicated region for block: B:31:? A[RETURN, SYNTHETIC] */
+    /* renamed from: a */
+    public final String m7273a(String str) {
+        if (str == null) {
+            return null;
+        }
+        String str2 = (String) this.f18799b.get(str);
+        return str2 == null ? str : str2;
+    }
+
     /* renamed from: b */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public static void m7712b(rab rabVar, abb abbVar, yq2 yq2Var) {
-        int mo5473a;
-        boolean z;
-        int i;
-        long j = abbVar.f1338a;
-        if (j == -9223372036854775807L) {
-            mo5473a = 0;
-        } else {
-            mo5473a = rabVar.mo5473a(j);
-            if (mo5473a == -1) {
-                mo5473a = rabVar.mo5476d();
+    public final void m7274b(int i, ArrayList arrayList) {
+        HashMap hashMap = new HashMap();
+        int size = arrayList.size();
+        int i2 = 0;
+        while (i2 < size) {
+            Object obj = arrayList.get(i2);
+            i2++;
+            String str = (String) obj;
+            String m7272c = m7272c(i, str);
+            ArrayList arrayList2 = (ArrayList) hashMap.get(m7272c);
+            if (arrayList2 == null) {
+                arrayList2 = new ArrayList();
+                hashMap.put(m7272c, arrayList2);
             }
-            if (mo5473a > 0 && rabVar.mo5474b(mo5473a - 1) == j) {
-                mo5473a--;
+            arrayList2.add(str);
+        }
+        for (ArrayList arrayList3 : hashMap.values()) {
+            if (arrayList3.size() == 1) {
+                String str2 = (String) arrayList3.get(0);
+                this.f18799b.put(str2, m7272c(i, str2));
+            } else {
+                m7274b(i + 1, arrayList3);
             }
-        }
-        if (j != -9223372036854775807L && mo5473a < rabVar.mo5476d()) {
-            List mo5475c = rabVar.mo5475c(j);
-            long mo5474b = rabVar.mo5474b(mo5473a);
-            if (!mo5475c.isEmpty()) {
-                long j2 = abbVar.f1338a;
-                if (j2 < mo5474b) {
-                    yq2Var.accept(new i03(j2, mo5474b - j2, mo5475c));
-                    z = true;
-                    for (i = mo5473a; i < rabVar.mo5476d(); i++) {
-                        m7711a(rabVar, i, yq2Var);
-                    }
-                    if (abbVar.f1339b) {
-                        return;
-                    }
-                    if (z) {
-                        mo5473a--;
-                    }
-                    for (int i2 = 0; i2 < mo5473a; i2++) {
-                        m7711a(rabVar, i2, yq2Var);
-                    }
-                    if (z) {
-                        yq2Var.accept(new i03(rabVar.mo5474b(mo5473a), j - rabVar.mo5474b(mo5473a), rabVar.mo5475c(j)));
-                        return;
-                    }
-                    return;
-                }
-            }
-        }
-        z = false;
-        while (i < rabVar.mo5476d()) {
-        }
-        if (abbVar.f1339b) {
         }
     }
 }

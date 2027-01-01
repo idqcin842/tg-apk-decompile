@@ -1,69 +1,55 @@
 package p000;
 
-import org.telegram.messenger.voip.VoIPPendingCall;
+import android.content.Context;
+import android.text.SpannableStringBuilder;
+import android.widget.LinearLayout;
+import android.widget.TextView;
+import org.telegram.messenger.web.R;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class xs2 implements vk7 {
+public final class xs2 extends LinearLayout {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f84739a;
+    public final mc0 f87336a;
 
-    /* renamed from: b */
-    public final /* synthetic */ Object f84740b;
-
-    public /* synthetic */ xs2(Object obj, byte b) {
-        this.f84739a = b;
-        this.f84740b = obj;
+    public xs2(Context context) {
+        super(context);
+        setOrientation(1);
+        mc0 mc0Var = new mc0(context);
+        this.f87336a = mc0Var;
+        mc0Var.setImageDrawable(new j96(mc0Var, "m418 282.6c13.4-21.1 20.2-44.9 20.2-70.8 0-88.3-79.8-175.3-178.9-175.3-100.1 0-178.9 88-178.9 175.3 0 46.6 16.9 73.1 29.1 86.1-19.3 23.4-30.9 52.3-34.6 86.1-2.5 22.7 3.2 41.4 17.4 57.3 14.3 16 51.7 35 148.1 35 41.2 0 119.9-5.3 156.7-18.3 49.5-17.4 59.2-41.1 59.2-76.2 0-41.5-12.9-74.8-38.3-99.2z", AbstractC0361gm.m8796M(110.0f), AbstractC0361gm.m8796M(110.0f)));
+        if (!AbstractC0361gm.m8833T1()) {
+            addView(mc0Var, zch.m34002r(xm7.f86784t1, xm7.f86784t1, 49));
+        }
+        TextView m14953k = kx8.m14953k(context, 1, 20.0f);
+        z8e.m33887W(m14953k, w7e.f80937A6, null);
+        m14953k.setGravity(1);
+        m14953k.setText(x96.m31732M0(2131747788, null));
+        m14953k.setTypeface(AbstractC0361gm.m8940o());
+        addView(m14953k, zch.m34004t(-2, -2, 49, 0, 15, 0, 7));
+        TextView textView = new TextView(context);
+        textView.setTextSize(1, 14.0f);
+        z8e.m33887W(textView, w7e.f81445W6, null);
+        textView.setGravity(1);
+        textView.setText(x96.m31732M0(2131747787, null));
+        textView.setMaxWidth(AbstractC0361gm.m8796M(260.0f));
+        textView.setLineSpacing(AbstractC0361gm.m8796M(2.0f), 1.0f);
+        addView(textView, zch.m34004t(-2, -2, 49, 0, 0, 0, 19));
+        s21 s21Var = new s21(null, context, true);
+        s21Var.setUseWrapContent(true);
+        s21Var.m26605f();
+        s21Var.setPadding(AbstractC0361gm.m8796M(28.0f), 0, AbstractC0361gm.m8796M(28.0f), 0);
+        SpannableStringBuilder spannableStringBuilder = new SpannableStringBuilder("c");
+        spannableStringBuilder.setSpan(new kk2(R.drawable.filled_new_contact_24, 0), 0, 1, 33);
+        spannableStringBuilder.append((CharSequence) "  ").append((CharSequence) x96.m31732M0(2131747917, null));
+        s21Var.m26608i(spannableStringBuilder, false, true);
+        addView(s21Var, zch.m34002r(-2, 44, 49));
     }
 
-    @Override // p000.vk7
-    public final void didReceivedNotification(int i, int i2, Object[] objArr) {
-        C1607ua c1607ua;
-        byte b = this.f84739a;
-        Object obj = this.f84740b;
-        switch (b) {
-            case 0:
-                b40 b40Var = (b40) obj;
-                if (i == 25) {
-                    b40Var.m2241d(false);
-                    break;
-                }
-                break;
-            case 1:
-                yib yibVar = (yib) obj;
-                if (i == 265) {
-                    yibVar.getTextView().invalidate();
-                    break;
-                }
-                break;
-            case 2:
-                ((du0) obj).invalidate();
-                break;
-            case 3:
-                sx8 sx8Var = (sx8) obj;
-                if (objArr.length > 1 && objArr[1] == sx8Var.f68388k2) {
-                    sx8Var.m25144y0();
-                    break;
-                }
-                break;
-            case 4:
-                lgb lgbVar = (lgb) obj;
-                if (i == 259) {
-                    AbstractC1097nl.m16739e3(new x1b(lgbVar, (byte) 20));
-                    break;
-                }
-                break;
-            case 5:
-                ((VoIPPendingCall) obj).lambda$new$0(i, i2, objArr);
-                break;
-            default:
-                vqc vqcVar = (vqc) obj;
-                if (!vqcVar.f76710r && (c1607ua = vqcVar.f62290a) != null) {
-                    c1607ua.f72326h3.mo21494O(true);
-                    break;
-                }
-                break;
-        }
+    @Override // android.view.ViewGroup, android.view.View
+    public final void onAttachedToWindow() {
+        super.onAttachedToWindow();
+        this.f87336a.setImageDrawable(new u09(R.raw.utyan_empty, AbstractC0361gm.m8796M(110.0f), AbstractC0361gm.m8796M(110.0f)));
     }
 }

@@ -8,83 +8,83 @@ import android.os.Build;
 import android.os.IBinder;
 import org.telegram.messenger.web.R;
 import org.telegram.p006ui.LaunchActivity;
-import org.telegram.tgnet.TL_smsjobs;
-import p000.AbstractC1097nl;
-import p000.ap9;
-import p000.d97;
-import p000.e7c;
-import p000.em7;
-import p000.f84;
-import p000.i19;
-import p000.ml7;
-import p000.s76;
-import p000.xm7;
+import p000.AbstractC0361gm;
+import p000.co7;
+import p000.fq9;
+import p000.kn7;
+import p000.ra7;
+import p000.sh9;
+import p000.sue;
+import p000.u94;
+import p000.w5d;
+import p000.wo7;
+import p000.x96;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class SMSJobsNotification extends Service {
 
     /* renamed from: d */
-    public static final SMSJobsNotification[] f50144d = new SMSJobsNotification[4];
+    public static final SMSJobsNotification[] f51996d = new SMSJobsNotification[4];
 
     /* renamed from: e */
-    public static final Intent[] f50145e = new Intent[4];
+    public static final Intent[] f51997e = new Intent[4];
 
     /* renamed from: a */
-    public int f50146a;
+    public int f51998a;
 
     /* renamed from: b */
-    public boolean f50147b;
+    public boolean f51999b;
 
     /* renamed from: c */
-    public ml7 f50148c;
+    public kn7 f52000c;
 
     /* renamed from: a */
-    public static boolean m18139a() {
+    public static boolean m19066a() {
         int i;
         int i2;
         boolean z = false;
         for (int i3 = 0; i3 < 4; i3++) {
-            boolean z2 = AbstractApplicationC1159a.f50198x;
+            boolean z2 = AbstractApplicationC1159a.f52054x;
             if (z2) {
-                z2 = d97.m5125s1(i3).f11979n4.f60643d3.f19289f;
+                z2 = ra7.m25539w1(i3).f65581r4.f38680j3.f38355f;
             }
             if (z2) {
-                z2 = ap9.m1660e(i3).f3156d == 3 && ap9.m1660e(i3).f3157e != null;
+                z2 = fq9.m7361e(i3).f19054d == 3 && fq9.m7361e(i3).f19055e != null;
             }
-            SMSJobsNotification sMSJobsNotification = f50144d[i3];
-            boolean z3 = sMSJobsNotification != null && sMSJobsNotification.f50147b;
+            SMSJobsNotification sMSJobsNotification = f51996d[i3];
+            boolean z3 = sMSJobsNotification != null && sMSJobsNotification.f51999b;
             if (z3 != z2) {
-                Intent[] intentArr = f50145e;
+                Intent[] intentArr = f51997e;
                 if (z2) {
-                    Intent intent = new Intent(AbstractApplicationC1159a.f50188b, (Class<?>) SMSJobsNotification.class);
+                    Intent intent = new Intent(AbstractApplicationC1159a.f52044b, (Class<?>) SMSJobsNotification.class);
                     intentArr[i3] = intent;
                     intent.putExtra("account", i3);
                     if (Build.VERSION.SDK_INT >= 26) {
-                        AbstractApplicationC1159a.f50188b.startForegroundService(intentArr[i3]);
+                        AbstractApplicationC1159a.f52044b.startForegroundService(intentArr[i3]);
                     } else {
-                        AbstractApplicationC1159a.f50188b.startService(intentArr[i3]);
+                        AbstractApplicationC1159a.f52044b.startService(intentArr[i3]);
                     }
                 } else if (intentArr[i3] != null) {
-                    AbstractApplicationC1159a.f50188b.stopService(intentArr[i3]);
+                    AbstractApplicationC1159a.f52044b.stopService(intentArr[i3]);
                     intentArr[i3] = null;
                 }
             } else if (z3) {
-                ml7 ml7Var = sMSJobsNotification.f50148c;
-                if (ml7Var != null) {
-                    ml7Var.m15736e(s76.m24195M0(2131744941, null));
-                    TL_smsjobs.TL_smsjobs_status tL_smsjobs_status = ap9.m1660e(sMSJobsNotification.f50146a).f3157e;
-                    if (tL_smsjobs_status != null) {
-                        i2 = tL_smsjobs_status.recent_sent;
-                        i = tL_smsjobs_status.recent_remains + i2;
+                kn7 kn7Var = sMSJobsNotification.f52000c;
+                if (kn7Var != null) {
+                    kn7Var.m14661e(x96.m31732M0(2131744795, null));
+                    w5d w5dVar = fq9.m7361e(sMSJobsNotification.f51998a).f19055e;
+                    if (w5dVar != null) {
+                        i2 = w5dVar.recent_sent;
+                        i = w5dVar.recent_remains + i2;
                     } else {
                         i = 100;
                         i2 = 0;
                     }
-                    sMSJobsNotification.f50148c.m15735d(s76.m24215a0(null, null, 2131744942, Integer.valueOf(i2), Integer.valueOf(i)));
-                    sMSJobsNotification.f50148c.m15739h(i, i2, false);
+                    sMSJobsNotification.f52000c.m14660d(x96.m31752a0(null, null, 2131744796, Integer.valueOf(i2), Integer.valueOf(i)));
+                    sMSJobsNotification.f52000c.m14664h(i, i2, false);
                 }
-                sMSJobsNotification.m18140b();
+                sMSJobsNotification.m19067b();
             }
             z = z2 || z;
         }
@@ -92,14 +92,14 @@ public class SMSJobsNotification extends Service {
     }
 
     /* renamed from: b */
-    public final void m18140b() {
-        if (this.f50148c == null) {
+    public final void m19067b() {
+        if (this.f52000c == null) {
             return;
         }
         try {
-            new em7(AbstractApplicationC1159a.f50188b).m6741e(null, 38, this.f50148c.m15734b());
+            new co7(AbstractApplicationC1159a.f52044b).m3885e(null, 38, this.f52000c.m14659b());
         } catch (Throwable th) {
-            f84.m7252g(th);
+            u94.m28732g(th);
         }
     }
 
@@ -110,14 +110,14 @@ public class SMSJobsNotification extends Service {
 
     @Override // android.app.Service
     public final void onDestroy() {
-        this.f50147b = false;
+        this.f51999b = false;
         super.onDestroy();
         try {
             stopForeground(true);
         } catch (Throwable unused) {
         }
         try {
-            new em7(AbstractApplicationC1159a.f50188b).m6739b(38, null);
+            new co7(AbstractApplicationC1159a.f52044b).m3883b(38, null);
         } catch (Throwable unused2) {
         }
     }
@@ -126,52 +126,52 @@ public class SMSJobsNotification extends Service {
     public final int onStartCommand(Intent intent, int i, int i2) {
         int i3;
         int i4;
-        int intExtra = intent.getIntExtra("account", e7c.f14729t0);
-        this.f50146a = intExtra;
-        SMSJobsNotification[] sMSJobsNotificationArr = f50144d;
+        int intExtra = intent.getIntExtra("account", sue.f70479w0);
+        this.f51998a = intExtra;
+        SMSJobsNotification[] sMSJobsNotificationArr = f51996d;
         SMSJobsNotification sMSJobsNotification = sMSJobsNotificationArr[intExtra];
         if (sMSJobsNotification != this && sMSJobsNotification != null) {
             sMSJobsNotification.stopSelf();
         }
-        sMSJobsNotificationArr[this.f50146a] = this;
-        this.f50147b = true;
-        ml7 ml7Var = this.f50148c;
-        if (ml7Var == null) {
-            xm7.m30788c();
-            ml7 ml7Var2 = new ml7(AbstractApplicationC1159a.f50188b, xm7.f84292k0);
-            this.f50148c = ml7Var2;
-            ml7Var2.f42708F.icon = R.drawable.left_sms;
-            ml7Var2.f42708F.when = System.currentTimeMillis();
-            this.f50148c.f42734y = xm7.f84292k0;
-            Intent intent2 = new Intent(AbstractApplicationC1159a.f50188b, (Class<?>) LaunchActivity.class);
+        sMSJobsNotificationArr[this.f51998a] = this;
+        this.f51999b = true;
+        kn7 kn7Var = this.f52000c;
+        if (kn7Var == null) {
+            wo7.m31189c();
+            kn7 kn7Var2 = new kn7(AbstractApplicationC1159a.f52044b, wo7.f83413n0);
+            this.f52000c = kn7Var2;
+            kn7Var2.f38180F.icon = R.drawable.left_sms;
+            kn7Var2.f38180F.when = System.currentTimeMillis();
+            this.f52000c.f38206y = wo7.f83413n0;
+            Intent intent2 = new Intent(AbstractApplicationC1159a.f52044b, (Class<?>) LaunchActivity.class);
             intent2.setData(Uri.parse("tg://settings/premium_sms"));
             PendingIntent activity = PendingIntent.getActivity(getApplicationContext(), 0, intent2, 67108864);
-            ml7 ml7Var3 = this.f50148c;
-            ml7Var3.f42716g = activity;
-            ml7Var = ml7Var3;
+            kn7 kn7Var3 = this.f52000c;
+            kn7Var3.f38188g = activity;
+            kn7Var = kn7Var3;
         }
-        ml7Var.m15736e(s76.m24195M0(2131744941, null));
-        TL_smsjobs.TL_smsjobs_status tL_smsjobs_status = ap9.m1660e(this.f50146a).f3157e;
-        if (tL_smsjobs_status != null) {
-            i4 = tL_smsjobs_status.recent_sent;
-            i3 = tL_smsjobs_status.recent_remains + i4;
+        kn7Var.m14661e(x96.m31732M0(2131744795, null));
+        w5d w5dVar = fq9.m7361e(this.f51998a).f19055e;
+        if (w5dVar != null) {
+            i4 = w5dVar.recent_sent;
+            i3 = w5dVar.recent_remains + i4;
         } else {
             i3 = 100;
             i4 = 0;
         }
-        this.f50148c.m15735d(s76.m24215a0(null, null, 2131744942, Integer.valueOf(i4), Integer.valueOf(i3)));
-        this.f50148c.m15739h(i3, i4, false);
+        this.f52000c.m14660d(x96.m31752a0(null, null, 2131744796, Integer.valueOf(i4), Integer.valueOf(i3)));
+        this.f52000c.m14664h(i3, i4, false);
         try {
-            startForeground(38, this.f50148c.m15734b());
+            startForeground(38, this.f52000c.m14659b());
         } catch (Throwable th) {
-            f84.m7252g(th);
+            u94.m28732g(th);
         }
-        AbstractC1097nl.m16739e3(new i19(this, (byte) 29));
+        AbstractC0361gm.m8909h3(new sh9(this, (byte) 15));
         return 2;
     }
 
     public final void onTimeout(int i, int i2) {
-        f84.m7247b("SMSJobsNotification timeout, type = " + i2);
+        u94.m28727b("SMSJobsNotification timeout, type = " + i2);
         try {
             stopForeground(true);
         } catch (Throwable unused) {

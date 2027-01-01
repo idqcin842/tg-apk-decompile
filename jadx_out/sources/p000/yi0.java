@@ -1,170 +1,180 @@
 package p000;
 
-import android.graphics.Bitmap;
-import android.graphics.RecordingCanvas;
-import android.graphics.RenderEffect;
-import android.graphics.RenderNode;
-import android.graphics.Shader;
-import android.os.Build;
+import android.animation.AnimatorSet;
+import android.animation.ObjectAnimator;
+import android.app.Activity;
+import android.graphics.Canvas;
+import android.graphics.drawable.GradientDrawable;
+import android.util.Property;
 import android.view.View;
-import java.util.ArrayList;
-import javax.microedition.khronos.egl.EGLContext;
+import android.widget.FrameLayout;
+import android.widget.ScrollView;
+import android.widget.TextView;
+import java.util.HashSet;
+import org.telegram.messenger.AbstractApplicationC1159a;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class yi0 {
+public final class yi0 extends FrameLayout implements tm7, p7e {
+
+    /* renamed from: H */
+    public boolean f89908H;
+
+    /* renamed from: I */
+    public int f89909I;
+
+    /* renamed from: J */
+    public int f89910J;
 
     /* renamed from: a */
-    public boolean f87279a;
+    public TextView f89911a;
 
     /* renamed from: b */
-    public final View f87280b;
+    public TextView f89912b;
 
     /* renamed from: c */
-    public final ArrayList f87281c;
+    public C0279ee f89913c;
 
     /* renamed from: d */
-    public final ArrayList f87282d;
+    public C0279ee f89914d;
 
     /* renamed from: e */
-    public final ArrayList f87283e;
+    public z09 f89915e;
 
     /* renamed from: f */
-    public final Object f87284f;
-
-    /* renamed from: g */
-    public EGLContext f87285g;
+    public ScrollView f89916f;
 
     /* renamed from: h */
-    public final Object f87286h;
-
-    /* renamed from: i */
-    public int f87287i;
-
-    /* renamed from: j */
-    public t7b f87288j;
-
-    /* renamed from: k */
-    public Object f87289k;
-
-    /* renamed from: l */
-    public Object f87290l;
-
-    /* renamed from: m */
-    public dj0 f87291m;
+    public AnimatorSet f89917h;
 
     /* renamed from: n */
-    public final mf0 f87292n;
+    public gxc f89918n;
 
-    /* renamed from: o */
-    public Bitmap f87293o;
+    /* renamed from: r */
+    public String f89919r;
 
-    /* renamed from: p */
-    public int f87294p;
+    /* renamed from: s */
+    public int f89920s;
 
-    public yi0(View view) {
-        ArrayList arrayList = new ArrayList();
-        this.f87281c = arrayList;
-        this.f87282d = new ArrayList();
-        this.f87283e = new ArrayList();
-        this.f87284f = new Object();
-        this.f87286h = new Object();
-        this.f87292n = new mf0(0, new q00(this, (byte) 13));
-        this.f87294p = 0;
-        this.f87280b = view;
-        if (view.isAttachedToWindow()) {
-            arrayList.clear();
-            for (View view2 = view; view2 != null; view2 = (View) view2.getParent()) {
-                arrayList.add(0, view2);
-                if (!(view2.getParent() instanceof View)) {
-                    break;
-                }
-            }
-        }
-        view.addOnAttachStateChangeListener(new ViewOnAttachStateChangeListenerC0315fd(this, (byte) 3));
-    }
+    /* renamed from: w */
+    public int f89921w;
+
+    /* renamed from: x */
+    public GradientDrawable f89922x;
+
+    /* renamed from: y */
+    public GradientDrawable f89923y;
 
     /* renamed from: a */
-    public final void m31617a(EGLContext eGLContext) {
-        synchronized (this.f87284f) {
-            if (this.f87285g == null) {
-                this.f87285g = eGLContext;
+    public final void m33017a(boolean z) {
+        C0279ee c0279ee = this.f89914d;
+        TextView textView = this.f89912b;
+        C0279ee c0279ee2 = this.f89913c;
+        AnimatorSet animatorSet = this.f89917h;
+        if (animatorSet != null) {
+            animatorSet.cancel();
+        }
+        this.f89917h = new AnimatorSet();
+        byte b = 5;
+        Property property = View.ALPHA;
+        Property property2 = View.SCALE_Y;
+        Property property3 = View.SCALE_X;
+        if (z) {
+            c0279ee2.setVisibility(0);
+            c0279ee.setEnabled(false);
+            this.f89917h.playTogether(ObjectAnimator.ofFloat(textView, (Property<TextView, Float>) property3, 0.1f), ObjectAnimator.ofFloat(textView, (Property<TextView, Float>) property2, 0.1f), ObjectAnimator.ofFloat(textView, (Property<TextView, Float>) property, 0.0f), ObjectAnimator.ofFloat(c0279ee2, (Property<C0279ee, Float>) property3, 1.0f), ObjectAnimator.ofFloat(c0279ee2, (Property<C0279ee, Float>) property2, 1.0f), ObjectAnimator.ofFloat(c0279ee2, (Property<C0279ee, Float>) property, 1.0f));
+        } else {
+            textView.setVisibility(0);
+            c0279ee.setEnabled(true);
+            this.f89917h.playTogether(ObjectAnimator.ofFloat(c0279ee2, (Property<C0279ee, Float>) property3, 0.1f), ObjectAnimator.ofFloat(c0279ee2, (Property<C0279ee, Float>) property2, 0.1f), ObjectAnimator.ofFloat(c0279ee2, (Property<C0279ee, Float>) property, 0.0f), ObjectAnimator.ofFloat(textView, (Property<TextView, Float>) property3, 1.0f), ObjectAnimator.ofFloat(textView, (Property<TextView, Float>) property2, 1.0f), ObjectAnimator.ofFloat(textView, (Property<TextView, Float>) property, 1.0f));
+        }
+        this.f89917h.addListener(new C1673w7(b, this, z));
+        this.f89917h.setDuration(150L);
+        this.f89917h.start();
+    }
+
+    @Override // p000.tm7
+    public final void didReceivedNotification(int i, int i2, Object... objArr) {
+        if (i == xm7.f86654Z1) {
+            String str = (String) objArr[0];
+            String str2 = this.f89919r;
+            if (str2 == null || !str2.equals(str)) {
+                return;
             }
-        }
-    }
-
-    /* renamed from: b */
-    public final Bitmap m31618b() {
-        Bitmap bitmap;
-        dj0 dj0Var = this.f87291m;
-        if (dj0Var == null) {
-            return this.f87293o;
-        }
-        synchronized (dj0Var.f12871n) {
-            bitmap = !dj0Var.f12874q ? null : dj0Var.f12873p;
-        }
-        return bitmap == null ? this.f87293o : bitmap;
-    }
-
-    /* renamed from: c */
-    public final boolean m31619c() {
-        return this.f87290l != null;
-    }
-
-    /* renamed from: d */
-    public final void m31620d() {
-        ArrayList arrayList = this.f87282d;
-        int size = arrayList.size();
-        int i = 0;
-        int i2 = 0;
-        while (i2 < size) {
-            Object obj = arrayList.get(i2);
-            i2++;
-            ((cj0) obj).f8666b.invalidate();
-        }
-        ArrayList arrayList2 = this.f87283e;
-        int size2 = arrayList2.size();
-        while (i < size2) {
-            Object obj2 = arrayList2.get(i);
-            i++;
-            ((Runnable) obj2).run();
-        }
-    }
-
-    /* renamed from: e */
-    public final void m31621e() {
-        dj0 dj0Var = this.f87291m;
-        if (dj0Var != null) {
-            synchronized (dj0Var.f12871n) {
-                dj0Var.f12874q = false;
-            }
-        }
-    }
-
-    /* renamed from: f */
-    public final void m31622f(Bitmap bitmap, boolean z) {
-        int i = this.f87294p;
-        this.f87294p = i + 1;
-        this.f87293o = this.f87292n.m15591c(bitmap, String.valueOf(i), 0, 0, z);
-    }
-
-    /* renamed from: g */
-    public final void m31623g(t7b t7bVar, Object obj) {
-        this.f87288j = t7bVar;
-        this.f87289k = obj;
-        this.f87287i = -14737633;
-        if (obj == null || Build.VERSION.SDK_INT < 31) {
-            this.f87290l = null;
+            m33017a(false);
+            AbstractApplicationC1159a.f52043a.mo18866t((Activity) getContext(), this.f89918n.document);
             return;
         }
-        RenderNode renderNode = (RenderNode) obj;
-        RenderNode renderNode2 = new RenderNode("blurRenderNode");
-        renderNode2.setRenderEffect(RenderEffect.createBlurEffect(AbstractC1097nl.m16645M(35.0f), AbstractC1097nl.m16645M(35.0f), Shader.TileMode.CLAMP));
-        renderNode2.setPosition(0, 0, renderNode.getWidth(), renderNode.getHeight());
-        RecordingCanvas beginRecording = renderNode2.beginRecording();
-        beginRecording.drawColor(-14737633);
-        beginRecording.drawRenderNode(renderNode);
-        renderNode2.endRecording();
-        this.f87290l = renderNode2;
+        if (i == xm7.f86661a2) {
+            String str3 = (String) objArr[0];
+            String str4 = this.f89919r;
+            if (str4 == null || !str4.equals(str3)) {
+                return;
+            }
+            m33017a(false);
+            return;
+        }
+        if (i == xm7.f86647Y1) {
+            String str5 = (String) objArr[0];
+            String str6 = this.f89919r;
+            if (str6 == null || !str6.equals(str5)) {
+                return;
+            }
+            this.f89915e.m33376e(true, Math.min(1.0f, ((Long) objArr[1]).longValue() / ((Long) objArr[2]).longValue()));
+        }
+    }
+
+    @Override // android.view.ViewGroup, android.view.View
+    public final void dispatchDraw(Canvas canvas) {
+        super.dispatchDraw(canvas);
+        GradientDrawable gradientDrawable = this.f89922x;
+        ScrollView scrollView = this.f89916f;
+        gradientDrawable.setBounds(scrollView.getLeft(), scrollView.getTop(), scrollView.getRight(), AbstractC0361gm.m8796M(16.0f) + scrollView.getTop());
+        gradientDrawable.draw(canvas);
+        GradientDrawable gradientDrawable2 = this.f89923y;
+        gradientDrawable2.setBounds(scrollView.getLeft(), scrollView.getBottom() - AbstractC0361gm.m8796M(18.0f), scrollView.getRight(), scrollView.getBottom());
+        gradientDrawable2.draw(canvas);
+    }
+
+    @Override // android.view.View
+    public void setVisibility(int i) {
+        super.setVisibility(i);
+        if (i == 8) {
+            xm7.m32092f(this.f89920s).m32104n(this, xm7.f86654Z1);
+            xm7.m32092f(this.f89920s).m32104n(this, xm7.f86661a2);
+            xm7.m32092f(this.f89920s).m32104n(this, xm7.f86647Y1);
+        }
+    }
+
+    @Override // p000.p7e
+    public final void updateColors() {
+        GradientDrawable gradientDrawable = this.f89923y;
+        GradientDrawable gradientDrawable2 = this.f89922x;
+        try {
+            int m30898v0 = w7e.m30898v0(null, w7e.f81467X5, false);
+            if (!this.f89908H || m30898v0 != this.f89909I) {
+                this.f89909I = m30898v0;
+                if (gradientDrawable2 != null) {
+                    gradientDrawable2.setColors(new int[]{m30898v0, 0});
+                }
+                if (gradientDrawable != null) {
+                    gradientDrawable.setColors(new int[]{m30898v0, 0});
+                }
+            }
+            int m30898v02 = w7e.m30898v0(null, w7e.f81826m8, false);
+            ScrollView scrollView = this.f89916f;
+            if (scrollView != null && (!this.f89908H || m30898v02 != this.f89910J)) {
+                this.f89910J = m30898v02;
+                AbstractC0361gm.m8999z3(scrollView, m30898v02);
+            }
+            this.f89908H = true;
+            invalidate();
+        } catch (Exception e) {
+            u94.m28732g(e);
+        }
+    }
+
+    @Override // p000.p7e
+    public final void addColorKeys(HashSet hashSet) {
     }
 }

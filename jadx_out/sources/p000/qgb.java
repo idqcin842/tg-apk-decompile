@@ -1,31 +1,43 @@
 package p000;
 
-import android.os.Parcel;
-import android.os.Parcelable;
-import java.util.List;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class qgb extends AbstractC0005a4 {
-    public static final Parcelable.Creator<qgb> CREATOR = new p2d((byte) 0);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class qgb extends TLObject {
+    public String address;
+    public int flags;
+    public kpb geo_point;
 
     /* renamed from: a */
-    public final int f59739a;
-
-    /* renamed from: b */
-    public List f59740b;
-
-    public qgb(int i, List list) {
-        this.f59739a = i;
-        this.f59740b = list;
+    public static qgb m24795a(InputSerializedData inputSerializedData, int i, boolean z) {
+        return (qgb) TLObject.TLdeserialize("businessLocation", -1403249929 != i ? null : new qgb(), inputSerializedData, i, z);
     }
 
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        int m29788r = wse.m29788r(parcel, 20293);
-        wse.m29787q(parcel, 1, 4);
-        parcel.writeInt(this.f59739a);
-        wse.m29786p(parcel, 2, this.f59740b);
-        wse.m29789s(parcel, m29788r);
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "businessLocation";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        if (TLObject.hasFlag(readInt32, 1)) {
+            this.geo_point = kpb.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        this.address = inputSerializedData.readString(z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1403249929);
+        outputSerializedData.writeInt32(this.flags);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.geo_point.serializeToStream(outputSerializedData);
+        }
+        outputSerializedData.writeString(this.address);
     }
 }

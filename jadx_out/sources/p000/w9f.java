@@ -1,6 +1,29 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.media.VolumeProvider;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class w9f {
+public final class w9f extends VolumeProvider {
+
+    /* renamed from: a */
+    public final /* synthetic */ ov3 f82280a;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public w9f(ov3 ov3Var, int i, int i2, int i3) {
+        super(i, i2, i3);
+        this.f82280a = ov3Var;
+    }
+
+    @Override // android.media.VolumeProvider
+    public final void onAdjustVolume(int i) {
+        ov3 ov3Var = this.f82280a;
+        ((uz4) ((iq2) ov3Var.f57257f).f31049d).f76950a.post(new sz4(ov3Var, i, (byte) 1));
+    }
+
+    @Override // android.media.VolumeProvider
+    public final void onSetVolumeTo(int i) {
+        ov3 ov3Var = this.f82280a;
+        ((uz4) ((iq2) ov3Var.f57257f).f31049d).f76950a.post(new sz4(ov3Var, i, (byte) 0));
+    }
 }

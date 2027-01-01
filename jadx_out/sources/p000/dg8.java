@@ -1,122 +1,158 @@
 package p000;
 
-import android.text.TextUtils;
-import android.util.SparseArray;
-import java.util.ArrayList;
-import org.telegram.tgnet.TLRPC;
+import android.graphics.Canvas;
+import android.graphics.ColorFilter;
+import android.graphics.Paint;
+import android.graphics.RectF;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class dg8 {
+public final class dg8 extends wya {
 
     /* renamed from: a */
-    public final TLRPC.TL_messageMediaPoll f12568a;
+    public boolean f12060a = false;
 
     /* renamed from: b */
-    public final TLRPC.TL_inputMediaPoll f12569b;
+    public final Paint f12061b = new Paint(1);
 
     /* renamed from: c */
-    public final long f12570c;
+    public final int f12062c = sue.f70479w0;
 
     /* renamed from: d */
-    public final String f12571d;
+    public long f12063d = 0;
 
     /* renamed from: e */
-    public final ArrayList f12572e;
+    public boolean f12064e = false;
 
-    public dg8(bf8 bf8Var, TLRPC.TL_messageMediaPoll tL_messageMediaPoll, long j, String str, ArrayList arrayList, ArrayList arrayList2) {
-        this.f12570c = j;
-        this.f12571d = str;
-        this.f12572e = arrayList;
-        TLRPC.TL_inputMediaPoll tL_inputMediaPoll = new TLRPC.TL_inputMediaPoll();
-        TLRPC.TL_poll tL_poll = new TLRPC.TL_poll();
-        tL_inputMediaPoll.poll = tL_poll;
-        TLRPC.Poll poll = tL_messageMediaPoll.poll;
-        tL_poll.f50294id = poll.f50294id;
-        tL_poll.flags = poll.flags;
-        tL_poll.closed = poll.closed;
-        tL_poll.public_voters = poll.public_voters;
-        tL_poll.multiple_choice = poll.multiple_choice;
-        tL_poll.open_answers = poll.open_answers;
-        tL_poll.revoting_disabled = poll.revoting_disabled;
-        tL_poll.shuffle_answers = poll.shuffle_answers;
-        tL_poll.subscribers_only = poll.subscribers_only;
-        tL_poll.countries_iso2 = poll.countries_iso2;
-        tL_poll.hide_results_until_close = poll.hide_results_until_close;
-        tL_poll.creator = poll.creator;
-        tL_poll.quiz = poll.quiz;
-        tL_poll.answers = new ArrayList<>(tL_messageMediaPoll.poll.answers);
-        ArrayList<TLRPC.PollAnswer> arrayList3 = tL_messageMediaPoll.poll.answers;
-        int size = arrayList3.size();
-        int i = 0;
-        while (i < size) {
-            TLRPC.PollAnswer pollAnswer = arrayList3.get(i);
-            i++;
-            new TLRPC.TL_inputPollAnswer().text = pollAnswer.text;
+    /* renamed from: f */
+    public final RectF f12065f = new RectF();
+
+    /* renamed from: g */
+    public float f12066g;
+
+    /* renamed from: h */
+    public final boolean f12067h;
+
+    /* renamed from: i */
+    public final s7e f12068i;
+
+    public dg8(s7e s7eVar, boolean z) {
+        this.f12067h = z;
+        this.f12068i = s7eVar;
+    }
+
+    @Override // p000.wya
+    /* renamed from: c */
+    public final void mo4873c(boolean z) {
+        this.f12060a = z;
+    }
+
+    @Override // p000.wya
+    /* renamed from: d */
+    public final void mo4874d() {
+        this.f12063d = System.currentTimeMillis();
+        this.f12064e = true;
+        invalidateSelf();
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final void draw(Canvas canvas) {
+        int m8796M = AbstractC0361gm.m8796M(10.0f);
+        int m8796M2 = ((AbstractC0361gm.m8796M(18.0f) - m8796M) / 2) + getBounds().top;
+        if (!this.f12060a) {
+            m8796M2 += AbstractC0361gm.m8796M(1.0f);
         }
-        TLRPC.Poll poll2 = tL_inputMediaPoll.poll;
-        TLRPC.Poll poll3 = tL_messageMediaPoll.poll;
-        poll2.question = poll3.question;
-        poll2.close_period = poll3.close_period;
-        poll2.close_date = poll3.close_date;
-        poll2.hash = poll3.hash;
-        TLRPC.PollResults pollResults = tL_messageMediaPoll.results;
-        if (pollResults != null && !TextUtils.isEmpty(pollResults.solution)) {
-            TLRPC.PollResults pollResults2 = tL_messageMediaPoll.results;
-            tL_inputMediaPoll.solution = pollResults2.solution;
-            tL_inputMediaPoll.solution_entities = pollResults2.solution_entities;
-            tL_inputMediaPoll.flags |= 2;
-        }
-        if (arrayList2 != null && !arrayList2.isEmpty()) {
-            tL_inputMediaPoll.correct_answers = new ArrayList<>(arrayList2);
-            tL_inputMediaPoll.flags |= 1;
-        }
-        if (bf8Var != null) {
-            SparseArray sparseArray = bf8Var.f5667a;
-            int size2 = sparseArray.size();
-            for (int i2 = 0; i2 < size2; i2++) {
-                int keyAt = sparseArray.keyAt(i2);
-                se8 se8Var = (se8) sparseArray.valueAt(i2);
-                if (se8Var instanceof xe8) {
-                    TLRPC.TL_inputMediaWebPage tL_inputMediaWebPage = new TLRPC.TL_inputMediaWebPage();
-                    tL_inputMediaWebPage.url = ((xe8) se8Var).f83612b;
-                    tL_inputMediaWebPage.optional = true;
-                    bf8.m2723k(tL_inputMediaPoll, keyAt, tL_inputMediaWebPage);
-                } else if (se8Var instanceof ze8) {
-                    bf8.m2723k(tL_inputMediaPoll, keyAt, epb.m6813h(((ze8) se8Var).f89988b));
-                } else if (se8Var instanceof cf8) {
-                    TLRPC.TL_inputMediaDocument tL_inputMediaDocument = new TLRPC.TL_inputMediaDocument();
-                    TLRPC.TL_inputDocument tL_inputDocument = new TLRPC.TL_inputDocument();
-                    TLRPC.Document document = ((cf8) se8Var).f8266b;
-                    tL_inputDocument.f50277id = document.f50268id;
-                    tL_inputDocument.access_hash = document.access_hash;
-                    tL_inputDocument.file_reference = document.file_reference;
-                    tL_inputMediaDocument.f50333id = tL_inputDocument;
-                    bf8.m2723k(tL_inputMediaPoll, keyAt, tL_inputMediaDocument);
-                }
+        int i = m8796M2;
+        boolean z = this.f12067h;
+        int m30895u0 = w7e.m30895u0(z ? w7e.f81755j9 : w7e.f81756ja, this.f12068i);
+        Paint paint = this.f12061b;
+        paint.setColor(m30895u0);
+        RectF rectF = this.f12065f;
+        rectF.set(0.0f, i, m8796M, i + m8796M);
+        float f = this.f12066g;
+        float f2 = 0.5f;
+        int m14964v = (int) (f < 0.5f ? kx8.m14964v(f, 0.5f, 1.0f, 35.0f) : ((f - 0.5f) * 35.0f) / 0.5f);
+        int i2 = 0;
+        while (i2 < 3) {
+            float m8796M3 = AbstractC0361gm.m8796M(9.2f) + (AbstractC0361gm.m8796M(5.0f) * i2);
+            float m8796M4 = AbstractC0361gm.m8796M(5.0f);
+            float f3 = f2;
+            float f4 = this.f12066g;
+            float f5 = m8796M3 - (m8796M4 * f4);
+            if (i2 == 2) {
+                paint.setAlpha(Math.min(xm7.f86684d4, (int) ((f4 * 255.0f) / f3)));
+            } else if (i2 != 0) {
+                paint.setAlpha(xm7.f86684d4);
+            } else if (f4 > f3) {
+                paint.setAlpha((int) ((1.0f - ((f4 - f3) / f3)) * 255.0f));
+            } else {
+                paint.setAlpha(xm7.f86684d4);
             }
-            int size3 = sparseArray.size();
-            for (int i3 = 0; i3 < size3; i3++) {
-                int keyAt2 = sparseArray.keyAt(i3);
-                se8 se8Var2 = (se8) sparseArray.valueAt(i3);
-                if (se8Var2 instanceof xe8) {
-                    TLRPC.TL_messageMediaWebPage tL_messageMediaWebPage = new TLRPC.TL_messageMediaWebPage();
-                    TLRPC.TL_webPage tL_webPage = new TLRPC.TL_webPage();
-                    tL_messageMediaWebPage.webpage = tL_webPage;
-                    String str2 = ((xe8) se8Var2).f83612b;
-                    tL_webPage.display_url = str2;
-                    tL_webPage.url = str2;
-                    bf8.m2724l(tL_messageMediaPoll, keyAt2, tL_messageMediaWebPage);
-                } else if (se8Var2 instanceof ze8) {
-                    bf8.m2724l(tL_messageMediaPoll, keyAt2, ((ze8) se8Var2).f89988b);
-                } else if (se8Var2 instanceof cf8) {
-                    TLRPC.TL_messageMediaDocument tL_messageMediaDocument = new TLRPC.TL_messageMediaDocument();
-                    tL_messageMediaDocument.document = ((cf8) se8Var2).f8266b;
-                    bf8.m2724l(tL_messageMediaPoll, keyAt2, tL_messageMediaDocument);
-                }
-            }
+            canvas.drawCircle(f5, (m8796M / 2) + i, AbstractC0361gm.m8796M(1.2f), paint);
+            i2++;
+            f2 = f3;
         }
-        this.f12568a = tL_messageMediaPoll;
-        this.f12569b = tL_inputMediaPoll;
+        paint.setAlpha(xm7.f86684d4);
+        canvas.drawArc(rectF, m14964v, 360 - (m14964v << 1), true, paint);
+        paint.setColor(w7e.m30898v0(null, z ? w7e.f81467X5 : w7e.f81826m8, false));
+        canvas.drawCircle(AbstractC0361gm.m8796M(4.0f), ((m8796M / 2) + i) - AbstractC0361gm.m8796M(2.0f), AbstractC0361gm.m8796M(1.0f), paint);
+        m4876f();
+    }
+
+    @Override // p000.wya
+    /* renamed from: e */
+    public final void mo4875e() {
+        this.f12066g = 0.0f;
+        this.f12064e = false;
+    }
+
+    /* renamed from: f */
+    public final void m4876f() {
+        if (this.f12064e) {
+            if (xm7.m32092f(this.f12062c).m32098g()) {
+                AbstractC0361gm.m8914i3(new db8(this, (byte) 16), 100L);
+                return;
+            }
+            long currentTimeMillis = System.currentTimeMillis();
+            long j = currentTimeMillis - this.f12063d;
+            this.f12063d = currentTimeMillis;
+            if (j > 50) {
+                j = 50;
+            }
+            float f = this.f12066g;
+            if (f >= 1.0f) {
+                f = 0.0f;
+                this.f12066g = 0.0f;
+            }
+            float f2 = (j / 300.0f) + f;
+            this.f12066g = f2;
+            if (f2 > 1.0f) {
+                this.f12066g = 1.0f;
+            }
+            m31461a();
+        }
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final int getIntrinsicHeight() {
+        return AbstractC0361gm.m8796M(18.0f);
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final int getIntrinsicWidth() {
+        return AbstractC0361gm.m8796M(20.0f);
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final int getOpacity() {
+        return -2;
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final void setAlpha(int i) {
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final void setColorFilter(ColorFilter colorFilter) {
     }
 }

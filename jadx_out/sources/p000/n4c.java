@@ -1,41 +1,23 @@
 package p000;
 
-import android.text.TextPaint;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class n4c extends k4c {
+public abstract class n4c extends TLObject {
+    public long channel_id;
+    public boolean comments;
+    public int flags;
+    public int max_id;
+    public int read_max_id;
+    public ArrayList<u6c> recent_repliers = new ArrayList<>();
+    public int replies;
+    public int replies_pts;
 
-    /* renamed from: e */
-    public final int f44351e;
-
-    /* renamed from: f */
-    public final zib f44352f;
-
-    public n4c(String str, int i, zib zibVar) {
-        super(str, (zib) null);
-        this.f44351e = i;
-        this.f44352f = zibVar;
-    }
-
-    @Override // p000.k4c, android.text.style.ClickableSpan, android.text.style.CharacterStyle
-    public final void updateDrawState(TextPaint textPaint) {
-        super.updateDrawState(textPaint);
-        int i = this.f44351e;
-        if (i == 3) {
-            textPaint.setColor(gkb.m9656x0(null, gkb.f23278J6, false));
-        } else if (i == 2) {
-            textPaint.setColor(-1);
-        } else if (i == 1) {
-            textPaint.setColor(gkb.m9656x0(null, gkb.f23629Yc, false));
-        } else {
-            textPaint.setColor(gkb.m9656x0(null, gkb.f23606Xc, false));
-        }
-        zib zibVar = this.f44352f;
-        if (zibVar != null) {
-            zibVar.m32407a(textPaint);
-        } else {
-            textPaint.setUnderlineText(false);
-        }
+    /* renamed from: a */
+    public static n4c m17386a(InputSerializedData inputSerializedData, int i, boolean z) {
+        return (n4c) TLObject.TLdeserialize("MessageReplies", i != -2083123262 ? i != 1093204652 ? null : new p4c() : new o4c(), inputSerializedData, i, z);
     }
 }

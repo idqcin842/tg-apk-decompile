@@ -1,36 +1,28 @@
 package p000;
 
-import android.os.Parcel;
-import android.os.Parcelable;
-import java.util.Arrays;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class lbd extends AbstractC0005a4 {
-    public static final Parcelable.Creator<lbd> CREATOR = new pad((byte) 7);
+public final class lbd extends TLMethod {
+    public v9c settings;
 
-    /* renamed from: a */
-    public final String f38999a;
-
-    public lbd(String str) {
-        this.f38999a = str;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return (v9c) TLObject.TLdeserialize("reactionsNotifySettings", 1910827608 != i ? null : new v9c(), inputSerializedData, i, z);
     }
 
-    public final boolean equals(Object obj) {
-        if (obj instanceof lbd) {
-            return aqe.m1694a(this.f38999a, ((lbd) obj).f38999a);
-        }
-        return false;
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "account.setReactionsNotifySettings";
     }
 
-    public final int hashCode() {
-        return Arrays.hashCode(new Object[]{this.f38999a});
-    }
-
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        int m29788r = wse.m29788r(parcel, 20293);
-        wse.m29782l(parcel, 1, this.f38999a);
-        wse.m29789s(parcel, m29788r);
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(829220168);
+        this.settings.serializeToStream(outputSerializedData);
     }
 }

@@ -1,148 +1,127 @@
-.class public final synthetic Lvs0;
+.class public final Lvs0;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Ljz1;
-.implements Loq4;
-.implements Lpd;
+.implements Landroid/widget/TextView$OnEditorActionListener;
 
 
 # instance fields
-.field public final synthetic a:Lvt0;
+.field public final synthetic a:[Z
+
+.field public final synthetic b:Landroid/webkit/JsPromptResult;
+
+.field public final synthetic c:Luq3;
+
+.field public final synthetic d:Lve;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lvt0;)V
+.method public constructor <init>([ZLandroid/webkit/JsPromptResult;Luq3;Lve;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lvs0;->a:Lvt0;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
     .line 4
+    iput-object p1, p0, Lvs0;->a:[Z
+
     .line 5
     .line 6
+    iput-object p2, p0, Lvs0;->b:Landroid/webkit/JsPromptResult;
+
+    .line 7
+    .line 8
+    iput-object p3, p0, Lvs0;->c:Luq3;
+
+    .line 9
+    .line 10
+    iput-object p4, p0, Lvs0;->d:Lve;
+
+    .line 11
+    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public final i(Z)V
+.method public final onEditorAction(Landroid/widget/TextView;ILandroid/view/KeyEvent;)Z
     .locals 1
 
     .line 1
-    iget-object p0, p0, Lvs0;->a:Lvt0;
+    const/4 p1, 0x6
 
     .line 2
+    const/4 p3, 0x0
+
     .line 3
-    iget-boolean v0, p0, Lvt0;->f0:Z
+    if-ne p2, p1, :cond_1
 
     .line 4
     .line 5
-    if-eqz v0, :cond_0
+    iget-object p1, p0, Lvs0;->a:[Z
 
     .line 6
     .line 7
-    if-eqz p1, :cond_0
+    aget-boolean p2, p1, p3
 
     .line 8
     .line 9
-    return-void
+    const/4 v0, 0x1
 
     .line 10
-    :cond_0
-    const/4 p1, 0x1
+    if-nez p2, :cond_0
 
     .line 11
-    invoke-virtual {p0, p1}, Lvt0;->m(Z)V
-
     .line 12
+    aput-boolean v0, p1, p3
+
     .line 13
     .line 14
-    return-void
-.end method
+    iget-object p1, p0, Lvs0;->c:Luq3;
 
-.method public final j(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 0
-
-    .line 1
-    check-cast p1, Ljava/lang/Void;
-
-    .line 2
-    .line 3
-    iget-object p0, p0, Lvs0;->a:Lvt0;
-
-    .line 4
-    .line 5
-    iget-object p0, p0, Lvt0;->f:Lut0;
-
-    .line 6
-    .line 7
-    invoke-virtual {p0}, Lfja;->getKeyboardHeight()I
-
-    .line 8
-    .line 9
-    .line 10
-    move-result p0
-
-    .line 11
-    const/high16 p1, 0x41a00000    # 20.0f
-
-    .line 12
-    .line 13
-    invoke-static {p1}, Lnl;->M(F)I
-
-    .line 14
     .line 15
     .line 16
-    move-result p1
+    invoke-virtual {p1}, Landroid/widget/EditText;->getText()Landroid/text/Editable;
 
     .line 17
-    if-lt p0, p1, :cond_0
-
     .line 18
     .line 19
-    const/4 p0, 0x1
+    move-result-object p1
 
     .line 20
-    goto :goto_0
+    invoke-virtual {p1}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
     .line 21
-    :cond_0
-    const/4 p0, 0x0
-
     .line 22
-    :goto_0
-    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-
     .line 23
+    move-result-object p1
+
     .line 24
+    iget-object p2, p0, Lvs0;->b:Landroid/webkit/JsPromptResult;
+
     .line 25
-    move-result-object p0
-
     .line 26
-    return-object p0
-.end method
+    invoke-virtual {p2, p1}, Landroid/webkit/JsPromptResult;->confirm(Ljava/lang/String;)V
 
-.method public final p(Lsd;I)V
-    .locals 0
+    .line 27
+    .line 28
+    .line 29
+    iget-object p0, p0, Lvs0;->d:Lve;
 
-    .line 1
-    iget-object p0, p0, Lvs0;->a:Lvt0;
+    .line 30
+    .line 31
+    invoke-virtual {p0}, Lve;->dismiss()V
 
-    .line 2
-    .line 3
-    const/4 p1, 0x0
+    .line 32
+    .line 33
+    .line 34
+    :cond_0
+    return v0
 
-    .line 4
-    invoke-virtual {p0, p1}, Lvt0;->m(Z)V
-
-    .line 5
-    .line 6
-    .line 7
-    return-void
+    .line 35
+    :cond_1
+    return p3
 .end method

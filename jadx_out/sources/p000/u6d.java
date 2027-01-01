@@ -1,51 +1,30 @@
 package p000;
 
-import android.content.Context;
-import android.os.Build;
-import android.os.UserManager;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* loaded from: classes.dex */
-public abstract class u6d {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class u6d extends TLObject {
+    public int expires;
+    public String url;
 
-    /* renamed from: a */
-    public static volatile UserManager f72383a;
-
-    /* renamed from: b */
-    public static volatile boolean f72384b;
-
-    static {
-        f72384b = !(Build.VERSION.SDK_INT >= 24);
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "toncenter.streamingUrl";
     }
 
-    /* renamed from: a */
-    public static boolean m26389a(Context context) {
-        if (Build.VERSION.SDK_INT < 24) {
-            return false;
-        }
-        boolean z = f72384b;
-        if (!z) {
-            UserManager userManager = f72383a;
-            if (userManager == null) {
-                synchronized (u6d.class) {
-                    userManager = f72383a;
-                    if (userManager == null) {
-                        UserManager userManager2 = (UserManager) context.getSystemService(UserManager.class);
-                        f72383a = userManager2;
-                        if (userManager2 == null) {
-                            f72384b = true;
-                            z = true;
-                        } else {
-                            userManager = userManager2;
-                        }
-                    }
-                }
-            }
-            z = userManager.isUserUnlocked();
-            f72384b = z;
-            if (z) {
-                f72383a = null;
-            }
-        }
-        return !z;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.url = inputSerializedData.readString(z);
+        this.expires = inputSerializedData.readInt32(z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(428373505);
+        outputSerializedData.writeString(this.url);
+        outputSerializedData.writeInt32(this.expires);
     }
 }

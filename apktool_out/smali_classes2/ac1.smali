@@ -1,404 +1,348 @@
-.class public final synthetic Lac1;
+.class public final Lac1;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Llb7;
+.implements Lc59;
 
 
 # instance fields
-.field public final synthetic a:B
-
-.field public final synthetic b:Ljava/lang/Object;
+.field public final synthetic a:Lic1;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;B)V
+.method public constructor <init>(Lic1;)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Lac1;->a:B
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p1, p0, Lac1;->b:Ljava/lang/Object;
-
     .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lac1;->a:Lic1;
 
+    .line 5
     .line 6
-    .line 7
-    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(I)V
-    .locals 7
+.method public final f(ILandroid/view/View;)V
+    .locals 10
 
     .line 1
-    iget-byte v0, p0, Lac1;->a:B
+    instance-of v0, p2, Lec1;
 
     .line 2
     .line 3
-    sget-object v1, Lzj;->b:Lzj;
+    const/4 v1, 0x1
 
     .line 4
+    iget-object v2, p0, Lac1;->a:Lic1;
+
     .line 5
-    sget-object v2, Lzj;->a:Lzj;
-
     .line 6
-    .line 7
-    const/4 v3, 0x0
+    if-eqz v0, :cond_4
 
+    .line 7
     .line 8
-    iget-object p0, p0, Lac1;->b:Ljava/lang/Object;
+    move-object v0, p2
 
     .line 9
-    .line 10
-    const/4 v4, 0x1
+    check-cast v0, Lec1;
 
+    .line 10
     .line 11
-    packed-switch v0, :pswitch_data_0
+    iget-object v5, v0, Lec1;->w:Lypc;
 
     .line 12
     .line 13
+    if-eqz v5, :cond_5
+
     .line 14
-    check-cast p0, Lcvb;
-
     .line 15
+    iget-boolean v0, v0, Lec1;->r:Z
+
     .line 16
-    iget-object p0, p0, Lcvb;->a:Lwvb;
-
     .line 17
+    if-nez v0, :cond_5
+
     .line 18
-    if-nez p1, :cond_0
-
     .line 19
+    iget-boolean v0, v5, Lypc;->editable:Z
+
     .line 20
-    invoke-virtual {p0, v3}, Lwvb;->S0(Z)V
-
     .line 21
-    .line 22
-    .line 23
-    goto :goto_0
+    const/4 v3, 0x0
 
+    .line 22
+    if-eqz v0, :cond_0
+
+    .line 23
     .line 24
-    :cond_0
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->finishFragment()V
+    iget-wide v6, v2, Lic1;->y:J
 
     .line 25
     .line 26
-    .line 27
-    :goto_0
-    return-void
+    const-wide/16 v8, 0x0
 
+    .line 27
     .line 28
-    :pswitch_0
-    check-cast p0, Ljqa;
+    cmp-long v0, v6, v8
 
     .line 29
     .line 30
-    if-nez p1, :cond_1
+    if-nez v0, :cond_0
 
     .line 31
     .line 32
-    move-object v1, v2
+    iget-object p0, v2, Lic1;->b:Lo59;
 
     .line 33
-    :cond_1
-    iput-object v1, p0, Ljqa;->t:Lzj;
-
     .line 34
-    .line 35
-    invoke-virtual {p0, v4}, Ljqa;->a(Z)V
+    invoke-virtual {p0, v3}, Landroidx/recyclerview/widget/RecyclerView;->E0(I)V
 
+    .line 35
     .line 36
     .line 37
+    invoke-virtual {v2, v1}, Lic1;->k0(Z)V
+
     .line 38
+    .line 39
+    .line 40
     return-void
 
-    .line 39
-    :pswitch_1
-    check-cast p0, Lorg/telegram/ui/ProfileActivity;
-
-    .line 40
     .line 41
-    sget-object v0, Lorg/telegram/ui/ProfileActivity;->s7:Landroid/graphics/RectF;
+    :cond_0
+    new-instance v0, Lorg/telegram/ui/ActionBar/AlertDialog$Builder;
 
     .line 42
     .line 43
-    if-ne p1, v4, :cond_2
+    invoke-virtual {v2}, Lorg/telegram/ui/ActionBar/e;->getParentActivity()Landroid/app/Activity;
 
     .line 44
     .line 45
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getNotificationCenter()Lzk7;
-
     .line 46
+    move-result-object v1
+
     .line 47
+    invoke-virtual {v2}, Lorg/telegram/ui/ActionBar/e;->getResourceProvider()Ls7e;
+
     .line 48
-    move-result-object p1
-
     .line 49
-    const/4 v0, 0x4
-
     .line 50
-    invoke-virtual {p1, p0, v0}, Lzk7;->n(Lvk7;I)V
+    move-result-object v2
 
     .line 51
+    invoke-direct {v0, v3, v2, v1}, Lorg/telegram/ui/ActionBar/AlertDialog$Builder;-><init>(ILs7e;Landroid/content/Context;)V
+
     .line 52
     .line 53
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getNotificationCenter()Lzk7;
-
     .line 54
+    iget-boolean v1, v5, Lypc;->active:Z
+
     .line 55
     .line 56
-    move-result-object p1
+    const/4 v2, 0x0
 
     .line 57
-    new-array v1, v3, [Ljava/lang/Object;
+    if-eqz v1, :cond_1
 
     .line 58
     .line 59
-    invoke-virtual {p1, v0, v1}, Lzk7;->k(I[Ljava/lang/Object;)V
+    const v1, 0x7f0fd146
 
     .line 60
     .line 61
     .line 62
-    iput-byte v3, p0, Lorg/telegram/ui/ProfileActivity;->J1:B
+    :goto_0
+    invoke-static {v1, v2}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 63
     .line 64
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->finishFragment()V
-
     .line 65
+    move-result-object v1
+
     .line 66
-    .line 67
     goto :goto_1
 
-    .line 68
-    :cond_2
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getNotificationCenter()Lzk7;
+    .line 67
+    :cond_1
+    const v1, 0x7f0fd14d
 
+    .line 68
     .line 69
     .line 70
+    goto :goto_0
+
     .line 71
-    move-result-object p1
+    :goto_1
+    iget-object v3, v0, Lorg/telegram/ui/ActionBar/AlertDialog$Builder;->a:Lve;
 
     .line 72
-    iget-wide v0, p0, Lorg/telegram/ui/ProfileActivity;->e1:J
-
     .line 73
-    .line 74
-    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+    iput-object v1, v3, Lve;->V:Ljava/lang/CharSequence;
 
+    .line 74
     .line 75
+    iget-boolean v1, v5, Lypc;->active:Z
+
     .line 76
     .line 77
-    move-result-object p0
+    if-eqz v1, :cond_2
 
     .line 78
-    new-array v0, v4, [Ljava/lang/Object;
-
     .line 79
-    .line 80
-    aput-object p0, v0, v3
+    const v1, 0x7f0fd144
 
+    .line 80
     .line 81
     .line 82
-    const/16 p0, 0x52
+    :goto_2
+    invoke-static {v1, v2}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 83
     .line 84
-    invoke-virtual {p1, p0, v0}, Lzk7;->k(I[Ljava/lang/Object;)V
-
     .line 85
+    move-result-object v1
+
     .line 86
+    goto :goto_3
+
     .line 87
-    :goto_1
-    return-void
+    :cond_2
+    const v1, 0x7f0fd14b
 
     .line 88
-    :pswitch_2
-    check-cast p0, Lorg/telegram/ui/PhotoViewer;
-
     .line 89
     .line 90
-    sget-object v0, Lorg/telegram/ui/PhotoViewer;->e9:[Landroid/graphics/drawable/Drawable;
+    goto :goto_2
 
     .line 91
+    :goto_3
+    iput-object v1, v3, Lve;->X:Ljava/lang/CharSequence;
+
     .line 92
-    iget-object v0, p0, Lorg/telegram/ui/PhotoViewer;->E:Landroid/app/Activity;
-
     .line 93
+    iget-boolean v1, v5, Lypc;->active:Z
+
     .line 94
-    if-eqz v0, :cond_3
-
     .line 95
+    if-eqz v1, :cond_3
+
     .line 96
-    iget-object p0, p0, Lorg/telegram/ui/PhotoViewer;->f0:Lua8;
-
     .line 97
-    .line 98
-    if-eqz p0, :cond_3
+    const v1, 0x7f0fe867
 
+    .line 98
     .line 99
     .line 100
-    if-lez p1, :cond_3
+    :goto_4
+    invoke-static {v1, v2}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 101
     .line 102
-    invoke-static {p0, v4}, La01;->F(Landroid/widget/FrameLayout;Z)Lsz0;
-
     .line 103
+    move-result-object v1
+
     .line 104
+    goto :goto_5
+
     .line 105
-    move-result-object p0
+    :cond_3
+    const v1, 0x7f0fd88d    # 1.91204E38f
 
     .line 106
-    invoke-virtual {p0}, Lsz0;->j()Lsz0;
-
     .line 107
     .line 108
+    goto :goto_4
+
     .line 109
-    :cond_3
-    return-void
+    :goto_5
+    new-instance v3, Lgo;
 
     .line 110
-    :pswitch_3
-    check-cast p0, Lorg/telegram/ui/NotificationsCustomSettingsActivity;
-
     .line 111
+    const/4 v8, 0x1
+
     .line 112
-    invoke-virtual {p0, v4}, Lorg/telegram/ui/NotificationsCustomSettingsActivity;->q0(Z)V
+    move-object v4, p0
 
     .line 113
+    move v6, p1
+
     .line 114
+    move-object v7, p2
+
     .line 115
-    return-void
+    invoke-direct/range {v3 .. v8}, Lgo;-><init>(Ljava/lang/Object;Ljava/lang/Object;ILjava/lang/Object;B)V
 
     .line 116
-    :pswitch_4
-    check-cast p0, Lqs4;
-
     .line 117
     .line 118
-    if-nez p1, :cond_4
+    invoke-virtual {v0, v1, v3}, Lorg/telegram/ui/ActionBar/AlertDialog$Builder;->j(Ljava/lang/CharSequence;Lne;)V
 
     .line 119
     .line 120
-    move-object v1, v2
-
     .line 121
-    :cond_4
-    const-wide/16 v5, 0x0
+    const p0, 0x7f0ff654
 
     .line 122
     .line 123
-    invoke-static {v5, v6, v1}, Lyj;->j(JLzj;)Lyj;
-
     .line 124
+    invoke-static {p0, v2}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
+
     .line 125
     .line 126
-    move-result-object p1
-
     .line 127
-    invoke-virtual {p0, p1, v4, v3, v4}, Lqs4;->z0(Lyj;ZZZ)V
+    move-result-object p0
 
     .line 128
+    new-instance p1, Ltk0;
+
     .line 129
     .line 130
-    iget-object p0, p0, Lqs4;->n1:Lorg/telegram/ui/Components/EditTextBoldCursor;
+    const/16 p2, 0x15
 
     .line 131
     .line 132
-    const-string p1, ""
+    invoke-direct {p1, p2}, Ltk0;-><init>(B)V
 
     .line 133
     .line 134
-    invoke-virtual {p0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
-
     .line 135
+    invoke-virtual {v0, p0, p1}, Lorg/telegram/ui/ActionBar/AlertDialog$Builder;->g(Ljava/lang/String;Lne;)V
+
     .line 136
     .line 137
-    return-void
-
     .line 138
-    :pswitch_5
-    check-cast p0, Lw12;
+    invoke-virtual {v0}, Lorg/telegram/ui/ActionBar/AlertDialog$Builder;->o()Lve;
 
     .line 139
     .line 140
-    iget-object v0, p0, Ley1;->d:Lqy1;
-
     .line 141
+    return-void
+
     .line 142
-    iget v1, v0, Lqy1;->N2:I
+    :cond_4
+    move-object v7, p2
 
     .line 143
-    .line 144
-    invoke-virtual {v0}, Lqy1;->k0()J
+    instance-of p0, v7, Lcc1;
 
+    .line 144
     .line 145
+    if-eqz p0, :cond_5
+
     .line 146
     .line 147
-    move-result-wide v2
+    invoke-virtual {v2, v1}, Lic1;->k0(Z)V
 
     .line 148
-    invoke-virtual {v0}, Lqy1;->f0()I
-
     .line 149
     .line 150
-    .line 151
-    move-result v0
-
-    .line 152
-    add-int/2addr v0, v4
-
-    .line 153
-    new-instance v5, Lhn0;
-
-    .line 154
-    .line 155
-    invoke-direct {v5, p0, p1, v4}, Lhn0;-><init>(Ljava/lang/Object;IB)V
-
-    .line 156
-    .line 157
-    .line 158
-    invoke-static {v1, v2, v3, v0, v5}, Ltj;->X(IJILv8c;)V
-
-    .line 159
-    .line 160
-    .line 161
+    :cond_5
     return-void
-
-    .line 162
-    :pswitch_6
-    check-cast p0, Lxc1;
-
-    .line 163
-    .line 164
-    invoke-virtual {p0, v4}, Lxc1;->X0(Z)V
-
-    .line 165
-    .line 166
-    .line 167
-    return-void
-
-    .line 168
-    nop
-
-    .line 169
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_6
-        :pswitch_5
-        :pswitch_4
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
 .end method

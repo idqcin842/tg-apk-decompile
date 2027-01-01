@@ -1,6 +1,6 @@
 .class public final synthetic Lorg/telegram/utils/twidget/m;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Ljava/lang/Runnable;
@@ -42,7 +42,7 @@
     .line 4
     .line 5
     .line 6
-    sget-object p0, Lied;->a:Ljava/lang/Object;
+    sget-object p0, Ly3g;->a:Ljava/lang/Object;
 
     .line 7
     .line 8
@@ -50,7 +50,7 @@
 
     .line 9
     :try_start_0
-    sget v0, Lied;->b:I
+    sget v0, Ly3g;->b:I
 
     .line 10
     .line 11
@@ -69,7 +69,7 @@
     move-result v0
 
     .line 18
-    sput v0, Lied;->b:I
+    sput v0, Ly3g;->b:I
 
     .line 19
     .line 20

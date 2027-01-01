@@ -1,6 +1,6 @@
 .class public final Landroidx/car/app/model/Toggle;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
@@ -8,7 +8,7 @@
 
 .field private final mIsEnabled:Z
 
-.field private final mOnCheckedChangeDelegate:Lkp7;
+.field private final mOnCheckedChangeDelegate:Llr7;
 
 
 # direct methods
@@ -24,7 +24,7 @@
     const/4 v0, 0x0
 
     .line 5
-    iput-object v0, p0, Landroidx/car/app/model/Toggle;->mOnCheckedChangeDelegate:Lkp7;
+    iput-object v0, p0, Landroidx/car/app/model/Toggle;->mOnCheckedChangeDelegate:Llr7;
 
     .line 6
     .line 7
@@ -45,7 +45,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lopb;)V
+.method public constructor <init>(Lgde;)V
     .locals 0
 
     .line 14
@@ -124,11 +124,11 @@
     return v2
 .end method
 
-.method public getOnCheckedChangeDelegate()Lkp7;
+.method public getOnCheckedChangeDelegate()Llr7;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Landroidx/car/app/model/Toggle;->mOnCheckedChangeDelegate:Lkp7;
+    iget-object p0, p0, Landroidx/car/app/model/Toggle;->mOnCheckedChangeDelegate:Llr7;
 
     .line 2
     .line 3
@@ -137,7 +137,7 @@
     .line 4
     .line 5
     .line 6
-    check-cast p0, Lkp7;
+    check-cast p0, Llr7;
 
     .line 7
     .line 8

@@ -1,47 +1,62 @@
 package p000;
 
-import org.telegram.p006ui.TwoStepVerificationActivity;
-import org.telegram.tgnet.p005tl.TL_account;
+import android.graphics.Canvas;
+import android.graphics.RectF;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class yx4 implements InterfaceC1423pd {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class yx4 implements cz4, ly4 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f88445a;
+    public final int f91476a;
 
     /* renamed from: b */
-    public final /* synthetic */ TwoStepVerificationActivity f88446b;
+    public final /* synthetic */ zx4 f91477b;
 
-    public /* synthetic */ yx4(TwoStepVerificationActivity twoStepVerificationActivity, byte b) {
-        this.f88445a = b;
-        this.f88446b = twoStepVerificationActivity;
+    public yx4(zx4 zx4Var, int i) {
+        this.f91477b = zx4Var;
+        this.f91476a = i;
     }
 
-    @Override // p000.InterfaceC1423pd
-    /* renamed from: p */
-    public final void mo879p(DialogC1536sd dialogC1536sd, int i) {
-        byte b = this.f88445a;
-        TwoStepVerificationActivity twoStepVerificationActivity = this.f88446b;
-        switch (b) {
-            case 0:
-                twoStepVerificationActivity.presentFragment(new t3c(6, null));
-                break;
-            case 1:
-                twoStepVerificationActivity.finishFragment();
-                break;
-            case 2:
-                twoStepVerificationActivity.getConnectionsManager().sendRequest(new TL_account.declinePasswordReset(), new w2c(twoStepVerificationActivity, (byte) 2));
-                break;
-            case 3:
-                twoStepVerificationActivity.m20317d0();
-                break;
-            case 4:
-                twoStepVerificationActivity.m20338z0();
-                break;
-            default:
-                twoStepVerificationActivity.m20338z0();
-                break;
-        }
+    @Override // p000.ly4
+    /* renamed from: a */
+    public final int mo12202a() {
+        boolean m10322e = hb4.m10322e(this.f91476a);
+        zx4 zx4Var = this.f91477b;
+        return m10322e ? zx4Var.f94538s : zx4Var.f94536q;
+    }
+
+    @Override // p000.ly4
+    /* renamed from: d */
+    public final void mo12203d(float f, float f2, int i, Canvas canvas, RectF rectF) {
+        this.f91477b.m34340b(this.f91476a, canvas, rectF, i, f, f2);
+    }
+
+    @Override // p000.ly4
+    /* renamed from: e */
+    public final int mo12204e() {
+        boolean m10322e = hb4.m10322e(this.f91476a);
+        zx4 zx4Var = this.f91477b;
+        return m10322e ? zx4Var.f94533n : zx4Var.f94532m;
+    }
+
+    @Override // p000.ly4
+    /* renamed from: f */
+    public final int mo12205f() {
+        boolean m10322e = hb4.m10322e(this.f91476a);
+        zx4 zx4Var = this.f91477b;
+        return m10322e ? zx4Var.f94537r : zx4Var.f94535p;
+    }
+
+    @Override // p000.ly4
+    /* renamed from: g */
+    public final boolean mo12206g() {
+        return true;
+    }
+
+    @Override // p000.cz4
+    /* renamed from: i */
+    public final void mo4250i(float f, float f2, float f3, float f4, Canvas canvas) {
+        this.f91477b.m34341c(f, f2, f3, f4, this.f91476a, canvas);
     }
 }

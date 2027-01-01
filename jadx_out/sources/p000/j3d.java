@@ -1,38 +1,27 @@
 package p000;
 
-import java.util.Arrays;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class j3d {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class j3d extends i3d {
+    public TLRPC.TL_textWithEntities reason;
 
-    /* renamed from: a */
-    public final C1547so f33058a;
-
-    /* renamed from: b */
-    public final a44 f33059b;
-
-    public /* synthetic */ j3d(C1547so c1547so, a44 a44Var) {
-        this.f33058a = c1547so;
-        this.f33059b = a44Var;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "payments.checkCanSendGiftResultFail";
     }
 
-    public final boolean equals(Object obj) {
-        if (!(obj instanceof j3d)) {
-            return false;
-        }
-        j3d j3dVar = (j3d) obj;
-        return aqe.m1694a(this.f33058a, j3dVar.f33058a) && aqe.m1694a(this.f33059b, j3dVar.f33059b);
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.reason = TLRPC.TL_textWithEntities.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
     }
 
-    public final int hashCode() {
-        return Arrays.hashCode(new Object[]{this.f33058a, this.f33059b});
-    }
-
-    public final String toString() {
-        ud5 ud5Var = new ud5(this);
-        ud5Var.m26495m(this.f33058a, "key");
-        ud5Var.m26495m(this.f33059b, "feature");
-        return ud5Var.toString();
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-706379148);
+        this.reason.serializeToStream(outputSerializedData);
     }
 }

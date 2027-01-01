@@ -1,39 +1,66 @@
 package p000;
 
-import android.animation.ValueAnimator;
+import android.widget.ImageView;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class si4 implements ValueAnimator.AnimatorUpdateListener {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final /* synthetic */ class si4 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f66793a;
+    public final /* synthetic */ byte f69531a;
 
     /* renamed from: b */
-    public final /* synthetic */ ui4 f66794b;
+    public final /* synthetic */ dj4 f69532b;
 
-    public /* synthetic */ si4(ui4 ui4Var, byte b) {
-        this.f66793a = b;
-        this.f66794b = ui4Var;
+    public /* synthetic */ si4(dj4 dj4Var, byte b) {
+        this.f69531a = b;
+        this.f69532b = dj4Var;
     }
 
-    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
-    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
-        byte b = this.f66793a;
-        ui4 ui4Var = this.f66794b;
+    /* JADX WARN: Multi-variable type inference failed */
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f69531a;
+        Object[] objArr = 0;
+        byte b2 = 1;
+        dj4 dj4Var = this.f69532b;
         switch (b) {
             case 0:
-                ui4Var.f73248E = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                ui4Var.invalidate();
+                ImageView imageView = dj4Var.f12219o;
+                if (imageView != null) {
+                    imageView.setVisibility(8);
+                    dj4Var.f12219o.setImageDrawable(null);
+                    break;
+                }
                 break;
             case 1:
-                ui4Var.getClass();
-                ui4Var.f73264w = Math.max(1.0f, ((Float) valueAnimator.getAnimatedValue()).floatValue());
-                ui4Var.invalidate();
+                ImageView imageView2 = dj4Var.f12219o;
+                if (imageView2 != null) {
+                    imageView2.setVisibility(8);
+                    dj4Var.f12219o.setImageDrawable(null);
+                    break;
+                }
+                break;
+            case 2:
+                if (dj4Var.m4956b() && dj4Var.m4957c()) {
+                    float f = dj4Var.f12201T[0];
+                    if (dj4Var.f12206b.mo2360x(f >= ((float) dj4Var.f12183B) * 0.5f, f, dj4Var.f12192K) && !dj4Var.f12229y) {
+                        dj4Var.f12229y = true;
+                        dj4Var.m4966q(true);
+                        if (!dj4Var.f12182A) {
+                            dj4Var.f12182A = true;
+                            AbstractC0361gm.m8914i3(dj4Var.f12204W, 1500L);
+                            break;
+                        }
+                    }
+                }
+                break;
+            case 3:
+                AbstractC0361gm.m8909h3(new si4(dj4Var, objArr == true ? 1 : 0));
                 break;
             default:
-                ui4Var.f73261n = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                ui4Var.invalidate();
+                dj4Var.getClass();
+                AbstractC0361gm.m8909h3(new si4(dj4Var, b2));
                 break;
         }
     }

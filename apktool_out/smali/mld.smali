@@ -1,252 +1,106 @@
-.class public abstract Lmld;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final Lmld;
+.super Lorg/telegram/tgnet/TLMethod;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+
+# instance fields
+.field public chat_id:I
+
+.field public delete_history:Z
+
+.field private flags:I
 
 
 # virtual methods
-.method public abstract a(Lph0;)V
-.end method
-
-.method public abstract b(Ldy0;)V
-.end method
-
-.method public c(Lhh2;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Lmld;->v(Lye6;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public d(Lz03;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Lmld;->v(Lye6;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public e(Lyx3;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Lmld;->v(Lye6;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public f(Ls64;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Lmld;->v(Lye6;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public g(Lac5;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Lmld;->v(Lye6;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public h(Lse5;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Lmld;->v(Lye6;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public i(Lqi5;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Lmld;->v(Lye6;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public j(Lwl5;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Lmld;->v(Lye6;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public abstract k(Lf36;)V
-.end method
-
-.method public l(Lm36;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Lmld;->v(Lye6;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public abstract m(Lpr7;)V
-.end method
-
-.method public abstract n(Lnv7;)V
-.end method
-
-.method public o(Lygb;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Lmld;->v(Lye6;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public p(Lqjb;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Lmld;->v(Lye6;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public q(Lhh2;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Lmld;->v(Lye6;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public r(Lyx3;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Lmld;->v(Lye6;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public s(Lqi5;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Lmld;->v(Lye6;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public t(Lyx3;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Lmld;->v(Lye6;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public u(Lyx3;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Lmld;->v(Lye6;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public final v(Lye6;)V
+.method public final deserializeResponseT(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
     .locals 1
 
     .line 1
-    iget-object p1, p1, Lye6;->c:Ljava/lang/Object;
+    new-instance p0, Lq4d;
 
     .line 2
     .line 3
-    check-cast p1, Lye6;
+    const/16 v0, 0x19
 
     .line 4
     .line 5
-    :goto_0
-    if-eqz p1, :cond_0
+    invoke-direct {p0, v0}, Lq4d;-><init>(B)V
 
     .line 6
     .line 7
-    iget-object v0, p1, Lye6;->f:Ljava/lang/Object;
+    .line 8
+    invoke-static {p1, p2, p3, p0}, Lorg/telegram/tgnet/TLEnumObject;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZLorg/telegram/tgnet/Vector$TLDeserializer;)Lorg/telegram/tgnet/TLEnumObject;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object p0
+
+    .line 12
+    return-object p0
+.end method
+
+.method public final getName()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    const-string p0, "messages.discardEncryption"
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 3
+
+    .line 1
+    const v0, -0xc6c5160
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget v0, p0, Lmld;->flags:I
 
     .line 8
     .line 9
-    check-cast v0, Lye6;
+    const/4 v1, 0x1
 
     .line 10
-    .line 11
-    invoke-virtual {p1, p0}, Lye6;->a(Lmld;)V
+    iget-boolean v2, p0, Lmld;->delete_history:Z
 
+    .line 11
     .line 12
+    invoke-static {v0, v1, v2}, Lorg/telegram/tgnet/TLObject;->setFlag(IIZ)I
+
     .line 13
     .line 14
-    move-object p1, v0
-
     .line 15
-    goto :goto_0
+    move-result v0
 
     .line 16
-    :cond_0
+    iput v0, p0, Lmld;->flags:I
+
+    .line 17
+    .line 18
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 19
+    .line 20
+    .line 21
+    iget p0, p0, Lmld;->chat_id:I
+
+    .line 22
+    .line 23
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 24
+    .line 25
+    .line 26
     return-void
 .end method

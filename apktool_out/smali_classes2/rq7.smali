@@ -1,45 +1,45 @@
 .class public final synthetic Lrq7;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lvk7;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic a:Ljava/lang/String;
+.field public final synthetic a:B
 
-.field public final synthetic b:I
+.field public final synthetic b:Lsq7;
 
-.field public final synthetic c:J
+.field public final synthetic c:Lh27;
 
-.field public final synthetic d:Lnq7;
+.field public final synthetic d:Lu1c;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/String;IJLnq7;)V
+.method public synthetic constructor <init>(Lsq7;Lh27;Lu1c;B)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p4, p0, Lrq7;->a:B
 
     .line 2
     .line 3
+    iput-object p1, p0, Lrq7;->b:Lsq7;
+
     .line 4
-    iput-object p1, p0, Lrq7;->a:Ljava/lang/String;
-
     .line 5
+    iput-object p2, p0, Lrq7;->c:Lh27;
+
     .line 6
-    iput p2, p0, Lrq7;->b:I
-
     .line 7
+    iput-object p3, p0, Lrq7;->d:Lu1c;
+
     .line 8
-    iput-wide p3, p0, Lrq7;->c:J
-
     .line 9
-    .line 10
-    iput-object p5, p0, Lrq7;->d:Lnq7;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 10
     .line 11
     .line 12
     return-void
@@ -47,181 +47,131 @@
 
 
 # virtual methods
-.method public final didReceivedNotification(II[Ljava/lang/Object;)V
-    .locals 3
+.method public final run()V
+    .locals 9
 
     .line 1
-    const/4 p2, 0x1
+    iget-byte v0, p0, Lrq7;->a:B
 
     .line 2
-    if-ne p1, p2, :cond_1
-
     .line 3
-    .line 4
-    array-length p1, p3
+    iget-object v1, p0, Lrq7;->d:Lu1c;
 
+    .line 4
     .line 5
-    const/4 v0, 0x2
+    iget-object v2, p0, Lrq7;->c:Lh27;
 
     .line 6
-    if-lt p1, v0, :cond_1
-
     .line 7
+    iget-object p0, p0, Lrq7;->b:Lsq7;
+
     .line 8
-    aget-object p1, p3, p2
-
     .line 9
-    .line 10
-    instance-of p2, p1, Ljava/util/ArrayList;
+    packed-switch v0, :pswitch_data_0
 
+    .line 10
     .line 11
     .line 12
-    if-eqz p2, :cond_1
+    iget p0, p0, Ll21;->c:I
 
     .line 13
     .line 14
-    check-cast p1, Ljava/util/ArrayList;
+    invoke-static {p0}, Lra7;->w1(I)Lra7;
 
     .line 15
     .line 16
-    invoke-virtual {p1}, Ljava/util/ArrayList;->size()I
-
     .line 17
-    .line 18
-    .line 19
-    move-result p2
+    move-result-object v3
 
+    .line 18
+    iget-object p0, v2, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
+
+    .line 19
     .line 20
-    const/4 p3, 0x0
+    invoke-static {p0}, Lh27;->E0(Lorg/telegram/tgnet/TLRPC$Message;)J
 
     .line 21
-    move v0, p3
-
     .line 22
-    :cond_0
-    if-ge v0, p2, :cond_1
-
     .line 23
+    move-result-wide v4
+
     .line 24
-    invoke-virtual {p1, v0}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    invoke-virtual {v2}, Lh27;->j1()I
 
     .line 25
     .line 26
     .line 27
-    move-result-object v1
+    move-result v6
 
     .line 28
-    add-int/lit8 v0, v0, 0x1
+    iget-boolean v7, v1, Lu1c;->new_value:Z
 
     .line 29
     .line 30
-    instance-of v2, v1, Lw07;
+    const/4 v8, 0x0
 
     .line 31
-    .line 32
-    if-eqz v2, :cond_0
+    invoke-virtual/range {v3 .. v8}, Lra7;->z5(JIZLbm2;)V
 
+    .line 32
     .line 33
     .line 34
-    check-cast v1, Lw07;
+    return-void
 
     .line 35
+    :pswitch_0
+    iget p0, p0, Ll21;->c:I
+
     .line 36
-    iget-object v1, v1, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
-
     .line 37
-    .line 38
-    if-eqz v1, :cond_0
+    invoke-static {p0}, Lra7;->w1(I)Lra7;
 
+    .line 38
     .line 39
     .line 40
-    iget-object v1, v1, Lorg/telegram/tgnet/TLRPC$Message;->action:Lorg/telegram/tgnet/TLRPC$MessageAction;
+    move-result-object v3
 
     .line 41
+    iget-object p0, v2, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
+
     .line 42
-    instance-of v2, v1, Lorg/telegram/tgnet/TLRPC$TL_messageActionStarGiftUnique;
-
     .line 43
-    .line 44
-    if-eqz v2, :cond_0
+    invoke-static {p0}, Lh27;->E0(Lorg/telegram/tgnet/TLRPC$Message;)J
 
+    .line 44
     .line 45
     .line 46
-    check-cast v1, Lorg/telegram/tgnet/TLRPC$TL_messageActionStarGiftUnique;
+    move-result-wide v4
 
     .line 47
-    .line 48
-    iget-object v1, v1, Lorg/telegram/tgnet/TLRPC$TL_messageActionStarGiftUnique;->gift:Lorg/telegram/tgnet/tl/TL_stars$StarGift;
+    invoke-virtual {v2}, Lh27;->j1()I
 
+    .line 48
     .line 49
     .line 50
-    instance-of v2, v1, Lorg/telegram/tgnet/tl/TL_stars$TL_starGiftUnique;
+    move-result v6
 
     .line 51
-    .line 52
-    if-eqz v2, :cond_0
+    iget-boolean v7, v1, Lu1c;->prev_value:Z
 
+    .line 52
     .line 53
+    const/4 v8, 0x0
+
     .line 54
-    check-cast v1, Lorg/telegram/tgnet/tl/TL_stars$TL_starGiftUnique;
+    invoke-virtual/range {v3 .. v8}, Lra7;->z5(JIZLbm2;)V
 
     .line 55
     .line 56
-    iget-object v1, v1, Lorg/telegram/tgnet/tl/TL_stars$StarGift;->slug:Ljava/lang/String;
-
     .line 57
+    return-void
+
     .line 58
-    iget-object v2, p0, Lrq7;->a:Ljava/lang/String;
+    nop
 
     .line 59
-    .line 60
-    invoke-static {v2, v1}, Landroid/text/TextUtils;->equals(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Z
-
-    .line 61
-    .line 62
-    .line 63
-    move-result v1
-
-    .line 64
-    if-eqz v1, :cond_0
-
-    .line 65
-    .line 66
-    iget p1, p0, Lrq7;->b:I
-
-    .line 67
-    .line 68
-    invoke-static {p1, p3}, Lpta;->v(IZ)Lpta;
-
-    .line 69
-    .line 70
-    .line 71
-    move-result-object p1
-
-    .line 72
-    invoke-virtual {p1, v2}, Lpta;->O(Ljava/lang/String;)V
-
-    .line 73
-    .line 74
-    .line 75
-    iget-wide p2, p0, Lrq7;->c:J
-
-    .line 76
-    .line 77
-    invoke-virtual {p1, p2, p3}, Lpta;->M(J)V
-
-    .line 78
-    .line 79
-    .line 80
-    iget-object p0, p0, Lrq7;->d:Lnq7;
-
-    .line 81
-    .line 82
-    invoke-virtual {p0}, Lnq7;->run()V
-
-    .line 83
-    .line 84
-    .line 85
-    :cond_1
-    return-void
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

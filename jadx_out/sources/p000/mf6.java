@@ -1,44 +1,36 @@
 package p000;
 
-import org.telegram.tgnet.TLObject;
-import org.telegram.tgnet.TLRPC;
+import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class mf6 implements Runnable {
+public final /* synthetic */ class mf6 implements View.OnClickListener {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f42206a;
+    public final /* synthetic */ byte f43763a = 0;
 
     /* renamed from: b */
-    public final /* synthetic */ cg6 f42207b;
+    public final /* synthetic */ pf6 f43764b;
 
-    /* renamed from: c */
-    public final /* synthetic */ TLRPC.TL_error f42208c;
-
-    /* renamed from: d */
-    public final /* synthetic */ TLObject f42209d;
-
-    public /* synthetic */ mf6(cg6 cg6Var, TLRPC.TL_error tL_error, TLObject tLObject, byte b) {
-        this.f42206a = b;
-        this.f42207b = cg6Var;
-        this.f42208c = tL_error;
-        this.f42209d = tLObject;
+    public /* synthetic */ mf6(pf6 pf6Var) {
+        this.f43764b = pf6Var;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f42206a;
-        TLObject tLObject = this.f42209d;
-        TLRPC.TL_error tL_error = this.f42208c;
-        cg6 cg6Var = this.f42207b;
+    @Override // android.view.View.OnClickListener
+    public final void onClick(View view) {
+        byte b = this.f43763a;
+        pf6 pf6Var = this.f43764b;
         switch (b) {
             case 0:
-                cg6Var.m4054g0(tLObject, tL_error);
+                pf6Var.m22663a();
                 break;
             default:
-                cg6Var.getNotificationCenter().m32469d(new mf6(cg6Var, tL_error, tLObject, (byte) 0));
+                pf6Var.m22663a();
                 break;
         }
+    }
+
+    public /* synthetic */ mf6(pf6 pf6Var, dn4 dn4Var) {
+        this.f43764b = pf6Var;
     }
 }

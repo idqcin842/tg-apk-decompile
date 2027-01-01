@@ -1,190 +1,320 @@
-.class public final synthetic Lfe;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Ljava/lang/Runnable;
+.class public final Lfe;
+.super Lu6e;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
-
-.field public final synthetic b:Lsd;
-
-.field public final synthetic c:Landroid/content/Context;
+.field public final synthetic d:B
 
 
 # direct methods
-.method public synthetic constructor <init>(Lsd;Landroid/content/Context;)V
-    .locals 1
-
-    .line 1
-    const/4 v0, 0x2
-
-    .line 2
-    iput-byte v0, p0, Lfe;->a:B
-
-    .line 3
-    .line 4
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 5
-    .line 6
-    .line 7
-    iput-object p2, p0, Lfe;->c:Landroid/content/Context;
-
-    .line 8
-    .line 9
-    iput-object p1, p0, Lfe;->b:Lsd;
-
-    .line 10
-    .line 11
-    return-void
-.end method
-
-.method public synthetic constructor <init>(Lsd;Landroid/content/Context;B)V
+.method public synthetic constructor <init>(Landroid/content/Context;B)V
     .locals 0
 
-    .line 12
-    iput-byte p3, p0, Lfe;->a:B
+    .line 1
+    iput-byte p2, p0, Lfe;->d:B
 
-    iput-object p1, p0, Lfe;->b:Lsd;
+    .line 2
+    .line 3
+    invoke-direct {p0, p1}, Lu6e;-><init>(Landroid/content/Context;)V
 
-    iput-object p2, p0, Lfe;->c:Landroid/content/Context;
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
+    .line 4
+    .line 5
+    .line 6
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 4
+.method public final setEnabled(Z)V
+    .locals 1
 
     .line 1
-    iget-byte v0, p0, Lfe;->a:B
+    iget-byte v0, p0, Lfe;->d:B
 
     .line 2
     .line 3
-    const/4 v1, 0x0
+    packed-switch v0, :pswitch_data_0
 
     .line 4
-    const v2, 0x7f0ff7a5
-
     .line 5
     .line 6
-    .line 7
-    iget-object v3, p0, Lfe;->b:Lsd;
+    invoke-super {p0, p1}, Landroid/widget/TextView;->setEnabled(Z)V
 
+    .line 7
     .line 8
     .line 9
-    iget-object p0, p0, Lfe;->c:Landroid/content/Context;
+    if-eqz p1, :cond_0
 
     .line 10
     .line 11
-    packed-switch v0, :pswitch_data_0
+    const/high16 p1, 0x3f800000    # 1.0f
 
     .line 12
     .line 13
+    goto :goto_0
+
     .line 14
-    check-cast p0, Landroid/app/Activity;
+    :cond_0
+    const/high16 p1, 0x3f000000    # 0.5f
 
     .line 15
     .line 16
-    invoke-virtual {p0}, Landroid/app/Activity;->isFinishing()Z
+    :goto_0
+    invoke-virtual {p0, p1}, Landroid/view/View;->setAlpha(F)V
 
     .line 17
     .line 18
     .line 19
-    move-result p0
+    return-void
 
     .line 20
-    if-nez p0, :cond_0
+    :pswitch_0
+    invoke-super {p0, p1}, Landroid/widget/TextView;->setEnabled(Z)V
 
     .line 21
     .line 22
-    :try_start_0
-    invoke-virtual {v3}, Lsd;->dismiss()V
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-
     .line 23
+    if-eqz p1, :cond_1
+
     .line 24
     .line 25
-    goto :goto_0
+    const/high16 p1, 0x3f800000    # 1.0f
 
     .line 26
-    :catch_0
-    move-exception p0
-
     .line 27
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    goto :goto_1
 
     .line 28
+    :cond_1
+    const/high16 p1, 0x3f000000    # 0.5f
+
     .line 29
     .line 30
-    :cond_0
-    :goto_0
-    return-void
+    :goto_1
+    invoke-virtual {p0, p1}, Landroid/view/View;->setAlpha(F)V
 
     .line 31
-    :pswitch_0
-    if-eqz v3, :cond_1
-
     .line 32
     .line 33
-    invoke-virtual {v3}, Lsd;->dismiss()V
-
-    .line 34
-    .line 35
-    .line 36
-    :cond_1
-    invoke-static {v2, v1}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
-
-    .line 37
-    .line 38
-    .line 39
-    move-result-object v0
-
-    .line 40
-    invoke-static {p0, v0}, Lkx0;->u(Landroid/content/Context;Ljava/lang/String;)V
-
-    .line 41
-    .line 42
-    .line 43
     return-void
 
-    .line 44
+    .line 34
     :pswitch_1
-    if-eqz v3, :cond_2
+    invoke-super {p0, p1}, Landroid/widget/TextView;->setEnabled(Z)V
+
+    .line 35
+    .line 36
+    .line 37
+    if-eqz p1, :cond_2
+
+    .line 38
+    .line 39
+    const/high16 p1, 0x3f800000    # 1.0f
+
+    .line 40
+    .line 41
+    goto :goto_2
+
+    .line 42
+    :cond_2
+    const/high16 p1, 0x3f000000    # 0.5f
+
+    .line 43
+    .line 44
+    :goto_2
+    invoke-virtual {p0, p1}, Landroid/view/View;->setAlpha(F)V
 
     .line 45
     .line 46
-    invoke-virtual {v3}, Lsd;->dismiss()V
+    .line 47
+    return-void
 
+    .line 48
+    :pswitch_2
+    invoke-super {p0, p1}, Landroid/widget/TextView;->setEnabled(Z)V
+
+    .line 49
+    .line 50
+    .line 51
+    if-eqz p1, :cond_3
+
+    .line 52
+    .line 53
+    const/high16 p1, 0x3f800000    # 1.0f
+
+    .line 54
+    .line 55
+    goto :goto_3
+
+    .line 56
+    :cond_3
+    const/high16 p1, 0x3f000000    # 0.5f
+
+    .line 57
+    .line 58
+    :goto_3
+    invoke-virtual {p0, p1}, Landroid/view/View;->setAlpha(F)V
+
+    .line 59
+    .line 60
+    .line 61
+    return-void
+
+    .line 62
+    nop
+
+    .line 63
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final setTextColor(I)V
+    .locals 2
+
+    .line 1
+    iget-byte v0, p0, Lfe;->d:B
+
+    .line 2
+    .line 3
+    const/high16 v1, 0x41a00000    # 20.0f
+
+    .line 4
+    .line 5
+    packed-switch v0, :pswitch_data_0
+
+    .line 6
+    .line 7
+    .line 8
+    invoke-super {p0, p1}, Lu6e;->setTextColor(I)V
+
+    .line 9
+    .line 10
+    .line 11
+    invoke-static {v1}, Lgm;->M(F)I
+
+    .line 12
+    .line 13
+    .line 14
+    move-result v0
+
+    .line 15
+    invoke-static {v0, p1}, Lw7e;->H0(II)Luk9;
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-object p1
+
+    .line 19
+    invoke-virtual {p0, p1}, Landroid/view/View;->setBackgroundDrawable(Landroid/graphics/drawable/Drawable;)V
+
+    .line 20
+    .line 21
+    .line 22
+    return-void
+
+    .line 23
+    :pswitch_0
+    invoke-super {p0, p1}, Lu6e;->setTextColor(I)V
+
+    .line 24
+    .line 25
+    .line 26
+    invoke-static {v1}, Lgm;->M(F)I
+
+    .line 27
+    .line 28
+    .line 29
+    move-result v0
+
+    .line 30
+    invoke-static {v0, p1}, Lw7e;->H0(II)Luk9;
+
+    .line 31
+    .line 32
+    .line 33
+    move-result-object p1
+
+    .line 34
+    invoke-virtual {p0, p1}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
+
+    .line 35
+    .line 36
+    .line 37
+    return-void
+
+    .line 38
+    :pswitch_1
+    invoke-super {p0, p1}, Lu6e;->setTextColor(I)V
+
+    .line 39
+    .line 40
+    .line 41
+    invoke-static {v1}, Lgm;->M(F)I
+
+    .line 42
+    .line 43
+    .line 44
+    move-result v0
+
+    .line 45
+    invoke-static {v0, p1}, Lw7e;->H0(II)Luk9;
+
+    .line 46
     .line 47
     .line 48
+    move-result-object p1
+
     .line 49
-    :cond_2
-    invoke-static {v2, v1}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-virtual {p0, p1}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
 
     .line 50
     .line 51
     .line 52
-    move-result-object v0
+    return-void
 
     .line 53
-    invoke-static {p0, v0}, Lkx0;->u(Landroid/content/Context;Ljava/lang/String;)V
+    :pswitch_2
+    invoke-super {p0, p1}, Lu6e;->setTextColor(I)V
 
     .line 54
     .line 55
     .line 56
-    return-void
+    invoke-static {v1}, Lgm;->M(F)I
 
     .line 57
+    .line 58
+    .line 59
+    move-result v0
+
+    .line 60
+    invoke-static {v0, p1}, Lw7e;->H0(II)Luk9;
+
+    .line 61
+    .line 62
+    .line 63
+    move-result-object p1
+
+    .line 64
+    invoke-virtual {p0, p1}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
+
+    .line 65
+    .line 66
+    .line 67
+    return-void
+
+    .line 68
+    nop
+
+    .line 69
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_2
         :pswitch_1
         :pswitch_0
     .end packed-switch

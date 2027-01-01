@@ -1,32 +1,33 @@
 package p000;
 
-import android.os.Bundle;
-import org.json.JSONObject;
+import android.animation.ValueAnimator;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class dr4 extends by2 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final /* synthetic */ class dr4 implements ValueAnimator.AnimatorUpdateListener {
 
-    /* renamed from: e */
-    public final String f13455e;
+    /* renamed from: a */
+    public final /* synthetic */ byte f13083a;
 
-    /* JADX WARN: Illegal instructions before constructor call */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public dr4(String str) {
-        super("androidx.credentials.TYPE_DIGITAL_CREDENTIAL", r2, new Bundle(), false, jy3.f35445a);
-        Bundle bundle = new Bundle();
-        bundle.putString("androidx.credentials.BUNDLE_KEY_REQUEST_JSON", str);
-        this.f13455e = str;
-        if (str.length() != 0) {
-            try {
-                new JSONObject(str);
-                return;
-            } catch (Exception unused) {
-            }
+    /* renamed from: b */
+    public final /* synthetic */ fk0 f13084b;
+
+    public /* synthetic */ dr4(fk0 fk0Var, byte b) {
+        this.f13083a = b;
+        this.f13084b = fk0Var;
+    }
+
+    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
+    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
+        byte b = this.f13083a;
+        fk0 fk0Var = this.f13084b;
+        switch (b) {
+            case 0:
+                ((nr4) fk0Var.f18478c).invalidate();
+                break;
+            default:
+                ((nr4) fk0Var.f18478c).invalidate();
+                break;
         }
-        ix5.m12226k("credentialJson must not be empty, and must be a valid JSON");
-        throw null;
     }
 }

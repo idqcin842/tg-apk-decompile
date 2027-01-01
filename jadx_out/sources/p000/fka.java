@@ -1,99 +1,104 @@
 package p000;
 
-import java.net.InetAddress;
-import java.net.Socket;
-import java.net.UnknownHostException;
-import java.util.Arrays;
-import javax.net.SocketFactory;
-import javax.net.ssl.SSLSocket;
-import javax.net.ssl.SSLSocketFactory;
+import java.util.ArrayList;
+import java.util.Collections;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class fka {
 
-    /* renamed from: a */
-    public final SocketFactory f18926a;
+    /* renamed from: g */
+    public static final hx9 f18597g = new hx9((byte) 6);
 
-    /* renamed from: b */
-    public final C1420pa f18927b;
-
-    /* renamed from: c */
-    public final short f18928c;
+    /* renamed from: h */
+    public static final hx9 f18598h = new hx9((byte) 7);
 
     /* renamed from: d */
-    public int f18929d = 1;
+    public int f18602d;
 
     /* renamed from: e */
-    public short f18930e = 250;
+    public int f18603e;
 
     /* renamed from: f */
-    public boolean f18931f;
+    public int f18604f;
 
-    /* renamed from: g */
-    public Socket f18932g;
+    /* renamed from: b */
+    public final eka[] f18600b = new eka[5];
 
-    /* JADX WARN: Multi-variable type inference failed */
-    public fka(SocketFactory socketFactory, C1420pa c1420pa, int i, fre freVar, SSLSocketFactory sSLSocketFactory) {
-        this.f18926a = socketFactory;
-        this.f18927b = c1420pa;
-        this.f18928c = i;
+    /* renamed from: a */
+    public final ArrayList f18599a = new ArrayList();
+
+    /* renamed from: c */
+    public int f18601c = -1;
+
+    /* renamed from: a */
+    public final void m7188a(float f, int i) {
+        eka ekaVar;
+        int i2 = this.f18601c;
+        ArrayList arrayList = this.f18599a;
+        if (i2 != 1) {
+            Collections.sort(arrayList, f18597g);
+            this.f18601c = 1;
+        }
+        int i3 = this.f18604f;
+        eka[] ekaVarArr = this.f18600b;
+        if (i3 > 0) {
+            int i4 = i3 - 1;
+            this.f18604f = i4;
+            ekaVar = ekaVarArr[i4];
+        } else {
+            ekaVar = new eka();
+        }
+        int i5 = this.f18602d;
+        this.f18602d = i5 + 1;
+        ekaVar.f15710a = i5;
+        ekaVar.f15711b = i;
+        ekaVar.f15712c = f;
+        arrayList.add(ekaVar);
+        this.f18603e += i;
+        while (true) {
+            int i6 = this.f18603e;
+            if (i6 <= 2000) {
+                return;
+            }
+            int i7 = i6 - 2000;
+            eka ekaVar2 = (eka) arrayList.get(0);
+            int i8 = ekaVar2.f15711b;
+            if (i8 <= i7) {
+                this.f18603e -= i8;
+                arrayList.remove(0);
+                int i9 = this.f18604f;
+                if (i9 < 5) {
+                    this.f18604f = i9 + 1;
+                    ekaVarArr[i9] = ekaVar2;
+                }
+            } else {
+                ekaVar2.f15711b = i8 - i7;
+                this.f18603e -= i7;
+            }
+        }
     }
 
-    /* JADX WARN: Removed duplicated region for block: B:34:0x00aa  */
-    /* renamed from: a */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public final void m7645a() {
-        InetAddress[] inetAddressArr;
-        String str = "";
-        int i = this.f18929d;
-        short s = this.f18930e;
-        SocketFactory socketFactory = this.f18926a;
-        C1420pa c1420pa = this.f18927b;
-        hka hkaVar = new hka(socketFactory, c1420pa, this.f18928c, i, s);
-        UnknownHostException unknownHostException = null;
-        try {
-            inetAddressArr = InetAddress.getAllByName(c1420pa.f56584a);
-            try {
-                Arrays.sort(inetAddressArr, new lq6((byte) 9));
-            } catch (UnknownHostException e) {
-                e = e;
-                unknownHostException = e;
-                if (inetAddressArr != null) {
-                }
-                if (unknownHostException == null) {
-                }
-                throw new ovc(44, "Failed to resolve hostname " + c1420pa + ": " + unknownHostException.getMessage(), unknownHostException);
-            }
-        } catch (UnknownHostException e2) {
-            e = e2;
-            inetAddressArr = null;
+    /* renamed from: b */
+    public final float m7189b() {
+        int i = this.f18601c;
+        ArrayList arrayList = this.f18599a;
+        if (i != 0) {
+            Collections.sort(arrayList, f18598h);
+            this.f18601c = 0;
         }
-        if (inetAddressArr != null || inetAddressArr.length <= 0) {
-            if (unknownHostException == null) {
-                unknownHostException = new UnknownHostException("No IP addresses found");
+        float f = 0.5f * this.f18603e;
+        int i2 = 0;
+        for (int i3 = 0; i3 < arrayList.size(); i3++) {
+            eka ekaVar = (eka) arrayList.get(i3);
+            i2 += ekaVar.f15711b;
+            if (i2 >= f) {
+                return ekaVar.f15712c;
             }
-            throw new ovc(44, "Failed to resolve hostname " + c1420pa + ": " + unknownHostException.getMessage(), unknownHostException);
         }
-        try {
-            Socket m10744a = hkaVar.m10744a(inetAddressArr);
-            this.f18932g = m10744a;
-            if (m10744a instanceof SSLSocket) {
-                SSLSocket sSLSocket = (SSLSocket) m10744a;
-                String str2 = c1420pa.f56584a;
-                if (!this.f18931f || yo7.f87832a.verify(str2, sSLSocket.getSession())) {
-                    return;
-                }
-                try {
-                    str = " (" + sSLSocket.getSession().getPeerPrincipal().toString() + ")";
-                } catch (Exception unused) {
-                }
-                throw new qe5(49, AbstractC1442pw.m22209l("The certificate of the peer", str, " does not match the expected hostname (", str2, ")"));
-            }
-        } catch (Exception e3) {
-            throw new ovc(44, "Failed to connect to '" + c1420pa + "': " + e3.getMessage(), e3);
+        if (arrayList.isEmpty()) {
+            return Float.NaN;
         }
+        return ((eka) AbstractC0409hx.m11227h(1, arrayList)).f15712c;
     }
 }

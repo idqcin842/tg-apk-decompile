@@ -1,38 +1,41 @@
 package p000;
 
-import android.os.Parcel;
-import android.os.Parcelable;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class p1d extends AbstractC0005a4 {
-    public static final Parcelable.Creator<p1d> CREATOR = new jt6((byte) 22);
+public final class p1d extends TLObject {
+    public int cache_time;
+    public ArrayList<gqb> peer_types;
+    public long query_id;
+    public wfb result;
+    public ArrayList<ioc> users;
 
-    /* renamed from: a */
-    public final int f55934a;
-
-    /* renamed from: b */
-    public final String f55935b;
-
-    /* renamed from: c */
-    public final int f55936c;
-
-    public p1d(int i, int i2, String str) {
-        str.getClass();
-        this.f55934a = i;
-        this.f55935b = str;
-        this.f55936c = i2;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.preparedInlineMessage";
     }
 
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        parcel.getClass();
-        int m29788r = wse.m29788r(parcel, 20293);
-        wse.m29787q(parcel, 1, 4);
-        parcel.writeInt(this.f55934a);
-        wse.m29782l(parcel, 2, this.f55935b);
-        wse.m29787q(parcel, 3, 4);
-        parcel.writeInt(this.f55936c);
-        wse.m29789s(parcel, m29788r);
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.query_id = inputSerializedData.readInt64(z);
+        this.result = wfb.m31026a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.peer_types = Vector.deserializeEnum(inputSerializedData, new r1e((byte) 20), z);
+        this.cache_time = inputSerializedData.readInt32(z);
+        this.users = Vector.deserialize(inputSerializedData, new wod((byte) 17), z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-11046771);
+        outputSerializedData.writeInt64(this.query_id);
+        this.result.serializeToStream(outputSerializedData);
+        Vector.serializeEnum(outputSerializedData, this.peer_types);
+        outputSerializedData.writeInt32(this.cache_time);
+        Vector.serialize(outputSerializedData, this.users);
     }
 }

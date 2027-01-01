@@ -1,59 +1,32 @@
 package p000;
 
-import android.os.Parcel;
-import com.google.android.gms.location.LocationResult;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class omd extends r0d implements ibf {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class omd extends TLMethod {
+    public int limit;
+    public long max_id;
+    public sxb user_id;
 
-    /* renamed from: c */
-    public static final /* synthetic */ int f49568c = 0;
-
-    /* renamed from: b */
-    public final C0336fy f49569b;
-
-    public omd(C0336fy c0336fy) {
-        super("com.google.android.gms.location.ILocationCallback", (byte) 7);
-        this.f49569b = c0336fy;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return nzc.m18191a(inputSerializedData, i, z);
     }
 
-    /* renamed from: T */
-    public final void m17847T() {
-        this.f49569b.m8092j().m4923a(new yb9((Object) this, (byte) 25));
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.getCommonChats";
     }
 
-    /* renamed from: U */
-    public final void m17848U(d46 d46Var) {
-        C0336fy c0336fy = this.f49569b;
-        synchronized (c0336fy) {
-            d46 d46Var2 = (d46) c0336fy.f19982c;
-            if (d46Var2 != d46Var) {
-                d46Var2.f11166b = null;
-                c0336fy.f19982c = d46Var;
-            }
-        }
-    }
-
-    @Override // p000.r0d
-    /* renamed from: e */
-    public final boolean mo17849e(Parcel parcel, int i) {
-        C0336fy c0336fy = this.f49569b;
-        if (i == 1) {
-            LocationResult locationResult = (LocationResult) ohd.m17703a(parcel, LocationResult.CREATOR);
-            ohd.m17704b(parcel);
-            c0336fy.m8092j().m4923a(new t49((Object) locationResult, (byte) 23));
-            return true;
-        }
-        if (i != 2) {
-            if (i != 3) {
-                return false;
-            }
-            m17847T();
-            return true;
-        }
-        ohd.m17704b(parcel);
-        c0336fy.m8092j().m4923a(new x5f((byte) 29));
-        return true;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-468934396);
+        this.user_id.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt64(this.max_id);
+        outputSerializedData.writeInt32(this.limit);
     }
 }

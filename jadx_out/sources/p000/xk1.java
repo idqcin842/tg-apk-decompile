@@ -1,47 +1,35 @@
 package p000;
 
-import android.content.DialogInterface;
-import org.telegram.messenger.MediaController;
-import org.telegram.p006ui.LaunchActivity;
-import p003j$.util.concurrent.ConcurrentHashMap;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class xk1 implements DialogInterface.OnCancelListener {
+public final /* synthetic */ class xk1 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f84030a;
+    public final /* synthetic */ byte f86235a;
 
     /* renamed from: b */
-    public final /* synthetic */ boolean[] f84031b;
+    public final /* synthetic */ pr1 f86236b;
 
-    public /* synthetic */ xk1(boolean[] zArr, byte b) {
-        this.f84030a = b;
-        this.f84031b = zArr;
+    /* renamed from: c */
+    public final /* synthetic */ ioc f86237c;
+
+    public /* synthetic */ xk1(pr1 pr1Var, ioc iocVar, byte b) {
+        this.f86235a = b;
+        this.f86236b = pr1Var;
+        this.f86237c = iocVar;
     }
 
-    @Override // android.content.DialogInterface.OnCancelListener
-    public final void onCancel(DialogInterface dialogInterface) {
-        byte b = this.f84030a;
-        boolean[] zArr = this.f84031b;
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f86235a;
+        ioc iocVar = this.f86237c;
+        pr1 pr1Var = this.f86236b;
         switch (b) {
             case 0:
-                zArr[0] = true;
-                break;
-            case 1:
-                String str = LaunchActivity.f52606A1;
-                zArr[0] = true;
-                break;
-            case 2:
-                ConcurrentHashMap concurrentHashMap = MediaController.f49981W1;
-                zArr[0] = true;
-                break;
-            case 3:
-                ConcurrentHashMap concurrentHashMap2 = MediaController.f49981W1;
-                zArr[0] = true;
+                pr1Var.presentFragment(pr1.m23493ra(iocVar.f30950id));
                 break;
             default:
-                zArr[0] = true;
+                pr1Var.m23667Na(iocVar);
                 break;
         }
     }

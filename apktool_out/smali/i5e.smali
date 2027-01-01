@@ -1,13 +1,24 @@
 .class public final Li5e;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Llo7;
+.super La4;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
-.field public static final a:Li5e;
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/os/Parcelable$Creator<",
+            "Li5e;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# instance fields
+.field public a:Ljava/lang/String;
+
+.field public b:Ljava/lang/String;
 
 
 # direct methods
@@ -15,80 +26,72 @@
     .locals 2
 
     .line 1
-    new-instance v0, Li5e;
+    new-instance v0, Lh7h;
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    const/16 v1, 0x10
 
     .line 4
     .line 5
-    .line 6
-    sput-object v0, Li5e;->a:Li5e;
+    invoke-direct {v0, v1}, Lh7h;-><init>(B)V
 
+    .line 6
     .line 7
     .line 8
-    new-instance v0, Lq7d;
+    sput-object v0, Li5e;->CREATOR:Landroid/os/Parcelable$Creator;
 
     .line 9
     .line 10
-    const/4 v1, 0x1
-
-    .line 11
-    invoke-direct {v0, v1}, Lq7d;-><init>(I)V
-
-    .line 12
-    .line 13
-    .line 14
-    const-class v1, Lr8d;
-
-    .line 15
-    .line 16
-    invoke-static {v1, v0}, Leqb;->n(Ljava/lang/Class;Lq7d;)Ljava/util/HashMap;
-
-    .line 17
-    .line 18
-    .line 19
-    move-result-object v0
-
-    .line 20
-    invoke-static {v0}, Leqb;->x(Ljava/util/HashMap;)V
-
-    .line 21
-    .line 22
-    .line 23
     return-void
 .end method
 
 
 # virtual methods
-.method public final synthetic a(Ljava/lang/Object;Ljava/lang/Object;)V
-    .locals 0
+.method public final writeToParcel(Landroid/os/Parcel;I)V
+    .locals 2
 
     .line 1
-    if-nez p1, :cond_0
+    const/16 p2, 0x4f45
 
     .line 2
     .line 3
-    check-cast p2, Lmo7;
+    invoke-static {p1, p2}, Lkjh;->r(Landroid/os/Parcel;I)I
 
     .line 4
     .line 5
-    const/4 p0, 0x0
-
     .line 6
-    throw p0
+    move-result p2
 
     .line 7
-    :cond_0
-    new-instance p0, Ljava/lang/ClassCastException;
+    const/4 v0, 0x2
 
     .line 8
-    .line 9
-    invoke-direct {p0}, Ljava/lang/ClassCastException;-><init>()V
+    iget-object v1, p0, Li5e;->a:Ljava/lang/String;
 
+    .line 9
     .line 10
+    invoke-static {p1, v0, v1}, Lkjh;->l(Landroid/os/Parcel;ILjava/lang/String;)V
+
     .line 11
     .line 12
-    throw p0
+    .line 13
+    const/4 v0, 0x3
+
+    .line 14
+    iget-object p0, p0, Li5e;->b:Ljava/lang/String;
+
+    .line 15
+    .line 16
+    invoke-static {p1, v0, p0}, Lkjh;->l(Landroid/os/Parcel;ILjava/lang/String;)V
+
+    .line 17
+    .line 18
+    .line 19
+    invoke-static {p1, p2}, Lkjh;->s(Landroid/os/Parcel;I)V
+
+    .line 20
+    .line 21
+    .line 22
+    return-void
 .end method

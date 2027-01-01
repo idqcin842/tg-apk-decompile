@@ -1,6 +1,6 @@
 .class public Lorg/webrtc/RtpTransceiver;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -521,15 +521,15 @@
 
     .line 2
     .line 3
-    new-instance v1, Lme9;
+    new-instance v1, Lt99;
 
     .line 4
     .line 5
-    const/16 v2, 0x11
+    const/16 v2, 0x15
 
     .line 6
     .line 7
-    invoke-direct {v1, p0, v2}, Lme9;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v1, p0, v2}, Lt99;-><init>(Ljava/lang/Object;B)V
 
     .line 8
     .line 9
@@ -550,15 +550,15 @@
 
     .line 2
     .line 3
-    new-instance v0, Lsw8;
+    new-instance v0, Lvr8;
 
     .line 4
     .line 5
-    const/16 v1, 0x17
+    const/16 v1, 0x1d
 
     .line 6
     .line 7
-    invoke-direct {v0, v1}, Lsw8;-><init>(B)V
+    invoke-direct {v0, v1}, Lvr8;-><init>(B)V
 
     .line 8
     .line 9
@@ -586,31 +586,30 @@
 
     .line 2
     .line 3
-    new-instance v0, Lsw8;
+    new-instance v0, Lxp9;
 
     .line 4
     .line 5
-    const/16 v1, 0x1c
+    const/4 v1, 0x4
 
     .line 6
-    .line 7
-    invoke-direct {v0, v1}, Lsw8;-><init>(B)V
+    invoke-direct {v0, v1}, Lxp9;-><init>(B)V
 
+    .line 7
     .line 8
     .line 9
-    .line 10
     invoke-virtual {p0, v0}, Lorg/webrtc/NativeLifecycleLock;->call(Lorg/webrtc/NativeLifecycleLock$NativePointerCallable;)Ljava/lang/Object;
 
+    .line 10
     .line 11
     .line 12
-    .line 13
     move-result-object p0
 
-    .line 14
+    .line 13
     check-cast p0, Lorg/webrtc/RtpTransceiver$RtpTransceiverDirection;
 
+    .line 14
     .line 15
-    .line 16
     return-object p0
 .end method
 
@@ -622,14 +621,14 @@
 
     .line 2
     .line 3
-    new-instance v0, Lso9;
+    new-instance v0, Lxp9;
 
     .line 4
     .line 5
-    const/4 v1, 0x0
+    const/4 v1, 0x6
 
     .line 6
-    invoke-direct {v0, v1}, Lso9;-><init>(B)V
+    invoke-direct {v0, v1}, Lxp9;-><init>(B)V
 
     .line 7
     .line 8
@@ -657,31 +656,30 @@
 
     .line 2
     .line 3
-    new-instance v0, Lsw8;
+    new-instance v0, Lxp9;
 
     .line 4
     .line 5
-    const/16 v1, 0x19
+    const/4 v1, 0x1
 
     .line 6
-    .line 7
-    invoke-direct {v0, v1}, Lsw8;-><init>(B)V
+    invoke-direct {v0, v1}, Lxp9;-><init>(B)V
 
+    .line 7
     .line 8
     .line 9
-    .line 10
     invoke-virtual {p0, v0}, Lorg/webrtc/NativeLifecycleLock;->call(Lorg/webrtc/NativeLifecycleLock$NativePointerCallable;)Ljava/lang/Object;
 
+    .line 10
     .line 11
     .line 12
-    .line 13
     move-result-object p0
 
-    .line 14
+    .line 13
     check-cast p0, Ljava/lang/String;
 
+    .line 14
     .line 15
-    .line 16
     return-object p0
 .end method
 
@@ -715,39 +713,38 @@
 
     .line 2
     .line 3
-    new-instance v0, Lsw8;
+    new-instance v0, Lxp9;
 
     .line 4
     .line 5
-    const/16 v1, 0x1a
+    const/4 v1, 0x2
 
     .line 6
-    .line 7
-    invoke-direct {v0, v1}, Lsw8;-><init>(B)V
+    invoke-direct {v0, v1}, Lxp9;-><init>(B)V
 
+    .line 7
     .line 8
     .line 9
-    .line 10
     invoke-virtual {p0, v0}, Lorg/webrtc/NativeLifecycleLock;->call(Lorg/webrtc/NativeLifecycleLock$NativePointerCallable;)Ljava/lang/Object;
 
+    .line 10
     .line 11
     .line 12
-    .line 13
     move-result-object p0
 
-    .line 14
+    .line 13
     check-cast p0, Ljava/lang/Boolean;
 
+    .line 14
     .line 15
-    .line 16
     invoke-virtual {p0}, Ljava/lang/Boolean;->booleanValue()Z
 
+    .line 16
     .line 17
     .line 18
-    .line 19
     move-result p0
 
-    .line 20
+    .line 19
     return p0
 .end method
 
@@ -768,11 +765,11 @@
 
     .line 2
     .line 3
-    new-instance v0, Lro9;
+    new-instance v0, Lwp9;
 
     .line 4
     .line 5
-    invoke-direct {v0, p1}, Lro9;-><init>(Ljava/util/List;)V
+    invoke-direct {v0, p1}, Lwp9;-><init>(Ljava/util/List;)V
 
     .line 6
     .line 7
@@ -800,15 +797,15 @@
 
     .line 2
     .line 3
-    new-instance v0, Lme9;
+    new-instance v0, Lt99;
 
     .line 4
     .line 5
-    const/16 v1, 0x10
+    const/16 v1, 0x14
 
     .line 6
     .line 7
-    invoke-direct {v0, p1, v1}, Lme9;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v0, p1, v1}, Lt99;-><init>(Ljava/lang/Object;B)V
 
     .line 8
     .line 9
@@ -844,24 +841,23 @@
 
     .line 2
     .line 3
-    new-instance v0, Lsw8;
+    new-instance v0, Lxp9;
 
     .line 4
     .line 5
-    const/16 v1, 0x18
+    const/4 v1, 0x0
 
     .line 6
-    .line 7
-    invoke-direct {v0, v1}, Lsw8;-><init>(B)V
+    invoke-direct {v0, v1}, Lxp9;-><init>(B)V
 
+    .line 7
     .line 8
     .line 9
-    .line 10
     invoke-virtual {p0, v0}, Lorg/webrtc/NativeLifecycleLock;->run(Lorg/webrtc/NativeLifecycleLock$NativePointerRunnable;)V
 
+    .line 10
     .line 11
     .line 12
-    .line 13
     return-void
 .end method
 
@@ -873,24 +869,23 @@
 
     .line 2
     .line 3
-    new-instance v0, Lsw8;
+    new-instance v0, Lxp9;
 
     .line 4
     .line 5
-    const/16 v1, 0x1b
+    const/4 v1, 0x3
 
     .line 6
-    .line 7
-    invoke-direct {v0, v1}, Lsw8;-><init>(B)V
+    invoke-direct {v0, v1}, Lxp9;-><init>(B)V
 
+    .line 7
     .line 8
     .line 9
-    .line 10
     invoke-virtual {p0, v0}, Lorg/webrtc/NativeLifecycleLock;->run(Lorg/webrtc/NativeLifecycleLock$NativePointerRunnable;)V
 
+    .line 10
     .line 11
     .line 12
-    .line 13
     return-void
 .end method
 
@@ -902,23 +897,22 @@
 
     .line 2
     .line 3
-    new-instance v0, Lsw8;
+    new-instance v0, Lxp9;
 
     .line 4
     .line 5
-    const/16 v1, 0x1d
+    const/4 v1, 0x5
 
     .line 6
-    .line 7
-    invoke-direct {v0, v1}, Lsw8;-><init>(B)V
+    invoke-direct {v0, v1}, Lxp9;-><init>(B)V
 
+    .line 7
     .line 8
     .line 9
-    .line 10
     invoke-virtual {p0, v0}, Lorg/webrtc/NativeLifecycleLock;->run(Lorg/webrtc/NativeLifecycleLock$NativePointerRunnable;)V
 
+    .line 10
     .line 11
     .line 12
-    .line 13
     return-void
 .end method

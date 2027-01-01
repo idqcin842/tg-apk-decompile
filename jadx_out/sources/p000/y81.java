@@ -1,89 +1,33 @@
 package p000;
 
-import android.graphics.RectF;
-import android.graphics.drawable.Drawable;
-import android.text.TextUtils;
-import org.telegram.messenger.web.R;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class y81 {
+public final class y81 extends C1100no {
 
-    /* renamed from: a */
-    public final int f86291a;
+    /* renamed from: e0 */
+    public final /* synthetic */ byte f88713e0;
 
-    /* renamed from: b */
-    public final Drawable f86292b;
+    /* renamed from: f0 */
+    public final /* synthetic */ z81 f88714f0;
 
-    /* renamed from: c */
-    public final t11 f86293c;
-
-    /* renamed from: d */
-    public final C1545sm f86294d;
-
-    /* renamed from: e */
-    public final C1545sm f86295e;
-
-    /* renamed from: f */
-    public final RectF f86296f;
-
-    /* renamed from: g */
-    public String f86297g;
-
-    /* renamed from: h */
-    public xgb f86298h;
-
-    /* renamed from: i */
-    public xgb f86299i;
-
-    /* renamed from: j */
-    public float f86300j;
-
-    /* renamed from: k */
-    public boolean f86301k;
-
-    /* renamed from: l */
-    public final /* synthetic */ z81 f86302l;
-
-    public y81(z81 z81Var, int i) {
-        this.f86302l = z81Var;
-        this.f86293c = new t11(z81Var);
-        d03 d03Var = d03.f10810h;
-        this.f86294d = new C1545sm(z81Var, 0L, 260L, d03Var);
-        this.f86295e = new C1545sm(z81Var, 0L, 260L, d03Var);
-        this.f86296f = new RectF();
-        this.f86291a = i;
-        this.f86292b = z81Var.getContext().getResources().getDrawable(i < 0 ? R.drawable.caption_arrow_up : R.drawable.caption_arrow_down).mutate();
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ y81(z81 z81Var, byte b) {
+        super(true, false, false);
+        this.f88713e0 = b;
+        this.f88714f0 = z81Var;
     }
 
-    /* renamed from: a */
-    public final float m31331a() {
-        float m16645M = AbstractC1097nl.m16645M(30.0f);
-        int i = this.f86291a;
-        z81 z81Var = this.f86302l;
-        if (i < 0) {
-            float f = m16645M / 2.0f;
-            return Math.max(AbstractC1097nl.m16645M(8.0f) + f, (z81Var.f89390h - AbstractC1097nl.m16645M(8.0f)) - f);
+    @Override // android.graphics.drawable.Drawable
+    public final void invalidateSelf() {
+        byte b = this.f88713e0;
+        z81 z81Var = this.f88714f0;
+        switch (b) {
+            case 0:
+                z81Var.invalidateSelf();
+                break;
+            default:
+                z81Var.invalidateSelf();
+                break;
         }
-        return (m16645M / 2.0f) + z81Var.f89391n + AbstractC1097nl.m16645M(8.0f);
-    }
-
-    /* renamed from: b */
-    public final void m31332b(String str) {
-        xgb xgbVar;
-        if (TextUtils.equals(str, this.f86297g)) {
-            return;
-        }
-        this.f86297g = str;
-        z81 z81Var = this.f86302l;
-        if (str == null) {
-            xgbVar = null;
-        } else {
-            xgb xgbVar2 = new xgb(str, 14.0f, AbstractC1097nl.m16785o());
-            xgbVar2.f83772p = AbstractC1442pw.m22202e(110.0f, z81Var.getWidth(), AbstractC1097nl.m16645M(40.0f));
-            xgbVar = xgbVar2;
-        }
-        this.f86298h = xgbVar;
-        z81Var.invalidate();
     }
 }

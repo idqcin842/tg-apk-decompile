@@ -3,16 +3,16 @@ package org.telegram.messenger;
 import android.content.BroadcastReceiver;
 import android.content.Context;
 import android.content.Intent;
-import p000.d96;
-import p000.m96;
+import p000.ib6;
+import p000.rb6;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class StopLiveLocationReceiver extends BroadcastReceiver {
     @Override // android.content.BroadcastReceiver
     public final void onReceive(Context context, Intent intent) {
         for (int i = 0; i < 4; i++) {
-            Utilities.f50154d.m10678b(new d96(m96.m15463f(i), (byte) 5));
+            Utilities.f52010d.m31119b(new ib6(rb6.m25881f(i), (byte) 5));
         }
     }
 }

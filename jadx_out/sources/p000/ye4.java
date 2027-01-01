@@ -1,59 +1,75 @@
 package p000;
 
-import android.util.Log;
-import java.util.Locale;
+import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.drawable.Drawable;
+import android.view.accessibility.AccessibilityEvent;
+import android.widget.ImageView;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class ye4 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class ye4 extends ImageView {
 
     /* renamed from: a */
-    public String f86911a;
+    public final /* synthetic */ byte f89411a;
 
     /* renamed from: b */
-    public String f86912b;
+    public final /* synthetic */ int f89412b;
 
     /* renamed from: c */
-    public int f86913c;
+    public final /* synthetic */ Object f89413c;
 
-    public ye4(String str, String... strArr) {
-        String sb;
-        if (strArr.length == 0) {
-            sb = "";
-        } else {
-            StringBuilder sb2 = new StringBuilder();
-            sb2.append('[');
-            for (String str2 : strArr) {
-                if (sb2.length() > 1) {
-                    sb2.append(",");
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ ye4(Object obj, Context context, int i, byte b) {
+        super(context);
+        this.f89411a = b;
+        this.f89413c = obj;
+        this.f89412b = i;
+    }
+
+    @Override // android.widget.ImageView, android.view.View
+    public final void onDraw(Canvas canvas) {
+        switch (this.f89411a) {
+            case 0:
+                super.onDraw(canvas);
+                ze4 ze4Var = (ze4) this.f89413c;
+                f96 f96Var = ze4Var.f93243s;
+                if (ze4Var.f93242r) {
+                    int i = this.f89412b / 2;
+                    f96Var.setBounds(i, i, getWidth() - i, getHeight() - i);
+                    f96Var.draw(canvas);
+                    break;
                 }
-                sb2.append(str2);
-            }
-            sb2.append("] ");
-            sb = sb2.toString();
-        }
-        this.f86912b = sb;
-        this.f86911a = str;
-        int i = 2;
-        vqe.m27769c(str.length() <= 23, "tag \"%s\" is longer than the %d character maximum", str, 23);
-        while (i <= 7 && !Log.isLoggable(this.f86911a, i)) {
-            i++;
-        }
-        this.f86913c = i;
-    }
-
-    /* renamed from: a */
-    public final void m31541a(String str, Object... objArr) {
-        if (this.f86913c <= 3) {
-            Log.d(this.f86911a, m31542b(str, objArr));
+                break;
+            default:
+                super.onDraw(canvas);
+                break;
         }
     }
 
-    /* renamed from: b */
-    public final String m31542b(String str, Object... objArr) {
-        if (objArr.length > 0) {
-            str = String.format(Locale.US, str, objArr);
+    @Override // android.view.View
+    public final void onInitializeAccessibilityEvent(AccessibilityEvent accessibilityEvent) {
+        switch (this.f89411a) {
+            case 1:
+                super.onInitializeAccessibilityEvent(accessibilityEvent);
+                if (accessibilityEvent.getEventType() == 32768) {
+                    ((w75) ((ja5) this.f89413c).f33712d).f80894k1.mo24421x(this.f89412b, true);
+                    break;
+                }
+                break;
+            default:
+                super.onInitializeAccessibilityEvent(accessibilityEvent);
+                break;
         }
-        return this.f86912b.concat(str);
+    }
+
+    @Override // android.widget.ImageView, android.view.View
+    public final boolean verifyDrawable(Drawable drawable) {
+        switch (this.f89411a) {
+            case 0:
+                return drawable == ((ze4) this.f89413c).f93243s || super.verifyDrawable(drawable);
+            default:
+                return super.verifyDrawable(drawable);
+        }
     }
 }

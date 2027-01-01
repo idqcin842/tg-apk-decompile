@@ -1,184 +1,169 @@
 .class public final Lbd5;
-.super Lbf2;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public s:[B
+.field public final a:Lsle;
 
-.field public volatile w:Z
+.field public final b:Z
 
-.field public x:[B
+.field public final c:Z
+
+.field public final d:Landroid/util/SparseArray;
+
+.field public final e:Landroid/util/SparseArray;
+
+.field public final f:Lxq4;
+
+.field public g:[B
+
+.field public h:I
+
+.field public i:I
+
+.field public j:J
+
+.field public k:Z
+
+.field public l:J
+
+.field public m:Lad5;
+
+.field public n:Lad5;
+
+.field public o:Z
+
+.field public p:J
+
+.field public q:J
+
+.field public r:Z
+
+.field public s:Z
 
 
-# virtual methods
-.method public final a()V
-    .locals 6
+# direct methods
+.method public constructor <init>(Lsle;ZZ)V
+    .locals 0
 
     .line 1
-    :try_start_0
-    iget-object v0, p0, Lbf2;->r:Liya;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iget-object v1, p0, Lbf2;->b:Le33;
-
     .line 4
-    .line 5
-    invoke-virtual {v0, v1}, Liya;->open(Le33;)J
+    iput-object p1, p0, Lbd5;->a:Lsle;
 
+    .line 5
     .line 6
+    iput-boolean p2, p0, Lbd5;->b:Z
+
     .line 7
     .line 8
-    const/4 v0, 0x0
+    iput-boolean p3, p0, Lbd5;->c:Z
 
     .line 9
-    move v1, v0
-
     .line 10
-    :cond_0
-    :goto_0
-    const/4 v2, -0x1
+    new-instance p1, Landroid/util/SparseArray;
 
     .line 11
-    if-eq v0, v2, :cond_2
-
     .line 12
-    .line 13
-    iget-boolean v0, p0, Lbd5;->w:Z
+    invoke-direct {p1}, Landroid/util/SparseArray;-><init>()V
 
+    .line 13
     .line 14
     .line 15
-    if-nez v0, :cond_2
+    iput-object p1, p0, Lbd5;->d:Landroid/util/SparseArray;
 
     .line 16
     .line 17
-    iget-object v0, p0, Lbd5;->s:[B
+    new-instance p1, Landroid/util/SparseArray;
 
     .line 18
     .line 19
-    array-length v3, v0
+    invoke-direct {p1}, Landroid/util/SparseArray;-><init>()V
 
     .line 20
-    add-int/lit16 v4, v1, 0x4000
-
     .line 21
     .line 22
-    const/16 v5, 0x4000
+    iput-object p1, p0, Lbd5;->e:Landroid/util/SparseArray;
 
     .line 23
     .line 24
-    if-ge v3, v4, :cond_1
+    new-instance p1, Lad5;
 
     .line 25
     .line 26
-    array-length v3, v0
+    invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
     .line 27
-    add-int/2addr v3, v5
-
     .line 28
-    invoke-static {v0, v3}, Ljava/util/Arrays;->copyOf([BI)[B
-
     .line 29
+    iput-object p1, p0, Lbd5;->m:Lad5;
+
     .line 30
     .line 31
-    move-result-object v0
+    new-instance p1, Lad5;
 
     .line 32
-    iput-object v0, p0, Lbd5;->s:[B
-
     .line 33
-    .line 34
-    :cond_1
-    iget-object v3, p0, Lbf2;->r:Liya;
+    invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
+    .line 34
     .line 35
     .line 36
-    invoke-virtual {v3, v0, v1, v5}, Liya;->read([BII)I
+    iput-object p1, p0, Lbd5;->n:Lad5;
 
     .line 37
     .line 38
-    .line 39
-    move-result v0
+    const/16 p1, 0x80
 
+    .line 39
     .line 40
-    if-eq v0, v2, :cond_0
+    new-array p1, p1, [B
 
     .line 41
     .line 42
-    add-int/2addr v1, v0
+    iput-object p1, p0, Lbd5;->g:[B
 
     .line 43
-    goto :goto_0
-
     .line 44
-    :cond_2
-    iget-boolean v0, p0, Lbd5;->w:Z
+    new-instance p2, Lxq4;
 
     .line 45
     .line 46
-    if-nez v0, :cond_3
+    const/4 p3, 0x0
 
     .line 47
-    .line 48
-    iget-object v0, p0, Lbd5;->s:[B
+    invoke-direct {p2, p1, p3, p3}, Lxq4;-><init>([BII)V
 
+    .line 48
     .line 49
     .line 50
-    invoke-static {v0, v1}, Ljava/util/Arrays;->copyOf([BI)[B
+    iput-object p2, p0, Lbd5;->f:Lxq4;
 
     .line 51
     .line 52
-    .line 53
-    move-result-object v0
+    iput-boolean p3, p0, Lbd5;->k:Z
 
+    .line 53
     .line 54
-    iput-object v0, p0, Lbd5;->x:[B
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    iput-boolean p3, p0, Lbd5;->o:Z
 
     .line 55
     .line 56
-    :cond_3
-    iget-object p0, p0, Lbf2;->r:Liya;
+    iget-object p0, p0, Lbd5;->n:Lad5;
 
     .line 57
     .line 58
-    invoke-static {p0}, Lnae;->a(Ly23;)V
+    iput-boolean p3, p0, Lad5;->b:Z
 
     .line 59
     .line 60
+    iput-boolean p3, p0, Lad5;->a:Z
+
     .line 61
-    return-void
-
     .line 62
-    :catchall_0
-    move-exception v0
-
-    .line 63
-    iget-object p0, p0, Lbf2;->r:Liya;
-
-    .line 64
-    .line 65
-    invoke-static {p0}, Lnae;->a(Ly23;)V
-
-    .line 66
-    .line 67
-    .line 68
-    throw v0
-.end method
-
-.method public final b()V
-    .locals 1
-
-    .line 1
-    const/4 v0, 0x1
-
-    .line 2
-    iput-boolean v0, p0, Lbd5;->w:Z
-
-    .line 3
-    .line 4
     return-void
 .end method

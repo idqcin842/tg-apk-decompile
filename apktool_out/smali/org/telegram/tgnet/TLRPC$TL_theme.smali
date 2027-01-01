@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_theme;
 .super Lorg/telegram/tgnet/TLRPC$Theme;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -41,7 +41,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/ArrayList<",
-            "Lorg/telegram/tgnet/TLRPC$ThemeSettings;",
+            "Lahc;",
             ">;"
         }
     .end annotation
@@ -258,15 +258,15 @@
 
     .line 85
     .line 86
-    new-instance v0, Lsdb;
+    new-instance v0, Lr1e;
 
     .line 87
     .line 88
-    const/16 v1, 0x12
+    const/16 v1, 0xa
 
     .line 89
     .line 90
-    invoke-direct {v0, v1}, Lsdb;-><init>(B)V
+    invoke-direct {v0, v1}, Lr1e;-><init>(B)V
 
     .line 91
     .line 92

@@ -6,64 +6,64 @@ import com.google.android.gms.common.internal.ReflectedParcelable;
 import java.util.ArrayList;
 import java.util.Arrays;
 import p000.AbstractC0005a4;
-import p000.aqe;
-import p000.fhd;
-import p000.wse;
+import p000.fgh;
+import p000.kjh;
+import p000.n6g;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class ConnectionConfiguration extends AbstractC0005a4 implements ReflectedParcelable {
-    public static final Parcelable.Creator<ConnectionConfiguration> CREATOR = new fhd(23);
+    public static final Parcelable.Creator<ConnectionConfiguration> CREATOR = new n6g(23);
 
     /* renamed from: a */
-    public final String f9674a;
+    public final String f9358a;
 
     /* renamed from: b */
-    public final String f9675b;
+    public final String f9359b;
 
     /* renamed from: c */
-    public final int f9676c;
+    public final int f9360c;
 
     /* renamed from: d */
-    public final int f9677d;
+    public final int f9361d;
 
     /* renamed from: e */
-    public final boolean f9678e;
+    public final boolean f9362e;
 
     /* renamed from: f */
-    public volatile boolean f9679f;
+    public volatile boolean f9363f;
 
     /* renamed from: h */
-    public volatile String f9680h;
+    public volatile String f9364h;
 
     /* renamed from: n */
-    public final boolean f9681n;
+    public final boolean f9365n;
 
     /* renamed from: r */
-    public final String f9682r;
+    public final String f9366r;
 
     /* renamed from: s */
-    public final String f9683s;
+    public final String f9367s;
 
     /* renamed from: w */
-    public final int f9684w;
+    public final int f9368w;
 
     /* renamed from: x */
-    public final ArrayList f9685x;
+    public final ArrayList f9369x;
 
     public ConnectionConfiguration(String str, String str2, int i, int i2, boolean z, boolean z2, String str3, boolean z3, String str4, String str5, int i3, ArrayList arrayList) {
-        this.f9674a = str;
-        this.f9675b = str2;
-        this.f9676c = i;
-        this.f9677d = i2;
-        this.f9678e = z;
-        this.f9679f = z2;
-        this.f9680h = str3;
-        this.f9681n = z3;
-        this.f9682r = str4;
-        this.f9683s = str5;
-        this.f9684w = i3;
-        this.f9685x = arrayList;
+        this.f9358a = str;
+        this.f9359b = str2;
+        this.f9360c = i;
+        this.f9361d = i2;
+        this.f9362e = z;
+        this.f9363f = z2;
+        this.f9364h = str3;
+        this.f9365n = z3;
+        this.f9366r = str4;
+        this.f9367s = str5;
+        this.f9368w = i3;
+        this.f9369x = arrayList;
     }
 
     public final boolean equals(Object obj) {
@@ -71,44 +71,44 @@ public class ConnectionConfiguration extends AbstractC0005a4 implements Reflecte
             return false;
         }
         ConnectionConfiguration connectionConfiguration = (ConnectionConfiguration) obj;
-        return aqe.m1694a(this.f9674a, connectionConfiguration.f9674a) && aqe.m1694a(this.f9675b, connectionConfiguration.f9675b) && aqe.m1694a(Integer.valueOf(this.f9676c), Integer.valueOf(connectionConfiguration.f9676c)) && aqe.m1694a(Integer.valueOf(this.f9677d), Integer.valueOf(connectionConfiguration.f9677d)) && aqe.m1694a(Boolean.valueOf(this.f9678e), Boolean.valueOf(connectionConfiguration.f9678e)) && aqe.m1694a(Boolean.valueOf(this.f9681n), Boolean.valueOf(connectionConfiguration.f9681n));
+        return fgh.m7029a(this.f9358a, connectionConfiguration.f9358a) && fgh.m7029a(this.f9359b, connectionConfiguration.f9359b) && fgh.m7029a(Integer.valueOf(this.f9360c), Integer.valueOf(connectionConfiguration.f9360c)) && fgh.m7029a(Integer.valueOf(this.f9361d), Integer.valueOf(connectionConfiguration.f9361d)) && fgh.m7029a(Boolean.valueOf(this.f9362e), Boolean.valueOf(connectionConfiguration.f9362e)) && fgh.m7029a(Boolean.valueOf(this.f9365n), Boolean.valueOf(connectionConfiguration.f9365n));
     }
 
     public final int hashCode() {
-        return Arrays.hashCode(new Object[]{this.f9674a, this.f9675b, Integer.valueOf(this.f9676c), Integer.valueOf(this.f9677d), Boolean.valueOf(this.f9678e), Boolean.valueOf(this.f9681n)});
+        return Arrays.hashCode(new Object[]{this.f9358a, this.f9359b, Integer.valueOf(this.f9360c), Integer.valueOf(this.f9361d), Boolean.valueOf(this.f9362e), Boolean.valueOf(this.f9365n)});
     }
 
     public final String toString() {
-        return "ConnectionConfiguration[ Name=" + this.f9674a + ", Address=" + this.f9675b + ", Type=" + this.f9676c + ", Role=" + this.f9677d + ", Enabled=" + this.f9678e + ", IsConnected=" + this.f9679f + ", PeerNodeId=" + this.f9680h + ", BtlePriority=" + this.f9681n + ", NodeId=" + this.f9682r + ", PackageName=" + this.f9683s + ", ConnectionRetryStrategy=" + this.f9684w + ", allowedConfigPackages=" + this.f9685x + "]";
+        return "ConnectionConfiguration[ Name=" + this.f9358a + ", Address=" + this.f9359b + ", Type=" + this.f9360c + ", Role=" + this.f9361d + ", Enabled=" + this.f9362e + ", IsConnected=" + this.f9363f + ", PeerNodeId=" + this.f9364h + ", BtlePriority=" + this.f9365n + ", NodeId=" + this.f9366r + ", PackageName=" + this.f9367s + ", ConnectionRetryStrategy=" + this.f9368w + ", allowedConfigPackages=" + this.f9369x + "]";
     }
 
     @Override // android.os.Parcelable
     public final void writeToParcel(Parcel parcel, int i) {
-        int m29788r = wse.m29788r(parcel, 20293);
-        wse.m29782l(parcel, 2, this.f9674a);
-        wse.m29782l(parcel, 3, this.f9675b);
-        int i2 = this.f9676c;
-        wse.m29787q(parcel, 4, 4);
+        int m14530r = kjh.m14530r(parcel, 20293);
+        kjh.m14524l(parcel, 2, this.f9358a);
+        kjh.m14524l(parcel, 3, this.f9359b);
+        int i2 = this.f9360c;
+        kjh.m14529q(parcel, 4, 4);
         parcel.writeInt(i2);
-        int i3 = this.f9677d;
-        wse.m29787q(parcel, 5, 4);
+        int i3 = this.f9361d;
+        kjh.m14529q(parcel, 5, 4);
         parcel.writeInt(i3);
-        boolean z = this.f9678e;
-        wse.m29787q(parcel, 6, 4);
+        boolean z = this.f9362e;
+        kjh.m14529q(parcel, 6, 4);
         parcel.writeInt(z ? 1 : 0);
-        boolean z2 = this.f9679f;
-        wse.m29787q(parcel, 7, 4);
+        boolean z2 = this.f9363f;
+        kjh.m14529q(parcel, 7, 4);
         parcel.writeInt(z2 ? 1 : 0);
-        wse.m29782l(parcel, 8, this.f9680h);
-        boolean z3 = this.f9681n;
-        wse.m29787q(parcel, 9, 4);
+        kjh.m14524l(parcel, 8, this.f9364h);
+        boolean z3 = this.f9365n;
+        kjh.m14529q(parcel, 9, 4);
         parcel.writeInt(z3 ? 1 : 0);
-        wse.m29782l(parcel, 10, this.f9682r);
-        wse.m29782l(parcel, 11, this.f9683s);
-        int i4 = this.f9684w;
-        wse.m29787q(parcel, 12, 4);
+        kjh.m14524l(parcel, 10, this.f9366r);
+        kjh.m14524l(parcel, 11, this.f9367s);
+        int i4 = this.f9368w;
+        kjh.m14529q(parcel, 12, 4);
         parcel.writeInt(i4);
-        wse.m29784n(parcel, 13, this.f9685x);
-        wse.m29789s(parcel, m29788r);
+        kjh.m14526n(parcel, 13, this.f9369x);
+        kjh.m14531s(parcel, m14530r);
     }
 }

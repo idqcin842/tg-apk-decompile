@@ -1,6 +1,6 @@
 .class public Lorg/telegram/messenger/video/AudioBufferConverter;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
@@ -10,9 +10,9 @@
 
 
 # instance fields
-.field private final mRemixer:Lh40;
+.field private final mRemixer:Lg50;
 
-.field private final mResampler:Lo40;
+.field private final mResampler:Ln50;
 
 
 # direct methods
@@ -25,33 +25,33 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Lr2f;
+    new-instance v0, Lsrh;
 
     .line 5
     .line 6
-    const/16 v1, 0x10
+    const/16 v1, 0x11
 
     .line 7
     .line 8
-    invoke-direct {v0, v1}, Lr2f;-><init>(B)V
+    invoke-direct {v0, v1}, Lsrh;-><init>(B)V
 
     .line 9
     .line 10
     .line 11
-    iput-object v0, p0, Lorg/telegram/messenger/video/AudioBufferConverter;->mRemixer:Lh40;
+    iput-object v0, p0, Lorg/telegram/messenger/video/AudioBufferConverter;->mRemixer:Lg50;
 
     .line 12
     .line 13
-    new-instance v0, Lx5f;
+    new-instance v0, Lxuh;
 
     .line 14
     .line 15
-    invoke-direct {v0, v1}, Lx5f;-><init>(B)V
+    invoke-direct {v0, v1}, Lxuh;-><init>(B)V
 
     .line 16
     .line 17
     .line 18
-    iput-object v0, p0, Lorg/telegram/messenger/video/AudioBufferConverter;->mResampler:Lo40;
+    iput-object v0, p0, Lorg/telegram/messenger/video/AudioBufferConverter;->mResampler:Ln50;
 
     .line 19
     .line 20
@@ -100,7 +100,7 @@
 
     .line 17
     .line 18
-    invoke-static {p1, p2, p0}, Lxf4;->n(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, p0}, Lhb4;->p(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 19
     .line 20
@@ -108,7 +108,7 @@
     move-result-object p0
 
     .line 22
-    invoke-static {p0}, Lxub;->i(Ljava/lang/String;)V
+    invoke-static {p0}, Lwye;->e(Ljava/lang/String;)V
 
     .line 23
     .line 24
@@ -129,7 +129,7 @@
 
     .line 31
     .line 32
-    invoke-static {p2, p1, p0}, Lxf4;->n(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p1, p0}, Lhb4;->p(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 33
     .line 34
@@ -137,7 +137,7 @@
     move-result-object p0
 
     .line 36
-    invoke-static {p0}, Lxub;->i(Ljava/lang/String;)V
+    invoke-static {p0}, Lwye;->e(Ljava/lang/String;)V
 
     .line 37
     .line 38
@@ -210,11 +210,11 @@
     .line 2
     .line 3
     .line 4
-    iget-object p0, p0, Lorg/telegram/messenger/video/AudioBufferConverter;->mRemixer:Lh40;
+    iget-object p0, p0, Lorg/telegram/messenger/video/AudioBufferConverter;->mRemixer:Lg50;
 
     .line 5
     .line 6
-    invoke-interface {p0, p1, p3, p5}, Lh40;->M0(III)I
+    invoke-interface {p0, p1, p3, p5}, Lg50;->n(III)I
 
     .line 7
     .line 8
@@ -268,11 +268,11 @@
     move-result v0
 
     .line 8
-    iget-object v1, p0, Lorg/telegram/messenger/video/AudioBufferConverter;->mRemixer:Lh40;
+    iget-object v1, p0, Lorg/telegram/messenger/video/AudioBufferConverter;->mRemixer:Lg50;
 
     .line 9
     .line 10
-    invoke-interface {v1, v0, p3, p5}, Lh40;->M0(III)I
+    invoke-interface {v1, v0, p3, p5}, Lg50;->n(III)I
 
     .line 11
     .line 12
@@ -291,11 +291,11 @@
     move-result-object p1
 
     .line 19
-    iget-object v2, p0, Lorg/telegram/messenger/video/AudioBufferConverter;->mRemixer:Lh40;
+    iget-object v2, p0, Lorg/telegram/messenger/video/AudioBufferConverter;->mRemixer:Lg50;
 
     .line 20
     .line 21
-    invoke-interface {v2, v1, p3, p1, p5}, Lh40;->T(Ljava/nio/ShortBuffer;ILjava/nio/ShortBuffer;I)V
+    invoke-interface {v2, v1, p3, p1, p5}, Lg50;->i(Ljava/nio/ShortBuffer;ILjava/nio/ShortBuffer;I)V
 
     .line 22
     .line 23
@@ -343,11 +343,11 @@
     move-result-object p3
 
     .line 43
-    iget-object p0, p0, Lorg/telegram/messenger/video/AudioBufferConverter;->mResampler:Lo40;
+    iget-object p0, p0, Lorg/telegram/messenger/video/AudioBufferConverter;->mResampler:Ln50;
 
     .line 44
     .line 45
-    invoke-interface/range {p0 .. p5}, Lo40;->a(Ljava/nio/ShortBuffer;ILjava/nio/ShortBuffer;II)V
+    invoke-interface/range {p0 .. p5}, Ln50;->h(Ljava/nio/ShortBuffer;ILjava/nio/ShortBuffer;II)V
 
     .line 46
     .line 47

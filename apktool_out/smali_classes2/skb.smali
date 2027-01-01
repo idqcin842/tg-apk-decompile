@@ -1,65 +1,25 @@
-.class public final Lskb;
-.super Landroid/view/View;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-
-# static fields
-.field public static final synthetic c:I
-
-
-# instance fields
-.field public final a:Landroid/graphics/Paint;
-
-.field public b:[I
-
-
-# direct methods
-.method public constructor <init>(Landroid/content/Context;)V
-    .locals 1
-
-    .line 1
-    invoke-direct {p0, p1}, Landroid/view/View;-><init>(Landroid/content/Context;)V
-
-    .line 2
-    .line 3
-    .line 4
-    new-instance p1, Landroid/graphics/Paint;
-
-    .line 5
-    .line 6
-    const/4 v0, 0x1
-
-    .line 7
-    invoke-direct {p1, v0}, Landroid/graphics/Paint;-><init>(I)V
-
-    .line 8
-    .line 9
-    .line 10
-    iput-object p1, p0, Lskb;->a:Landroid/graphics/Paint;
-
-    .line 11
-    .line 12
-    const/4 p1, 0x7
-
-    .line 13
-    new-array p1, p1, [I
-
-    .line 14
-    .line 15
-    iput-object p1, p0, Lskb;->b:[I
-
-    .line 16
-    .line 17
-    return-void
-.end method
+.class public Lskb;
+.super Lmjb;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # virtual methods
-.method public final onDraw(Landroid/graphics/Canvas;)V
-    .locals 11
+.method public final getName()Ljava/lang/String;
+    .locals 0
 
     .line 1
-    invoke-virtual {p0}, Landroid/view/View;->getMeasuredWidth()I
+    const-string p0, "communityFull"
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 2
+
+    .line 1
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
     .line 2
     .line 3
@@ -67,290 +27,425 @@
     move-result v0
 
     .line 5
-    int-to-float v0, v0
+    iput v0, p0, Lmjb;->flags:I
 
     .line 6
-    const/high16 v1, 0x3f000000    # 0.5f
-
     .line 7
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt64(Z)J
+
     .line 8
-    mul-float/2addr v0, v1
-
     .line 9
-    invoke-virtual {p0}, Landroid/view/View;->getMeasuredHeight()I
-
     .line 10
-    .line 11
-    .line 12
-    move-result v2
+    move-result-wide v0
 
+    .line 11
+    iput-wide v0, p0, Lmjb;->id:J
+
+    .line 12
     .line 13
-    int-to-float v2, v2
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readString(Z)Ljava/lang/String;
 
     .line 14
-    mul-float/2addr v2, v1
-
     .line 15
-    const/high16 v1, 0x40a00000    # 5.0f
-
     .line 16
+    move-result-object v0
+
     .line 17
-    invoke-static {v1}, Lnl;->M(F)I
+    iput-object v0, p0, Lmjb;->about:Ljava/lang/String;
 
     .line 18
     .line 19
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
     .line 20
-    move-result v1
-
     .line 21
-    int-to-float v1, v1
-
     .line 22
-    const/high16 v3, 0x41a00000    # 20.0f
+    move-result v0
 
     .line 23
-    .line 24
-    invoke-static {v3}, Lnl;->M(F)I
+    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$Photo;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$Photo;
 
+    .line 24
     .line 25
     .line 26
+    move-result-object v0
+
     .line 27
-    move-result v3
+    iput-object v0, p0, Lmjb;->chat_photo:Lorg/telegram/tgnet/TLRPC$Photo;
 
     .line 28
-    int-to-float v3, v3
-
     .line 29
-    sub-float/2addr v3, v1
+    new-instance v0, Lvpa;
 
     .line 30
-    sget-object v4, Landroid/graphics/Paint$Style;->FILL:Landroid/graphics/Paint$Style;
-
     .line 31
+    const/16 v1, 0xf
+
     .line 32
-    iget-object v5, p0, Lskb;->a:Landroid/graphics/Paint;
-
     .line 33
-    .line 34
-    invoke-virtual {v5, v4}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
+    invoke-direct {v0, v1}, Lvpa;-><init>(B)V
 
+    .line 34
     .line 35
     .line 36
-    .line 37
-    iget-object v4, p0, Lskb;->b:[I
+    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Lorg/telegram/tgnet/Vector$TLDeserializer;Z)Ljava/util/ArrayList;
 
+    .line 37
     .line 38
     .line 39
-    const/4 v6, 0x0
+    move-result-object v0
 
     .line 40
-    aget v4, v4, v6
+    iput-object v0, p0, Lmjb;->linked_peers:Ljava/util/ArrayList;
 
     .line 41
     .line 42
-    invoke-virtual {v5, v4}, Landroid/graphics/Paint;->setColor(I)V
+    iget v0, p0, Lmjb;->flags:I
 
     .line 43
     .line 44
-    .line 45
-    invoke-virtual {p1, v0, v2, v1, v5}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
+    const/16 v1, 0x8
 
+    .line 45
     .line 46
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
     .line 47
     .line 48
-    const-wide/16 v7, 0x0
-
     .line 49
+    move-result v0
+
     .line 50
-    :goto_0
-    const/4 v4, 0x6
+    if-eqz v0, :cond_0
 
     .line 51
-    if-ge v6, v4, :cond_0
-
     .line 52
-    .line 53
-    invoke-static {v7, v8}, Ljava/lang/Math;->sin(D)D
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
+    .line 53
     .line 54
     .line 55
+    move-result v0
+
     .line 56
-    move-result-wide v9
+    invoke-static {p1, v0, p2}, Lz6c;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lz6c;
 
     .line 57
-    double-to-float v4, v9
-
     .line 58
-    mul-float/2addr v4, v3
-
     .line 59
-    add-float/2addr v4, v0
+    move-result-object v0
 
     .line 60
-    invoke-static {v7, v8}, Ljava/lang/Math;->cos(D)D
+    iput-object v0, p0, Lmjb;->notify_settings:Lz6c;
 
     .line 61
     .line 62
-    .line 63
-    move-result-wide v9
+    :cond_0
+    iget v0, p0, Lmjb;->flags:I
 
+    .line 63
     .line 64
-    double-to-float v9, v9
+    const/4 v1, 0x2
 
     .line 65
-    mul-float/2addr v9, v3
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
 
     .line 66
-    sub-float v9, v2, v9
-
     .line 67
     .line 68
-    iget-object v10, p0, Lskb;->b:[I
+    move-result v0
 
     .line 69
+    if-eqz v0, :cond_1
+
     .line 70
-    add-int/lit8 v6, v6, 0x1
-
     .line 71
-    .line 72
-    aget v10, v10, v6
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
+    .line 72
     .line 73
     .line 74
-    invoke-virtual {v5, v10}, Landroid/graphics/Paint;->setColor(I)V
+    move-result v0
 
     .line 75
+    iput v0, p0, Lmjb;->admins_count:I
+
     .line 76
     .line 77
-    invoke-virtual {p1, v4, v9, v1, v5}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
+    :cond_1
+    iget v0, p0, Lmjb;->flags:I
 
     .line 78
     .line 79
+    const/4 v1, 0x4
+
     .line 80
-    const-wide v9, 0x3ff0c152382d7365L    # 1.0471975511965976
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
 
     .line 81
     .line 82
     .line 83
-    .line 84
-    .line 85
-    add-double/2addr v7, v9
+    move-result v0
 
+    .line 84
+    if-eqz v0, :cond_2
+
+    .line 85
     .line 86
-    goto :goto_0
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
     .line 87
-    :cond_0
+    .line 88
+    .line 89
+    move-result v0
+
+    .line 90
+    iput v0, p0, Lmjb;->kicked_count:I
+
+    .line 91
+    .line 92
+    :cond_2
+    iget v0, p0, Lmjb;->flags:I
+
+    .line 93
+    .line 94
+    const/4 v1, 0x1
+
+    .line 95
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 96
+    .line 97
+    .line 98
+    move-result v0
+
+    .line 99
+    if-eqz v0, :cond_3
+
+    .line 100
+    .line 101
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
+    .line 102
+    .line 103
+    .line 104
+    move-result p1
+
+    .line 105
+    iput p1, p0, Lmjb;->requests_pending:I
+
+    .line 106
+    .line 107
+    :cond_3
     return-void
 .end method
 
-.method public final onInitializeAccessibilityNodeInfo(Landroid/view/accessibility/AccessibilityNodeInfo;)V
-    .locals 1
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 4
 
     .line 1
-    invoke-super {p0, p1}, Landroid/view/View;->onInitializeAccessibilityNodeInfo(Landroid/view/accessibility/AccessibilityNodeInfo;)V
+    const v0, 0x706702fb
 
     .line 2
     .line 3
     .line 4
-    const-string p0, "ColorPickerMainColor"
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
 
     .line 5
     .line 6
-    const v0, 0x7f0ff425
-
     .line 7
+    iget v0, p0, Lmjb;->flags:I
+
     .line 8
     .line 9
-    invoke-static {v0, p0}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    iget-object v1, p0, Lmjb;->notify_settings:Lz6c;
 
     .line 10
     .line 11
+    const/4 v2, 0x1
+
     .line 12
-    move-result-object p0
+    if-eqz v1, :cond_0
 
     .line 13
-    invoke-virtual {p1, p0}, Landroid/view/accessibility/AccessibilityNodeInfo;->setText(Ljava/lang/CharSequence;)V
-
     .line 14
+    move v1, v2
+
     .line 15
+    goto :goto_0
+
     .line 16
-    const-class p0, Landroid/widget/Button;
+    :cond_0
+    const/4 v1, 0x0
 
     .line 17
-    .line 18
-    invoke-virtual {p0}, Ljava/lang/Class;->getName()Ljava/lang/String;
+    :goto_0
+    const/16 v3, 0x8
 
+    .line 18
     .line 19
+    invoke-static {v0, v3, v1}, Lorg/telegram/tgnet/TLObject;->setFlag(IIZ)I
+
     .line 20
     .line 21
-    move-result-object p0
-
     .line 22
-    invoke-virtual {p1, p0}, Landroid/view/accessibility/AccessibilityNodeInfo;->setClassName(Ljava/lang/CharSequence;)V
+    move-result v0
 
     .line 23
+    iput v0, p0, Lmjb;->flags:I
+
     .line 24
     .line 25
-    const/4 p0, 0x1
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
 
     .line 26
-    invoke-virtual {p1, p0}, Landroid/view/accessibility/AccessibilityNodeInfo;->setEnabled(Z)V
-
     .line 27
     .line 28
+    iget-wide v0, p0, Lmjb;->id:J
+
     .line 29
-    return-void
-.end method
+    .line 30
+    invoke-interface {p1, v0, v1}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt64(J)V
 
-.method public final onMeasure(II)V
-    .locals 1
+    .line 31
+    .line 32
+    .line 33
+    iget-object v0, p0, Lmjb;->about:Ljava/lang/String;
 
-    .line 1
-    const/high16 p1, 0x42780000    # 62.0f
+    .line 34
+    .line 35
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeString(Ljava/lang/String;)V
 
-    .line 2
-    .line 3
-    invoke-static {p1}, Lnl;->M(F)I
+    .line 36
+    .line 37
+    .line 38
+    iget-object v0, p0, Lmjb;->chat_photo:Lorg/telegram/tgnet/TLRPC$Photo;
 
-    .line 4
-    .line 5
-    .line 6
-    move-result p2
+    .line 39
+    .line 40
+    invoke-virtual {v0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
 
-    .line 7
-    const/high16 v0, 0x40000000    # 2.0f
+    .line 41
+    .line 42
+    .line 43
+    iget-object v0, p0, Lmjb;->linked_peers:Ljava/util/ArrayList;
 
-    .line 8
-    .line 9
-    invoke-static {p2, v0}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+    .line 44
+    .line 45
+    invoke-static {p1, v0}, Lorg/telegram/tgnet/Vector;->serialize(Lorg/telegram/tgnet/OutputSerializedData;Ljava/util/ArrayList;)V
 
-    .line 10
-    .line 11
-    .line 12
-    move-result p2
+    .line 46
+    .line 47
+    .line 48
+    iget v0, p0, Lmjb;->flags:I
 
-    .line 13
-    invoke-static {p1}, Lnl;->M(F)I
+    .line 49
+    .line 50
+    invoke-static {v0, v3}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
 
-    .line 14
-    .line 15
-    .line 16
-    move-result p1
+    .line 51
+    .line 52
+    .line 53
+    move-result v0
 
-    .line 17
-    invoke-static {p1, v0}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+    .line 54
+    if-eqz v0, :cond_1
 
-    .line 18
-    .line 19
-    .line 20
-    move-result p1
+    .line 55
+    .line 56
+    iget-object v0, p0, Lmjb;->notify_settings:Lz6c;
 
-    .line 21
-    invoke-super {p0, p2, p1}, Landroid/view/View;->onMeasure(II)V
+    .line 57
+    .line 58
+    invoke-virtual {v0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
 
-    .line 22
-    .line 23
-    .line 24
+    .line 59
+    .line 60
+    .line 61
+    :cond_1
+    iget v0, p0, Lmjb;->flags:I
+
+    .line 62
+    .line 63
+    const/4 v1, 0x2
+
+    .line 64
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 65
+    .line 66
+    .line 67
+    move-result v0
+
+    .line 68
+    if-eqz v0, :cond_2
+
+    .line 69
+    .line 70
+    iget v0, p0, Lmjb;->admins_count:I
+
+    .line 71
+    .line 72
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 73
+    .line 74
+    .line 75
+    :cond_2
+    iget v0, p0, Lmjb;->flags:I
+
+    .line 76
+    .line 77
+    const/4 v1, 0x4
+
+    .line 78
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 79
+    .line 80
+    .line 81
+    move-result v0
+
+    .line 82
+    if-eqz v0, :cond_3
+
+    .line 83
+    .line 84
+    iget v0, p0, Lmjb;->kicked_count:I
+
+    .line 85
+    .line 86
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 87
+    .line 88
+    .line 89
+    :cond_3
+    iget v0, p0, Lmjb;->flags:I
+
+    .line 90
+    .line 91
+    invoke-static {v0, v2}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 92
+    .line 93
+    .line 94
+    move-result v0
+
+    .line 95
+    if-eqz v0, :cond_4
+
+    .line 96
+    .line 97
+    iget p0, p0, Lmjb;->requests_pending:I
+
+    .line 98
+    .line 99
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 100
+    .line 101
+    .line 102
+    :cond_4
     return-void
 .end method

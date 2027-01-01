@@ -1,41 +1,76 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class k3f extends zef {
-    private static final k3f zzb;
-    private int zzd;
-    private int zze;
-    private double zzf;
-    private double zzg;
-    private double zzh;
-    private double zzi;
+import android.graphics.Canvas;
+import android.graphics.Outline;
+import android.graphics.Path;
+import android.graphics.Rect;
+import android.os.Build;
+import android.os.Looper;
+import android.view.ViewOutlineProvider;
 
-    static {
-        k3f k3fVar = new k3f();
-        zzb = k3fVar;
-        zef.m32316e(k3f.class, k3fVar);
-    }
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public abstract class k3f {
 
-    @Override // p000.zef
-    /* renamed from: h */
-    public final Object mo451h(int i, zef zefVar) {
-        int i2 = i - 1;
-        if (i2 == 0) {
-            return (byte) 1;
+    /* renamed from: a */
+    public static final C0249dk f36045a = new C0249dk(23);
+
+    /* renamed from: b */
+    public static final C0249dk f36046b = new C0249dk(24);
+
+    /* renamed from: c */
+    private static Path f36047c;
+
+    /* renamed from: d */
+    public static Outline f36048d;
+
+    /* renamed from: e */
+    public static Rect f36049e;
+
+    /* renamed from: a */
+    public static void m14065a(Canvas canvas, k38 k38Var, r37 r37Var) {
+        Path path;
+        Outline outline;
+        Rect rect;
+        ViewOutlineProvider outlineProvider = k38Var.getOutlineProvider();
+        if (canvas.isHardwareAccelerated() || Build.VERSION.SDK_INT < 24 || !k38Var.getClipToOutline() || outlineProvider == null) {
+            r37Var.mo153a(canvas);
+            return;
         }
-        if (i2 == 2) {
-            return new vgf(zzb, "\u0001\u0005\u0000\u0001\u0001\u0005\u0005\u0000\u0000\u0000\u0001ဋ\u0000\u0002က\u0001\u0003က\u0002\u0004က\u0003\u0005က\u0004", new Object[]{"zzd", "zze", "zzf", "zzg", "zzh", "zzi"});
+        if (Looper.myLooper() == Looper.getMainLooper()) {
+            if (f36047c == null) {
+                f36047c = new Path();
+                f36048d = new Outline();
+                f36049e = new Rect();
+            }
+            path = f36047c;
+            outline = f36048d;
+            rect = f36049e;
+            outline.setEmpty();
+            rect.setEmpty();
+        } else {
+            path = new Path();
+            outline = new Outline();
+            rect = new Rect();
         }
-        if (i2 == 3) {
-            return new k3f();
+        Path path2 = path;
+        outlineProvider.getOutline(k38Var, outline);
+        path2.rewind();
+        if (outline.isEmpty() || !outline.getRect(rect)) {
+            r37Var.mo153a(canvas);
+            return;
         }
-        if (i2 == 4) {
-            return new i9e(zzb);
+        float radius = outline.getRadius();
+        float f = rect.left;
+        float f2 = rect.top;
+        if (radius > 0.0f) {
+            path2.addRoundRect(f, f2, rect.right, rect.bottom, radius, radius, Path.Direction.CW);
+        } else {
+            path2.addRect(f, f2, rect.right, rect.bottom, Path.Direction.CW);
         }
-        if (i2 != 5) {
-            return null;
-        }
-        return zzb;
+        int save = canvas.save();
+        canvas.clipPath(path2);
+        r37Var.mo153a(canvas);
+        canvas.restoreToCount(save);
     }
 }

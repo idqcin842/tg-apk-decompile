@@ -1,76 +1,34 @@
 package p000;
 
-import android.os.Parcel;
-import android.os.Parcelable;
-import java.util.Arrays;
+import android.content.Context;
+import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class a44 extends AbstractC0005a4 {
-    public static final Parcelable.Creator<a44> CREATOR = new pad(18);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class a44 extends sre {
+    static {
+        sre.m27314h(new a44());
+    }
 
-    /* renamed from: a */
-    public final String f307a;
+    /* renamed from: i */
+    public static tre m180i(String str, CharSequence charSequence, int i) {
+        tre m28136M = tre.m28136M(a44.class);
+        m28136M.f26323b = false;
+        m28136M.f73100A = i;
+        m28136M.f73120m = str;
+        m28136M.f73121n = charSequence;
+        return m28136M;
+    }
 
+    @Override // p000.sre
     /* renamed from: b */
-    public final int f308b;
+    public final void mo181b(View view, tre treVar, boolean z, dte dteVar, ite iteVar) {
+        ((b44) view).m1917a(treVar.f73100A, treVar.f73120m, treVar.f73121n);
+    }
 
-    /* renamed from: c */
-    public final long f309c;
-
+    @Override // p000.sre
     /* renamed from: d */
-    public final boolean f310d;
-
-    public a44(String str, int i, long j, boolean z) {
-        this.f307a = str;
-        this.f308b = i;
-        this.f309c = j;
-        this.f310d = z;
-    }
-
-    /* renamed from: b */
-    public final long m380b() {
-        long j = this.f309c;
-        return j == -1 ? this.f308b : j;
-    }
-
-    public final boolean equals(Object obj) {
-        if (obj instanceof a44) {
-            a44 a44Var = (a44) obj;
-            if (aqe.m1694a(this.f307a, a44Var.f307a) && m380b() == a44Var.m380b() && this.f310d == a44Var.f310d) {
-                return true;
-            }
-        }
-        return false;
-    }
-
-    public final int hashCode() {
-        return Arrays.hashCode(new Object[]{this.f307a, Long.valueOf(m380b()), Boolean.valueOf(this.f310d)});
-    }
-
-    public final String toString() {
-        ud5 ud5Var = new ud5(this);
-        ud5Var.m26495m(this.f307a, "name");
-        ud5Var.m26495m(Long.valueOf(m380b()), "version");
-        ud5Var.m26495m(Boolean.valueOf(this.f310d), "is_fully_rolled_out");
-        return ud5Var.toString();
-    }
-
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        int m29788r = wse.m29788r(parcel, 20293);
-        wse.m29782l(parcel, 1, this.f307a);
-        wse.m29787q(parcel, 2, 4);
-        parcel.writeInt(this.f308b);
-        long m380b = m380b();
-        wse.m29787q(parcel, 3, 8);
-        parcel.writeLong(m380b);
-        wse.m29787q(parcel, 4, 4);
-        parcel.writeInt(this.f310d ? 1 : 0);
-        wse.m29789s(parcel, m29788r);
-    }
-
-    public a44(String str, long j) {
-        this(str, -1, j, false);
+    public final View mo182d(Context context, o59 o59Var, int i, s7e s7eVar) {
+        return new b44(0, s7eVar, context);
     }
 }

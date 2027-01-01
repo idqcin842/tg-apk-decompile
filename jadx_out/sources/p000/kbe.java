@@ -1,42 +1,51 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class kbe extends zef {
-    private static final kbe zzb;
-    private int zzd;
-    private int zze;
-    private int zzf;
-    private int zzg;
-    private int zzh;
-    private kae zzi;
-    private int zzj;
+public final class kbe implements rr9 {
 
-    static {
-        kbe kbeVar = new kbe();
-        zzb = kbeVar;
-        zef.m32316e(kbe.class, kbeVar);
+    /* renamed from: a */
+    public final rr9 f36997a;
+
+    /* renamed from: b */
+    public final long f36998b;
+
+    public kbe(rr9 rr9Var, long j) {
+        this.f36997a = rr9Var;
+        this.f36998b = j;
     }
 
-    @Override // p000.zef
+    @Override // p000.rr9
+    /* renamed from: a */
+    public final int mo6501a() {
+        return this.f36997a.mo6501a();
+    }
+
+    @Override // p000.rr9
+    /* renamed from: b */
+    public final int mo6502b(s14 s14Var, n53 n53Var, int i) {
+        int mo6502b = this.f36997a.mo6502b(s14Var, n53Var, i);
+        if (mo6502b == -4) {
+            n53Var.f45849e += this.f36998b;
+        }
+        return mo6502b;
+    }
+
+    @Override // p000.rr9
     /* renamed from: h */
-    public final Object mo451h(int i, zef zefVar) {
-        int i2 = i - 1;
-        if (i2 == 0) {
-            return (byte) 1;
-        }
-        if (i2 == 2) {
-            return new vgf(zzb, "\u0001\u0006\u0000\u0001\u0001\u0006\u0006\u0000\u0000\u0000\u0001င\u0000\u0002᠌\u0001\u0003င\u0002\u0004င\u0003\u0005ဉ\u0004\u0006᠌\u0005", new Object[]{"zzd", "zze", "zzf", jef.f33988h, "zzg", "zzh", "zzi", "zzj", x5f.f82647h});
-        }
-        if (i2 == 3) {
-            return new kbe();
-        }
-        if (i2 == 4) {
-            return new i9e(zzb);
-        }
-        if (i2 != 5) {
-            return null;
-        }
-        return zzb;
+    public final void mo6503h() {
+        this.f36997a.mo6503h();
+    }
+
+    @Override // p000.rr9
+    /* renamed from: k */
+    public final boolean mo6504k() {
+        return this.f36997a.mo6504k();
+    }
+
+    @Override // p000.rr9
+    /* renamed from: o */
+    public final int mo6505o(long j) {
+        return this.f36997a.mo6505o(j - this.f36998b);
     }
 }

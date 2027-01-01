@@ -1,37 +1,60 @@
 package p000;
 
-import android.os.Bundle;
-import android.os.Parcel;
-import android.os.Parcelable;
+import android.content.Context;
+import android.graphics.Canvas;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class hx4 extends AbstractC0005a4 {
-    public static final Parcelable.Creator<hx4> CREATOR = new jt6((byte) 27);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class hx4 extends pue {
 
-    /* renamed from: a */
-    public final int f28337a;
+    /* renamed from: f0 */
+    public final mv2 f28463f0;
 
-    /* renamed from: b */
-    public final int f28338b;
+    /* renamed from: g0 */
+    public y8c f28464g0;
 
-    /* renamed from: c */
-    public final Bundle f28339c;
-
-    public hx4(int i, int i2, Bundle bundle) {
-        this.f28337a = i;
-        this.f28338b = i2;
-        this.f28339c = bundle;
+    public hx4(Context context) {
+        super(context, 0, 0, false);
+        this.f28463f0 = new mv2(context);
     }
 
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        int m29788r = wse.m29788r(parcel, 20293);
-        wse.m29787q(parcel, 1, 4);
-        parcel.writeInt(this.f28337a);
-        wse.m29787q(parcel, 2, 4);
-        parcel.writeInt(this.f28338b);
-        wse.m29772b(parcel, 3, this.f28339c);
-        wse.m29789s(parcel, m29788r);
+    public y8c getPrepaidGiveaway() {
+        return this.f28464g0;
+    }
+
+    @Override // p000.pue, android.view.View
+    public final void onDraw(Canvas canvas) {
+        if (this.f61090W) {
+            canvas.drawLine(x96.f85302a0 ? 0.0f : AbstractC0361gm.m8796M(70.0f), getMeasuredHeight() - 1, getMeasuredWidth() - (x96.f85302a0 ? AbstractC0361gm.m8796M(70.0f) : 0), getMeasuredHeight() - 1, w7e.f81699h0);
+        }
+    }
+
+    public void setImage(y8c y8cVar) {
+        this.f28464g0 = y8cVar;
+        boolean z = y8cVar instanceof a9c;
+        mv2 mv2Var = this.f28463f0;
+        ca0 ca0Var = this.f61076I;
+        if (z) {
+            ca0Var.m3271f(26);
+            String valueOf = String.valueOf(((a9c) y8cVar).stars / 500);
+            mv2Var.f45105c = valueOf;
+            mv2Var.f45107e = mv2Var.f45104b.measureText(valueOf);
+            mv2Var.invalidateSelf();
+        } else if (y8cVar instanceof z8c) {
+            ca0Var.m3271f(16);
+            int i = ((z8c) y8cVar).months;
+            if (i == 12) {
+                ca0Var.m3273h(-31392, -2796986);
+            } else if (i == 6) {
+                ca0Var.m3273h(-10703110, -12481584);
+            } else {
+                ca0Var.m3273h(-6631068, -11945404);
+            }
+            String valueOf2 = String.valueOf(kl0.m14555g() * y8cVar.quantity);
+            mv2Var.f45105c = valueOf2;
+            mv2Var.f45107e = mv2Var.f45104b.measureText(valueOf2);
+            mv2Var.invalidateSelf();
+        }
+        this.f61093b.m4984i(mv2Var);
     }
 }

@@ -1,20 +1,19 @@
 .class public final synthetic Lb91;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lz3b;
-.implements Lh91;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:Ld91;
+.field public final synthetic b:Le91;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ld91;B)V
+.method public synthetic constructor <init>(Le91;B)V
     .locals 0
 
     .line 1
@@ -22,7 +21,7 @@
 
     .line 2
     .line 3
-    iput-object p1, p0, Lb91;->b:Ld91;
+    iput-object p1, p0, Lb91;->b:Le91;
 
     .line 4
     .line 5
@@ -36,25 +35,65 @@
 
 
 # virtual methods
-.method public final get()J
-    .locals 2
+.method public final run()V
+    .locals 1
 
     .line 1
     iget-byte v0, p0, Lb91;->a:B
 
     .line 2
     .line 3
-    iget-object p0, p0, Lb91;->b:Ld91;
+    iget-object p0, p0, Lb91;->b:Le91;
 
     .line 4
     .line 5
-    invoke-interface {p0}, Ld91;->B()J
+    packed-switch v0, :pswitch_data_0
 
     .line 6
     .line 7
     .line 8
-    move-result-wide v0
+    sget-object v0, Lorg/telegram/ui/PhotoViewer;->i9:[Landroid/graphics/drawable/Drawable;
 
     .line 9
-    return-wide v0
+    .line 10
+    const/16 v0, 0x8
+
+    .line 11
+    .line 12
+    invoke-virtual {p0, v0}, Landroid/view/View;->setVisibility(I)V
+
+    .line 13
+    .line 14
+    .line 15
+    return-void
+
+    .line 16
+    :pswitch_0
+    iget-boolean v0, p0, Le91;->r1:Z
+
+    .line 17
+    .line 18
+    if-eqz v0, :cond_0
+
+    .line 19
+    .line 20
+    const/4 v0, 0x0
+
+    .line 21
+    iput-boolean v0, p0, Le91;->r1:Z
+
+    .line 22
+    .line 23
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+
+    .line 24
+    .line 25
+    .line 26
+    :cond_0
+    return-void
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

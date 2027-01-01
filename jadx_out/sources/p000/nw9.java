@@ -1,46 +1,75 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class nw9 {
+import android.animation.Animator;
+import android.animation.ObjectAnimator;
+import android.transition.Fade;
+import android.transition.TransitionValues;
+import android.view.View;
+import android.view.ViewGroup;
+import org.telegram.p006ui.SecretMediaViewer;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class nw9 extends Fade {
 
     /* renamed from: a */
-    public final qw9 f47133a;
+    public final /* synthetic */ byte f48372a;
 
     /* renamed from: b */
-    public final qw9 f47134b;
+    public final /* synthetic */ boolean f48373b;
 
-    public nw9(qw9 qw9Var, qw9 qw9Var2) {
-        this.f47133a = qw9Var;
-        this.f47134b = qw9Var2;
+    /* renamed from: c */
+    public final /* synthetic */ boolean f48374c;
+
+    /* renamed from: d */
+    public final /* synthetic */ SecretMediaViewer f48375d;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public nw9(SecretMediaViewer secretMediaViewer, boolean z, boolean z2, byte b) {
+        super(1);
+        this.f48372a = b;
+        switch (b) {
+            case 1:
+                this.f48375d = secretMediaViewer;
+                this.f48373b = z;
+                this.f48374c = z2;
+                super(2);
+                break;
+            default:
+                this.f48375d = secretMediaViewer;
+                this.f48373b = z;
+                this.f48374c = z2;
+                break;
+        }
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    @Override // android.transition.Fade, android.transition.Visibility
+    public final Animator onAppear(ViewGroup viewGroup, View view, TransitionValues transitionValues, TransitionValues transitionValues2) {
+        switch (this.f48372a) {
+            case 0:
+                Animator onAppear = super.onAppear(viewGroup, view, transitionValues, transitionValues2);
+                if (this.f48373b && !this.f48374c && view == this.f48375d.f55913b0) {
+                    onAppear.addListener(new in8((Object) this, (byte) 17));
+                    ((ObjectAnimator) onAppear).addUpdateListener(new dp8(this, (byte) 27));
+                }
+                return onAppear;
+            default:
+                return super.onAppear(viewGroup, view, transitionValues, transitionValues2);
         }
-        if (obj == null || nw9.class != obj.getClass()) {
-            return false;
-        }
-        nw9 nw9Var = (nw9) obj;
-        return this.f47133a.equals(nw9Var.f47133a) && this.f47134b.equals(nw9Var.f47134b);
     }
 
-    public final int hashCode() {
-        return this.f47134b.hashCode() + (this.f47133a.hashCode() * 31);
-    }
-
-    public final String toString() {
-        String str;
-        StringBuilder sb = new StringBuilder("[");
-        qw9 qw9Var = this.f47133a;
-        sb.append(qw9Var);
-        qw9 qw9Var2 = this.f47134b;
-        if (qw9Var.equals(qw9Var2)) {
-            str = "";
-        } else {
-            str = ", " + qw9Var2;
+    @Override // android.transition.Fade, android.transition.Visibility
+    public final Animator onDisappear(ViewGroup viewGroup, View view, TransitionValues transitionValues, TransitionValues transitionValues2) {
+        switch (this.f48372a) {
+            case 1:
+                Animator onDisappear = super.onDisappear(viewGroup, view, transitionValues, transitionValues2);
+                if (!this.f48373b && this.f48374c && view == this.f48375d.f55913b0) {
+                    onDisappear.addListener(new in8((Object) this, (byte) 18));
+                    ((ObjectAnimator) onDisappear).addUpdateListener(new dp8(this, (byte) 28));
+                }
+                return onDisappear;
+            default:
+                return super.onDisappear(viewGroup, view, transitionValues, transitionValues2);
         }
-        return AbstractC1442pw.m22210m(sb, str, "]");
     }
 }

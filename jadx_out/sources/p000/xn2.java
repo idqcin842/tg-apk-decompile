@@ -1,156 +1,79 @@
 package p000;
 
-import android.app.Dialog;
-import android.content.Context;
-import android.os.Build;
-import android.os.Bundle;
+import android.os.Looper;
+import android.os.SystemClock;
 import android.view.View;
-import android.view.ViewGroup;
-import android.view.Window;
-import android.window.OnBackInvokedDispatcher;
-import org.telegram.messenger.web.R;
+import android.view.ViewTreeObserver;
+import java.util.concurrent.Executor;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public class xn2 extends Dialog implements nz5, ir9 {
-
-    /* renamed from: a */
-    public pz5 f84374a;
+public final class xn2 implements ViewTreeObserver.OnDrawListener, Runnable, Executor {
 
     /* renamed from: b */
-    public final C0336fy f84375b;
+    public Runnable f86880b;
+
+    /* renamed from: d */
+    public final /* synthetic */ zn2 f86882d;
+
+    /* renamed from: a */
+    public final long f86879a = SystemClock.uptimeMillis() + 10000;
 
     /* renamed from: c */
-    public final ip7 f84376c;
+    public boolean f86881c = false;
 
-    public xn2(Context context, int i) {
-        super(context, i);
-        this.f84375b = new C0336fy(this);
-        this.f84376c = new ip7(new gb2(this, (byte) 11));
-    }
-
-    /* renamed from: b */
-    public static final void m30849b(xn2 xn2Var) {
-        super.onBackPressed();
+    public xn2(zn2 zn2Var) {
+        this.f86882d = zn2Var;
     }
 
     /* renamed from: a */
-    public final void m30850a() {
-        Window window = getWindow();
-        window.getClass();
-        View decorView = window.getDecorView();
-        decorView.getClass();
-        decorView.setTag(R.id.view_tree_lifecycle_owner, this);
-        Window window2 = getWindow();
-        window2.getClass();
-        View decorView2 = window2.getDecorView();
-        decorView2.getClass();
-        decorView2.setTag(R.id.view_tree_on_back_pressed_dispatcher_owner, this);
-        Window window3 = getWindow();
-        window3.getClass();
-        View decorView3 = window3.getDecorView();
-        decorView3.getClass();
-        decorView3.setTag(R.id.view_tree_saved_state_registry_owner, this);
-    }
-
-    @Override // android.app.Dialog
-    public void addContentView(View view, ViewGroup.LayoutParams layoutParams) {
-        view.getClass();
-        m30850a();
-        super.addContentView(view, layoutParams);
-    }
-
-    @Override // p000.ir9
-    /* renamed from: g */
-    public final C1807zo mo12116g() {
-        return (C1807zo) this.f84375b.f19983d;
-    }
-
-    @Override // p000.nz5
-    /* renamed from: m */
-    public final pz5 mo3014m() {
-        pz5 pz5Var = this.f84374a;
-        if (pz5Var != null) {
-            return pz5Var;
+    public final void m32115a(View view) {
+        if (this.f86881c) {
+            return;
         }
-        pz5 pz5Var2 = new pz5(this);
-        this.f84374a = pz5Var2;
-        return pz5Var2;
+        this.f86881c = true;
+        view.getViewTreeObserver().addOnDrawListener(this);
     }
 
-    @Override // android.app.Dialog
-    public final void onBackPressed() {
-        this.f84376c.m11993a();
-    }
-
-    @Override // android.app.Dialog
-    public void onCreate(Bundle bundle) {
-        super.onCreate(bundle);
-        if (Build.VERSION.SDK_INT >= 33) {
-            OnBackInvokedDispatcher onBackInvokedDispatcher = getOnBackInvokedDispatcher();
-            onBackInvokedDispatcher.getClass();
-            ip7 ip7Var = this.f84376c;
-            ip7Var.getClass();
-            ip7Var.f30833e = onBackInvokedDispatcher;
-            ip7Var.m11994b(ip7Var.f30835g);
+    @Override // java.util.concurrent.Executor
+    public final void execute(Runnable runnable) {
+        this.f86880b = runnable;
+        View decorView = this.f86882d.getWindow().getDecorView();
+        if (!this.f86881c) {
+            decorView.postOnAnimation(new x92(this, (byte) 12));
+        } else if (Looper.myLooper() == Looper.getMainLooper()) {
+            decorView.invalidate();
+        } else {
+            decorView.postInvalidate();
         }
-        this.f84375b.m8089g(bundle);
-        pz5 pz5Var = this.f84374a;
-        if (pz5Var == null) {
-            pz5Var = new pz5(this);
-            this.f84374a = pz5Var;
+    }
+
+    @Override // android.view.ViewTreeObserver.OnDrawListener
+    public final void onDraw() {
+        boolean z;
+        Runnable runnable = this.f86880b;
+        if (runnable == null) {
+            if (SystemClock.uptimeMillis() > this.f86879a) {
+                this.f86881c = false;
+                this.f86882d.getWindow().getDecorView().post(this);
+                return;
+            }
+            return;
         }
-        pz5Var.m22352e(dz5.ON_CREATE);
-    }
-
-    @Override // android.app.Dialog
-    public final Bundle onSaveInstanceState() {
-        Bundle onSaveInstanceState = super.onSaveInstanceState();
-        onSaveInstanceState.getClass();
-        this.f84375b.m8090h(onSaveInstanceState);
-        return onSaveInstanceState;
-    }
-
-    @Override // android.app.Dialog
-    public final void onStart() {
-        super.onStart();
-        pz5 pz5Var = this.f84374a;
-        if (pz5Var == null) {
-            pz5Var = new pz5(this);
-            this.f84374a = pz5Var;
+        runnable.run();
+        this.f86880b = null;
+        C1775yy c1775yy = this.f86882d.f93857s;
+        synchronized (c1775yy.f91504c) {
+            z = c1775yy.f91503b;
         }
-        pz5Var.m22352e(dz5.ON_RESUME);
-    }
-
-    @Override // android.app.Dialog
-    public void onStop() {
-        pz5 pz5Var = this.f84374a;
-        if (pz5Var == null) {
-            pz5Var = new pz5(this);
-            this.f84374a = pz5Var;
+        if (z) {
+            this.f86881c = false;
+            this.f86882d.getWindow().getDecorView().post(this);
         }
-        pz5Var.m22352e(dz5.ON_DESTROY);
-        this.f84374a = null;
-        super.onStop();
     }
 
-    @Override // android.app.Dialog
-    public void setContentView(View view) {
-        view.getClass();
-        m30850a();
-        super.setContentView(view);
-    }
-
-    @Override // android.app.Dialog
-    public void setContentView(int i) {
-        m30850a();
-        super.setContentView(i);
-    }
-
-    @Override // android.app.Dialog
-    public void setContentView(View view, ViewGroup.LayoutParams layoutParams) {
-        view.getClass();
-        m30850a();
-        super.setContentView(view, layoutParams);
+    @Override // java.lang.Runnable
+    public final void run() {
+        this.f86882d.getWindow().getDecorView().getViewTreeObserver().removeOnDrawListener(this);
     }
 }

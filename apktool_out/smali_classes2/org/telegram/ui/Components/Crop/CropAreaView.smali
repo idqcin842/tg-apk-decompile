@@ -1,36 +1,30 @@
 .class public Lorg/telegram/ui/Components/Crop/CropAreaView;
 .super Landroid/view/ViewGroup;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public E:Landroid/graphics/RectF;
+.field public H:Landroid/graphics/RectF;
 
-.field public F:I
+.field public I:I
 
-.field public G:I
+.field public J:I
 
-.field public H:F
-
-.field public I:F
-
-.field public J:Z
-
-.field public K:Z
+.field public K:F
 
 .field public L:F
 
-.field public M:F
+.field public M:Z
 
-.field public N:F
+.field public N:Z
 
-.field public O:J
+.field public O:F
 
-.field public P:Landroid/graphics/Paint;
+.field public P:F
 
-.field public Q:Landroid/graphics/Paint;
+.field public Q:F
 
-.field public R:Landroid/graphics/Paint;
+.field public R:J
 
 .field public S:Landroid/graphics/Paint;
 
@@ -38,17 +32,17 @@
 
 .field public U:Landroid/graphics/Paint;
 
-.field public V:Landroid/view/animation/AccelerateDecelerateInterpolator;
+.field public V:Landroid/graphics/Paint;
 
-.field public W:F
+.field public W:Landroid/graphics/Paint;
 
 .field public a:I
 
-.field public a0:F
+.field public a0:Landroid/graphics/Paint;
 
 .field public b:F
 
-.field public b0:Z
+.field public b0:Landroid/view/animation/AccelerateDecelerateInterpolator;
 
 .field public c:F
 
@@ -56,41 +50,41 @@
 
 .field public d:Landroid/graphics/RectF;
 
-.field public d0:Landroid/animation/ObjectAnimator;
+.field public d0:F
 
 .field public e:Landroid/graphics/RectF;
 
-.field public e0:Lzy2;
+.field public e0:Z
 
 .field public f:Landroid/graphics/RectF;
 
-.field public f0:Z
+.field public f0:F
 
-.field public g0:Z
+.field public g0:Landroid/animation/ObjectAnimator;
 
 .field public h:Landroid/graphics/RectF;
 
-.field public h0:Landroid/graphics/Bitmap;
+.field public h0:Lxy2;
 
-.field public i0:Landroid/graphics/Paint;
+.field public i0:Z
 
-.field public j0:Ljava/lang/String;
+.field public j0:Z
 
-.field public k0:Landroid/text/StaticLayout;
+.field public k0:Landroid/graphics/Bitmap;
 
-.field public l0:Landroid/animation/AnimatorSet;
+.field public l0:Landroid/graphics/Paint;
 
-.field public m0:Landroid/graphics/RectF;
+.field public m0:Ljava/lang/String;
 
 .field public n:Landroid/graphics/RectF;
 
-.field public n0:Landroid/text/TextPaint;
+.field public n0:Landroid/text/StaticLayout;
 
-.field public o0:F
+.field public o0:Landroid/animation/AnimatorSet;
 
-.field public p0:F
+.field public p0:Landroid/graphics/RectF;
 
-.field public q0:F
+.field public q0:Landroid/text/TextPaint;
 
 .field public r:Landroid/graphics/RectF;
 
@@ -98,15 +92,21 @@
 
 .field public s:Landroid/graphics/RectF;
 
-.field public s0:I
+.field public s0:F
 
-.field public t0:I
+.field public t0:F
 
-.field public u0:I
+.field public u0:F
+
+.field public v0:I
 
 .field public w:Landroid/graphics/RectF;
 
+.field public w0:I
+
 .field public x:F
+
+.field public x0:I
 
 .field public y:Landroid/graphics/RectF;
 
@@ -197,7 +197,7 @@
     .locals 0
 
     .line 1
-    iget p0, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->c0:F
+    iget p0, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->f0:F
 
     .line 2
     .line 3
@@ -288,7 +288,7 @@
     .locals 0
 
     .line 1
-    iput p1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->c0:F
+    iput p1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->f0:F
 
     .line 2
     .line 3
@@ -306,11 +306,11 @@
     .locals 12
 
     .line 1
-    iget v0, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->W:F
+    iget v0, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->c0:F
 
     .line 2
     .line 3
-    iget-boolean v1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->b0:Z
+    iget-boolean v1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->e0:Z
 
     .line 4
     .line 5
@@ -318,7 +318,7 @@
 
     .line 6
     .line 7
-    sget v1, Lnl;->m:I
+    sget v1, Lgm;->m:I
 
     .line 8
     .line 9
@@ -344,14 +344,14 @@
     int-to-float v2, v2
 
     .line 17
-    iget v3, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->H:F
+    iget v3, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->K:F
 
     .line 18
     .line 19
     sub-float/2addr v2, v3
 
     .line 20
-    iget v3, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->I:F
+    iget v3, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->L:F
 
     .line 21
     .line 22
@@ -436,7 +436,7 @@
     div-float/2addr v7, v5
 
     .line 57
-    iget p0, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->I:F
+    iget p0, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->L:F
 
     .line 58
     .line 59
@@ -616,7 +616,7 @@
     .locals 0
 
     .line 1
-    iput-boolean p4, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->g0:Z
+    iput-boolean p4, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->j0:Z
 
     .line 2
     .line 3
@@ -673,7 +673,7 @@
     .locals 1
 
     .line 1
-    iput-boolean p1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->K:Z
+    iput-boolean p1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->N:Z
 
     .line 2
     .line 3
@@ -693,7 +693,7 @@
 
     .line 10
     :cond_0
-    iput v0, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->M:F
+    iput v0, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->P:F
 
     .line 11
     .line 12
@@ -705,7 +705,7 @@
     move-result-wide p1
 
     .line 16
-    iput-wide p1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->O:J
+    iput-wide p1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->R:J
 
     .line 17
     .line 18
@@ -718,7 +718,7 @@
 
     .line 22
     :cond_1
-    iput v0, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->M:F
+    iput v0, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->P:F
 
     .line 23
     .line 24
@@ -729,7 +729,7 @@
     .locals 5
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->d0:Landroid/animation/ObjectAnimator;
+    iget-object v0, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->g0:Landroid/animation/ObjectAnimator;
 
     .line 2
     .line 3
@@ -741,7 +741,7 @@
 
     .line 6
     .line 7
-    iget v1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->u0:I
+    iget v1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->x0:I
 
     .line 8
     .line 9
@@ -758,12 +758,12 @@
     const/4 v0, 0x0
 
     .line 15
-    iput-object v0, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->d0:Landroid/animation/ObjectAnimator;
+    iput-object v0, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->g0:Landroid/animation/ObjectAnimator;
 
     .line 16
     .line 17
     :cond_1
-    iget v0, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->u0:I
+    iget v0, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->x0:I
 
     .line 18
     .line 19
@@ -775,11 +775,11 @@
 
     .line 22
     :cond_2
-    iput v0, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->t0:I
+    iput v0, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->w0:I
 
     .line 23
     .line 24
-    iput p1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->u0:I
+    iput p1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->x0:I
 
     .line 25
     .line 26
@@ -806,7 +806,7 @@
 
     .line 34
     .line 35
-    iput v1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->c0:F
+    iput v1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->f0:F
 
     .line 36
     .line 37
@@ -819,7 +819,7 @@
 
     .line 41
     :cond_4
-    iget p2, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->c0:F
+    iget p2, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->f0:F
 
     .line 42
     .line 43
@@ -853,7 +853,7 @@
     move-result-object p2
 
     .line 57
-    iput-object p2, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->d0:Landroid/animation/ObjectAnimator;
+    iput-object p2, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->g0:Landroid/animation/ObjectAnimator;
 
     .line 58
     .line 59
@@ -866,18 +866,18 @@
     .line 62
     .line 63
     .line 64
-    iget-object p2, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->d0:Landroid/animation/ObjectAnimator;
+    iget-object p2, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->g0:Landroid/animation/ObjectAnimator;
 
     .line 65
     .line 66
-    new-instance v3, Lzd2;
+    new-instance v3, Lvc2;
 
     .line 67
     .line 68
-    const/4 v4, 0x4
+    const/4 v4, 0x6
 
     .line 69
-    invoke-direct {v3, p0, v4}, Lzd2;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v3, p0, v4}, Lvc2;-><init>(Ljava/lang/Object;B)V
 
     .line 70
     .line 71
@@ -891,7 +891,7 @@
 
     .line 76
     .line 77
-    iget-object p1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->d0:Landroid/animation/ObjectAnimator;
+    iget-object p1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->g0:Landroid/animation/ObjectAnimator;
 
     .line 78
     .line 79
@@ -901,7 +901,7 @@
     .line 81
     .line 82
     :cond_5
-    iget-object p0, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->d0:Landroid/animation/ObjectAnimator;
+    iget-object p0, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->g0:Landroid/animation/ObjectAnimator;
 
     .line 83
     .line 84
@@ -1115,7 +1115,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->V:Landroid/view/animation/AccelerateDecelerateInterpolator;
+    iget-object p0, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->b0:Landroid/view/animation/AccelerateDecelerateInterpolator;
 
     .line 2
     .line 3
@@ -1145,7 +1145,7 @@
     move-result v0
 
     .line 5
-    iget-object v1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->m0:Landroid/graphics/RectF;
+    iget-object v1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->p0:Landroid/graphics/RectF;
 
     .line 6
     .line 7
@@ -1230,7 +1230,7 @@
     .locals 10
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->j0:Ljava/lang/String;
+    iget-object v0, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->m0:Ljava/lang/String;
 
     .line 2
     .line 3
@@ -1238,7 +1238,7 @@
 
     .line 4
     .line 5
-    iget-object v0, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->n0:Landroid/text/TextPaint;
+    iget-object v0, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->q0:Landroid/text/TextPaint;
 
     .line 6
     .line 7
@@ -1255,7 +1255,7 @@
     .line 12
     .line 13
     .line 14
-    iput-object v0, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->n0:Landroid/text/TextPaint;
+    iput-object v0, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->q0:Landroid/text/TextPaint;
 
     .line 15
     .line 16
@@ -1266,7 +1266,7 @@
 
     .line 18
     .line 19
-    invoke-static {v1, v2}, Lfk2;->o(II)I
+    invoke-static {v1, v2}, Ljk2;->p(II)I
 
     .line 20
     .line 21
@@ -1279,7 +1279,7 @@
     .line 24
     .line 25
     .line 26
-    iget-object v0, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->n0:Landroid/text/TextPaint;
+    iget-object v0, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->q0:Landroid/text/TextPaint;
 
     .line 27
     .line 28
@@ -1287,7 +1287,7 @@
 
     .line 29
     .line 30
-    invoke-static {v1}, Lnl;->M(F)I
+    invoke-static {v1}, Lgm;->M(F)I
 
     .line 31
     .line 32
@@ -1303,7 +1303,7 @@
     .line 36
     .line 37
     .line 38
-    iget-object v0, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->n0:Landroid/text/TextPaint;
+    iget-object v0, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->q0:Landroid/text/TextPaint;
 
     .line 39
     .line 40
@@ -1321,11 +1321,11 @@
 
     .line 46
     .line 47
-    iget-object v3, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->j0:Ljava/lang/String;
+    iget-object v3, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->m0:Ljava/lang/String;
 
     .line 48
     .line 49
-    iget-object v4, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->n0:Landroid/text/TextPaint;
+    iget-object v4, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->q0:Landroid/text/TextPaint;
 
     .line 50
     .line 51
@@ -1341,7 +1341,7 @@
 
     .line 56
     .line 57
-    invoke-static {v1}, Lnl;->M(F)I
+    invoke-static {v1}, Lgm;->M(F)I
 
     .line 58
     .line 59
@@ -1372,7 +1372,7 @@
     .line 70
     .line 71
     .line 72
-    iput-object v2, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->k0:Landroid/text/StaticLayout;
+    iput-object v2, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->n0:Landroid/text/StaticLayout;
 
     .line 73
     .line 74
@@ -1383,7 +1383,7 @@
     const/4 v0, 0x0
 
     .line 76
-    iput-object v0, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->k0:Landroid/text/StaticLayout;
+    iput-object v0, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->n0:Landroid/text/StaticLayout;
 
     .line 77
     .line 78
@@ -1398,7 +1398,7 @@
 
     .line 2
     .line 3
-    invoke-static {v0}, Lnl;->M(F)I
+    invoke-static {v0}, Lgm;->M(F)I
 
     .line 4
     .line 5
@@ -1688,39 +1688,39 @@
 
     .line 4
     .line 5
-    iget-object v7, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->U:Landroid/graphics/Paint;
+    iget-object v7, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->a0:Landroid/graphics/Paint;
 
     .line 6
     .line 7
-    iget-boolean v2, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->b0:Z
+    iget-boolean v2, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->e0:Z
 
     .line 8
     .line 9
-    iget v3, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->W:F
+    iget v3, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->c0:F
 
     .line 10
     .line 11
-    iget-object v8, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->Q:Landroid/graphics/Paint;
+    iget-object v8, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->T:Landroid/graphics/Paint;
 
     .line 12
     .line 13
-    iget-object v9, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->T:Landroid/graphics/Paint;
+    iget-object v9, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->W:Landroid/graphics/Paint;
 
     .line 14
     .line 15
-    iget-object v10, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->R:Landroid/graphics/Paint;
+    iget-object v10, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->U:Landroid/graphics/Paint;
 
     .line 16
     .line 17
-    iget-object v11, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->S:Landroid/graphics/Paint;
+    iget-object v11, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->V:Landroid/graphics/Paint;
 
     .line 18
     .line 19
-    iget-object v6, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->P:Landroid/graphics/Paint;
+    iget-object v6, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->S:Landroid/graphics/Paint;
 
     .line 20
     .line 21
-    iget-boolean v4, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->g0:Z
+    iget-boolean v4, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->j0:Z
 
     .line 22
     .line 23
@@ -1744,14 +1744,14 @@
 
     .line 32
     .line 33
-    iget v2, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->p0:F
+    iget v2, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->s0:F
 
     .line 34
     .line 35
     div-float/2addr v14, v2
 
     .line 36
-    invoke-static {v14}, Lnl;->M(F)I
+    invoke-static {v14}, Lgm;->M(F)I
 
     .line 37
     .line 38
@@ -1759,7 +1759,7 @@
     move-result v7
 
     .line 40
-    iget v2, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->p0:F
+    iget v2, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->s0:F
 
     .line 41
     .line 42
@@ -1767,7 +1767,7 @@
 
     .line 43
     .line 44
-    invoke-static/range {v18 .. v18}, Lnl;->M(F)I
+    invoke-static/range {v18 .. v18}, Lgm;->M(F)I
 
     .line 45
     .line 46
@@ -1779,14 +1779,14 @@
 
     .line 49
     .line 50
-    iget v3, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->p0:F
+    iget v3, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->s0:F
 
     .line 51
     .line 52
     div-float/2addr v2, v3
 
     .line 53
-    invoke-static {v2}, Lnl;->M(F)I
+    invoke-static {v2}, Lgm;->M(F)I
 
     .line 54
     .line 55
@@ -1866,11 +1866,11 @@
     .line 87
     .line 88
     .line 89
-    iget v2, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->q0:F
+    iget v2, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->t0:F
 
     .line 90
     .line 91
-    iget v3, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->r0:F
+    iget v3, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->u0:F
 
     .line 92
     .line 93
@@ -1879,7 +1879,7 @@
     .line 94
     .line 95
     .line 96
-    iget v2, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->p0:F
+    iget v2, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->s0:F
 
     .line 97
     .line 98
@@ -1908,7 +1908,7 @@
     .line 107
     .line 108
     .line 109
-    iget v2, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->o0:F
+    iget v2, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->r0:F
 
     .line 110
     .line 111
@@ -1917,7 +1917,7 @@
     .line 112
     .line 113
     .line 114
-    iget-boolean v2, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->J:Z
+    iget-boolean v2, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->M:Z
 
     .line 115
     .line 116
@@ -1979,7 +1979,7 @@
 
     .line 143
     .line 144
-    iget v1, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->L:F
+    iget v1, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->O:F
 
     .line 145
     .line 146
@@ -2007,7 +2007,7 @@
 
     .line 157
     :cond_0
-    iget v1, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->M:F
+    iget v1, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->P:F
 
     .line 158
     .line 159
@@ -2304,7 +2304,7 @@
 
     .line 293
     :goto_1
-    iget-boolean v1, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->K:Z
+    iget-boolean v1, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->N:Z
 
     .line 294
     .line 295
@@ -2328,7 +2328,7 @@
 
     .line 304
     .line 305
-    iget v1, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->u0:I
+    iget v1, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->x0:I
 
     .line 306
     .line 307
@@ -2339,7 +2339,7 @@
 
     .line 309
     .line 310
-    iget v3, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->c0:F
+    iget v3, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->f0:F
 
     .line 311
     .line 312
@@ -2351,12 +2351,12 @@
 
     .line 315
     .line 316
-    iget v1, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->t0:I
+    iget v1, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->w0:I
 
     .line 317
     .line 318
     :cond_2
-    iget v3, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->N:F
+    iget v3, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->Q:F
 
     .line 319
     .line 320
@@ -2364,7 +2364,7 @@
 
     .line 321
     .line 322
-    iget v5, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->c0:F
+    iget v5, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->f0:F
 
     .line 323
     .line 324
@@ -2394,7 +2394,7 @@
     .line 334
     .line 335
     .line 336
-    iget v3, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->c0:F
+    iget v3, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->f0:F
 
     .line 337
     .line 338
@@ -2402,7 +2402,7 @@
 
     .line 339
     .line 340
-    iget v4, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->N:F
+    iget v4, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->Q:F
 
     .line 341
     .line 342
@@ -2417,7 +2417,7 @@
     .line 345
     .line 346
     .line 347
-    iget v3, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->N:F
+    iget v3, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->Q:F
 
     .line 348
     .line 349
@@ -2433,7 +2433,7 @@
     .line 353
     .line 354
     .line 355
-    iget v3, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->N:F
+    iget v3, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->Q:F
 
     .line 356
     .line 357
@@ -2453,7 +2453,7 @@
 
     .line 364
     :cond_3
-    iget v3, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->M:F
+    iget v3, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->P:F
 
     .line 365
     .line 366
@@ -2468,7 +2468,7 @@
     .line 369
     .line 370
     .line 371
-    iget v3, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->c0:F
+    iget v3, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->f0:F
 
     .line 372
     .line 373
@@ -2476,7 +2476,7 @@
 
     .line 374
     .line 375
-    iget v4, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->M:F
+    iget v4, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->P:F
 
     .line 376
     .line 377
@@ -2491,7 +2491,7 @@
     .line 380
     .line 381
     .line 382
-    iget v3, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->M:F
+    iget v3, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->P:F
 
     .line 383
     .line 384
@@ -2507,7 +2507,7 @@
     .line 388
     .line 389
     .line 390
-    iget v3, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->M:F
+    iget v3, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->P:F
 
     .line 391
     .line 392
@@ -3375,7 +3375,7 @@
     int-to-float v5, v5
 
     .line 783
-    iget v8, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->H:F
+    iget v8, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->K:F
 
     .line 784
     .line 785
@@ -3386,7 +3386,7 @@
 
     .line 787
     .line 788
-    sget v8, Lnl;->m:I
+    sget v8, Lgm;->m:I
 
     .line 789
     .line 790
@@ -3405,7 +3405,7 @@
     sub-float/2addr v5, v8
 
     .line 795
-    iget v8, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->I:F
+    iget v8, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->L:F
 
     .line 796
     .line 797
@@ -3430,7 +3430,7 @@
 
     .line 805
     .line 806
-    iget-object v4, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->h0:Landroid/graphics/Bitmap;
+    iget-object v4, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->k0:Landroid/graphics/Bitmap;
 
     .line 807
     .line 808
@@ -3455,7 +3455,7 @@
     .line 817
     .line 818
     :cond_b
-    iget-object v4, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->h0:Landroid/graphics/Bitmap;
+    iget-object v4, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->k0:Landroid/graphics/Bitmap;
 
     .line 819
     .line 820
@@ -3471,7 +3471,7 @@
     .line 824
     .line 825
     .line 826
-    iput-object v8, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->h0:Landroid/graphics/Bitmap;
+    iput-object v8, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->k0:Landroid/graphics/Bitmap;
 
     .line 827
     .line 828
@@ -3501,7 +3501,7 @@
     move-result-object v4
 
     .line 839
-    iput-object v4, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->h0:Landroid/graphics/Bitmap;
+    iput-object v4, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->k0:Landroid/graphics/Bitmap;
 
     .line 840
     .line 841
@@ -3509,7 +3509,7 @@
 
     .line 842
     .line 843
-    iget-object v4, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->h0:Landroid/graphics/Bitmap;
+    iget-object v4, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->k0:Landroid/graphics/Bitmap;
 
     .line 844
     .line 845
@@ -3589,7 +3589,7 @@
     int-to-float v10, v10
 
     .line 877
-    iget-object v14, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->i0:Landroid/graphics/Paint;
+    iget-object v14, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->l0:Landroid/graphics/Paint;
 
     .line 878
     .line 879
@@ -3607,7 +3607,7 @@
 
     .line 886
     .line 887
-    iput v4, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->M:F
+    iput v4, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->P:F
 
     .line 888
     .line 889
@@ -3619,7 +3619,7 @@
     move-result-wide v10
 
     .line 893
-    iput-wide v10, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->O:J
+    iput-wide v10, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->R:J
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_2
 
@@ -3644,7 +3644,7 @@
     :catchall_2
     :cond_e
     :goto_9
-    iget-object v4, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->h0:Landroid/graphics/Bitmap;
+    iget-object v4, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->k0:Landroid/graphics/Bitmap;
 
     .line 901
     .line 902
@@ -3652,7 +3652,7 @@
 
     .line 903
     .line 904
-    iget v4, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->M:F
+    iget v4, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->P:F
 
     .line 905
     .line 906
@@ -3668,7 +3668,7 @@
     .line 910
     .line 911
     .line 912
-    iget v4, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->M:F
+    iget v4, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->P:F
 
     .line 913
     .line 914
@@ -3691,7 +3691,7 @@
     int-to-float v4, v4
 
     .line 923
-    invoke-static {v1, v4, v9, v3}, Lgc1;->y(FFFF)F
+    invoke-static {v1, v4, v9, v3}, Ltc1;->x(FFFF)F
 
     .line 924
     .line 925
@@ -3703,7 +3703,7 @@
 
     .line 928
     .line 929
-    invoke-static {v5, v4, v9, v3}, Lgc1;->y(FFFF)F
+    invoke-static {v5, v4, v9, v3}, Ltc1;->x(FFFF)F
 
     .line 930
     .line 931
@@ -3715,7 +3715,7 @@
 
     .line 934
     .line 935
-    sget v19, Lnl;->m:I
+    sget v19, Lgm;->m:I
 
     .line 936
     .line 937
@@ -3889,7 +3889,7 @@
     .line 1010
     .line 1011
     .line 1012
-    iget-object v2, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->h0:Landroid/graphics/Bitmap;
+    iget-object v2, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->k0:Landroid/graphics/Bitmap;
 
     .line 1013
     .line 1014
@@ -3938,7 +3938,7 @@
 
     .line 1034
     .line 1035
-    iget-object v2, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->k0:Landroid/text/StaticLayout;
+    iget-object v2, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->n0:Landroid/text/StaticLayout;
 
     .line 1036
     .line 1037
@@ -3965,7 +3965,7 @@
     div-float/2addr v2, v9
 
     .line 1048
-    invoke-static/range {v18 .. v18}, Lnl;->M(F)I
+    invoke-static/range {v18 .. v18}, Lgm;->M(F)I
 
     .line 1049
     .line 1050
@@ -3984,7 +3984,7 @@
     .line 1055
     .line 1056
     .line 1057
-    iget-object v2, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->k0:Landroid/text/StaticLayout;
+    iget-object v2, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->n0:Landroid/text/StaticLayout;
 
     .line 1058
     .line 1059
@@ -4000,7 +4000,7 @@
     .line 1065
     :cond_10
     :goto_a
-    iget v1, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->M:F
+    iget v1, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->P:F
 
     .line 1066
     .line 1067
@@ -4024,7 +4024,7 @@
     move-result-wide v3
 
     .line 1077
-    iget-wide v5, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->O:J
+    iget-wide v5, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->R:J
 
     .line 1078
     .line 1079
@@ -4048,11 +4048,11 @@
 
     .line 1088
     :cond_11
-    iput-wide v3, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->O:J
+    iput-wide v3, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->R:J
 
     .line 1089
     .line 1090
-    iget v1, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->M:F
+    iget v1, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->P:F
 
     .line 1091
     .line 1092
@@ -4069,7 +4069,7 @@
     add-float/2addr v3, v1
 
     .line 1097
-    iput v3, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->M:F
+    iput v3, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->P:F
 
     .line 1098
     .line 1099
@@ -4081,7 +4081,7 @@
 
     .line 1102
     .line 1103
-    iput v2, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->M:F
+    iput v2, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->P:F
 
     .line 1104
     .line 1105
@@ -4099,7 +4099,7 @@
     .locals 1
 
     .line 1
-    iget-boolean v0, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->f0:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->i0:Z
 
     .line 2
     .line 3
@@ -4153,11 +4153,11 @@
     .locals 10
 
     .line 1
-    iget v0, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->W:F
+    iget v0, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->c0:F
 
     .line 2
     .line 3
-    iget-object v1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->E:Landroid/graphics/RectF;
+    iget-object v1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->H:Landroid/graphics/RectF;
 
     .line 4
     .line 5
@@ -4229,7 +4229,7 @@
     float-to-int v3, v3
 
     .line 37
-    iget-boolean v4, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->b0:Z
+    iget-boolean v4, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->e0:Z
 
     .line 38
     .line 39
@@ -4240,7 +4240,7 @@
 
     .line 41
     .line 42
-    sget v4, Lnl;->m:I
+    sget v4, Lgm;->m:I
 
     .line 43
     .line 44
@@ -4279,7 +4279,7 @@
 
     .line 56
     .line 57
-    iget-boolean p1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->g0:Z
+    iget-boolean p1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->j0:Z
 
     .line 58
     .line 59
@@ -4309,7 +4309,7 @@
 
     .line 70
     .line 71
-    iput v6, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->s0:I
+    iput v6, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->v0:I
 
     .line 72
     .line 73
@@ -4333,7 +4333,7 @@
 
     .line 81
     .line 82
-    iput v7, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->s0:I
+    iput v7, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->v0:I
 
     .line 83
     .line 84
@@ -4360,7 +4360,7 @@
     const/4 p1, 0x4
 
     .line 94
-    iput p1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->s0:I
+    iput p1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->v0:I
 
     .line 95
     .line 96
@@ -4387,7 +4387,7 @@
     const/4 p1, 0x5
 
     .line 106
-    iput p1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->s0:I
+    iput p1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->v0:I
 
     .line 107
     .line 108
@@ -4414,7 +4414,7 @@
     const/4 p1, 0x7
 
     .line 118
-    iput p1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->s0:I
+    iput p1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->v0:I
 
     .line 119
     .line 120
@@ -4441,7 +4441,7 @@
     const/4 p1, 0x6
 
     .line 130
-    iput p1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->s0:I
+    iput p1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->v0:I
 
     .line 131
     .line 132
@@ -4469,7 +4469,7 @@
 
     .line 142
     .line 143
-    iput p1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->s0:I
+    iput p1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->v0:I
 
     .line 144
     .line 145
@@ -4497,16 +4497,16 @@
 
     .line 155
     .line 156
-    iput p1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->s0:I
+    iput p1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->v0:I
 
     .line 157
     .line 158
     :goto_1
-    iput v2, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->F:I
+    iput v2, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->I:I
 
     .line 159
     .line 160
-    iput v3, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->G:I
+    iput v3, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->J:I
 
     .line 161
     .line 162
@@ -4515,7 +4515,7 @@
     .line 163
     .line 164
     .line 165
-    iput-boolean v8, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->f0:Z
+    iput-boolean v8, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->i0:Z
 
     .line 166
     .line 167
@@ -4524,7 +4524,7 @@
     .line 168
     .line 169
     .line 170
-    iget-object p0, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->e0:Lzy2;
+    iget-object p0, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->h0:Lxy2;
 
     .line 171
     .line 172
@@ -4532,15 +4532,15 @@
 
     .line 173
     .line 174
-    check-cast p0, Luz2;
+    check-cast p0, Lsz2;
 
     .line 175
     .line 176
-    iget-object p1, p0, Luz2;->a:Lorg/telegram/ui/Components/Crop/CropAreaView;
+    iget-object p1, p0, Lsz2;->a:Lorg/telegram/ui/Components/Crop/CropAreaView;
 
     .line 177
     .line 178
-    iget-object v0, p0, Luz2;->f:Landroid/graphics/RectF;
+    iget-object v0, p0, Lsz2;->f:Landroid/graphics/RectF;
 
     .line 179
     .line 180
@@ -4549,11 +4549,11 @@
     .line 181
     .line 182
     .line 183
-    iput v9, p0, Luz2;->n:F
+    iput v9, p0, Lsz2;->n:F
 
     .line 184
     .line 185
-    iget-object p0, p0, Luz2;->N:Ltz2;
+    iget-object p0, p0, Lsz2;->Q:Lrz2;
 
     .line 186
     .line 187
@@ -4561,7 +4561,7 @@
 
     .line 188
     .line 189
-    invoke-interface {p0, v5}, Ltz2;->N(Z)V
+    invoke-interface {p0, v5}, Lrz2;->C0(Z)V
 
     .line 190
     .line 191
@@ -4570,7 +4570,7 @@
 
     .line 193
     :cond_8
-    iput v8, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->s0:I
+    iput v8, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->v0:I
 
     .line 194
     .line 195
@@ -4578,7 +4578,7 @@
 
     .line 196
     :cond_9
-    iput v8, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->s0:I
+    iput v8, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->v0:I
 
     .line 197
     .line 198
@@ -4598,7 +4598,7 @@
 
     .line 204
     .line 205
-    iget p1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->s0:I
+    iget p1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->v0:I
 
     .line 206
     .line 207
@@ -4615,7 +4615,7 @@
     .line 212
     .line 213
     .line 214
-    iget p1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->F:I
+    iget p1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->I:I
 
     .line 215
     .line 216
@@ -4626,7 +4626,7 @@
     int-to-float p1, p1
 
     .line 219
-    iget v6, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->G:I
+    iget v6, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->J:I
 
     .line 220
     .line 221
@@ -4637,11 +4637,11 @@
     int-to-float v6, v6
 
     .line 224
-    iput v2, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->F:I
+    iput v2, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->I:I
 
     .line 225
     .line 226
-    iput v3, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->G:I
+    iput v3, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->J:I
 
     .line 227
     .line 228
@@ -4680,11 +4680,11 @@
 
     .line 243
     :goto_2
-    iget v3, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->s0:I
+    iget v3, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->v0:I
 
     .line 244
     .line 245
-    invoke-static {v3}, Lbi8;->F(I)I
+    invoke-static {v3}, Ltj8;->F(I)I
 
     .line 246
     .line 247
@@ -5225,7 +5225,7 @@
 
     .line 500
     .line 501
-    invoke-static {v3, v0, p1, v2}, Lgc1;->y(FFFF)F
+    invoke-static {v3, v0, p1, v2}, Ltc1;->x(FFFF)F
 
     .line 502
     .line 503
@@ -5330,7 +5330,7 @@
     .line 548
     :cond_13
     :goto_7
-    iget p1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->I:F
+    iget p1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->L:F
 
     .line 549
     .line 550
@@ -5340,7 +5340,7 @@
     add-float/2addr v4, v0
 
     .line 552
-    iget p1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->H:F
+    iget p1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->K:F
 
     .line 553
     .line 554
@@ -5379,7 +5379,7 @@
 
     .line 570
     .line 571
-    invoke-static {v2, v4, p1, v0}, Lxf4;->z(FFFF)F
+    invoke-static {v2, v4, p1, v0}, Lhb4;->A(FFFF)F
 
     .line 572
     .line 573
@@ -5492,7 +5492,7 @@
     move-result p1
 
     .line 622
-    iget v0, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->a0:F
+    iget v0, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->d0:F
 
     .line 623
     .line 624
@@ -5524,7 +5524,7 @@
     move-result p1
 
     .line 637
-    iget v0, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->a0:F
+    iget v0, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->d0:F
 
     .line 638
     .line 639
@@ -5580,7 +5580,7 @@
     move-result p1
 
     .line 664
-    iget v0, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->a0:F
+    iget v0, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->d0:F
 
     .line 665
     .line 666
@@ -5641,7 +5641,7 @@
     move-result p1
 
     .line 692
-    iget v0, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->a0:F
+    iget v0, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->d0:F
 
     .line 693
     .line 694
@@ -5697,7 +5697,7 @@
     .line 716
     .line 717
     .line 718
-    iget-object p0, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->e0:Lzy2;
+    iget-object p0, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->h0:Lxy2;
 
     .line 719
     .line 720
@@ -5705,11 +5705,11 @@
 
     .line 721
     .line 722
-    check-cast p0, Luz2;
+    check-cast p0, Lsz2;
 
     .line 723
     .line 724
-    iget-object p1, p0, Luz2;->a:Lorg/telegram/ui/Components/Crop/CropAreaView;
+    iget-object p1, p0, Lsz2;->a:Lorg/telegram/ui/Components/Crop/CropAreaView;
 
     .line 725
     .line 726
@@ -5718,7 +5718,7 @@
     .line 727
     .line 728
     .line 729
-    iget-object v0, p0, Luz2;->f:Landroid/graphics/RectF;
+    iget-object v0, p0, Lsz2;->f:Landroid/graphics/RectF;
 
     .line 730
     .line 731
@@ -5760,7 +5760,7 @@
     sub-float/2addr v2, v3
 
     .line 749
-    iget-object v3, p0, Luz2;->M:Lsz2;
+    iget-object v3, p0, Lsz2;->P:Lqz2;
 
     .line 750
     .line 751
@@ -5768,13 +5768,13 @@
 
     .line 752
     .line 753
-    invoke-virtual {v3, v1, v2}, Lsz2;->g(FF)V
+    invoke-virtual {v3, v1, v2}, Lqz2;->g(FF)V
 
     .line 754
     .line 755
     .line 756
     :cond_1b
-    invoke-virtual {p0, v5}, Luz2;->r(Z)V
+    invoke-virtual {p0, v5}, Lsz2;->r(Z)V
 
     .line 757
     .line 758
@@ -5788,7 +5788,7 @@
     .line 762
     .line 763
     .line 764
-    invoke-virtual {p0, v8, v5, v5, v5}, Luz2;->d(ZZZZ)V
+    invoke-virtual {p0, v8, v5, v5, v5}, Lsz2;->d(ZZZZ)V
 
     .line 765
     .line 766
@@ -5797,7 +5797,7 @@
 
     .line 768
     :cond_1c
-    iput-boolean v5, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->f0:Z
+    iput-boolean v5, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->i0:Z
 
     .line 769
     .line 770
@@ -5806,7 +5806,7 @@
     .line 771
     .line 772
     .line 773
-    iget p1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->s0:I
+    iget p1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->v0:I
 
     .line 774
     .line 775
@@ -5819,11 +5819,11 @@
 
     .line 778
     :cond_1e
-    iput v8, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->s0:I
+    iput v8, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->v0:I
 
     .line 779
     .line 780
-    iget-object p0, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->e0:Lzy2;
+    iget-object p0, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->h0:Lxy2;
 
     .line 781
     .line 782
@@ -5831,11 +5831,11 @@
 
     .line 783
     .line 784
-    check-cast p0, Luz2;
+    check-cast p0, Lsz2;
 
     .line 785
     .line 786
-    iget-object p1, p0, Luz2;->a:Lorg/telegram/ui/Components/Crop/CropAreaView;
+    iget-object p1, p0, Lsz2;->a:Lorg/telegram/ui/Components/Crop/CropAreaView;
 
     .line 787
     .line 788
@@ -5852,7 +5852,7 @@
     move-result-object p1
 
     .line 795
-    invoke-virtual {p0, p1}, Luz2;->c(Landroid/graphics/RectF;)V
+    invoke-virtual {p0, p1}, Lsz2;->c(Landroid/graphics/RectF;)V
 
     .line 796
     .line 797
@@ -5921,7 +5921,7 @@
     .locals 0
 
     .line 1
-    iput p1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->H:F
+    iput p1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->K:F
 
     .line 2
     .line 3
@@ -5932,7 +5932,7 @@
     .locals 0
 
     .line 1
-    iput p1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->L:F
+    iput p1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->O:F
 
     .line 2
     .line 3
@@ -5943,7 +5943,7 @@
     .locals 0
 
     .line 1
-    iput-boolean p1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->J:Z
+    iput-boolean p1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->M:Z
 
     .line 2
     .line 3
@@ -5954,7 +5954,7 @@
     .locals 0
 
     .line 1
-    iput p1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->N:F
+    iput p1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->Q:F
 
     .line 2
     .line 3
@@ -5965,7 +5965,7 @@
     .locals 0
 
     .line 1
-    iput-boolean p1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->g0:Z
+    iput-boolean p1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->j0:Z
 
     .line 2
     .line 3
@@ -5993,7 +5993,7 @@
     .line 7
     .line 8
     :goto_0
-    invoke-static {p1}, Lnl;->M(F)I
+    invoke-static {p1}, Lgm;->M(F)I
 
     .line 9
     .line 10
@@ -6004,18 +6004,18 @@
     int-to-float p1, p1
 
     .line 13
-    iput p1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->a0:F
+    iput p1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->d0:F
 
     .line 14
     .line 15
     return-void
 .end method
 
-.method public setListener(Lzy2;)V
+.method public setListener(Lxy2;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->e0:Lzy2;
+    iput-object p1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->h0:Lxy2;
 
     .line 2
     .line 3
@@ -6037,7 +6037,7 @@
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->j0:Ljava/lang/String;
+    iput-object p1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->m0:Ljava/lang/String;
 
     .line 2
     .line 3
@@ -6066,7 +6066,7 @@
     .locals 0
 
     .line 1
-    iput p1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->I:F
+    iput p1, p0, Lorg/telegram/ui/Components/Crop/CropAreaView;->L:F
 
     .line 2
     .line 3

@@ -1,395 +1,326 @@
-.class public final Lps8;
-.super Lahb;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final synthetic Lps8;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Landroid/view/View$OnClickListener;
 
 
 # instance fields
-.field public final a0:Lfwa;
+.field public final synthetic a:B
 
-.field public final b0:I
+.field public final synthetic b:Z
 
-.field public final c0:Lhc8;
+.field public final synthetic c:I
+
+.field public final synthetic d:Landroid/widget/FrameLayout;
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;ILuo8;)V
-    .locals 1
+.method public synthetic constructor <init>(Landroid/widget/FrameLayout;ZIB)V
+    .locals 0
 
     .line 1
-    invoke-direct {p0, p1, p3}, Lahb;-><init>(Landroid/content/Context;Lckb;)V
+    iput-byte p4, p0, Lps8;->a:B
 
     .line 2
     .line 3
+    iput-object p1, p0, Lps8;->d:Landroid/widget/FrameLayout;
+
     .line 4
-    new-instance p1, Lfwa;
-
     .line 5
+    iput-boolean p2, p0, Lps8;->b:Z
+
     .line 6
-    const/16 p3, 0xf
-
     .line 7
-    .line 8
-    const/4 v0, 0x1
+    iput p3, p0, Lps8;->c:I
 
+    .line 8
     .line 9
-    invoke-direct {p1, v0, p3}, Lfwa;-><init>(II)V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 10
     .line 11
     .line 12
-    iput-object p1, p0, Lps8;->a0:Lfwa;
-
-    .line 13
-    .line 14
-    new-instance p1, Lhc8;
-
-    .line 15
-    .line 16
-    const/16 p3, 0x13
-
-    .line 17
-    .line 18
-    invoke-direct {p1, p0, p3}, Lhc8;-><init>(Ljava/lang/Object;B)V
-
-    .line 19
-    .line 20
-    .line 21
-    iput-object p1, p0, Lps8;->c0:Lhc8;
-
-    .line 22
-    .line 23
-    if-ne p2, v0, :cond_0
-
-    .line 24
-    .line 25
-    sget p1, Lgkb;->Uk:I
-
-    .line 26
-    .line 27
-    goto :goto_0
-
-    .line 28
-    :cond_0
-    sget p1, Lgkb;->Bk:I
-
-    .line 29
-    .line 30
-    :goto_0
-    iput p1, p0, Lps8;->b0:I
-
-    .line 31
-    .line 32
     return-void
 .end method
 
 
 # virtual methods
-.method public final dispatchDraw(Landroid/graphics/Canvas;)V
-    .locals 5
+.method public final onClick(Landroid/view/View;)V
+    .locals 9
 
     .line 1
-    const/high16 v0, 0x20000
+    iget-byte p1, p0, Lps8;->a:B
 
     .line 2
     .line 3
-    invoke-static {v0}, Ll46;->e(I)Z
+    iget-boolean v0, p0, Lps8;->b:Z
 
     .line 4
     .line 5
-    .line 6
-    move-result v0
+    iget-object v1, p0, Lps8;->d:Landroid/widget/FrameLayout;
 
+    .line 6
     .line 7
-    iget-object v1, p0, Lps8;->c0:Lhc8;
+    packed-switch p1, :pswitch_data_0
 
     .line 8
     .line 9
+    .line 10
+    check-cast v1, Lufa;
+
+    .line 11
+    .line 12
+    iget-object p1, v1, Lufa;->k1:Lorg/telegram/ui/ActionBar/e;
+
+    .line 13
+    .line 14
     if-eqz v0, :cond_0
 
-    .line 10
-    .line 11
-    iget-object v0, p0, Lps8;->a0:Lfwa;
-
-    .line 12
-    .line 13
-    invoke-virtual {v0}, Lfwa;->d()Z
-
-    .line 14
     .line 15
     .line 16
-    const/4 v2, 0x0
+    iget-wide v2, v1, Lufa;->c1:J
 
     .line 17
-    const/4 v3, 0x0
-
     .line 18
-    iget v4, p0, Lps8;->b0:I
+    iget p0, p0, Lps8;->c:I
 
     .line 19
     .line 20
-    invoke-static {v2, v4, v3}, Lgkb;->x0([ZIZ)I
+    invoke-virtual {v1, p0, v2, v3, p1}, Lufa;->b1(IJLorg/telegram/ui/ActionBar/e;)V
 
     .line 21
     .line 22
     .line 23
-    move-result v2
-
-    .line 24
-    invoke-virtual {v0, p1, v2}, Lfwa;->a(Landroid/graphics/Canvas;I)V
-
-    .line 25
-    .line 26
-    .line 27
-    invoke-static {}, Lte2;->c()Lte2;
-
-    .line 28
-    .line 29
-    .line 30
-    move-result-object v0
-
-    .line 31
-    const/16 v2, 0xf
-
-    .line 32
-    .line 33
-    invoke-virtual {v0, v2, v1}, Lte2;->a(ILjava/lang/Runnable;)V
-
-    .line 34
-    .line 35
-    .line 36
     goto :goto_0
 
-    .line 37
-    :cond_0
-    invoke-static {}, Lte2;->c()Lte2;
-
-    .line 38
-    .line 39
-    .line 40
-    move-result-object v0
-
-    .line 41
-    invoke-virtual {v0, v1}, Lte2;->f(Ljava/lang/Runnable;)V
-
-    .line 42
-    .line 43
-    .line 44
-    :goto_0
-    invoke-super {p0, p1}, Lahb;->dispatchDraw(Landroid/graphics/Canvas;)V
-
-    .line 45
-    .line 46
-    .line 47
-    return-void
-.end method
-
-.method public final onDetachedFromWindow()V
-    .locals 1
-
-    .line 1
-    invoke-super {p0}, Lahb;->onDetachedFromWindow()V
-
-    .line 2
-    .line 3
-    .line 4
-    invoke-static {}, Lte2;->c()Lte2;
-
-    .line 5
-    .line 6
-    .line 7
-    move-result-object v0
-
-    .line 8
-    iget-object p0, p0, Lps8;->c0:Lhc8;
-
-    .line 9
-    .line 10
-    invoke-virtual {v0, p0}, Lte2;->f(Ljava/lang/Runnable;)V
-
-    .line 11
-    .line 12
-    .line 13
-    return-void
-.end method
-
-.method public final onLayout(ZIIII)V
-    .locals 2
-
-    .line 1
-    invoke-super/range {p0 .. p5}, Lahb;->onLayout(ZIIII)V
-
-    .line 2
-    .line 3
-    .line 4
-    iget-object p1, p0, Lahb;->e:Lkz8;
-
-    .line 5
-    .line 6
-    invoke-virtual {p1}, Landroid/view/View;->getX()F
-
-    .line 7
-    .line 8
-    .line 9
-    move-result p2
-
-    .line 10
-    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
-
-    .line 11
-    .line 12
-    .line 13
-    move-result p3
-
-    .line 14
-    int-to-float p3, p3
-
-    .line 15
-    const/high16 p4, 0x40000000    # 2.0f
-
-    .line 16
-    .line 17
-    div-float/2addr p3, p4
-
-    .line 18
-    add-float/2addr p3, p2
-
-    .line 19
-    invoke-virtual {p1}, Landroid/view/View;->getPaddingTop()I
-
-    .line 20
-    .line 21
-    .line 22
-    move-result p2
-
-    .line 23
-    int-to-float p2, p2
-
     .line 24
-    invoke-virtual {p1}, Landroid/view/View;->getY()F
+    :cond_0
+    invoke-virtual {p1}, Lorg/telegram/ui/ActionBar/e;->getMessagesController()Lra7;
 
     .line 25
     .line 26
     .line 27
-    move-result p5
+    move-result-object p0
 
     .line 28
-    add-float/2addr p5, p2
+    iget-object p0, p0, Lra7;->d4:Landroid/content/SharedPreferences;
 
     .line 29
-    invoke-virtual {p1}, Landroid/view/View;->getHeight()I
-
     .line 30
+    invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
     .line 31
     .line 32
-    move-result p1
-
     .line 33
-    int-to-float p1, p1
+    move-result-object p0
 
     .line 34
-    div-float/2addr p1, p4
+    const-string v0, "story_keep"
 
     .line 35
-    add-float/2addr p1, p5
-
     .line 36
-    const/high16 p2, 0x40400000    # 3.0f
+    const/4 v1, 0x1
 
     .line 37
-    .line 38
-    invoke-static {p2}, Lnl;->M(F)I
+    invoke-interface {p0, v0, v1}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
 
+    .line 38
     .line 39
     .line 40
+    move-result-object p0
+
     .line 41
-    move-result p2
+    invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
 
     .line 42
-    int-to-float p2, p2
-
     .line 43
-    sub-float/2addr p1, p2
-
     .line 44
-    sget-object p2, Lnl;->P:Landroid/graphics/RectF;
+    invoke-virtual {p1}, Lorg/telegram/ui/ActionBar/e;->getParentActivity()Landroid/app/Activity;
 
     .line 45
     .line 46
-    const/high16 p4, 0x41800000    # 16.0f
-
     .line 47
+    move-result-object p0
+
     .line 48
-    invoke-static {p4}, Lnl;->M(F)I
+    invoke-virtual {p1}, Lorg/telegram/ui/ActionBar/e;->getCurrentAccount()I
 
     .line 49
     .line 50
     .line 51
-    move-result p5
+    move-result p1
 
     .line 52
-    int-to-float p5, p5
+    invoke-static {p0, p1}, Lr8b;->D(Landroid/app/Activity;I)Lr8b;
 
     .line 53
-    sub-float p5, p3, p5
-
     .line 54
     .line 55
-    invoke-static {p4}, Lnl;->M(F)I
+    move-result-object p0
 
     .line 56
+    const/4 p1, 0x0
+
     .line 57
+    invoke-virtual {p0, p1}, Lr8b;->R(Ll8b;)V
+
     .line 58
-    move-result v0
-
     .line 59
-    int-to-float v0, v0
-
     .line 60
-    sub-float v0, p1, v0
+    :goto_0
+    return-void
 
     .line 61
-    .line 62
-    invoke-static {p4}, Lnl;->M(F)I
+    :pswitch_0
+    check-cast v1, Llda;
 
+    .line 62
     .line 63
+    iget-object p1, v1, Lgt8;->e:Lxta;
+
     .line 64
     .line 65
-    move-result v1
+    invoke-virtual {p1}, Lxta;->h()Z
 
     .line 66
-    int-to-float v1, v1
-
     .line 67
-    add-float/2addr p3, v1
-
     .line 68
-    invoke-static {p4}, Lnl;->M(F)I
+    move-result p1
 
     .line 69
+    if-eqz p1, :cond_1
+
     .line 70
     .line 71
-    move-result p4
+    iget-object p1, v1, Lgt8;->h:Loo0;
 
     .line 72
-    int-to-float p4, p4
-
     .line 73
-    add-float/2addr p1, p4
+    invoke-virtual {p1}, Lh4f;->getCurrentPosition()I
 
     .line 74
-    invoke-virtual {p2, p5, v0, p3, p1}, Landroid/graphics/RectF;->set(FFFF)V
-
     .line 75
     .line 76
+    move-result p1
+
     .line 77
-    iget-object p0, p0, Lps8;->a0:Lfwa;
+    if-eqz p1, :cond_1
 
     .line 78
     .line 79
-    invoke-virtual {p0, p2}, Lfwa;->g(Landroid/graphics/RectF;)V
+    invoke-virtual {v1}, Lgt8;->a()V
 
     .line 80
     .line 81
     .line 82
+    goto :goto_1
+
+    .line 83
+    :cond_1
+    iget v4, p0, Lps8;->c:I
+
+    .line 84
+    .line 85
+    if-eqz v0, :cond_2
+
+    .line 86
+    .line 87
+    new-instance v2, Ldx4;
+
+    .line 88
+    .line 89
+    invoke-virtual {v1}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    .line 90
+    .line 91
+    .line 92
+    move-result-object v3
+
+    .line 93
+    iget-wide v5, v1, Lgt8;->c:J
+
+    .line 94
+    .line 95
+    const/4 v7, 0x0
+
+    .line 96
+    const/4 v8, 0x0
+
+    .line 97
+    invoke-direct/range {v2 .. v8}, Ldx4;-><init>(Landroid/content/Context;IJLjava/util/ArrayList;Ltwe;)V
+
+    .line 98
+    .line 99
+    .line 100
+    invoke-static {v4}, Lqh0;->a(I)Lqh0;
+
+    .line 101
+    .line 102
+    .line 103
+    move-result-object p0
+
+    .line 104
+    iget-wide v0, v1, Lgt8;->c:J
+
+    .line 105
+    .line 106
+    invoke-virtual {p0, v0, v1}, Lqh0;->c(J)Z
+
+    .line 107
+    .line 108
+    .line 109
+    move-result p0
+
+    .line 110
+    invoke-virtual {v2, p0}, Ldx4;->W0(Z)V
+
+    .line 111
+    .line 112
+    .line 113
+    invoke-virtual {v2}, Ldx4;->show()V
+
+    .line 114
+    .line 115
+    .line 116
+    goto :goto_1
+
+    .line 117
+    :cond_2
+    invoke-static {v4}, Lqh0;->a(I)Lqh0;
+
+    .line 118
+    .line 119
+    .line 120
+    move-result-object p0
+
+    .line 121
+    invoke-virtual {p0}, Lqh0;->b()Llkf;
+
+    .line 122
+    .line 123
+    .line 124
+    move-result-object p0
+
+    .line 125
+    const/4 p1, 0x0
+
+    .line 126
+    invoke-static {p1, p0}, Lhw4;->c1(ZLlkf;)Lhw4;
+
+    .line 127
+    .line 128
+    .line 129
+    :goto_1
     return-void
+
+    .line 130
+    nop
+
+    .line 131
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

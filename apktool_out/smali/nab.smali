@@ -1,10 +1,10 @@
 .class public final Lnab;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Ljavax/net/ssl/SSLSocketFactory;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final a:Z
+.field public final a:Ljavax/net/ssl/SSLSocketFactory;
 
 .field public final b:Z
 
@@ -12,317 +12,391 @@
 
 
 # direct methods
-.method public synthetic constructor <init>(Lj10;)V
-    .locals 1
+.method public constructor <init>()V
+    .locals 8
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0}, Ljavax/net/ssl/SSLSocketFactory;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    iget-boolean v0, p1, Lj10;->a:Z
+    invoke-static {}, Ljavax/net/ssl/HttpsURLConnection;->getDefaultSSLSocketFactory()Ljavax/net/ssl/SSLSocketFactory;
 
     .line 5
     .line 6
-    iput-boolean v0, p0, Lnab;->a:Z
-
     .line 7
+    move-result-object v0
+
     .line 8
-    iget-boolean v0, p1, Lj10;->b:Z
+    iput-object v0, p0, Lnab;->a:Ljavax/net/ssl/SSLSocketFactory;
 
     .line 9
     .line 10
-    iput-boolean v0, p0, Lnab;->b:Z
+    const/4 v0, 0x0
 
     .line 11
-    .line 12
-    iget-boolean p1, p1, Lj10;->c:Z
+    :try_start_0
+    invoke-static {}, Ljavax/net/ssl/SSLContext;->getDefault()Ljavax/net/ssl/SSLContext;
 
+    .line 12
     .line 13
     .line 14
-    iput-boolean p1, p0, Lnab;->c:Z
+    move-result-object v1
 
     .line 15
+    invoke-virtual {v1}, Ljavax/net/ssl/SSLContext;->getSupportedSSLParameters()Ljavax/net/ssl/SSLParameters;
+
     .line 16
+    .line 17
+    .line 18
+    move-result-object v1
+
+    .line 19
+    invoke-virtual {v1}, Ljavax/net/ssl/SSLParameters;->getProtocols()[Ljava/lang/String;
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-object v1
+    :try_end_0
+    .catch Ljava/security/NoSuchAlgorithmException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 23
+    goto :goto_0
+
+    .line 24
+    :catch_0
+    new-array v1, v0, [Ljava/lang/String;
+
+    .line 25
+    .line 26
+    :goto_0
+    array-length v2, v1
+
+    .line 27
+    move v3, v0
+
+    .line 28
+    move v4, v3
+
+    .line 29
+    :goto_1
+    if-ge v0, v2, :cond_2
+
+    .line 30
+    .line 31
+    aget-object v5, v1, v0
+
+    .line 32
+    .line 33
+    const-string v6, "TLSv1.1"
+
+    .line 34
+    .line 35
+    invoke-virtual {v5, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    .line 36
+    .line 37
+    .line 38
+    move-result v6
+
+    .line 39
+    const/4 v7, 0x1
+
+    .line 40
+    if-eqz v6, :cond_0
+
+    .line 41
+    .line 42
+    move v3, v7
+
+    .line 43
+    goto :goto_2
+
+    .line 44
+    :cond_0
+    const-string v6, "TLSv1.2"
+
+    .line 45
+    .line 46
+    invoke-virtual {v5, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    .line 47
+    .line 48
+    .line 49
+    move-result v5
+
+    .line 50
+    if-eqz v5, :cond_1
+
+    .line 51
+    .line 52
+    move v4, v7
+
+    .line 53
+    :cond_1
+    :goto_2
+    add-int/lit8 v0, v0, 0x1
+
+    .line 54
+    .line 55
+    goto :goto_1
+
+    .line 56
+    :cond_2
+    iput-boolean v3, p0, Lnab;->b:Z
+
+    .line 57
+    .line 58
+    iput-boolean v4, p0, Lnab;->c:Z
+
+    .line 59
+    .line 60
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()Lucf;
-    .locals 3
-
-    .line 1
-    new-instance v0, Lkj2;
-
-    .line 2
-    .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    sget-object v1, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
-
-    .line 7
-    .line 8
-    iput-object v1, v0, Lkj2;->a:Ljava/lang/Object;
-
-    .line 9
-    .line 10
-    iget-boolean v2, p0, Lnab;->a:Z
-
-    .line 11
-    .line 12
-    invoke-static {v2}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-
-    .line 13
-    .line 14
-    .line 15
-    move-result-object v2
-
-    .line 16
-    iput-object v2, v0, Lkj2;->b:Ljava/lang/Object;
-
-    .line 17
-    .line 18
-    iget-boolean v2, p0, Lnab;->b:Z
-
-    .line 19
-    .line 20
-    invoke-static {v2}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-
-    .line 21
-    .line 22
-    .line 23
-    move-result-object v2
-
-    .line 24
-    iput-object v2, v0, Lkj2;->c:Ljava/lang/Object;
-
-    .line 25
-    .line 26
-    iput-object v1, v0, Lkj2;->d:Ljava/lang/Object;
-
-    .line 27
-    .line 28
-    iget-boolean p0, p0, Lnab;->c:Z
-
-    .line 29
-    .line 30
-    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-
-    .line 31
-    .line 32
-    .line 33
-    move-result-object p0
-
-    .line 34
-    iput-object p0, v0, Lkj2;->e:Ljava/lang/Object;
-
-    .line 35
-    .line 36
-    new-instance p0, Lucf;
-
-    .line 37
-    .line 38
-    invoke-direct {p0, v0}, Lucf;-><init>(Lkj2;)V
-
-    .line 39
-    .line 40
-    .line 41
-    return-object p0
-.end method
-
-.method public final equals(Ljava/lang/Object;)Z
+.method public final a(Ljava/net/Socket;)Ljava/net/Socket;
     .locals 2
 
     .line 1
-    if-eq p1, p0, :cond_0
+    instance-of v0, p1, Ljavax/net/ssl/SSLSocket;
 
     .line 2
     .line 3
-    instance-of v0, p1, Lnab;
+    if-nez v0, :cond_0
 
     .line 4
     .line 5
-    if-eqz v0, :cond_1
+    return-object p1
 
     .line 6
+    :cond_0
+    check-cast p1, Ljavax/net/ssl/SSLSocket;
+
     .line 7
-    check-cast p1, Lnab;
-
     .line 8
+    new-instance v0, Ljava/util/HashSet;
+
     .line 9
-    iget-boolean v0, p0, Lnab;->a:Z
-
     .line 10
-    .line 11
-    iget-boolean v1, p1, Lnab;->a:Z
+    invoke-virtual {p1}, Ljavax/net/ssl/SSLSocket;->getEnabledProtocols()[Ljava/lang/String;
 
+    .line 11
     .line 12
     .line 13
-    if-ne v0, v1, :cond_1
-
-    .line 14
-    .line 15
-    iget-boolean v0, p0, Lnab;->b:Z
-
-    .line 16
-    .line 17
-    iget-boolean v1, p1, Lnab;->b:Z
-
-    .line 18
-    .line 19
-    if-ne v0, v1, :cond_1
-
-    .line 20
-    .line 21
-    iget-boolean p0, p0, Lnab;->c:Z
-
-    .line 22
-    .line 23
-    iget-boolean p1, p1, Lnab;->c:Z
-
-    .line 24
-    .line 25
-    if-ne p0, p1, :cond_1
-
-    .line 26
-    .line 27
-    const/4 p0, 0x0
-
-    .line 28
-    invoke-static {p0, p0}, Laqe;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    .line 29
-    .line 30
-    .line 31
-    move-result p0
-
-    .line 32
-    if-eqz p0, :cond_1
-
-    .line 33
-    .line 34
-    :cond_0
-    const/4 p0, 0x1
-
-    .line 35
-    return p0
-
-    .line 36
-    :cond_1
-    const/4 p0, 0x0
-
-    .line 37
-    return p0
-.end method
-
-.method public final hashCode()I
-    .locals 5
-
-    .line 1
-    iget-boolean v0, p0, Lnab;->a:Z
-
-    .line 2
-    .line 3
-    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
-
-    .line 7
-    iget-boolean v1, p0, Lnab;->b:Z
-
-    .line 8
-    .line 9
-    invoke-static {v1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-
-    .line 10
-    .line 11
-    .line 12
     move-result-object v1
 
-    .line 13
-    iget-boolean p0, p0, Lnab;->c:Z
-
     .line 14
-    .line 15
-    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+    invoke-static {v1}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
 
+    .line 15
     .line 16
     .line 17
+    move-result-object v1
+
     .line 18
-    move-result-object p0
+    invoke-direct {v0, v1}, Ljava/util/HashSet;-><init>(Ljava/util/Collection;)V
 
     .line 19
-    const/4 v2, 0x6
-
     .line 20
-    new-array v2, v2, [Ljava/lang/Object;
-
     .line 21
+    iget-boolean v1, p0, Lnab;->b:Z
+
     .line 22
-    sget-object v3, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
-
     .line 23
-    .line 24
-    const/4 v4, 0x0
+    if-eqz v1, :cond_1
 
+    .line 24
     .line 25
-    aput-object v3, v2, v4
+    const-string v1, "TLSv1.1"
 
     .line 26
     .line 27
-    const/4 v4, 0x1
+    invoke-virtual {v0, v1}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
 
     .line 28
-    aput-object v0, v2, v4
-
     .line 29
     .line 30
-    const/4 v0, 0x2
+    :cond_1
+    iget-boolean p0, p0, Lnab;->c:Z
 
     .line 31
-    aput-object v1, v2, v0
-
     .line 32
-    .line 33
-    const/4 v0, 0x3
+    if-eqz p0, :cond_2
 
+    .line 33
     .line 34
-    aput-object v3, v2, v0
+    const-string p0, "TLSv1.2"
 
     .line 35
     .line 36
-    const/4 v0, 0x4
+    invoke-virtual {v0, p0}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
 
     .line 37
-    aput-object p0, v2, v0
-
     .line 38
     .line 39
+    :cond_2
     const/4 p0, 0x0
 
     .line 40
-    const/4 v0, 0x5
+    new-array p0, p0, [Ljava/lang/String;
 
     .line 41
-    aput-object p0, v2, v0
-
     .line 42
-    .line 43
-    invoke-static {v2}, Ljava/util/Arrays;->hashCode([Ljava/lang/Object;)I
+    invoke-virtual {v0, p0}, Ljava/util/HashSet;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
 
+    .line 43
     .line 44
     .line 45
+    move-result-object p0
+
     .line 46
-    move-result p0
+    check-cast p0, [Ljava/lang/String;
 
     .line 47
-    return p0
+    .line 48
+    invoke-virtual {p1, p0}, Ljavax/net/ssl/SSLSocket;->setEnabledProtocols([Ljava/lang/String;)V
+
+    .line 49
+    .line 50
+    .line 51
+    return-object p1
+.end method
+
+.method public final createSocket(Ljava/lang/String;I)Ljava/net/Socket;
+    .locals 1
+
+    .line 12
+    iget-object v0, p0, Lnab;->a:Ljavax/net/ssl/SSLSocketFactory;
+
+    invoke-virtual {v0, p1, p2}, Ljavax/net/SocketFactory;->createSocket(Ljava/lang/String;I)Ljava/net/Socket;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, Lnab;->a(Ljava/net/Socket;)Ljava/net/Socket;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final createSocket(Ljava/lang/String;ILjava/net/InetAddress;I)Ljava/net/Socket;
+    .locals 1
+
+    .line 13
+    iget-object v0, p0, Lnab;->a:Ljavax/net/ssl/SSLSocketFactory;
+
+    invoke-virtual {v0, p1, p2, p3, p4}, Ljavax/net/SocketFactory;->createSocket(Ljava/lang/String;ILjava/net/InetAddress;I)Ljava/net/Socket;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, Lnab;->a(Ljava/net/Socket;)Ljava/net/Socket;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final createSocket(Ljava/net/InetAddress;I)Ljava/net/Socket;
+    .locals 1
+
+    .line 14
+    iget-object v0, p0, Lnab;->a:Ljavax/net/ssl/SSLSocketFactory;
+
+    invoke-virtual {v0, p1, p2}, Ljavax/net/SocketFactory;->createSocket(Ljava/net/InetAddress;I)Ljava/net/Socket;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, Lnab;->a(Ljava/net/Socket;)Ljava/net/Socket;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final createSocket(Ljava/net/InetAddress;ILjava/net/InetAddress;I)Ljava/net/Socket;
+    .locals 1
+
+    .line 15
+    iget-object v0, p0, Lnab;->a:Ljavax/net/ssl/SSLSocketFactory;
+
+    .line 16
+    invoke-virtual {v0, p1, p2, p3, p4}, Ljavax/net/SocketFactory;->createSocket(Ljava/net/InetAddress;ILjava/net/InetAddress;I)Ljava/net/Socket;
+
+    move-result-object p1
+
+    .line 17
+    invoke-virtual {p0, p1}, Lnab;->a(Ljava/net/Socket;)Ljava/net/Socket;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final createSocket(Ljava/net/Socket;Ljava/lang/String;IZ)Ljava/net/Socket;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lnab;->a:Ljavax/net/ssl/SSLSocketFactory;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0, p1, p2, p3, p4}, Ljavax/net/ssl/SSLSocketFactory;->createSocket(Ljava/net/Socket;Ljava/lang/String;IZ)Ljava/net/Socket;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p1
+
+    .line 7
+    invoke-virtual {p0, p1}, Lnab;->a(Ljava/net/Socket;)Ljava/net/Socket;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object p0
+
+    .line 11
+    return-object p0
+.end method
+
+.method public final getDefaultCipherSuites()[Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lnab;->a:Ljavax/net/ssl/SSLSocketFactory;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Ljavax/net/ssl/SSLSocketFactory;->getDefaultCipherSuites()[Ljava/lang/String;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    return-object p0
+.end method
+
+.method public final getSupportedCipherSuites()[Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lnab;->a:Ljavax/net/ssl/SSLSocketFactory;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Ljavax/net/ssl/SSLSocketFactory;->getSupportedCipherSuites()[Ljava/lang/String;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    return-object p0
 .end method

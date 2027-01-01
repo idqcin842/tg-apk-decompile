@@ -1,349 +1,482 @@
-.class public final Lkg9;
-.super Lf4c;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final synthetic Lkg9;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Landroid/view/View$OnClickListener;
 
 
-# static fields
-.field public static final synthetic b:I
+# instance fields
+.field public final synthetic a:B
+
+.field public final synthetic b:Lvk9;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public synthetic constructor <init>(Lvk9;B)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lkg9;
+    iput-byte p2, p0, Lkg9;->a:B
 
     .line 2
     .line 3
-    invoke-direct {v0}, Lf4c;-><init>()V
+    iput-object p1, p0, Lkg9;->b:Lvk9;
 
     .line 4
     .line 5
-    .line 6
-    invoke-static {v0}, Lf4c;->h(Lf4c;)V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 6
     .line 7
     .line 8
-    .line 9
     return-void
 .end method
 
 
 # virtual methods
-.method public final b(Landroid/view/View;Lg4c;ZLp5c;Lu5c;)V
-    .locals 0
+.method public final onClick(Landroid/view/View;)V
+    .locals 7
 
     .line 1
-    check-cast p1, Llg9;
+    iget-byte v0, p0, Lkg9;->a:B
 
     .line 2
     .line 3
-    iget-object p0, p2, Lg4c;->H:Ljava/lang/Object;
+    iget-object p0, p0, Lkg9;->b:Lvk9;
 
     .line 4
     .line 5
-    check-cast p0, Lsh0;
+    packed-switch v0, :pswitch_data_0
 
     .line 6
     .line 7
-    iget-object p2, p2, Lg4c;->I:Ljava/lang/Object;
-
     .line 8
+    iget-object p0, p0, Lvk9;->b:Ljava/lang/Object;
+
     .line 9
-    check-cast p2, Lhf9;
-
     .line 10
+    check-cast p0, Lz42;
+
     .line 11
-    iget-object p3, p1, Llg9;->E:Ljava/util/ArrayList;
-
     .line 12
-    .line 13
-    iput-object p0, p1, Lbc9;->a:Lsh0;
+    iget-object p1, p0, Lz42;->N:Ljg9;
 
+    .line 13
     .line 14
+    const/4 v0, 0x0
+
     .line 15
-    iput-object p2, p1, Llg9;->O:Lhf9;
+    iput-object v0, p1, Ljg9;->m4:Lsi0;
 
     .line 16
     .line 17
-    invoke-virtual {p1, p0}, Lbc9;->c(Lsh0;)V
+    const/16 p1, 0x5a
 
     .line 18
     .line 19
+    const/4 v0, 0x0
+
     .line 20
-    if-eqz p0, :cond_1
+    invoke-virtual {p0, p1, v0}, Lz42;->k0(II)V
 
     .line 21
     .line 22
-    iget-object p2, p1, Lbc9;->a:Lsh0;
-
     .line 23
+    return-void
+
     .line 24
-    if-eqz p2, :cond_0
+    :pswitch_0
+    iget-object p0, p0, Lvk9;->b:Ljava/lang/Object;
 
     .line 25
     .line 26
-    iget-object p2, p2, Lsh0;->b:Lorg/telegram/tgnet/tl/TL_iv$PageBlock;
+    check-cast p0, Lz42;
 
     .line 27
     .line 28
-    instance-of p4, p2, Lorg/telegram/tgnet/tl/TL_iv$pageBlockCollage;
+    invoke-virtual {p0}, Lz42;->r0()V
 
     .line 29
     .line 30
-    if-nez p4, :cond_1
-
     .line 31
+    return-void
+
     .line 32
-    instance-of p2, p2, Lorg/telegram/tgnet/tl/TL_iv$pageBlockSlideshow;
+    :pswitch_1
+    new-instance p1, Luc9;
 
     .line 33
     .line 34
-    if-nez p2, :cond_1
+    iget-object v0, p0, Lvk9;->b:Ljava/lang/Object;
 
     .line 35
     .line 36
-    :cond_0
-    iget-object p2, p0, Lsh0;->g:Lqw6;
+    check-cast v0, Lz42;
 
     .line 37
     .line 38
-    if-nez p2, :cond_1
+    invoke-virtual {v0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     .line 39
     .line 40
-    new-instance p2, Lqw6;
-
     .line 41
+    move-result-object v1
+
     .line 42
-    invoke-direct {p2}, Lqw6;-><init>()V
+    iget v2, v0, Lz42;->M:I
 
     .line 43
     .line 44
+    iget-object v0, v0, Lby1;->c:Ls7e;
+
     .line 45
-    iput-object p2, p0, Lsh0;->g:Lqw6;
-
     .line 46
-    .line 47
-    :cond_1
-    invoke-virtual {p1}, Llg9;->p()V
+    new-instance v3, Lfc2;
 
+    .line 47
     .line 48
+    const/16 v4, 0x15
+
     .line 49
     .line 50
-    iget-object p0, p1, Llg9;->w:Lkc9;
+    invoke-direct {v3, p0, v4}, Lfc2;-><init>(Ljava/lang/Object;B)V
 
     .line 51
     .line 52
-    invoke-virtual {p0}, Lkc9;->b()V
-
     .line 53
+    invoke-direct {p1, v2, v0, v3, v1}, Luc9;-><init>(ILs7e;Ltwe;Landroid/content/Context;)V
+
     .line 54
     .line 55
-    iget p0, p1, Llg9;->a0:I
-
     .line 56
-    .line 57
-    invoke-virtual {p3}, Ljava/util/ArrayList;->size()I
+    invoke-virtual {p1}, Luc9;->show()V
 
+    .line 57
     .line 58
     .line 59
+    return-void
+
     .line 60
-    move-result p2
+    :pswitch_2
+    iget-object p0, p0, Lvk9;->b:Ljava/lang/Object;
 
     .line 61
-    const/4 p4, 0x1
-
     .line 62
-    const/4 p5, 0x0
+    check-cast p0, Lz42;
 
     .line 63
-    if-lt p0, p2, :cond_2
-
     .line 64
-    .line 65
-    invoke-virtual {p3}, Ljava/util/ArrayList;->size()I
+    iget-object p0, p0, Lz42;->N:Ljg9;
 
+    .line 65
     .line 66
+    iget-object p0, p0, Ljg9;->U3:Lxe9;
+
     .line 67
     .line 68
-    move-result p0
+    if-eqz p0, :cond_0
 
     .line 69
-    sub-int/2addr p0, p4
-
     .line 70
-    invoke-static {p5, p0}, Ljava/lang/Math;->max(II)I
+    invoke-virtual {p0}, Lxe9;->i()V
 
     .line 71
     .line 72
     .line 73
-    move-result p0
+    :cond_0
+    return-void
 
     .line 74
-    iput p0, p1, Llg9;->a0:I
+    :pswitch_3
+    iget-object p0, p0, Lvk9;->b:Ljava/lang/Object;
 
     .line 75
     .line 76
-    :cond_2
-    const/4 p0, 0x0
+    check-cast p0, Lz42;
 
     .line 77
-    iput p0, p1, Llg9;->b0:F
-
     .line 78
+    iget-object p0, p0, Lz42;->N:Ljg9;
+
     .line 79
-    iget-object p2, p1, Llg9;->V:Lsm;
-
     .line 80
-    .line 81
-    invoke-virtual {p1}, Llg9;->n()Z
+    iget-object p0, p0, Ljg9;->U3:Lxe9;
 
+    .line 81
     .line 82
+    if-eqz p0, :cond_1
+
     .line 83
     .line 84
-    move-result p3
+    invoke-virtual {p0}, Lxe9;->k()V
 
     .line 85
-    if-eqz p3, :cond_3
-
     .line 86
     .line 87
-    const/high16 p0, 0x3f800000    # 1.0f
+    :cond_1
+    return-void
 
     .line 88
+    :pswitch_4
+    iget-object p0, p0, Lvk9;->b:Ljava/lang/Object;
+
     .line 89
-    :cond_3
-    invoke-virtual {p2, p4, p0}, Lsm;->e(ZF)F
-
     .line 90
-    .line 91
-    .line 92
-    invoke-virtual {p1, p5}, Llg9;->q(Z)V
+    move-object v0, p0
 
+    .line 91
+    check-cast v0, Lz42;
+
+    .line 92
     .line 93
+    const-wide/16 v4, 0x0
+
     .line 94
     .line 95
-    invoke-virtual {p1}, Landroid/view/View;->requestLayout()V
+    const/4 v6, 0x0
 
     .line 96
+    const/4 v1, 0x1
+
     .line 97
+    const/4 v2, 0x0
+
     .line 98
-    invoke-virtual {p1}, Landroid/view/View;->invalidate()V
+    const/4 v3, 0x0
 
     .line 99
+    invoke-virtual/range {v0 .. v6}, Lz42;->W(ZIIJZ)Z
+
     .line 100
     .line 101
+    .line 102
     return-void
-.end method
 
-.method public final c(Lg4c;Lg4c;)Z
-    .locals 0
+    .line 103
+    :pswitch_5
+    iget-object p0, p0, Lvk9;->b:Ljava/lang/Object;
 
-    .line 1
-    iget p0, p1, Lg4c;->d:I
+    .line 104
+    .line 105
+    check-cast p0, Lz42;
 
-    .line 2
-    .line 3
-    iget p1, p2, Lg4c;->d:I
+    .line 106
+    .line 107
+    iget-object p1, p0, Lz42;->N:Ljg9;
 
-    .line 4
-    .line 5
-    if-ne p0, p1, :cond_0
+    .line 108
+    .line 109
+    invoke-virtual {p1}, Ljg9;->l2()Lag9;
 
-    .line 6
-    .line 7
-    const/4 p0, 0x1
+    .line 110
+    .line 111
+    .line 112
+    move-result-object p1
 
-    .line 8
-    return p0
+    .line 113
+    if-eqz p1, :cond_2
 
-    .line 9
-    :cond_0
-    const/4 p0, 0x0
+    .line 114
+    .line 115
+    invoke-virtual {p1}, Lag9;->a()Lqac;
 
-    .line 10
-    return p0
-.end method
+    .line 116
+    .line 117
+    .line 118
+    move-result-object v0
 
-.method public final d(Landroid/content/Context;Lh49;ILckb;)Landroid/view/View;
-    .locals 0
+    .line 119
+    iget-object v1, v0, Lqac;->blocks:Ljava/util/ArrayList;
 
-    .line 1
-    new-instance p0, Llg9;
+    .line 120
+    .line 121
+    invoke-virtual {v1}, Ljava/util/ArrayList;->isEmpty()Z
 
-    .line 2
-    .line 3
-    invoke-direct {p0, p1, p4}, Llg9;-><init>(Landroid/content/Context;Lckb;)V
+    .line 122
+    .line 123
+    .line 124
+    move-result v1
 
-    .line 4
-    .line 5
-    .line 6
-    new-instance p1, Lvd9;
+    .line 125
+    if-nez v1, :cond_2
 
-    .line 7
-    .line 8
-    sget p2, Lgkb;->d6:I
+    .line 126
+    .line 127
+    new-instance v1, La1;
 
-    .line 9
-    .line 10
-    invoke-static {p2, p4}, Lgkb;->w0(ILckb;)I
+    .line 128
+    .line 129
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
-    .line 11
-    .line 12
-    .line 13
-    move-result p2
+    .line 130
+    .line 131
+    .line 132
+    move-result-object v2
 
-    .line 14
-    invoke-direct {p1, p2}, Lvd9;-><init>(I)V
+    .line 133
+    iget-object p0, p0, Lby1;->c:Ls7e;
 
-    .line 15
-    .line 16
-    .line 17
-    invoke-virtual {p0, p1}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
+    .line 134
+    .line 135
+    invoke-direct {v1, v2, p0}, La1;-><init>(Landroid/content/Context;Ls7e;)V
 
-    .line 18
-    .line 19
-    .line 20
-    return-object p0
-.end method
+    .line 136
+    .line 137
+    .line 138
+    invoke-virtual {v1, v0}, La1;->k1(Lqac;)V
 
-.method public final e(Lg4c;Lg4c;)Z
-    .locals 0
+    .line 139
+    .line 140
+    .line 141
+    new-instance p0, Lfc2;
 
-    .line 1
-    iget p0, p1, Lg4c;->d:I
+    .line 142
+    .line 143
+    const/16 v0, 0x14
 
-    .line 2
-    .line 3
-    iget p1, p2, Lg4c;->d:I
+    .line 144
+    .line 145
+    invoke-direct {p0, p1, v0}, Lfc2;-><init>(Ljava/lang/Object;B)V
 
-    .line 4
-    .line 5
-    if-ne p0, p1, :cond_0
+    .line 146
+    .line 147
+    .line 148
+    iput-object p0, v1, La1;->e2:Ltwe;
 
-    .line 6
-    .line 7
-    const/4 p0, 0x1
+    .line 149
+    .line 150
+    invoke-virtual {v1}, La1;->show()V
 
-    .line 8
-    return p0
+    .line 151
+    .line 152
+    .line 153
+    :cond_2
+    return-void
 
-    .line 9
-    :cond_0
-    const/4 p0, 0x0
+    .line 154
+    :pswitch_6
+    iget-object p0, p0, Lvk9;->b:Ljava/lang/Object;
 
-    .line 10
-    return p0
-.end method
+    .line 155
+    .line 156
+    check-cast p0, Lz42;
 
-.method public final f()Z
-    .locals 0
+    .line 157
+    .line 158
+    iget-object p0, p0, Lz42;->N:Ljg9;
 
-    .line 1
-    const/4 p0, 0x0
+    .line 159
+    .line 160
+    invoke-virtual {p0}, Ljg9;->k4()V
 
-    .line 2
-    return p0
+    .line 161
+    .line 162
+    .line 163
+    return-void
+
+    .line 164
+    :pswitch_7
+    iget-object p0, p0, Lvk9;->b:Ljava/lang/Object;
+
+    .line 165
+    .line 166
+    check-cast p0, Lz42;
+
+    .line 167
+    .line 168
+    iget-object p0, p0, Lz42;->N:Ljg9;
+
+    .line 169
+    .line 170
+    invoke-virtual {p0}, Ljg9;->g4()V
+
+    .line 171
+    .line 172
+    .line 173
+    return-void
+
+    .line 174
+    :pswitch_8
+    iget-object p0, p0, Lvk9;->b:Ljava/lang/Object;
+
+    .line 175
+    .line 176
+    check-cast p0, Lz42;
+
+    .line 177
+    .line 178
+    iget-object p0, p0, Lz42;->N:Ljg9;
+
+    .line 179
+    .line 180
+    invoke-virtual {p0}, Ljg9;->j4()V
+
+    .line 181
+    .line 182
+    .line 183
+    return-void
+
+    .line 184
+    :pswitch_9
+    iget-object p0, p0, Lvk9;->b:Ljava/lang/Object;
+
+    .line 185
+    .line 186
+    check-cast p0, Lz42;
+
+    .line 187
+    .line 188
+    iget-object p0, p0, Lz42;->N:Ljg9;
+
+    .line 189
+    .line 190
+    invoke-virtual {p0, p1}, Ljg9;->i4(Landroid/view/View;)V
+
+    .line 191
+    .line 192
+    .line 193
+    return-void
+
+    .line 194
+    :pswitch_a
+    iget-object p0, p0, Lvk9;->b:Ljava/lang/Object;
+
+    .line 195
+    .line 196
+    check-cast p0, Lz42;
+
+    .line 197
+    .line 198
+    iget-object p1, p0, Lz42;->N:Ljg9;
+
+    .line 199
+    .line 200
+    invoke-virtual {p1}, Ljg9;->c5()V
+
+    .line 201
+    .line 202
+    .line 203
+    invoke-virtual {p0}, Lz42;->u0()V
+
+    .line 204
+    .line 205
+    .line 206
+    return-void
+
+    .line 207
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_a
+        :pswitch_9
+        :pswitch_8
+        :pswitch_7
+        :pswitch_6
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

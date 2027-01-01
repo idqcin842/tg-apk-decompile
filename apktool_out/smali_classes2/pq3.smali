@@ -1,14 +1,21 @@
-.class public final Lpq3;
+.class public final synthetic Lpq3;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Ltwe;
 
 
 # instance fields
-.field public final synthetic a:Lqq3;
+.field public final synthetic a:Luq3;
+
+.field public final synthetic b:I
+
+.field public final synthetic c:I
 
 
 # direct methods
-.method public constructor <init>(Lqq3;)V
+.method public synthetic constructor <init>(Luq3;II)V
     .locals 0
 
     .line 1
@@ -17,55 +24,71 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lpq3;->a:Lqq3;
+    iput-object p1, p0, Lpq3;->a:Luq3;
 
     .line 5
     .line 6
+    iput p2, p0, Lpq3;->b:I
+
+    .line 7
+    .line 8
+    iput p3, p0, Lpq3;->c:I
+
+    .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public postEvent(Ljava/lang/String;Ljava/lang/String;)V
-    .locals 0
-    .annotation runtime Landroid/webkit/JavascriptInterface;
-    .end annotation
+.method public final a(Ljava/lang/Object;)V
+    .locals 3
 
     .line 1
-    const-string p2, "loaded"
+    check-cast p1, Ljava/lang/CharSequence;
 
     .line 2
     .line 3
-    invoke-virtual {p2, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    iget-object v0, p0, Lpq3;->a:Luq3;
 
     .line 4
     .line 5
+    invoke-virtual {v0}, Landroid/widget/EditText;->getText()Landroid/text/Editable;
+
     .line 6
-    move-result p1
-
     .line 7
-    if-eqz p1, :cond_0
-
     .line 8
+    move-result-object v1
+
     .line 9
-    new-instance p1, Lmc3;
+    iget v2, p0, Lpq3;->b:I
 
     .line 10
     .line 11
-    const/16 p2, 0x1a
+    iget p0, p0, Lpq3;->c:I
 
     .line 12
     .line 13
-    invoke-direct {p1, p0, p2}, Lmc3;-><init>(Ljava/lang/Object;B)V
+    invoke-interface {v1, v2, p0, p1}, Landroid/text/Editable;->replace(IILjava/lang/CharSequence;)Landroid/text/Editable;
 
     .line 14
     .line 15
     .line 16
-    invoke-static {p1}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-interface {p1}, Ljava/lang/CharSequence;->length()I
 
     .line 17
     .line 18
     .line 19
-    :cond_0
+    move-result p0
+
+    .line 20
+    add-int/2addr p0, v2
+
+    .line 21
+    invoke-virtual {v0, v2, p0}, Lorg/telegram/ui/Components/EditTextBoldCursor;->setSelection(II)V
+
+    .line 22
+    .line 23
+    .line 24
     return-void
 .end method

@@ -1,9 +1,9 @@
 .class public final Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Ly23;
+.implements Lz23;
 
 
 # static fields
@@ -19,21 +19,21 @@
 
 
 # instance fields
-.field private assetDataSource:Ly23;
+.field private assetDataSource:Lz23;
 
-.field private final baseDataSource:Ly23;
+.field private final baseDataSource:Lz23;
 
-.field private contentDataSource:Ly23;
+.field private contentDataSource:Lz23;
 
 .field private final context:Landroid/content/Context;
 
-.field private dataSchemeDataSource:Ly23;
+.field private dataSchemeDataSource:Lz23;
 
-.field private dataSource:Ly23;
+.field private dataSource:Lz23;
 
-.field private encryptedFileDataSource:Ly23;
+.field private encryptedFileDataSource:Lz23;
 
-.field private fileDataSource:Ly23;
+.field private fileDataSource:Lz23;
 
 .field private final mtprotoUris:Landroid/util/LongSparseArray;
     .annotation system Ldalvik/annotation/Signature;
@@ -45,17 +45,17 @@
     .end annotation
 .end field
 
-.field private rawResourceDataSource:Ly23;
+.field private rawResourceDataSource:Lz23;
 
-.field private rtmpDataSource:Ly23;
+.field private rtmpDataSource:Lz23;
 
-.field private streamLoadOperation:Li94;
+.field private streamLoadOperation:Lya4;
 
 .field private final transferListeners:Ljava/util/List;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/List<",
-            "Lyyb;",
+            "Lqme;",
             ">;"
         }
     .end annotation
@@ -67,14 +67,14 @@
     .locals 6
 
     .line 25
-    new-instance v5, Lmx4;
+    new-instance v5, Lue4;
 
-    const/4 v0, 0x1
+    const/4 v0, 0x6
 
-    invoke-direct {v5, v0}, Lmx4;-><init>(B)V
+    invoke-direct {v5, v0}, Lue4;-><init>(B)V
 
     .line 26
-    new-instance v0, Lf73;
+    new-instance v0, Lw73;
 
     move-object v1, p2
 
@@ -85,12 +85,12 @@
     move v4, p5
 
     .line 27
-    invoke-direct/range {v0 .. v5}, Lf73;-><init>(Ljava/lang/String;IIZLmx4;)V
+    invoke-direct/range {v0 .. v5}, Lw73;-><init>(Ljava/lang/String;IIZLue4;)V
 
     const/4 p2, 0x0
 
     .line 28
-    invoke-direct {p0, p1, v0, p2}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;-><init>(Landroid/content/Context;Ly23;Landroid/util/LongSparseArray;)V
+    invoke-direct {p0, p1, v0, p2}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;-><init>(Landroid/content/Context;Lz23;Landroid/util/LongSparseArray;)V
 
     return-void
 .end method
@@ -116,13 +116,47 @@
     return-void
 .end method
 
-.method public constructor <init>(Landroid/content/Context;Ly23;Landroid/util/LongSparseArray;)V
+.method public constructor <init>(Landroid/content/Context;Lqme;Lz23;Landroid/util/LongSparseArray;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/content/Context;",
-            "Ly23;",
+            "Lqme;",
+            "Lz23;",
+            "Landroid/util/LongSparseArray<",
+            "Landroid/net/Uri;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 30
+    invoke-direct {p0, p1, p3, p4}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;-><init>(Landroid/content/Context;Lz23;Landroid/util/LongSparseArray;)V
+
+    if-eqz p2, :cond_0
+
+    .line 31
+    iget-object p0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->transferListeners:Ljava/util/List;
+
+    invoke-interface {p0, p2}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    .line 32
+    invoke-interface {p3, p2}, Lz23;->addTransferListener(Lqme;)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;Lz23;Landroid/util/LongSparseArray;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Landroid/content/Context;",
+            "Lz23;",
             "Landroid/util/LongSparseArray<",
             "Landroid/net/Uri;",
             ">;)V"
@@ -152,7 +186,7 @@
     .line 11
     .line 12
     .line 13
-    iput-object p2, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->baseDataSource:Ly23;
+    iput-object p2, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->baseDataSource:Lz23;
 
     .line 14
     .line 15
@@ -176,41 +210,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Landroid/content/Context;Lyyb;Ly23;Landroid/util/LongSparseArray;)V
-    .locals 0
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Landroid/content/Context;",
-            "Lyyb;",
-            "Ly23;",
-            "Landroid/util/LongSparseArray<",
-            "Landroid/net/Uri;",
-            ">;)V"
-        }
-    .end annotation
-
-    .annotation runtime Ljava/lang/Deprecated;
-    .end annotation
-
-    .line 30
-    invoke-direct {p0, p1, p3, p4}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;-><init>(Landroid/content/Context;Ly23;Landroid/util/LongSparseArray;)V
-
-    if-eqz p2, :cond_0
-
-    .line 31
-    iget-object p0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->transferListeners:Ljava/util/List;
-
-    invoke-interface {p0, p2}, Ljava/util/List;->add(Ljava/lang/Object;)Z
-
-    .line 32
-    invoke-interface {p3, p2}, Ly23;->addTransferListener(Lyyb;)V
-
-    :cond_0
-    return-void
-.end method
-
-.method private addListenersToDataSource(Ly23;)V
+.method private addListenersToDataSource(Lz23;)V
     .locals 2
 
     .line 1
@@ -246,11 +246,11 @@
     move-result-object v1
 
     .line 16
-    check-cast v1, Lyyb;
+    check-cast v1, Lqme;
 
     .line 17
     .line 18
-    invoke-interface {p1, v1}, Ly23;->addTransferListener(Lyyb;)V
+    invoke-interface {p1, v1}, Lz23;->addTransferListener(Lqme;)V
 
     .line 19
     .line 20
@@ -266,11 +266,11 @@
     return-void
 .end method
 
-.method private getAssetDataSource()Ly23;
+.method private getAssetDataSource()Lz23;
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->assetDataSource:Ly23;
+    iget-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->assetDataSource:Lz23;
 
     .line 2
     .line 3
@@ -278,7 +278,7 @@
 
     .line 4
     .line 5
-    new-instance v0, Lyx;
+    new-instance v0, Lpy;
 
     .line 6
     .line 7
@@ -286,33 +286,33 @@
 
     .line 8
     .line 9
-    invoke-direct {v0, v1}, Lyx;-><init>(Landroid/content/Context;)V
+    invoke-direct {v0, v1}, Lpy;-><init>(Landroid/content/Context;)V
 
     .line 10
     .line 11
     .line 12
-    iput-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->assetDataSource:Ly23;
+    iput-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->assetDataSource:Lz23;
 
     .line 13
     .line 14
-    invoke-direct {p0, v0}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->addListenersToDataSource(Ly23;)V
+    invoke-direct {p0, v0}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->addListenersToDataSource(Lz23;)V
 
     .line 15
     .line 16
     .line 17
     :cond_0
-    iget-object p0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->assetDataSource:Ly23;
+    iget-object p0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->assetDataSource:Lz23;
 
     .line 18
     .line 19
     return-object p0
 .end method
 
-.method private getContentDataSource()Ly23;
+.method private getContentDataSource()Lz23;
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->contentDataSource:Ly23;
+    iget-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->contentDataSource:Lz23;
 
     .line 2
     .line 3
@@ -320,7 +320,7 @@
 
     .line 4
     .line 5
-    new-instance v0, Ldt2;
+    new-instance v0, Let2;
 
     .line 6
     .line 7
@@ -328,33 +328,33 @@
 
     .line 8
     .line 9
-    invoke-direct {v0, v1}, Ldt2;-><init>(Landroid/content/Context;)V
+    invoke-direct {v0, v1}, Let2;-><init>(Landroid/content/Context;)V
 
     .line 10
     .line 11
     .line 12
-    iput-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->contentDataSource:Ly23;
+    iput-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->contentDataSource:Lz23;
 
     .line 13
     .line 14
-    invoke-direct {p0, v0}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->addListenersToDataSource(Ly23;)V
+    invoke-direct {p0, v0}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->addListenersToDataSource(Lz23;)V
 
     .line 15
     .line 16
     .line 17
     :cond_0
-    iget-object p0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->contentDataSource:Ly23;
+    iget-object p0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->contentDataSource:Lz23;
 
     .line 18
     .line 19
     return-object p0
 .end method
 
-.method private getDataSchemeDataSource()Ly23;
+.method private getDataSchemeDataSource()Lz23;
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->dataSchemeDataSource:Ly23;
+    iget-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->dataSchemeDataSource:Lz23;
 
     .line 2
     .line 3
@@ -362,40 +362,40 @@
 
     .line 4
     .line 5
-    new-instance v0, Lr23;
+    new-instance v0, Ls23;
 
     .line 6
     .line 7
     const/4 v1, 0x0
 
     .line 8
-    invoke-direct {v0, v1}, Led0;-><init>(Z)V
+    invoke-direct {v0, v1}, Lzd0;-><init>(Z)V
 
     .line 9
     .line 10
     .line 11
-    iput-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->dataSchemeDataSource:Ly23;
+    iput-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->dataSchemeDataSource:Lz23;
 
     .line 12
     .line 13
-    invoke-direct {p0, v0}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->addListenersToDataSource(Ly23;)V
+    invoke-direct {p0, v0}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->addListenersToDataSource(Lz23;)V
 
     .line 14
     .line 15
     .line 16
     :cond_0
-    iget-object p0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->dataSchemeDataSource:Ly23;
+    iget-object p0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->dataSchemeDataSource:Lz23;
 
     .line 17
     .line 18
     return-object p0
 .end method
 
-.method private getEncryptedFileDataSource()Ly23;
+.method private getEncryptedFileDataSource()Lz23;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->encryptedFileDataSource:Ly23;
+    iget-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->encryptedFileDataSource:Lz23;
 
     .line 2
     .line 3
@@ -412,28 +412,28 @@
     .line 8
     .line 9
     .line 10
-    iput-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->encryptedFileDataSource:Ly23;
+    iput-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->encryptedFileDataSource:Lz23;
 
     .line 11
     .line 12
-    invoke-direct {p0, v0}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->addListenersToDataSource(Ly23;)V
+    invoke-direct {p0, v0}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->addListenersToDataSource(Lz23;)V
 
     .line 13
     .line 14
     .line 15
     :cond_0
-    iget-object p0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->encryptedFileDataSource:Ly23;
+    iget-object p0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->encryptedFileDataSource:Lz23;
 
     .line 16
     .line 17
     return-object p0
 .end method
 
-.method private getFileDataSource()Ly23;
+.method private getFileDataSource()Lz23;
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->fileDataSource:Ly23;
+    iget-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->fileDataSource:Lz23;
 
     .line 2
     .line 3
@@ -441,40 +441,40 @@
 
     .line 4
     .line 5
-    new-instance v0, La74;
+    new-instance v0, Lq84;
 
     .line 6
     .line 7
     const/4 v1, 0x0
 
     .line 8
-    invoke-direct {v0, v1}, Led0;-><init>(Z)V
+    invoke-direct {v0, v1}, Lzd0;-><init>(Z)V
 
     .line 9
     .line 10
     .line 11
-    iput-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->fileDataSource:Ly23;
+    iput-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->fileDataSource:Lz23;
 
     .line 12
     .line 13
-    invoke-direct {p0, v0}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->addListenersToDataSource(Ly23;)V
+    invoke-direct {p0, v0}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->addListenersToDataSource(Lz23;)V
 
     .line 14
     .line 15
     .line 16
     :cond_0
-    iget-object p0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->fileDataSource:Ly23;
+    iget-object p0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->fileDataSource:Lz23;
 
     .line 17
     .line 18
     return-object p0
 .end method
 
-.method private getRawResourceDataSource()Ly23;
+.method private getRawResourceDataSource()Lz23;
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->rawResourceDataSource:Ly23;
+    iget-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->rawResourceDataSource:Lz23;
 
     .line 2
     .line 3
@@ -482,7 +482,7 @@
 
     .line 4
     .line 5
-    new-instance v0, Ld09;
+    new-instance v0, Lr19;
 
     .line 6
     .line 7
@@ -490,33 +490,33 @@
 
     .line 8
     .line 9
-    invoke-direct {v0, v1}, Ld09;-><init>(Landroid/content/Context;)V
+    invoke-direct {v0, v1}, Lr19;-><init>(Landroid/content/Context;)V
 
     .line 10
     .line 11
     .line 12
-    iput-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->rawResourceDataSource:Ly23;
+    iput-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->rawResourceDataSource:Lz23;
 
     .line 13
     .line 14
-    invoke-direct {p0, v0}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->addListenersToDataSource(Ly23;)V
+    invoke-direct {p0, v0}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->addListenersToDataSource(Lz23;)V
 
     .line 15
     .line 16
     .line 17
     :cond_0
-    iget-object p0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->rawResourceDataSource:Ly23;
+    iget-object p0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->rawResourceDataSource:Lz23;
 
     .line 18
     .line 19
     return-object p0
 .end method
 
-.method private getRtmpDataSource()Ly23;
+.method private getRtmpDataSource()Lz23;
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->rtmpDataSource:Ly23;
+    iget-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->rtmpDataSource:Lz23;
 
     .line 2
     .line 3
@@ -556,15 +556,15 @@
     move-result-object v1
 
     .line 20
-    check-cast v1, Ly23;
+    check-cast v1, Lz23;
 
     .line 21
     .line 22
-    iput-object v1, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->rtmpDataSource:Ly23;
+    iput-object v1, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->rtmpDataSource:Lz23;
 
     .line 23
     .line 24
-    invoke-direct {p0, v1}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->addListenersToDataSource(Ly23;)V
+    invoke-direct {p0, v1}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->addListenersToDataSource(Lz23;)V
     :try_end_0
     .catch Ljava/lang/ClassNotFoundException; {:try_start_0 .. :try_end_0} :catch_1
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
@@ -583,7 +583,7 @@
 
     .line 30
     .line 31
-    invoke-static {v1, p0}, Lxub;->k(Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-static {v1, p0}, Lwye;->f(Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 32
     .line 33
@@ -606,7 +606,7 @@
     .line 41
     .line 42
     :goto_0
-    iget-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->rtmpDataSource:Ly23;
+    iget-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->rtmpDataSource:Lz23;
 
     .line 43
     .line 44
@@ -614,11 +614,11 @@
 
     .line 45
     .line 46
-    iget-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->baseDataSource:Ly23;
+    iget-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->baseDataSource:Lz23;
 
     .line 47
     .line 48
-    iput-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->rtmpDataSource:Ly23;
+    iput-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->rtmpDataSource:Lz23;
 
     .line 49
     .line 50
@@ -626,11 +626,11 @@
     return-object v0
 .end method
 
-.method private getStreamDataSource()Ly23;
+.method private getStreamDataSource()Lz23;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->streamLoadOperation:Li94;
+    iget-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->streamLoadOperation:Lya4;
 
     .line 2
     .line 3
@@ -638,33 +638,33 @@
 
     .line 4
     .line 5
-    new-instance v0, Li94;
+    new-instance v0, Lya4;
 
     .line 6
     .line 7
-    invoke-direct {v0}, Li94;-><init>()V
+    invoke-direct {v0}, Lya4;-><init>()V
 
     .line 8
     .line 9
     .line 10
-    iput-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->streamLoadOperation:Li94;
+    iput-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->streamLoadOperation:Lya4;
 
     .line 11
     .line 12
-    invoke-direct {p0, v0}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->addListenersToDataSource(Ly23;)V
+    invoke-direct {p0, v0}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->addListenersToDataSource(Lz23;)V
 
     .line 13
     .line 14
     .line 15
     :cond_0
-    iget-object p0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->streamLoadOperation:Li94;
+    iget-object p0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->streamLoadOperation:Lya4;
 
     .line 16
     .line 17
     return-object p0
 .end method
 
-.method private maybeAddListenerToDataSource(Ly23;Lyyb;)V
+.method private maybeAddListenerToDataSource(Lz23;Lqme;)V
     .locals 0
 
     .line 1
@@ -672,7 +672,7 @@
 
     .line 2
     .line 3
-    invoke-interface {p1, p2}, Ly23;->addTransferListener(Lyyb;)V
+    invoke-interface {p1, p2}, Lz23;->addTransferListener(Lqme;)V
 
     .line 4
     .line 5
@@ -683,15 +683,15 @@
 
 
 # virtual methods
-.method public addTransferListener(Lyyb;)V
+.method public addTransferListener(Lqme;)V
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->baseDataSource:Ly23;
+    iget-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->baseDataSource:Lz23;
 
     .line 2
     .line 3
-    invoke-interface {v0, p1}, Ly23;->addTransferListener(Lyyb;)V
+    invoke-interface {v0, p1}, Lz23;->addTransferListener(Lqme;)V
 
     .line 4
     .line 5
@@ -705,56 +705,56 @@
     .line 9
     .line 10
     .line 11
-    iget-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->fileDataSource:Ly23;
+    iget-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->fileDataSource:Lz23;
 
     .line 12
     .line 13
-    invoke-direct {p0, v0, p1}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->maybeAddListenerToDataSource(Ly23;Lyyb;)V
+    invoke-direct {p0, v0, p1}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->maybeAddListenerToDataSource(Lz23;Lqme;)V
 
     .line 14
     .line 15
     .line 16
-    iget-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->assetDataSource:Ly23;
+    iget-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->assetDataSource:Lz23;
 
     .line 17
     .line 18
-    invoke-direct {p0, v0, p1}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->maybeAddListenerToDataSource(Ly23;Lyyb;)V
+    invoke-direct {p0, v0, p1}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->maybeAddListenerToDataSource(Lz23;Lqme;)V
 
     .line 19
     .line 20
     .line 21
-    iget-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->contentDataSource:Ly23;
+    iget-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->contentDataSource:Lz23;
 
     .line 22
     .line 23
-    invoke-direct {p0, v0, p1}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->maybeAddListenerToDataSource(Ly23;Lyyb;)V
+    invoke-direct {p0, v0, p1}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->maybeAddListenerToDataSource(Lz23;Lqme;)V
 
     .line 24
     .line 25
     .line 26
-    iget-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->rtmpDataSource:Ly23;
+    iget-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->rtmpDataSource:Lz23;
 
     .line 27
     .line 28
-    invoke-direct {p0, v0, p1}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->maybeAddListenerToDataSource(Ly23;Lyyb;)V
+    invoke-direct {p0, v0, p1}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->maybeAddListenerToDataSource(Lz23;Lqme;)V
 
     .line 29
     .line 30
     .line 31
-    iget-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->dataSchemeDataSource:Ly23;
+    iget-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->dataSchemeDataSource:Lz23;
 
     .line 32
     .line 33
-    invoke-direct {p0, v0, p1}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->maybeAddListenerToDataSource(Ly23;Lyyb;)V
+    invoke-direct {p0, v0, p1}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->maybeAddListenerToDataSource(Lz23;Lqme;)V
 
     .line 34
     .line 35
     .line 36
-    iget-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->rawResourceDataSource:Ly23;
+    iget-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->rawResourceDataSource:Lz23;
 
     .line 37
     .line 38
-    invoke-direct {p0, v0, p1}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->maybeAddListenerToDataSource(Ly23;Lyyb;)V
+    invoke-direct {p0, v0, p1}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->maybeAddListenerToDataSource(Lz23;Lqme;)V
 
     .line 39
     .line 40
@@ -766,7 +766,7 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->dataSource:Ly23;
+    iget-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->dataSource:Lz23;
 
     .line 2
     .line 3
@@ -778,14 +778,14 @@
 
     .line 6
     :try_start_0
-    invoke-interface {v0}, Ly23;->close()V
+    invoke-interface {v0}, Lz23;->close()V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     .line 7
     .line 8
     .line 9
-    iput-object v1, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->dataSource:Ly23;
+    iput-object v1, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->dataSource:Lz23;
 
     .line 10
     .line 11
@@ -796,7 +796,7 @@
     move-exception v0
 
     .line 13
-    iput-object v1, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->dataSource:Ly23;
+    iput-object v1, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->dataSource:Lz23;
 
     .line 14
     .line 15
@@ -821,7 +821,7 @@
     .end annotation
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->dataSource:Ly23;
+    iget-object p0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->dataSource:Lz23;
 
     .line 2
     .line 3
@@ -837,7 +837,7 @@
 
     .line 8
     :cond_0
-    invoke-interface {p0}, Ly23;->getResponseHeaders()Ljava/util/Map;
+    invoke-interface {p0}, Lz23;->getResponseHeaders()Ljava/util/Map;
 
     .line 9
     .line 10
@@ -852,7 +852,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->dataSource:Ly23;
+    iget-object p0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->dataSource:Lz23;
 
     .line 2
     .line 3
@@ -867,7 +867,7 @@
 
     .line 7
     :cond_0
-    invoke-interface {p0}, Ly23;->getUri()Landroid/net/Uri;
+    invoke-interface {p0}, Lz23;->getUri()Landroid/net/Uri;
 
     .line 8
     .line 9
@@ -878,11 +878,11 @@
     return-object p0
 .end method
 
-.method public open(Le33;)J
+.method public open(Lf33;)J
     .locals 4
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->dataSource:Ly23;
+    iget-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->dataSource:Lz23;
 
     .line 2
     .line 3
@@ -901,12 +901,12 @@
 
     .line 8
     :goto_0
-    invoke-static {v0}, Lyqe;->p(Z)V
+    invoke-static {v0}, Lfhh;->q(Z)V
 
     .line 9
     .line 10
     .line 11
-    iget-object v0, p1, Le33;->a:Landroid/net/Uri;
+    iget-object v0, p1, Lf33;->a:Landroid/net/Uri;
 
     .line 12
     .line 13
@@ -934,7 +934,7 @@
 
     .line 24
     .line 25
-    iget-object v0, p1, Le33;->a:Landroid/net/Uri;
+    iget-object v0, p1, Lf33;->a:Landroid/net/Uri;
 
     .line 26
     .line 27
@@ -982,7 +982,7 @@
 
     .line 48
     .line 49
-    invoke-virtual {p1}, Le33;->a()Ld33;
+    invoke-virtual {p1}, Lf33;->a()Le33;
 
     .line 50
     .line 51
@@ -990,11 +990,11 @@
     move-result-object p1
 
     .line 53
-    iput-object v0, p1, Ld33;->a:Landroid/net/Uri;
+    iput-object v0, p1, Le33;->a:Landroid/net/Uri;
 
     .line 54
     .line 55
-    invoke-virtual {p1}, Ld33;->a()Le33;
+    invoke-virtual {p1}, Le33;->a()Lf33;
 
     .line 56
     .line 57
@@ -1011,7 +1011,7 @@
     move-result-object v1
 
     .line 63
-    sget-object v2, Lm8c;->a:Ljava/lang/String;
+    sget-object v2, Ljwe;->a:Ljava/lang/String;
 
     .line 64
     .line 65
@@ -1067,7 +1067,7 @@
 
     .line 90
     .line 91
-    invoke-direct {p0}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->getStreamDataSource()Ly23;
+    invoke-direct {p0}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->getStreamDataSource()Lz23;
 
     .line 92
     .line 93
@@ -1075,7 +1075,7 @@
     move-result-object v0
 
     .line 95
-    iput-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->dataSource:Ly23;
+    iput-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->dataSource:Lz23;
 
     .line 96
     .line 97
@@ -1100,7 +1100,7 @@
 
     .line 106
     .line 107
-    invoke-direct {p0}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->getAssetDataSource()Ly23;
+    invoke-direct {p0}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->getAssetDataSource()Lz23;
 
     .line 108
     .line 109
@@ -1108,7 +1108,7 @@
     move-result-object v0
 
     .line 111
-    iput-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->dataSource:Ly23;
+    iput-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->dataSource:Lz23;
 
     .line 112
     .line 113
@@ -1133,7 +1133,7 @@
 
     .line 122
     .line 123
-    invoke-direct {p0}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->getContentDataSource()Ly23;
+    invoke-direct {p0}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->getContentDataSource()Lz23;
 
     .line 124
     .line 125
@@ -1141,7 +1141,7 @@
     move-result-object v0
 
     .line 127
-    iput-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->dataSource:Ly23;
+    iput-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->dataSource:Lz23;
 
     .line 128
     .line 129
@@ -1165,7 +1165,7 @@
 
     .line 137
     .line 138
-    invoke-direct {p0}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->getRtmpDataSource()Ly23;
+    invoke-direct {p0}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->getRtmpDataSource()Lz23;
 
     .line 139
     .line 140
@@ -1173,7 +1173,7 @@
     move-result-object v0
 
     .line 142
-    iput-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->dataSource:Ly23;
+    iput-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->dataSource:Lz23;
 
     .line 143
     .line 144
@@ -1197,7 +1197,7 @@
 
     .line 152
     .line 153
-    invoke-direct {p0}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->getDataSchemeDataSource()Ly23;
+    invoke-direct {p0}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->getDataSchemeDataSource()Lz23;
 
     .line 154
     .line 155
@@ -1205,7 +1205,7 @@
     move-result-object v0
 
     .line 157
-    iput-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->dataSource:Ly23;
+    iput-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->dataSource:Lz23;
 
     .line 158
     .line 159
@@ -1229,7 +1229,7 @@
 
     .line 167
     .line 168
-    invoke-direct {p0}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->getRawResourceDataSource()Ly23;
+    invoke-direct {p0}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->getRawResourceDataSource()Lz23;
 
     .line 169
     .line 170
@@ -1237,7 +1237,7 @@
     move-result-object v0
 
     .line 172
-    iput-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->dataSource:Ly23;
+    iput-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->dataSource:Lz23;
 
     .line 173
     .line 174
@@ -1245,11 +1245,11 @@
 
     .line 175
     :cond_7
-    iget-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->baseDataSource:Ly23;
+    iget-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->baseDataSource:Lz23;
 
     .line 176
     .line 177
-    iput-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->dataSource:Ly23;
+    iput-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->dataSource:Lz23;
 
     .line 178
     .line 179
@@ -1285,7 +1285,7 @@
 
     .line 193
     .line 194
-    invoke-direct {p0}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->getAssetDataSource()Ly23;
+    invoke-direct {p0}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->getAssetDataSource()Lz23;
 
     .line 195
     .line 196
@@ -1293,7 +1293,7 @@
     move-result-object v0
 
     .line 198
-    iput-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->dataSource:Ly23;
+    iput-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->dataSource:Lz23;
 
     .line 199
     .line 200
@@ -1325,7 +1325,7 @@
 
     .line 212
     .line 213
-    invoke-direct {p0}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->getEncryptedFileDataSource()Ly23;
+    invoke-direct {p0}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->getEncryptedFileDataSource()Lz23;
 
     .line 214
     .line 215
@@ -1333,7 +1333,7 @@
     move-result-object v0
 
     .line 217
-    iput-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->dataSource:Ly23;
+    iput-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->dataSource:Lz23;
 
     .line 218
     .line 219
@@ -1341,7 +1341,7 @@
 
     .line 220
     :cond_a
-    invoke-direct {p0}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->getFileDataSource()Ly23;
+    invoke-direct {p0}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->getFileDataSource()Lz23;
 
     .line 221
     .line 222
@@ -1349,12 +1349,12 @@
     move-result-object v0
 
     .line 224
-    iput-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->dataSource:Ly23;
+    iput-object v0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->dataSource:Lz23;
 
     .line 225
     .line 226
     :goto_1
-    invoke-interface {v0, p1}, Ly23;->open(Le33;)J
+    invoke-interface {v0, p1}, Lz23;->open(Lf33;)J
 
     .line 227
     .line 228
@@ -1369,7 +1369,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->dataSource:Ly23;
+    iget-object p0, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;->dataSource:Lz23;
 
     .line 2
     .line 3
@@ -1378,7 +1378,7 @@
     .line 4
     .line 5
     .line 6
-    invoke-interface {p0, p1, p2, p3}, Lq23;->read([BII)I
+    invoke-interface {p0, p1, p2, p3}, Lr23;->read([BII)I
 
     .line 7
     .line 8

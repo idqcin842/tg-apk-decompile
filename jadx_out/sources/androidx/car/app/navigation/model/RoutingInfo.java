@@ -2,13 +2,13 @@ package androidx.car.app.navigation.model;
 
 import androidx.car.app.model.CarIcon;
 import androidx.car.app.model.Distance;
-import p000.qg7;
-import p000.rm9;
+import p000.ao9;
+import p000.pi7;
 import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class RoutingInfo implements qg7 {
+public final class RoutingInfo implements pi7 {
     private final Distance mCurrentDistance;
     private final Step mCurrentStep;
     private final boolean mIsLoading;
@@ -62,7 +62,7 @@ public final class RoutingInfo implements qg7 {
         return "RoutingInfo";
     }
 
-    public RoutingInfo(rm9 rm9Var) {
+    public RoutingInfo(ao9 ao9Var) {
         throw null;
     }
 }

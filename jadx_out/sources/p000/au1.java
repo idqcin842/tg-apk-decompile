@@ -1,49 +1,55 @@
 package p000;
 
+import android.animation.AnimatorSet;
+import android.animation.ValueAnimator;
 import org.telegram.p006ui.Components.ChatActivityEnterView;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class au1 implements ucc, InterfaceC1503rj {
+public final class au1 implements InterfaceC0985kk {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f3493a;
+    public final /* synthetic */ ChatActivityEnterView f3209a;
 
-    /* renamed from: b */
-    public final /* synthetic */ ChatActivityEnterView f3494b;
-
-    public /* synthetic */ au1(ChatActivityEnterView chatActivityEnterView, byte b) {
-        this.f3493a = b;
-        this.f3494b = chatActivityEnterView;
+    public /* synthetic */ au1(ChatActivityEnterView chatActivityEnterView) {
+        this.f3209a = chatActivityEnterView;
     }
 
-    @Override // p000.InterfaceC1503rj
-    /* renamed from: l */
-    public final void mo135l(int i, int i2, boolean z) {
-        switch (this.f3493a) {
-            case 1:
-                this.f3494b.mo18898E1(z, i, 0, 0L, true);
-                break;
-            case 2:
-                ChatActivityEnterView chatActivityEnterView = this.f3494b;
-                boolean mo18898E1 = chatActivityEnterView.mo18898E1(z, i, i2, 0L, true);
-                w27 w27Var = chatActivityEnterView.f51009M0;
-                if (w27Var != null) {
-                    w27Var.m29236f(!mo18898E1);
-                    chatActivityEnterView.f51009M0 = null;
-                    break;
-                }
-                break;
-            default:
-                ChatActivityEnterView chatActivityEnterView2 = this.f3494b;
-                boolean mo18898E12 = chatActivityEnterView2.mo18898E1(z, i, i2, 0L, true);
-                w27 w27Var2 = chatActivityEnterView2.f51009M0;
-                if (w27Var2 != null) {
-                    w27Var2.m29236f(!mo18898E12);
-                    chatActivityEnterView2.f51009M0 = null;
-                    break;
-                }
-                break;
+    /* renamed from: a */
+    public final void m1548a() {
+        AnimatorSet animatorSet;
+        float f = ChatActivityEnterView.f52557s9;
+        ChatActivityEnterView chatActivityEnterView = this.f3209a;
+        if (!chatActivityEnterView.f52615F5 && (animatorSet = chatActivityEnterView.f52606E5) != null) {
+            chatActivityEnterView.f52615F5 = true;
+            chatActivityEnterView.f52606E5 = null;
+            animatorSet.start();
         }
+        ValueAnimator valueAnimator = chatActivityEnterView.f52644I5;
+        if (valueAnimator != null) {
+            valueAnimator.cancel();
+        }
+        chatActivityEnterView.f52664K5 = 0.0f;
+        chatActivityEnterView.f52654J5 = 0.0f;
+        x09 x09Var = chatActivityEnterView.f52923k1;
+        if (x09Var != null) {
+            x09Var.setRotation(0.0f);
+            chatActivityEnterView.f52923k1.setPivotX(r2.getWidth() / 2.0f);
+            chatActivityEnterView.f52923k1.setPivotY(r2.getHeight() / 2.0f);
+            if (chatActivityEnterView.f52923k1.getAnimatedDrawable() == chatActivityEnterView.f52624G5) {
+                chatActivityEnterView.f52923k1.setProgress(0.0f);
+            }
+        }
+        ru1 ru1Var = chatActivityEnterView.f52597D5;
+        chatActivityEnterView.f52597D5 = null;
+        if (ru1Var != null) {
+            ru1Var.run();
+        }
+    }
+
+    @Override // p000.InterfaceC0985kk
+    /* renamed from: v */
+    public final void mo189v(int i, int i2, boolean z) {
+        this.f3209a.mo19853L1(z, i, i2, 0L, true);
     }
 }

@@ -1,38 +1,34 @@
 package p000;
 
-import android.animation.ValueAnimator;
+import android.text.SpannableStringBuilder;
+import android.util.SparseArray;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class tc3 implements ValueAnimator.AnimatorUpdateListener {
+public abstract class tc3 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f69918a;
+    public static final SparseArray f71892a = new SparseArray(6);
 
-    /* renamed from: b */
-    public final /* synthetic */ gf3 f69919b;
-
-    /* renamed from: c */
-    public final /* synthetic */ float f69920c;
-
-    public /* synthetic */ tc3(gf3 gf3Var, float f, byte b) {
-        this.f69918a = b;
-        this.f69919b = gf3Var;
-        this.f69920c = f;
-    }
-
-    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
-    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
-        byte b = this.f69918a;
-        float f = this.f69920c;
-        gf3 gf3Var = this.f69919b;
-        switch (b) {
-            case 0:
-                gf3Var.m9214f4(f, valueAnimator);
-                break;
-            default:
-                gf3Var.m9178T3(f, valueAnimator);
-                break;
+    /* renamed from: a */
+    public static SpannableStringBuilder m27718a(int i, CharSequence charSequence, boolean z) {
+        SpannableStringBuilder spannableStringBuilder = charSequence instanceof SpannableStringBuilder ? (SpannableStringBuilder) charSequence : new SpannableStringBuilder(charSequence);
+        if (z) {
+            spannableStringBuilder.insert(0, (CharSequence) "* \u2068");
+        } else {
+            spannableStringBuilder.insert(0, (CharSequence) "* ");
         }
+        SparseArray sparseArray = f71892a;
+        kk2 kk2Var = (kk2) sparseArray.get(i);
+        if (kk2Var == null) {
+            kk2Var = new kk2(i, 0);
+            kk2Var.m14533a(w7e.f81345Rl);
+            sparseArray.put(i, kk2Var);
+        }
+        spannableStringBuilder.setSpan(kk2Var, 0, 1, 33);
+        if (z) {
+            spannableStringBuilder.append((char) 8297);
+        }
+        return spannableStringBuilder;
     }
 }

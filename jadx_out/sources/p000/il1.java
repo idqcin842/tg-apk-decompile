@@ -1,30 +1,39 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.view.View;
+import org.telegram.p006ui.ActionBar.ActionBarPopupWindow$ActionBarPopupWindowLayout;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class il1 implements Runnable {
+public final /* synthetic */ class il1 implements View.OnClickListener {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f30304a;
+    public final /* synthetic */ byte f30714a;
 
     /* renamed from: b */
-    public final /* synthetic */ C1047m8 f30305b;
+    public final /* synthetic */ ActionBarPopupWindow$ActionBarPopupWindowLayout f30715b;
 
-    public /* synthetic */ il1(C1047m8 c1047m8, byte b) {
-        this.f30304a = b;
-        this.f30305b = c1047m8;
+    public /* synthetic */ il1(ActionBarPopupWindow$ActionBarPopupWindowLayout actionBarPopupWindow$ActionBarPopupWindowLayout, byte b) {
+        this.f30714a = b;
+        this.f30715b = actionBarPopupWindow$ActionBarPopupWindowLayout;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f30304a;
-        C1047m8 c1047m8 = this.f30305b;
+    @Override // android.view.View.OnClickListener
+    public final void onClick(View view) {
+        byte b = this.f30714a;
+        ActionBarPopupWindow$ActionBarPopupWindowLayout actionBarPopupWindow$ActionBarPopupWindowLayout = this.f30715b;
         switch (b) {
             case 0:
-                c1047m8.mo15361d(true);
+                actionBarPopupWindow$ActionBarPopupWindowLayout.getSwipeBack().m26153b(true);
+                break;
+            case 1:
+                actionBarPopupWindow$ActionBarPopupWindowLayout.getSwipeBack().m26153b(true);
+                break;
+            case 2:
+                actionBarPopupWindow$ActionBarPopupWindowLayout.getSwipeBack().m26153b(true);
                 break;
             default:
-                c1047m8.mo15361d(true);
+                actionBarPopupWindow$ActionBarPopupWindowLayout.getSwipeBack().m26153b(true);
                 break;
         }
     }

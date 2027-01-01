@@ -13,25 +13,25 @@ import p003j$.util.Collection;
 import p003j$.util.Spliterator;
 import p003j$.util.stream.Stream;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: j$.util.h */
 /* loaded from: classes4.dex */
 public class C0616h implements Collection, Serializable, Collection {
     private static final long serialVersionUID = 3053995032091335093L;
 
     /* renamed from: a */
-    public final Collection f32198a;
+    public final Collection f32220a;
 
     /* renamed from: b */
-    public final Object f32199b;
+    public final Object f32221b;
 
     public C0616h(Collection collection, Object obj) {
-        this.f32198a = (Collection) Objects.requireNonNull(collection);
-        this.f32199b = Objects.requireNonNull(obj);
+        this.f32220a = (Collection) Objects.requireNonNull(collection);
+        this.f32221b = Objects.requireNonNull(obj);
     }
 
     private void writeObject(ObjectOutputStream objectOutputStream) {
-        synchronized (this.f32199b) {
+        synchronized (this.f32221b) {
             objectOutputStream.defaultWriteObject();
         }
     }
@@ -39,8 +39,8 @@ public class C0616h implements Collection, Serializable, Collection {
     @Override // java.util.Collection
     public final boolean add(Object obj) {
         boolean add;
-        synchronized (this.f32199b) {
-            add = this.f32198a.add(obj);
+        synchronized (this.f32221b) {
+            add = this.f32220a.add(obj);
         }
         return add;
     }
@@ -48,24 +48,24 @@ public class C0616h implements Collection, Serializable, Collection {
     @Override // java.util.Collection
     public final boolean addAll(Collection collection) {
         boolean addAll;
-        synchronized (this.f32199b) {
-            addAll = this.f32198a.addAll(collection);
+        synchronized (this.f32221b) {
+            addAll = this.f32220a.addAll(collection);
         }
         return addAll;
     }
 
     @Override // java.util.Collection
     public final void clear() {
-        synchronized (this.f32199b) {
-            this.f32198a.clear();
+        synchronized (this.f32221b) {
+            this.f32220a.clear();
         }
     }
 
     @Override // java.util.Collection
     public final boolean contains(Object obj) {
         boolean contains;
-        synchronized (this.f32199b) {
-            contains = this.f32198a.contains(obj);
+        synchronized (this.f32221b) {
+            contains = this.f32220a.contains(obj);
         }
         return contains;
     }
@@ -73,43 +73,43 @@ public class C0616h implements Collection, Serializable, Collection {
     @Override // java.util.Collection
     public final boolean containsAll(Collection collection) {
         boolean containsAll;
-        synchronized (this.f32199b) {
-            containsAll = this.f32198a.containsAll(collection);
+        synchronized (this.f32221b) {
+            containsAll = this.f32220a.containsAll(collection);
         }
         return containsAll;
     }
 
     @Override // java.lang.Iterable, p003j$.util.Collection
     public final void forEach(Consumer consumer) {
-        synchronized (this.f32199b) {
-            Collection.EL.m12590a(this.f32198a, consumer);
+        synchronized (this.f32221b) {
+            Collection.EL.m12538a(this.f32220a, consumer);
         }
     }
 
     @Override // java.util.Collection
     public final boolean isEmpty() {
         boolean isEmpty;
-        synchronized (this.f32199b) {
-            isEmpty = this.f32198a.isEmpty();
+        synchronized (this.f32221b) {
+            isEmpty = this.f32220a.isEmpty();
         }
         return isEmpty;
     }
 
     @Override // java.util.Collection, java.lang.Iterable
     public final Iterator iterator() {
-        return this.f32198a.iterator();
+        return this.f32220a.iterator();
     }
 
     @Override // java.util.Collection
     public final Stream parallelStream() {
-        return Stream.Wrapper.convert(Collection.EL.m12591b(this.f32198a));
+        return Stream.Wrapper.convert(Collection.EL.m12539b(this.f32220a));
     }
 
     @Override // java.util.Collection
     public final boolean remove(Object obj) {
         boolean remove;
-        synchronized (this.f32199b) {
-            remove = this.f32198a.remove(obj);
+        synchronized (this.f32221b) {
+            remove = this.f32220a.remove(obj);
         }
         return remove;
     }
@@ -117,8 +117,8 @@ public class C0616h implements Collection, Serializable, Collection {
     @Override // java.util.Collection
     public final boolean removeAll(java.util.Collection collection) {
         boolean removeAll;
-        synchronized (this.f32199b) {
-            removeAll = this.f32198a.removeAll(collection);
+        synchronized (this.f32221b) {
+            removeAll = this.f32220a.removeAll(collection);
         }
         return removeAll;
     }
@@ -126,8 +126,8 @@ public class C0616h implements Collection, Serializable, Collection {
     @Override // java.util.Collection, p003j$.util.Collection
     public final boolean removeIf(Predicate predicate) {
         boolean removeIf;
-        synchronized (this.f32199b) {
-            removeIf = Collection.EL.removeIf(this.f32198a, predicate);
+        synchronized (this.f32221b) {
+            removeIf = Collection.EL.removeIf(this.f32220a, predicate);
         }
         return removeIf;
     }
@@ -135,8 +135,8 @@ public class C0616h implements Collection, Serializable, Collection {
     @Override // java.util.Collection
     public final boolean retainAll(java.util.Collection collection) {
         boolean retainAll;
-        synchronized (this.f32199b) {
-            retainAll = this.f32198a.retainAll(collection);
+        synchronized (this.f32221b) {
+            retainAll = this.f32220a.retainAll(collection);
         }
         return retainAll;
     }
@@ -144,52 +144,52 @@ public class C0616h implements Collection, Serializable, Collection {
     @Override // java.util.Collection
     public final int size() {
         int size;
-        synchronized (this.f32199b) {
-            size = this.f32198a.size();
+        synchronized (this.f32221b) {
+            size = this.f32220a.size();
         }
         return size;
     }
 
     @Override // java.util.Collection, java.lang.Iterable
     public final Spliterator spliterator() {
-        return Spliterator.Wrapper.convert(Collection.EL.m12592c(this.f32198a));
+        return Spliterator.Wrapper.convert(Collection.EL.m12540c(this.f32220a));
     }
 
     @Override // java.util.Collection
     public final java.util.stream.Stream stream() {
-        return Stream.Wrapper.convert(Collection.EL.stream(this.f32198a));
+        return Stream.Wrapper.convert(Collection.EL.stream(this.f32220a));
     }
 
     @Override // java.util.Collection
     public final Object[] toArray() {
         Object[] array;
-        synchronized (this.f32199b) {
-            array = this.f32198a.toArray();
+        synchronized (this.f32221b) {
+            array = this.f32220a.toArray();
         }
         return array;
     }
 
     public final String toString() {
         String obj;
-        synchronized (this.f32199b) {
-            obj = this.f32198a.toString();
+        synchronized (this.f32221b) {
+            obj = this.f32220a.toString();
         }
         return obj;
     }
 
     @Override // java.util.Collection, p003j$.util.Collection
     public final p003j$.util.stream.Stream parallelStream() {
-        return Collection.EL.m12591b(this.f32198a);
+        return Collection.EL.m12539b(this.f32220a);
     }
 
-    @Override // java.util.Collection, java.lang.Iterable, p003j$.util.Collection, java.util.Set
+    @Override // java.util.Collection, java.lang.Iterable, p003j$.util.Collection
     public final Spliterator spliterator() {
-        return Collection.EL.m12592c(this.f32198a);
+        return Collection.EL.m12540c(this.f32220a);
     }
 
     @Override // java.util.Collection, p003j$.util.Collection
     public final p003j$.util.stream.Stream stream() {
-        return Collection.EL.stream(this.f32198a);
+        return Collection.EL.stream(this.f32220a);
     }
 
     @Override // java.util.Collection, p003j$.util.Collection
@@ -202,14 +202,14 @@ public class C0616h implements Collection, Serializable, Collection {
     @Override // java.util.Collection
     public final Object[] toArray(Object[] objArr) {
         Object[] array;
-        synchronized (this.f32199b) {
-            array = this.f32198a.toArray(objArr);
+        synchronized (this.f32221b) {
+            array = this.f32220a.toArray(objArr);
         }
         return array;
     }
 
     public C0616h(java.util.Collection collection) {
-        this.f32198a = (java.util.Collection) Objects.requireNonNull(collection);
-        this.f32199b = this;
+        this.f32220a = (java.util.Collection) Objects.requireNonNull(collection);
+        this.f32221b = this;
     }
 }

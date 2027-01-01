@@ -1,37 +1,28 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class o1c implements eja {
+public final class o1c extends zzb {
+    public int schedule_date;
 
-    /* renamed from: a */
-    public int f47540a;
-
-    /* renamed from: b */
-    public boolean f47541b;
-
-    /* renamed from: c */
-    public final /* synthetic */ p1c f47542c;
-
-    public o1c(p1c p1cVar) {
-        this.f47542c = p1cVar;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messageActionGroupCallScheduled";
     }
 
-    @Override // p000.eja
-    /* renamed from: L */
-    public final void mo1866L(int i, boolean z) {
-        if (this.f47540a == i && this.f47541b == z) {
-            return;
-        }
-        this.f47540a = i;
-        this.f47541b = z;
-        if (i > AbstractC1097nl.m16645M(20.0f)) {
-            p1c p1cVar = this.f47542c;
-            if (p1cVar.f55926U) {
-                return;
-            }
-            p1cVar.f55933e0.f40372p0 = false;
-            p1cVar.f55926U = true;
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.call = ysb.m33214a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.schedule_date = inputSerializedData.readInt32(z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1281329567);
+        this.call.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt32(this.schedule_date);
     }
 }

@@ -1,41 +1,46 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.view.View;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
-public final /* synthetic */ class ee9 implements Runnable {
+public final /* synthetic */ class ee9 implements View.OnClickListener {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f15315a;
+    public final /* synthetic */ byte f15298a;
 
     /* renamed from: b */
-    public final /* synthetic */ of9 f15316b;
+    public final /* synthetic */ bv0 f15299b;
 
     /* renamed from: c */
-    public final /* synthetic */ int f15317c;
+    public final /* synthetic */ Runnable f15300c;
 
-    public /* synthetic */ ee9(of9 of9Var, int i, byte b) {
-        this.f15315a = b;
-        this.f15316b = of9Var;
-        this.f15317c = i;
+    public /* synthetic */ ee9(bv0 bv0Var, Runnable runnable, byte b) {
+        this.f15298a = b;
+        this.f15299b = bv0Var;
+        this.f15300c = runnable;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f15315a;
-        int i = this.f15317c;
-        of9 of9Var = this.f15316b;
+    @Override // android.view.View.OnClickListener
+    public final void onClick(View view) {
+        byte b = this.f15298a;
+        Runnable runnable = this.f15300c;
+        bv0 bv0Var = this.f15299b;
         switch (b) {
             case 0:
-                of9Var.m17607l4(i);
+                bv0Var.dismiss();
+                runnable.run();
                 break;
             case 1:
-                of9Var.m17603k4(i);
-                break;
-            case 2:
-                of9Var.m17610m4(i);
+                bv0Var.dismiss();
+                runnable.run();
                 break;
             default:
-                of9Var.scrollBy(0, i);
+                bv0Var.dismiss();
+                if (runnable != null) {
+                    runnable.run();
+                    break;
+                }
                 break;
         }
     }

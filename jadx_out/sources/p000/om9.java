@@ -1,213 +1,256 @@
 package p000;
 
 import android.content.Context;
-import android.graphics.Bitmap;
-import android.graphics.BitmapFactory;
 import android.graphics.Canvas;
+import android.graphics.Color;
 import android.graphics.Paint;
 import android.graphics.Path;
-import android.graphics.PointF;
-import android.graphics.PorterDuff;
-import android.graphics.PorterDuffXfermode;
-import android.graphics.Rect;
-import android.view.TextureView;
-import android.view.View;
-import android.view.ViewGroup;
-import org.telegram.tgnet.TLObject;
+import android.graphics.PathMeasure;
+import android.graphics.RectF;
+import android.widget.FrameLayout;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class om9 extends oz3 {
+public final class om9 extends FrameLayout {
 
-    /* renamed from: A0 */
-    public float f49550A0;
+    /* renamed from: H */
+    public float f51271H;
 
-    /* renamed from: B0 */
-    private final Path f49551B0;
+    /* renamed from: a */
+    public final Paint f51272a;
 
-    /* renamed from: C0 */
-    public boolean f49552C0;
+    /* renamed from: b */
+    public final m75 f51273b;
 
-    /* renamed from: D0 */
-    public boolean f49553D0;
+    /* renamed from: c */
+    public final RectF f51274c;
 
-    /* renamed from: E0 */
-    public final C1545sm f49554E0;
+    /* renamed from: d */
+    public float f51275d;
 
-    /* renamed from: s0 */
-    public final int f49555s0;
+    /* renamed from: e */
+    public float f51276e;
 
-    /* renamed from: t0 */
-    public boolean f49556t0;
+    /* renamed from: f */
+    public float f51277f;
 
-    /* renamed from: u0 */
-    public final C1545sm f49557u0;
+    /* renamed from: h */
+    public final Paint f51278h;
 
-    /* renamed from: v0 */
-    public final aja f49558v0;
+    /* renamed from: n */
+    public float f51279n;
 
-    /* renamed from: w0 */
-    public final TextureView f49559w0;
+    /* renamed from: r */
+    public boolean f51280r;
 
-    /* renamed from: x0 */
-    public final Bitmap f49560x0;
+    /* renamed from: s */
+    public float[] f51281s;
 
-    /* renamed from: y0 */
-    public final Rect f49561y0;
+    /* renamed from: w */
+    private final Path f51282w;
 
-    /* renamed from: z0 */
-    public final Rect f49562z0;
+    /* renamed from: x */
+    public final PathMeasure f51283x;
 
-    public om9(Context context, PointF pointF, aja ajaVar, String str) {
-        super(context, pointF);
-        this.f49555s0 = -1;
-        this.f49556t0 = false;
-        Rect rect = new Rect();
-        this.f49561y0 = rect;
-        this.f49562z0 = new Rect();
-        this.f49550A0 = 1.0f;
-        this.f49551B0 = new Path();
-        this.f49552C0 = true;
-        this.f49553D0 = true;
-        d03 d03Var = d03.f10810h;
-        this.f49554E0 = new C1545sm(this, 0L, 350L, d03Var);
-        new Paint(1).setXfermode(new PorterDuffXfermode(PorterDuff.Mode.DST_OUT));
-        setRotation(0.0f);
-        setScale(1.0f);
-        this.f49558v0 = ajaVar;
-        Bitmap decodeFile = BitmapFactory.decodeFile(str);
-        this.f49560x0 = decodeFile;
-        if (decodeFile != null) {
-            this.f49550A0 = decodeFile.getWidth() / decodeFile.getHeight();
-            rect.set(0, 0, decodeFile.getWidth(), decodeFile.getHeight());
-        }
-        TextureView textureView = new TextureView(context);
-        this.f49559w0 = textureView;
-        addView(textureView, ame.m1236c(-1.0f, -1));
-        this.f49557u0 = new C1545sm(this, 0L, 500L, d03Var);
-        mo7119k();
+    /* renamed from: y */
+    private final Path f51284y;
+
+    public om9(Context context) {
+        super(context);
+        Paint paint = new Paint(1);
+        this.f51272a = paint;
+        m75 m75Var = new m75(this, (byte) 2);
+        this.f51273b = m75Var;
+        this.f51274c = new RectF();
+        this.f51277f = 1.0f;
+        Paint paint2 = new Paint(1);
+        this.f51278h = paint2;
+        this.f51282w = new Path();
+        this.f51283x = new PathMeasure();
+        this.f51284y = new Path();
+        this.f51271H = 1.0f;
+        m18716a(paint, 0.2f);
+        m18716a(m75Var, 1.0f);
+        paint2.setStyle(Paint.Style.STROKE);
+        paint2.setStrokeCap(Paint.Cap.ROUND);
+        paint2.setStrokeWidth(AbstractC0361gm.m8806O(1.5f) + AbstractC0361gm.m8796M(4.0f));
         setWillNotDraw(false);
     }
 
-    @Override // p000.oz3
     /* renamed from: a */
-    public final nz3 mo1064a() {
-        return new w09(this, getContext());
+    public static void m18716a(Paint paint, float f) {
+        paint.setColor(-1);
+        paint.setAlpha(Math.round(f * 255.0f));
+        paint.setStyle(Paint.Style.STROKE);
+        paint.setStrokeWidth(AbstractC0361gm.m8796M(4.0f));
+        paint.setStrokeCap(Paint.Cap.ROUND);
     }
 
-    @Override // android.view.ViewGroup
-    public final boolean drawChild(Canvas canvas, View view, long j) {
-        Rect rect;
-        Bitmap bitmap;
-        if (!this.f49552C0) {
-            return false;
-        }
-        if (view != this.f49559w0) {
-            return super.drawChild(canvas, view, j);
-        }
-        canvas.save();
-        float m24799d = this.f49557u0.m24799d(this.f49556t0);
-        canvas.scale(1.0f - (m24799d * 2.0f), 1.0f, getMeasuredWidth() / 2.0f, 0.0f);
-        canvas.skew(0.0f, xf4.m30594y(1.0f, m24799d, 4.0f * m24799d, 0.25f));
-        float m24799d2 = this.f49554E0.m24799d(this.f49553D0);
-        float width = (view.getWidth() / 2.0f) + view.getX();
-        float height = (view.getHeight() / 2.0f) + view.getY();
-        float min = Math.min(view.getWidth() / 2.0f, view.getHeight() / 2.0f);
-        Rect rect2 = this.f49561y0;
-        Rect rect3 = this.f49562z0;
-        Bitmap bitmap2 = this.f49560x0;
-        if (m24799d2 < 1.0f) {
-            bitmap = bitmap2;
-            rect = rect3;
-            canvas.saveLayerAlpha(view.getX(), view.getY(), view.getX() + view.getWidth(), view.getY() + view.getHeight(), 128, 31);
-            this.f49551B0.rewind();
-            this.f49551B0.addCircle(width, height, min, Path.Direction.CW);
-            canvas.clipPath(this.f49551B0);
-            if (bitmap != null) {
-                rect.set(0, 0, view.getWidth(), view.getHeight());
-                canvas.drawBitmap(bitmap, rect2, rect, (Paint) null);
+    /* renamed from: b */
+    public final void m18717b(Canvas canvas) {
+        float width = getWidth() / 2.0f;
+        float height = getHeight() / 2.0f;
+        float min = (Math.min(getWidth(), getHeight()) / 2.0f) - this.f51276e;
+        float m8796M = AbstractC0361gm.m8796M(20.0f) + min + AbstractC0361gm.m8796M(2.0f);
+        float degrees = (float) Math.toDegrees(AbstractC0361gm.m8796M(120.0f) / m8796M);
+        float max = Math.max(0.0f, Math.min(1.0f, this.f51277f)) * degrees;
+        if (max > 0.01f) {
+            float[] fArr = this.f51281s;
+            m75 m75Var = this.f51273b;
+            Paint paint = this.f51272a;
+            Paint paint2 = this.f51278h;
+            if (fArr == null) {
+                RectF rectF = this.f51274c;
+                rectF.set(width - m8796M, height - m8796M, width + m8796M, height + m8796M);
+                int alpha = m75Var.getAlpha();
+                paint2.setColor(-16777216);
+                paint2.setAlpha(this.f51280r ? 0 : Math.round(alpha * 0.06f));
+                float f = max / 2.0f;
+                float f2 = f + 90.0f;
+                float f3 = -max;
+                canvas.drawArc(rectF, f2, f3, false, paint2);
+                paint.setAlpha(Math.round(((this.f51280r ? 0.3f : 0.25f) - (this.f51279n * 0.1f)) * alpha));
+                canvas.drawArc(rectF, f2, f3, false, paint);
+                float f4 = this.f51275d * degrees;
+                float f5 = (degrees / 2.0f) + 90.0f;
+                float min2 = Math.min(f2, f5);
+                float max2 = min2 - Math.max(90.0f - f, f5 - f4);
+                if (max2 > 0.01f) {
+                    canvas.drawArc(rectF, min2, -max2, false, m75Var);
+                    return;
+                }
+                return;
             }
-            super.drawChild(canvas, view, j);
-            canvas.restore();
-        } else {
-            rect = rect3;
-            bitmap = bitmap2;
-        }
-        canvas.save();
-        this.f49551B0.rewind();
-        this.f49551B0.addCircle(width, height, min * m24799d2, Path.Direction.CW);
-        canvas.clipPath(this.f49551B0);
-        if (bitmap != null) {
-            rect.set(0, 0, view.getWidth(), view.getHeight());
-            canvas.drawBitmap(bitmap, rect2, rect, (Paint) null);
-        }
-        boolean drawChild = ((getParent() instanceof hz3) && ((hz3) getParent()).f28433a) ? true : super.drawChild(canvas, view, j);
-        canvas.restore();
-        canvas.restore();
-        return drawChild;
-    }
-
-    public int getAnchor() {
-        return this.f49555s0;
-    }
-
-    public aja getBaseSize() {
-        return this.f49558v0;
-    }
-
-    @Override // p000.oz3
-    public e39 getSelectionBounds() {
-        ViewGroup viewGroup = (ViewGroup) getParent();
-        if (viewGroup == null) {
-            return new e39();
-        }
-        float scaleX = viewGroup.getScaleX();
-        float m16645M = (AbstractC1097nl.m16645M(64.0f) / scaleX) + (getScale() * getMeasuredWidth());
-        float m16645M2 = (AbstractC1097nl.m16645M(64.0f) / scaleX) + (getScale() * getMeasuredHeight());
-        float m26545e = ug9.m26545e(m16645M, 2.0f, getPositionX(), scaleX);
-        return new e39(m26545e, ug9.m26545e(m16645M2, 2.0f, getPositionY(), scaleX), ((m16645M * scaleX) + m26545e) - m26545e, m16645M2 * scaleX);
-    }
-
-    @Override // p000.oz3
-    /* renamed from: k */
-    public final void mo7119k() {
-        aja ajaVar = this.f49558v0;
-        float f = ajaVar.f2179a / 2.0f;
-        float f2 = ajaVar.f2180b / 2.0f;
-        setX(getPositionX() - f);
-        setY(getPositionY() - f2);
-        m21344m();
-    }
-
-    @Override // android.widget.FrameLayout, android.view.ViewGroup, android.view.View
-    public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
-        TextureView textureView = this.f49559w0;
-        if (textureView != null) {
-            int measuredHeight = ((i4 - i2) - textureView.getMeasuredHeight()) / 2;
-            int measuredWidth = ((i3 - i) - textureView.getMeasuredWidth()) / 2;
-            textureView.layout(measuredWidth, measuredHeight, textureView.getMeasuredWidth() + measuredWidth, textureView.getMeasuredHeight() + measuredHeight);
+            float m8796M2 = AbstractC0361gm.m8796M(2.0f) + AbstractC0361gm.m8796M(20.0f);
+            float f6 = degrees / 2.0f;
+            float f7 = f6 + 90.0f;
+            float f8 = 90.0f - f6;
+            this.f51282w.rewind();
+            int i = 0;
+            while (i <= 48) {
+                float f9 = width;
+                float m7164d = fk6.m7164d(f8 - f7, i, 48.0f, f7);
+                float f10 = height;
+                float f11 = min;
+                double radians = Math.toRadians(m7164d);
+                int length = fArr.length;
+                float f12 = length * ((((m7164d % 360.0f) + 360.0f) % 360.0f) / 360.0f);
+                int i2 = (int) f12;
+                int i3 = i2 % length;
+                int i4 = (i3 + 1) % length;
+                float f13 = fArr[i3];
+                float f14 = ((((fArr[i4] - f13) * (f12 - i2)) + f13) * f11) + m8796M2;
+                float cos = (((float) Math.cos(radians)) * f14) + f9;
+                float sin = (((float) Math.sin(radians)) * f14) + f10;
+                Path path = this.f51282w;
+                if (i == 0) {
+                    path.moveTo(cos, sin);
+                } else {
+                    path.lineTo(cos, sin);
+                }
+                i++;
+                height = f10;
+                min = f11;
+                width = f9;
+            }
+            Path path2 = this.f51282w;
+            PathMeasure pathMeasure = this.f51283x;
+            pathMeasure.setPath(path2, false);
+            float length2 = pathMeasure.getLength();
+            float f15 = (max * 0.5f) / degrees;
+            float f16 = 0.5f - f15;
+            float f17 = f15 + 0.5f;
+            int alpha2 = m75Var.getAlpha();
+            this.f51284y.rewind();
+            float f18 = length2 * f16;
+            pathMeasure.getSegment(f18, length2 * f17, this.f51284y, true);
+            paint2.setColor(-16777216);
+            paint2.setAlpha(this.f51280r ? 0 : Math.round(alpha2 * 0.06f));
+            canvas.drawPath(this.f51284y, paint2);
+            paint.setAlpha(Math.round(((this.f51280r ? 0.3f : 0.25f) - (this.f51279n * 0.1f)) * alpha2));
+            canvas.drawPath(this.f51284y, paint);
+            float min3 = Math.min(f17, Math.max(f16, this.f51275d));
+            if (min3 > f16) {
+                this.f51284y.rewind();
+                pathMeasure.getSegment(f18, length2 * min3, this.f51284y, true);
+                canvas.drawPath(this.f51284y, m75Var);
+            }
         }
     }
 
-    @Override // android.widget.FrameLayout, android.view.View
-    public final void onMeasure(int i, int i2) {
-        aja ajaVar = this.f49558v0;
-        int i3 = (int) ajaVar.f2179a;
-        int i4 = (int) ajaVar.f2180b;
-        TextureView textureView = this.f49559w0;
-        if (textureView != null) {
-            float f = this.f49550A0;
-            int makeMeasureSpec = View.MeasureSpec.makeMeasureSpec(f >= 1.0f ? (int) (f * i4) : i3, TLObject.FLAG_30);
-            float f2 = this.f49550A0;
-            textureView.measure(makeMeasureSpec, View.MeasureSpec.makeMeasureSpec(f2 >= 1.0f ? i4 : (int) (i3 / f2), TLObject.FLAG_30));
+    @Override // android.view.ViewGroup, android.view.View
+    public final void dispatchDraw(Canvas canvas) {
+        super.dispatchDraw(canvas);
+        float f = this.f51271H;
+        if (f <= 0.004f) {
+            return;
         }
-        setMeasuredDimension(i3, i4);
+        if (f >= 1.0f) {
+            m18717b(canvas);
+            return;
+        }
+        int saveLayerAlpha = canvas.saveLayerAlpha(0.0f, getHeight() / 2.0f, getWidth(), getHeight(), Math.round(this.f51271H * 255.0f));
+        m18717b(canvas);
+        canvas.restoreToCount(saveLayerAlpha);
     }
 
-    public void setDraw(boolean z) {
-        if (this.f49552C0 != z) {
-            this.f49552C0 = z;
-            invalidate();
+    public Paint getPaint() {
+        return this.f51273b;
+    }
+
+    public void setArcFade(float f) {
+        if (this.f51271H == f) {
+            return;
         }
+        this.f51271H = f;
+        invalidate();
+    }
+
+    public void setArcInset(float f) {
+        this.f51276e = f;
+        invalidate();
+    }
+
+    public void setArcReveal(float f) {
+        if (this.f51277f == f) {
+            return;
+        }
+        this.f51277f = f;
+        invalidate();
+    }
+
+    public void setDayTheme(boolean z) {
+        if (this.f51280r == z) {
+            return;
+        }
+        this.f51280r = z;
+        invalidate();
+    }
+
+    public void setFlashK(float f) {
+        if (this.f51279n == f) {
+            return;
+        }
+        this.f51279n = f;
+        int m13434f = jk2.m13434f(f, -1, -16777216);
+        m75 m75Var = this.f51273b;
+        m75Var.setColor(Color.argb(m75Var.getAlpha(), Color.red(m13434f), Color.green(m13434f), Color.blue(m13434f)));
+        Paint paint = this.f51272a;
+        paint.setColor(Color.argb(paint.getAlpha(), Color.red(m13434f), Color.green(m13434f), Color.blue(m13434f)));
+        invalidate();
+    }
+
+    public void setProgress(float f) {
+        float max = Math.max(0.0f, Math.min(1.0f, f));
+        if (this.f51275d == max) {
+            return;
+        }
+        this.f51275d = max;
+        invalidate();
+    }
+
+    public void setShapeRadii(float[] fArr) {
+        this.f51281s = fArr;
+        invalidate();
     }
 }

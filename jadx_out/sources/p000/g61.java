@@ -1,66 +1,127 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.drawable.Drawable;
-import android.widget.FrameLayout;
-import java.util.HashSet;
+import org.telegram.messenger.voip.VoIPService;
+import org.telegram.p006ui.C1291m;
+import org.telegram.p006ui.WallpapersListActivity;
+import org.telegram.tgnet.RequestDelegate;
+import org.telegram.tgnet.TLObject;
 import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class g61 extends FrameLayout implements zjb {
+public final /* synthetic */ class g61 implements RequestDelegate {
 
     /* renamed from: a */
-    public final qs8 f20603a;
+    public final /* synthetic */ byte f20414a;
 
     /* renamed from: b */
-    public final it8 f20604b;
+    public final /* synthetic */ boolean f20415b;
 
     /* renamed from: c */
-    public TLRPC.Chat f20605c;
+    public final /* synthetic */ Object f20416c;
 
-    public g61(Context context) {
-        super(context);
-        String m24195M0 = s76.m24195M0(2131742969, null);
-        it8 it8Var = new it8(context);
-        this.f20604b = it8Var;
-        int ceil = (int) Math.ceil(it8Var.getPaint().measureText(m24195M0));
-        qs8 qs8Var = new qs8(context, null);
-        this.f20603a = qs8Var;
-        qs8Var.f60903N0 = true;
-        qs8Var.f60887F0 = true;
-        qs8Var.setPadding(s76.f65639a0 ? AbstractC1097nl.m16645M(44.0f) + ceil : 0, 0, s76.f65639a0 ? 0 : AbstractC1097nl.m16645M(44.0f) + ceil, 0);
-        int i = -AbstractC1097nl.m16645M(4.0f);
-        qs8Var.f60918b0 = 0;
-        qs8Var.f60919c0 = i;
-        addView(qs8Var, ame.m1236c(-1.0f, -1));
-        it8Var.setText(m24195M0);
-        it8Var.setTextSize(1, 14.0f);
-        elb.m6694W(it8Var, gkb.f23243Hi, null);
-        it8Var.setProgressColor(gkb.m9656x0(null, gkb.f23123Ci, false));
-        int i2 = gkb.f23592Wl;
-        int m9656x0 = gkb.m9656x0(null, i2, false);
-        gkb.m9656x0(null, gkb.f23195Fi, false);
-        it8Var.setBackground(yjb.m31686e(m9656x0, 16.0f));
-        Drawable background = it8Var.getBackground();
-        alb m6683L = elb.m6683L(i2);
-        it8Var.setBackground(background);
-        elb.m6709j(it8Var, background, m6683L, null, null);
-        it8Var.setPadding(AbstractC1097nl.m16645M(14.0f), 0, AbstractC1097nl.m16645M(14.0f), 0);
-        addView(it8Var, ame.m1242i(-2.0f, 28.0f, 8388661, 0.0f, 16.0f, 14.0f, 0.0f));
+    public /* synthetic */ g61(byte b, Object obj, boolean z) {
+        this.f20414a = b;
+        this.f20416c = obj;
+        this.f20415b = z;
     }
 
-    @Override // p000.zjb
-    public final void updateColors() {
-        try {
-            this.f20604b.setProgressColor(gkb.m9656x0(null, gkb.f23123Ci, false));
-            invalidate();
-        } catch (Exception e) {
-            f84.m7252g(e);
+    @Override // org.telegram.tgnet.RequestDelegate
+    public final void run(TLObject tLObject, TLRPC.TL_error tL_error) {
+        g8c g8cVar;
+        byte b = this.f20414a;
+        byte b2 = 11;
+        byte b3 = 4;
+        byte b4 = 0;
+        boolean z = this.f20415b;
+        Object obj = this.f20416c;
+        switch (b) {
+            case 0:
+                v61 v61Var = (v61) obj;
+                if (tLObject != null) {
+                    nyc nycVar = (nyc) tLObject;
+                    bjc bjcVar = new bjc();
+                    bjcVar.messages = nycVar.messages;
+                    bjcVar.pts = nycVar.pts;
+                    bjcVar.pts_count = nycVar.pts_count;
+                    boc bocVar = new boc();
+                    bocVar.updates.add(bjcVar);
+                    v61Var.getMessagesController().m25740f4(bocVar, false);
+                    if (nycVar.offset != 0) {
+                        eld eldVar = new eld();
+                        eldVar.revoke = z;
+                        v61Var.getConnectionsManager().sendRequest(eldVar, new g61(b4, v61Var, z));
+                        break;
+                    }
+                }
+                break;
+            case 1:
+                AbstractC0361gm.m8909h3(new p77(obj, (Object) tLObject, z, (byte) 10));
+                break;
+            case 2:
+                s62 s62Var = (s62) obj;
+                if (tLObject instanceof wnc) {
+                    s62Var.getMessagesController().m25740f4((wnc) tLObject, false);
+                    AbstractC0361gm.m8909h3(new rue(b2, s62Var, z));
+                    break;
+                } else {
+                    AbstractC0361gm.m8909h3(new l62(s62Var, b3));
+                    break;
+                }
+            case 3:
+                AbstractC0361gm.m8909h3(new RunnableC1795zh(obj, (Object) tL_error, (Object) tLObject, this.f20415b, (byte) 9));
+                break;
+            case 4:
+                AbstractC0361gm.m8909h3(new p77(obj, (Object) tLObject, z, (byte) 22));
+                break;
+            case 5:
+                AbstractC0361gm.m8909h3(new RunnableC1795zh(obj, (Object) tL_error, (Object) tLObject, this.f20415b, (byte) 21));
+                break;
+            case 6:
+                ra7 ra7Var = (ra7) obj;
+                if (tL_error == null) {
+                    wnc wncVar = (wnc) tLObject;
+                    if (z) {
+                        for (int i = 0; i < wncVar.updates.size(); i++) {
+                            rhc rhcVar = wncVar.updates.get(i);
+                            if ((rhcVar instanceof nkc) && (g8cVar = ((nkc) rhcVar).poll) != null && !g8cVar.closed) {
+                                ra7Var.f65359I0 = System.currentTimeMillis() - 4000;
+                            }
+                        }
+                    }
+                    ra7Var.m25740f4(wncVar, false);
+                    break;
+                }
+                break;
+            case 7:
+                AbstractC0361gm.m8909h3(new v97(obj, (Object) tL_error, (Object) tLObject, this.f20415b, (byte) 8));
+                break;
+            case 8:
+                C1291m c1291m = (C1291m) obj;
+                c1291m.getClass();
+                AbstractC0361gm.m8909h3(new v97((Object) c1291m, (Object) tL_error, (Object) tLObject, this.f20415b, (byte) 10));
+                break;
+            case 9:
+                AbstractC0361gm.m8909h3(new j08((l68) obj, tL_error, tLObject, z));
+                break;
+            case 10:
+                s88 s88Var = (s88) obj;
+                if (tLObject != null) {
+                    AbstractC0361gm.m8909h3(new tp6(s88Var, tLObject, z, b2));
+                    break;
+                }
+                break;
+            case 11:
+                gre greVar = (gre) obj;
+                greVar.getClass();
+                AbstractC0361gm.m8909h3(new v97((Object) greVar, (Object) tL_error, (Object) tLObject, this.f20415b, (byte) 18));
+                break;
+            case 12:
+                ((VoIPService) obj).lambda$acknowledgeCall$13(z, tLObject, tL_error);
+                break;
+            default:
+                AbstractC0361gm.m8909h3(new cze((WallpapersListActivity) obj, tLObject, z, b3));
+                break;
         }
-    }
-
-    @Override // p000.zjb
-    public final void addColorKeys(HashSet hashSet) {
     }
 }

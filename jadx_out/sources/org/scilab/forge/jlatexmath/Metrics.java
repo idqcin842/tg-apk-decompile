@@ -1,49 +1,49 @@
 package org.scilab.forge.jlatexmath;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class Metrics {
 
     /* renamed from: d */
-    private final float f49777d;
+    private final float f51638d;
 
     /* renamed from: h */
-    private final float f49778h;
+    private final float f51639h;
 
     /* renamed from: i */
-    private final float f49779i;
+    private final float f51640i;
 
     /* renamed from: s */
-    private final float f49780s;
+    private final float f51641s;
 
     /* renamed from: w */
-    private final float f49781w;
+    private final float f51642w;
 
     public Metrics(float f, float f2, float f3, float f4, float f5, float f6) {
-        this.f49781w = f * f5;
-        this.f49778h = f2 * f5;
-        this.f49777d = f3 * f5;
-        this.f49779i = f4 * f5;
-        this.f49780s = f6;
+        this.f51642w = f * f5;
+        this.f51639h = f2 * f5;
+        this.f51638d = f3 * f5;
+        this.f51640i = f4 * f5;
+        this.f51641s = f6;
     }
 
     public float getDepth() {
-        return this.f49777d;
+        return this.f51638d;
     }
 
     public float getHeight() {
-        return this.f49778h;
+        return this.f51639h;
     }
 
     public float getItalic() {
-        return this.f49779i;
+        return this.f51640i;
     }
 
     public float getSize() {
-        return this.f49780s;
+        return this.f51641s;
     }
 
     public float getWidth() {
-        return this.f49781w;
+        return this.f51642w;
     }
 }

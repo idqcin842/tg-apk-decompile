@@ -1,47 +1,82 @@
 package p000;
 
-import java.util.Arrays;
+import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.view.View;
+import android.widget.FrameLayout;
+import android.widget.LinearLayout;
+import android.widget.TextView;
+import java.text.DecimalFormat;
+import java.text.DecimalFormatSymbols;
+import java.util.Locale;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class ug1 extends ki5 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class ug1 extends FrameLayout {
+
+    /* renamed from: a */
+    public final s7e f75563a;
 
     /* renamed from: b */
-    public final String f72945b;
+    public final C0325fn f75564b;
 
     /* renamed from: c */
-    public final boolean f72946c;
+    public final TextView f75565c;
 
     /* renamed from: d */
-    public final boolean f72947d;
+    public final TextView f75566d;
 
     /* renamed from: e */
-    public final String[] f72948e;
+    public final DecimalFormat f75567e;
 
     /* renamed from: f */
-    public final ki5[] f72949f;
+    public boolean f75568f;
 
-    public ug1(String str, boolean z, boolean z2, String[] strArr, ki5[] ki5VarArr) {
-        super("CTOC");
-        this.f72945b = str;
-        this.f72946c = z;
-        this.f72947d = z2;
-        this.f72948e = strArr;
-        this.f72949f = ki5VarArr;
+    public ug1(Context context, s7e s7eVar) {
+        super(context);
+        this.f75563a = s7eVar;
+        LinearLayout m14952j = kx8.m14952j(context, 1);
+        addView(m14952j, zch.m33988d(-1, -2.0f, xm7.f86493C1, 17.0f, 9.0f, 130.0f, 9.0f));
+        TextView textView = new TextView(context);
+        this.f75565c = textView;
+        textView.setTextSize(1, 16.0f);
+        z8e.m33887W(textView, w7e.f80937A6, s7eVar);
+        m14952j.addView(textView, zch.m33999o(-1, -2));
+        TextView textView2 = new TextView(context);
+        this.f75566d = textView2;
+        textView2.setTextSize(1, 13.0f);
+        z8e.m33887W(textView2, w7e.f81968s6, s7eVar);
+        m14952j.addView(textView2, zch.m33995k(0.0f, 4.0f, 0.0f, 0.0f, -1, -2));
+        C0325fn c0325fn = new C0325fn(context);
+        this.f75564b = c0325fn;
+        c0325fn.setTypeface(AbstractC0361gm.m8940o());
+        c0325fn.setTextSize(1, 13.0f);
+        addView(c0325fn, zch.m33988d(-2, -2.0f, 21, 0.0f, 0.0f, 18.0f, 0.0f));
+        DecimalFormatSymbols decimalFormatSymbols = new DecimalFormatSymbols(Locale.US);
+        decimalFormatSymbols.setDecimalSeparator('.');
+        DecimalFormat decimalFormat = new DecimalFormat("#.##", decimalFormatSymbols);
+        this.f75567e = decimalFormat;
+        decimalFormat.setMinimumFractionDigits(2);
+        decimalFormat.setMaximumFractionDigits(12);
+        decimalFormat.setGroupingUsed(false);
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    @Override // android.view.View
+    public final void onDraw(Canvas canvas) {
+        super.onDraw(canvas);
+        if (this.f75568f) {
+            s7e s7eVar = this.f75563a;
+            Paint mo6980e = s7eVar != null ? s7eVar.mo6980e("paintDivider") : w7e.f81699h0;
+            if (mo6980e != null) {
+                canvas.drawLine(x96.f85302a0 ? 0.0f : AbstractC0361gm.m8796M(17.0f), getMeasuredHeight() - 1, getMeasuredWidth() - (x96.f85302a0 ? AbstractC0361gm.m8796M(17.0f) : 0), getMeasuredHeight() - 1, mo6980e);
+            }
         }
-        if (obj == null || ug1.class != obj.getClass()) {
-            return false;
-        }
-        ug1 ug1Var = (ug1) obj;
-        return this.f72946c == ug1Var.f72946c && this.f72947d == ug1Var.f72947d && this.f72945b.equals(ug1Var.f72945b) && Arrays.equals(this.f72948e, ug1Var.f72948e) && Arrays.equals(this.f72949f, ug1Var.f72949f);
     }
 
-    public final int hashCode() {
-        return this.f72945b.hashCode() + ((((527 + (this.f72946c ? 1 : 0)) * 31) + (this.f72947d ? 1 : 0)) * 31);
+    @Override // android.widget.FrameLayout, android.view.View
+    public final void onMeasure(int i, int i2) {
+        super.onMeasure(View.MeasureSpec.makeMeasureSpec(View.MeasureSpec.getSize(i), TLObject.FLAG_30), i2);
     }
 }

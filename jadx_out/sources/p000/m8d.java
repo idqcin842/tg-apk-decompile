@@ -1,51 +1,32 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class m8d implements r9d {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-    /* renamed from: a */
-    public final byte f41585a;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class m8d extends TLMethod {
+    public String phone_code;
+    public String phone_code_hash;
+    public String phone_number;
 
-    /* JADX WARN: Multi-variable type inference failed */
-    public m8d(int i) {
-        this.f41585a = i;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return ioc.TLdeserialize(inputSerializedData, i, z);
     }
 
-    @Override // java.lang.annotation.Annotation
-    public final Class annotationType() {
-        return r9d.class;
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "account.changePhone";
     }
 
-    @Override // java.lang.annotation.Annotation
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof r9d)) {
-            return false;
-        }
-        r9d r9dVar = (r9d) obj;
-        return this.f41585a == r9dVar.zza() && n9d.f44999a.equals(r9dVar.zzb());
-    }
-
-    @Override // java.lang.annotation.Annotation
-    public final int hashCode() {
-        return (this.f41585a ^ 14552422) + (n9d.f44999a.hashCode() ^ 2041407134);
-    }
-
-    @Override // java.lang.annotation.Annotation
-    public final String toString() {
-        return "@com.google.firebase.encoders.proto.Protobuf(tag=" + ((int) this.f41585a) + "intEncoding=" + n9d.f44999a + ')';
-    }
-
-    @Override // p000.r9d
-    public final int zza() {
-        return this.f41585a;
-    }
-
-    @Override // p000.r9d
-    public final n9d zzb() {
-        return n9d.f44999a;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1891839707);
+        outputSerializedData.writeString(this.phone_number);
+        outputSerializedData.writeString(this.phone_code_hash);
+        outputSerializedData.writeString(this.phone_code);
     }
 }

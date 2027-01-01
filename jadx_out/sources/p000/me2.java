@@ -1,181 +1,555 @@
 package p000;
 
-import android.content.Context;
 import android.content.SharedPreferences;
-import android.text.TextUtils;
-import android.view.View;
+import android.graphics.Matrix;
+import android.graphics.RectF;
+import android.media.MediaCodec;
+import android.media.MediaFormat;
+import android.os.Bundle;
+import android.util.SparseLongArray;
+import com.google.android.gms.tasks.OnFailureListener;
+import java.nio.ByteBuffer;
 import java.util.ArrayList;
-import org.telegram.messenger.web.R;
-import org.telegram.tgnet.TLRPC;
+import java.util.Iterator;
+import java.util.List;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
+import org.telegram.p006ui.ProfileActivity;
+import p003j$.util.DesugarCollections;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class me2 extends r5c {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class me2 implements d23, fz4, z92, vn9, jze, z44, a54, pk6, OnFailureListener {
 
-    /* renamed from: e */
-    public final i7c f42131e;
+    /* renamed from: a */
+    public final /* synthetic */ byte f43665a;
 
-    /* renamed from: f */
-    public final long f42132f;
+    /* renamed from: b */
+    public long f43666b;
 
-    /* renamed from: h */
-    public final g7c f42133h;
+    /* renamed from: c */
+    public Object f43667c;
 
-    /* renamed from: n */
-    public String f42134n;
-
-    /* renamed from: r */
-    public aia f42135r;
-
-    /* renamed from: s */
-    public boolean f42136s = false;
-
-    public me2(i7c i7cVar, long j, g7c g7cVar) {
-        this.f42131e = i7cVar;
-        this.f42132f = j;
-        this.f42133h = g7cVar;
-        le2 le2Var = new le2(this, (byte) 0);
-        if (i7cVar.f29335b) {
-            le2Var.run();
-        } else {
-            i7cVar.f29338e.add(le2Var);
+    public me2(byte b) {
+        this.f43665a = b;
+        switch (b) {
+            case 2:
+                break;
+            case 3:
+                this.f43667c = new Matrix();
+                break;
+            case 5:
+                this.f43667c = DesugarCollections.synchronizedList(new ArrayList());
+                break;
+            case 11:
+                this.f43667c = new SparseLongArray();
+                break;
+            default:
+                this.f43666b = 0L;
+                break;
         }
     }
 
-    @Override // p000.r5c
-    /* renamed from: Z */
-    public final void mo803Z(ArrayList arrayList, p5c p5cVar) {
-        boolean isEmpty = TextUtils.isEmpty(this.f42134n);
-        long j = this.f42132f;
-        if (isEmpty && j != 0) {
-            g4c m8329c = g4c.m8329c(1, R.drawable.msg_archive_hide, s76.m24195M0(2131751193, null));
-            m8329c.f20508s = true;
-            arrayList.add(m8329c);
-            arrayList.add(g4c.m8322D(null));
-        }
-        if (TextUtils.isEmpty(this.f42134n)) {
-            arrayList.add(g4c.m8348v(s76.m24195M0(2131751192, null)));
-        }
-        ArrayList arrayList2 = this.f42131e.f29337d;
-        int size = arrayList2.size();
-        int i = 0;
-        int i2 = 0;
-        while (i2 < size) {
-            Object obj = arrayList2.get(i2);
-            i2++;
-            TLRPC.Chat chat = (TLRPC.Chat) obj;
-            if (chat != null && !ha2.m10381n0(chat)) {
-                i++;
-                if (!TextUtils.isEmpty(this.f42134n)) {
-                    String lowerCase = this.f42134n.toLowerCase();
-                    String m16639K3 = AbstractC1097nl.m16639K3(lowerCase);
-                    String lowerCase2 = chat.title.toLowerCase();
-                    String m16639K32 = AbstractC1097nl.m16639K3(lowerCase2);
-                    if (!lowerCase2.startsWith(lowerCase) && !ug9.m26559s(" ", lowerCase, lowerCase2) && !m16639K32.startsWith(m16639K3) && !m16639K32.contains(" ".concat(m16639K3))) {
-                    }
-                }
-                long j2 = chat.f50260id;
-                g4c g4cVar = new g4c(11);
-                g4cVar.f20513x = true;
-                g4cVar.f20514y = -j2;
-                g4cVar.m8356M(j == j2);
-                arrayList.add(g4cVar);
-            }
-        }
-        if (TextUtils.isEmpty(this.f42134n) && i == 0) {
-            g4c m8329c2 = g4c.m8329c(2, R.drawable.msg_channel_create, s76.m24195M0(2131751190, null));
-            m8329c2.f20507r = true;
-            arrayList.add(m8329c2);
-        }
-        arrayList.add(g4c.m8322D(null));
-        aia aiaVar = this.f42135r;
-        if (aiaVar != null) {
-            aiaVar.setVisibility(i > 5 ? 0 : 8);
-        }
+    @Override // p000.d23
+    /* renamed from: A */
+    public final long mo4324A(long j, long j2) {
+        return 0L;
     }
 
-    @Override // p000.r5c
-    /* renamed from: a0 */
-    public final CharSequence mo391a0() {
-        return s76.m24195M0(2131751189, null);
+    /* renamed from: B */
+    public final void m16464B(ci7 ci7Var) {
+        this.f43666b++;
+        Thread thread = new Thread(ci7Var);
+        thread.setDaemon(true);
+        thread.setName("NanoHttpd Request Processor (#" + this.f43666b + ")");
+        ((List) this.f43667c).add(ci7Var);
+        thread.start();
     }
 
-    @Override // p000.r5c
-    /* renamed from: b0 */
-    public final void mo392b0(g4c g4cVar, View view) {
-        int i = g4cVar.f20493d;
-        g7c g7cVar = this.f42133h;
-        if (i == 1) {
-            g7cVar.mo82a(null);
-            finishFragment();
+    /* renamed from: C */
+    public final boolean m16465C(int i) {
+        if (i < 64) {
+            return (this.f43666b & (1 << i)) != 0;
+        }
+        m16475y();
+        return ((me2) this.f43667c).m16465C(i - 64);
+    }
+
+    @Override // p000.jze
+    /* renamed from: C0 */
+    public final void mo13078C0() {
+        ((fja) this.f43667c).f18462e.execute(new m0a(this, (byte) 24));
+    }
+
+    @Override // p000.d23
+    /* renamed from: D */
+    public final long mo4325D(long j, long j2) {
+        return -9223372036854775807L;
+    }
+
+    @Override // p000.d23
+    /* renamed from: E */
+    public final h19 mo4326E(long j) {
+        return new h19(((ff2) this.f43667c).f18202c[(int) j], r6.f18201b[r7], null);
+    }
+
+    /* renamed from: F */
+    public final void m16466F(int i, boolean z) {
+        if (i >= 64) {
+            m16475y();
+            ((me2) this.f43667c).m16466F(i - 64, z);
             return;
         }
-        if (i != 2) {
-            if (g4cVar.f29495a == 12) {
-                finishFragment();
-                g7cVar.mo82a(getMessagesController().m5212M0(Long.valueOf(-g4cVar.f20514y)));
+        long j = this.f43666b;
+        boolean z2 = (Long.MIN_VALUE & j) != 0;
+        long j2 = (1 << i) - 1;
+        this.f43666b = (j & j2) | ((j & (~j2)) << 1);
+        if (z) {
+            m16469K(i);
+        } else {
+            m16471a(i);
+        }
+        if (z2 || ((me2) this.f43667c) != null) {
+            m16475y();
+            ((me2) this.f43667c).m16466F(0, z2);
+        }
+    }
+
+    @Override // p000.fz4
+    /* renamed from: G */
+    public final long mo7534G() {
+        return this.f43666b;
+    }
+
+    /* renamed from: H */
+    public final boolean m16467H(int i) {
+        if (i >= 64) {
+            m16475y();
+            return ((me2) this.f43667c).m16467H(i - 64);
+        }
+        long j = 1 << i;
+        long j2 = this.f43666b;
+        boolean z = (j2 & j) != 0;
+        long j3 = j2 & (~j);
+        this.f43666b = j3;
+        long j4 = j - 1;
+        this.f43666b = (j3 & j4) | Long.rotateRight(j3 & (~j4), 1);
+        me2 me2Var = (me2) this.f43667c;
+        if (me2Var != null) {
+            if (me2Var.m16465C(0)) {
+                m16469K(63);
+            }
+            ((me2) this.f43667c).m16467H(0);
+        }
+        return z;
+    }
+
+    @Override // p000.z92
+    /* renamed from: I */
+    public final void mo2583I(int i) {
+        ProfileActivity profileActivity = (ProfileActivity) this.f43667c;
+        if (i == 0) {
+            if (profileActivity.getMessagesController().m25822t2(this.f43666b, profileActivity.f55706j1, null)) {
+                mo2587p();
+            }
+            if (q01.m24277a(profileActivity)) {
+                q01.m24288z(profileActivity, 4, i, profileActivity.f55446D0).mo11281j();
                 return;
             }
             return;
         }
-        this.f42136s = true;
-        SharedPreferences m5112e1 = d97.m5112e1();
-        boolean z = cy0.f10488a;
-        if (m5112e1.getBoolean("channel_intro", false)) {
-            presentFragment(new hf1(ws6.m29752j(0, "step")));
-        } else {
-            presentFragment(new C1605u8(0));
-            m5112e1.edit().putBoolean("channel_intro", true).apply();
+        RectF rectF = ProfileActivity.f55423o7;
+        profileActivity.getNotificationsController().m31202H(this.f43666b, i, profileActivity.f55706j1);
+        if (q01.m24277a(profileActivity)) {
+            q01.m24288z(profileActivity, 5, i, profileActivity.f55446D0).mo11281j();
+        }
+        profileActivity.m21181m4();
+        profileActivity.m21217y4(true);
+    }
+
+    @Override // p000.d23
+    /* renamed from: I0 */
+    public final boolean mo4327I0() {
+        return true;
+    }
+
+    /* renamed from: J */
+    public final void m16468J() {
+        this.f43666b = 0L;
+        me2 me2Var = (me2) this.f43667c;
+        if (me2Var != null) {
+            me2Var.m16468J();
         }
     }
 
-    @Override // p000.r5c
-    /* renamed from: c0 */
-    public final boolean mo393c0(g4c g4cVar, View view) {
+    /* renamed from: K */
+    public final void m16469K(int i) {
+        if (i < 64) {
+            this.f43666b |= 1 << i;
+        } else {
+            m16475y();
+            ((me2) this.f43667c).m16469K(i - 64);
+        }
+    }
+
+    /* renamed from: L */
+    public final void m16470L(int i, long j) {
+        SparseLongArray sparseLongArray = (SparseLongArray) this.f43667c;
+        long j2 = sparseLongArray.get(i, -9223372036854775807L);
+        if (j2 == -9223372036854775807L || j > j2) {
+            sparseLongArray.put(i, j);
+            if (j2 == -9223372036854775807L || j2 == this.f43666b) {
+                String str = jwe.f35409a;
+                if (sparseLongArray.size() == 0) {
+                    kp5.m14732m();
+                    return;
+                }
+                long j3 = Long.MAX_VALUE;
+                for (int i2 = 0; i2 < sparseLongArray.size(); i2++) {
+                    j3 = Math.min(j3, sparseLongArray.valueAt(i2));
+                }
+                this.f43666b = j3;
+            }
+        }
+    }
+
+    @Override // p000.a54
+    /* renamed from: V0 */
+    public final sle mo219V0(int i, int i2) {
+        return ((a54) this.f43667c).mo219V0(i, i2);
+    }
+
+    /* renamed from: a */
+    public final void m16471a(int i) {
+        if (i < 64) {
+            this.f43666b &= ~(1 << i);
+            return;
+        }
+        me2 me2Var = (me2) this.f43667c;
+        if (me2Var != null) {
+            me2Var.m16471a(i - 64);
+        }
+    }
+
+    @Override // p000.d23
+    /* renamed from: b1 */
+    public final long mo4328b1() {
+        return 0L;
+    }
+
+    @Override // p000.z44
+    /* renamed from: c */
+    public final void mo11513c(int i, int i2, byte[] bArr) {
+        ((i73) this.f43667c).mo11519i(bArr, i, i2, false);
+    }
+
+    @Override // p000.jze
+    /* renamed from: d */
+    public final void mo13094d(aze azeVar) {
+        ((fja) this.f43667c).f18462e.execute(new a6a((Object) this, (Object) azeVar, (byte) 18));
+    }
+
+    @Override // p000.d23
+    /* renamed from: e */
+    public final long mo4329e(long j) {
+        return ((ff2) this.f43667c).f18204e[(int) j] - this.f43666b;
+    }
+
+    @Override // p000.jze
+    /* renamed from: f */
+    public final void mo13095f(int i, int i2) {
+        ((fja) this.f43667c).f18462e.execute(new RunnableC0406hu((Object) this, i, i2, (byte) 14));
+    }
+
+    @Override // p000.a54
+    /* renamed from: f1 */
+    public final void mo220f1(rx9 rx9Var) {
+        ((a54) this.f43667c).mo220f1(new cxa(this, rx9Var, rx9Var));
+    }
+
+    @Override // p000.z44
+    /* renamed from: g */
+    public final boolean mo11517g(byte[] bArr, int i, int i2, boolean z) {
+        return ((i73) this.f43667c).mo11517g(bArr, 0, i2, z);
+    }
+
+    @Override // p000.z44
+    public final long getLength() {
+        return ((i73) this.f43667c).f29434c - this.f43666b;
+    }
+
+    @Override // p000.z44
+    public final long getPosition() {
+        return ((i73) this.f43667c).f29435d - this.f43666b;
+    }
+
+    @Override // p000.jze
+    /* renamed from: h */
+    public final void mo13096h(long j, boolean z) {
+        if (j == 0) {
+            ((fja) this.f43667c).f18468k = true;
+        }
+        this.f43666b = j;
+        ((fja) this.f43667c).f18462e.execute(new pm2((Object) this, j, z, (byte) 3));
+    }
+
+    @Override // p000.z44
+    /* renamed from: i */
+    public final boolean mo11519i(byte[] bArr, int i, int i2, boolean z) {
+        return ((i73) this.f43667c).mo11519i(bArr, i, i2, z);
+    }
+
+    @Override // p000.z44
+    /* renamed from: j */
+    public final long mo11520j() {
+        return ((i73) this.f43667c).mo11520j() - this.f43666b;
+    }
+
+    @Override // p000.pk6
+    /* renamed from: k */
+    public final bf8 mo1241k() {
+        return bf8.f5175d;
+    }
+
+    @Override // p000.jze
+    /* renamed from: l */
+    public final void mo13098l(float f) {
+        ((fja) this.f43667c).f18462e.execute(new RunnableC1106nu(this, f, (byte) 7));
+    }
+
+    @Override // p000.d23
+    /* renamed from: l1 */
+    public final long mo4330l1(long j) {
+        return ((ff2) this.f43667c).f18200a;
+    }
+
+    @Override // p000.z44
+    /* renamed from: m */
+    public final void mo11522m(int i) {
+        ((i73) this.f43667c).m11511a(i, false);
+    }
+
+    @Override // p000.z92
+    /* renamed from: n */
+    public final void mo2586n() {
+        Bundle bundle = new Bundle();
+        bundle.putLong("dialog_id", this.f43666b);
+        sje sjeVar = new sje(bundle);
+        sjeVar.f69617d = new ArrayList();
+        ProfileActivity profileActivity = (ProfileActivity) this.f43667c;
+        sjeVar.f69618e = profileActivity.f55810w5;
+        profileActivity.presentFragment(sjeVar);
+    }
+
+    @Override // p000.fz4
+    /* renamed from: n0 */
+    public final void mo7535n0(int i, int i2, float f, float f2, Matrix matrix) {
+        matrix.set((Matrix) this.f43667c);
+    }
+
+    @Override // p000.pk6
+    /* renamed from: o */
+    public final long mo1242o() {
+        return this.f43666b;
+    }
+
+    @Override // com.google.android.gms.tasks.OnFailureListener
+    public final void onFailure(Exception exc) {
+        switch (this.f43665a) {
+            case 12:
+                int statusCode = exc instanceof C0364gp ? ((C0364gp) exc).getStatusCode() : 13;
+                long j = this.f43666b;
+                Iterator it = ((e89) ((zl8) this.f43667c).f93640d).f14616c.f39226d.iterator();
+                while (it.hasNext()) {
+                    ((c0g) it.next()).m3062b(j, statusCode, null);
+                }
+                break;
+            case 13:
+                ((lnh) this.f43667c).f41101b.set(this.f43666b);
+                break;
+            case 14:
+                ((lnh) this.f43667c).f41101b.set(this.f43666b);
+                break;
+            default:
+                ((lnh) this.f43667c).f41101b.set(this.f43666b);
+                break;
+        }
+    }
+
+    @Override // p000.z92
+    /* renamed from: p */
+    public final void mo2587p() {
+        ProfileActivity profileActivity = (ProfileActivity) this.f43667c;
+        boolean z = !profileActivity.getMessagesController().m25822t2(this.f43666b, profileActivity.f55706j1, null);
+        profileActivity.getNotificationsController().m31201G(this.f43666b, profileActivity.f55706j1, z);
+        if (profileActivity.fragmentView != null) {
+            q01.m24269A(profileActivity, z, null).mo11281j();
+        }
+        profileActivity.m21181m4();
+        profileActivity.m21217y4(true);
+    }
+
+    @Override // p000.pk6
+    /* renamed from: q */
+    public final boolean mo1243q() {
         return false;
     }
 
-    @Override // p000.r5c, org.telegram.p006ui.ActionBar.AbstractC1227e
-    public final View createView(Context context) {
-        zha m25750D = this.simpleActionBar.m25750D();
-        getResourceProvider();
-        aia m32372a = m25750D.m32372a(0, R.drawable.outline_header_search);
-        m32372a.mo1054N();
-        m32372a.f2135E0 = new q20(this, (byte) 6);
-        this.f42135r = m32372a;
-        m32372a.setSearchFieldHint(s76.m24195M0(2131745509, null));
-        this.f42135r.setContentDescription(s76.m24195M0(2131745509, null));
-        this.f42135r.setVisibility(8);
-        setHasOwnBackground(true);
-        super.createView(context);
-        this.f62290a.m10133y1();
-        this.f62290a.setSectionsDrawBackground(true);
-        return this.fragmentView;
+    @Override // p000.d23
+    /* renamed from: q0 */
+    public final long mo4331q0(long j, long j2) {
+        ff2 ff2Var = (ff2) this.f43667c;
+        return jwe.m13836f(ff2Var.f18204e, j + this.f43666b, true);
     }
 
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
-    public final h49 getListViewForSimpleGlass() {
-        return this.f62290a;
+    @Override // p000.z44
+    /* renamed from: r */
+    public final void mo11523r() {
+        ((i73) this.f43667c).f29437f = 0;
     }
 
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
-    public final boolean isSupportEdgeToEdge() {
-        return true;
+    @Override // p000.r23
+    public final int read(byte[] bArr, int i, int i2) {
+        return ((i73) this.f43667c).read(bArr, i, i2);
     }
 
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
-    public final void onResume() {
-        super.onResume();
-        if (this.f42136s) {
-            i7c i7cVar = this.f42131e;
-            i7cVar.f29335b = false;
-            i7cVar.f29338e.add(new le2(this, (byte) 1));
-            this.f42136s = false;
+    @Override // p000.z44
+    public final void readFully(byte[] bArr, int i, int i2) {
+        ((i73) this.f43667c).mo11517g(bArr, i, i2, false);
+    }
+
+    @Override // p000.z92
+    /* renamed from: s */
+    public final void mo2588s() {
+        ProfileActivity profileActivity = (ProfileActivity) this.f43667c;
+        long j = this.f43666b;
+        if (j != 0) {
+            Bundle m7171k = fk6.m7171k(j, "dialog_id");
+            m7171k.putLong("topic_id", profileActivity.f55706j1);
+            profileActivity.presentFragment(new eu8(m7171k, profileActivity.f55446D0));
         }
     }
 
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
-    public final boolean useSimpleActionBar() {
-        return true;
+    @Override // p000.vn9
+    /* renamed from: t */
+    public final void mo16472t(ByteBuffer byteBuffer, MediaCodec.BufferInfo bufferInfo) {
+        ((fm9) this.f43667c).m7270r(true, byteBuffer, bufferInfo, -this.f43666b);
+    }
+
+    public final String toString() {
+        switch (this.f43665a) {
+            case 0:
+                if (((me2) this.f43667c) == null) {
+                    return Long.toBinaryString(this.f43666b);
+                }
+                return ((me2) this.f43667c).toString() + "xx" + Long.toBinaryString(this.f43666b);
+            default:
+                return super.toString();
+        }
+    }
+
+    @Override // p000.z44
+    /* renamed from: u */
+    public final void mo11524u(int i) {
+        ((i73) this.f43667c).m11518h(i, false);
+    }
+
+    @Override // p000.a54
+    /* renamed from: u0 */
+    public final void mo221u0() {
+        ((a54) this.f43667c).mo221u0();
+    }
+
+    /* renamed from: v */
+    public final int m16473v(int i) {
+        me2 me2Var = (me2) this.f43667c;
+        if (me2Var == null) {
+            long j = this.f43666b;
+            return i >= 64 ? Long.bitCount(j) : Long.bitCount(j & ((1 << i) - 1));
+        }
+        if (i < 64) {
+            return Long.bitCount(this.f43666b & ((1 << i) - 1));
+        }
+        return Long.bitCount(this.f43666b) + me2Var.m16473v(i - 64);
+    }
+
+    @Override // p000.d23
+    /* renamed from: w */
+    public final long mo4332w(long j, long j2) {
+        return ((ff2) this.f43667c).f18203d[(int) j];
+    }
+
+    @Override // p000.vn9
+    /* renamed from: x */
+    public final void mo16474x(MediaFormat mediaFormat) {
+        ((fm9) this.f43667c).m7269o(mediaFormat, true);
+    }
+
+    /* renamed from: y */
+    public final void m16475y() {
+        if (((me2) this.f43667c) == null) {
+            this.f43667c = new me2((byte) 0);
+        }
+    }
+
+    @Override // p000.d23
+    /* renamed from: y1 */
+    public final long mo4333y1(long j, long j2) {
+        return ((ff2) this.f43667c).f18200a;
+    }
+
+    @Override // p000.z92
+    /* renamed from: z */
+    public final void mo2589z() {
+        int i;
+        ProfileActivity profileActivity = (ProfileActivity) this.f43667c;
+        i = ((AbstractC1224e) profileActivity).currentAccount;
+        SharedPreferences sharedPreferences = ra7.m25539w1(i).f65485c4;
+        StringBuilder sb = new StringBuilder("sound_enabled_");
+        long j = this.f43666b;
+        sb.append(wo7.m31195p(j, profileActivity.f55706j1, false));
+        boolean z = sharedPreferences.getBoolean(sb.toString(), true);
+        boolean z2 = !z;
+        sharedPreferences.edit().putBoolean("sound_enabled_" + wo7.m31195p(j, profileActivity.f55706j1, false), z2).apply();
+        if (q01.m24277a(profileActivity)) {
+            q01.m24274S(z ? 1 : 0, profileActivity.f55446D0, profileActivity).mo11281j();
+        }
+    }
+
+    @Override // p000.jze
+    /* renamed from: V */
+    public final void mo13089V() {
+    }
+
+    @Override // p000.z92
+    public final void dismiss() {
+    }
+
+    @Override // p000.pk6
+    /* renamed from: b */
+    public final void mo1238b(bf8 bf8Var) {
+    }
+
+    public /* synthetic */ me2(Object obj, long j, byte b) {
+        this.f43665a = b;
+        this.f43667c = obj;
+        this.f43666b = j;
+    }
+
+    public me2(i73 i73Var, long j) {
+        this.f43665a = (byte) 9;
+        this.f43667c = i73Var;
+        fhh.m7046f(i73Var.f29435d >= j);
+        this.f43666b = j;
+    }
+
+    public me2(fja fjaVar) {
+        this.f43665a = (byte) 8;
+        this.f43667c = fjaVar;
+    }
+
+    public /* synthetic */ me2(long j, Object obj, byte b) {
+        this.f43665a = b;
+        this.f43666b = j;
+        this.f43667c = obj;
     }
 }

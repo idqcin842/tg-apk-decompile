@@ -1,31 +1,61 @@
 package p000;
 
-import android.os.Parcel;
-import android.os.Parcelable;
 import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class lvd extends AbstractC0005a4 {
-    public static final Parcelable.Creator<lvd> CREATOR = new ypd((byte) 23);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class lvd extends TLMethod {
+    public ArrayList<aec> attributes;
+    private int flags;
+    public ArrayList<Long> gift_ids;
+    public int gift_num;
+    public int limit;
+    public boolean offerable;
+    public String offset;
 
-    /* renamed from: a */
-    public final int f40494a;
-
-    /* renamed from: b */
-    public final ArrayList f40495b;
-
-    public lvd(int i, ArrayList arrayList) {
-        this.f40494a = i;
-        this.f40495b = arrayList;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        e5d e5dVar;
+        if (-16212822 != i) {
+            e5dVar = null;
+        } else {
+            e5dVar = new e5d();
+            e5dVar.gifts = new ArrayList<>();
+            e5dVar.chats = new ArrayList<>();
+            e5dVar.users = new ArrayList<>();
+        }
+        return (e5d) TLObject.TLdeserialize("payments.unlistedStarGifts", e5dVar, inputSerializedData, i, z);
     }
 
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        int m29788r = wse.m29788r(parcel, 20293);
-        wse.m29787q(parcel, 2, 4);
-        parcel.writeInt(this.f40494a);
-        wse.m29786p(parcel, 3, this.f40495b);
-        wse.m29789s(parcel, m29788r);
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "payments.getUnlistedStarGifts";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-73466747);
+        int flag = TLObject.setFlag(this.flags, 1, this.offerable);
+        this.flags = flag;
+        ArrayList<aec> arrayList = this.attributes;
+        int flag2 = TLObject.setFlag(flag, 2, (arrayList == null || arrayList.isEmpty()) ? false : true);
+        this.flags = flag2;
+        int flag3 = TLObject.setFlag(flag2, 4, this.gift_num != 0);
+        this.flags = flag3;
+        outputSerializedData.writeInt32(flag3);
+        Vector.serializeLong(outputSerializedData, this.gift_ids);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            Vector.serialize(outputSerializedData, this.attributes);
+        }
+        if (TLObject.hasFlag(this.flags, 4)) {
+            outputSerializedData.writeInt32(this.gift_num);
+        }
+        outputSerializedData.writeString(this.offset);
+        outputSerializedData.writeInt32(this.limit);
     }
 }

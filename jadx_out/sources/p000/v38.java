@@ -1,171 +1,397 @@
 package p000;
 
+import android.animation.ValueAnimator;
 import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.graphics.Rect;
+import android.graphics.RectF;
+import android.view.KeyEvent;
+import android.view.MotionEvent;
 import android.view.View;
+import android.view.ViewGroup;
+import android.widget.LinearLayout;
+import androidx.recyclerview.widget.RecyclerView;
 import java.util.ArrayList;
-import java.util.Collections;
-import org.telegram.p006ui.ActionBar.AlertDialog$Builder;
-import org.telegram.tgnet.TLRPC;
-import org.telegram.tgnet.p005tl.TL_stories;
+import org.telegram.messenger.Utilities;
+import org.telegram.p006ui.SessionsActivity;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final /* synthetic */ class v38 implements View.OnClickListener {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class v38 extends o59 {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f75147a;
+    /* renamed from: i3 */
+    public final /* synthetic */ byte f77434i3;
 
-    /* renamed from: b */
-    public final /* synthetic */ y38 f75148b;
+    /* renamed from: j3 */
+    public final /* synthetic */ Object f77435j3;
 
-    /* renamed from: c */
-    public final /* synthetic */ q13 f75149c;
-
-    /* renamed from: d */
-    public final /* synthetic */ z8b f75150d;
-
-    public /* synthetic */ v38(y38 y38Var, z8b z8bVar, q13 q13Var) {
-        this.f75147a = (byte) 2;
-        this.f75148b = y38Var;
-        this.f75150d = z8bVar;
-        this.f75149c = q13Var;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ v38(byte b, Context context, Object obj) {
+        super(context, null);
+        this.f77434i3 = b;
+        this.f77435j3 = obj;
     }
 
-    /* JADX WARN: Removed duplicated region for block: B:37:0x0118  */
-    /* JADX WARN: Removed duplicated region for block: B:40:0x0133  */
-    /* JADX WARN: Removed duplicated region for block: B:43:0x0140  */
-    /* JADX WARN: Removed duplicated region for block: B:46:0x011a  */
-    @Override // android.view.View.OnClickListener
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public final void onClick(View view) {
-        boolean z;
-        View view2;
-        View view3;
-        byte b = this.f75147a;
-        q13 q13Var = this.f75149c;
-        z8b z8bVar = this.f75150d;
-        y38 y38Var = this.f75148b;
+    @Override // p000.o59
+    /* renamed from: O0 */
+    public final boolean mo4037O0(View view, float f, float f2) {
+        switch (this.f77434i3) {
+            case 7:
+                return true;
+            case 11:
+                if (!((g4f) this.f77435j3).f20312n) {
+                    return true;
+                }
+                int m8796M = AbstractC0361gm.m8796M(6.0f);
+                RectF rectF = ((e4f) view).f14322c;
+                float f3 = m8796M;
+                return rectF.left - f3 >= f || rectF.right + f3 <= f;
+            default:
+                return super.mo4037O0(view, f, f2);
+        }
+    }
+
+    @Override // p000.o59
+    /* renamed from: Z0 */
+    public final boolean mo18278Z0() {
+        switch (this.f77434i3) {
+            case 10:
+                return getAdapter() != null && ((awe) this.f77435j3).f3420A1 && getAdapter().mo91b() <= 2;
+            default:
+                return super.mo18278Z0();
+        }
+    }
+
+    @Override // android.view.ViewGroup
+    public final void addView(View view, int i, ViewGroup.LayoutParams layoutParams) {
+        switch (this.f77434i3) {
+            case 11:
+                super.addView(view, i, layoutParams);
+                if (!((g4f) this.f77435j3).f20297c0) {
+                    view.setScaleX(1.0f);
+                    view.setScaleY(1.0f);
+                    view.setAlpha(1.0f);
+                    break;
+                } else {
+                    view.setScaleX(0.3f);
+                    view.setScaleY(0.3f);
+                    view.setAlpha(0.0f);
+                    break;
+                }
+            default:
+                super.addView(view, i, layoutParams);
+                break;
+        }
+    }
+
+    @Override // p000.o59
+    /* renamed from: d1 */
+    public final Integer mo6690d1(int i) {
+        int i2;
+        switch (this.f77434i3) {
+            case 3:
+                return 0;
+            case 4:
+            default:
+                return super.mo6690d1(i);
+            case 5:
+                i2 = ((SessionsActivity) this.f77435j3).terminateAllSessionsRow;
+                s7e s7eVar = this.f49483r2;
+                return i == i2 ? Integer.valueOf(w7e.m30884q1(0.1f, w7e.m30895u0(w7e.f81753j7, s7eVar))) : Integer.valueOf(w7e.m30895u0(w7e.f81585c6, s7eVar));
+        }
+    }
+
+    @Override // p000.o59, android.view.ViewGroup, android.view.View
+    public final void dispatchDraw(Canvas canvas) {
+        View view;
+        byte b = this.f77434i3;
+        int i = 0;
+        Object obj = this.f77435j3;
         switch (b) {
             case 0:
-                d48 d48Var = y38Var.f85709x;
-                y38 y38Var2 = d48Var.f11234T0;
-                c48 c48Var = d48Var.f11315o1;
-                if (y38Var2 != null) {
-                    y38Var2.m7265a();
+                w38 w38Var = (w38) obj;
+                Paint paint = w38Var.f80605x;
+                RectF rectF = w38Var.f80603s;
+                RectF rectF2 = w38Var.f80602r;
+                RectF rectF3 = w38Var.f80601n;
+                l36 l36Var = w38Var.f80595b;
+                if (!w38Var.f80599f.isEmpty()) {
+                    float m15744f = w38Var.f80598e.m15744f(false, w38Var.f80597d);
+                    double d = m15744f;
+                    int m19084j = Utilities.m19084j((int) Math.floor(d), r7.size() - 1, 0);
+                    int m19084j2 = Utilities.m19084j((int) Math.ceil(d), r7.size() - 1, 0);
+                    View m33791m = l36Var.m33791m(m19084j);
+                    View m33791m2 = l36Var.m33791m(m19084j2);
+                    if (m33791m != null) {
+                        view = m33791m;
+                    } else if (m33791m2 != null) {
+                        view = m33791m2;
+                    }
+                    rectF3.set(view.getLeft(), view.getTop(), view.getRight(), view.getBottom());
+                    if (m33791m2 != null) {
+                        m33791m = m33791m2;
+                    }
+                    rectF2.set(m33791m.getLeft(), m33791m.getTop(), m33791m.getRight(), m33791m.getBottom());
+                    AbstractC0361gm.m8869a2(m15744f - m19084j, rectF3, rectF2, rectF);
+                    paint.setColor(w38Var.f80606y);
+                    float height = rectF.height() / 2.0f;
+                    canvas.drawRoundRect(rectF, height, height, paint);
+                    super.dispatchDraw(canvas);
+                    break;
                 }
-                j6b j6bVar = new j6b(d48Var.getContext(), 86400, q13Var);
-                j6bVar.m13054K0();
-                j6bVar.m13055L0(d97.m5125s1(d48Var.f11268c2).m5344j1(d48Var.f11263b1));
-                j6bVar.f33291B1 = true;
-                View[] viewPages = j6bVar.f33309h1.getViewPages();
-                View view4 = viewPages[0];
-                if (view4 instanceof e6b) {
-                    e6b e6bVar = (e6b) view4;
-                    e6bVar.m6181b(e6bVar.f14610a);
-                }
-                View view5 = viewPages[1];
-                if (view5 instanceof e6b) {
-                    e6b e6bVar2 = (e6b) view5;
-                    e6bVar2.m6181b(e6bVar2.f14610a);
-                }
-                j6bVar.m13057z0(false);
-                j6bVar.m13052I0(1);
-                j6bVar.m13051G0(false);
-                b66 b66Var = z8bVar.f89469B0;
-                if (b66Var != null) {
-                    TLRPC.GroupCall groupCall = b66Var.f4701s;
-                    if (groupCall == null ? true : groupCall.messages_enabled) {
-                        z = true;
-                        boolean m3611a = c48Var.m3611a();
-                        TL_stories.StoryItem storyItem = c48Var.f7607a;
-                        boolean z2 = storyItem == null && storyItem.pinned;
-                        b66 b66Var2 = z8bVar.f89469B0;
-                        int m2327m = b66Var2 != null ? 0 : (int) b66Var2.m2327m();
-                        j6bVar.f33319r1 = z;
-                        j6bVar.f33320s1 = m3611a;
-                        j6bVar.f33321t1 = z2;
-                        j6bVar.f33325x1 = m2327m;
-                        View[] viewPages2 = j6bVar.f33309h1.getViewPages();
-                        view2 = viewPages2[0];
-                        if (view2 instanceof e6b) {
-                            e6b e6bVar3 = (e6b) view2;
-                            e6bVar3.m6181b(e6bVar3.f14610a);
+                super.dispatchDraw(canvas);
+                break;
+            case 4:
+                xf3 xf3Var = (xf3) obj;
+                l36 l36Var2 = xf3Var.f6652i0;
+                g83 g83Var = xf3Var.f6650g0;
+                uv9 uv9Var = xf3Var.f6651h0;
+                if (uv9Var != null && g83Var != null && l36Var2 != null && uv9Var.f47117q0) {
+                    canvas.save();
+                    invalidate();
+                    int mo91b = uv9Var.mo91b() - 1;
+                    while (true) {
+                        if (i < getChildCount()) {
+                            View childAt = getChildAt(i);
+                            if (RecyclerView.m1267U(childAt) == mo91b) {
+                                canvas.clipRect(0.0f, 0.0f, getWidth(), childAt.getTranslationY() + childAt.getBottom());
+                            } else {
+                                i++;
+                            }
                         }
-                        view3 = viewPages2[1];
-                        if (view3 instanceof e6b) {
-                            e6b e6bVar4 = (e6b) view3;
-                            e6bVar4.m6181b(e6bVar4.f14610a);
-                        }
-                        j6bVar.f33299J1 = new rt6(y38Var, j6bVar, (byte) 26);
-                        j6bVar.show();
-                        break;
                     }
                 }
-                z = false;
-                boolean m3611a2 = c48Var.m3611a();
-                TL_stories.StoryItem storyItem2 = c48Var.f7607a;
-                if (storyItem2 == null) {
+                super.dispatchDraw(canvas);
+                if (uv9Var != null && g83Var != null && l36Var2 != null && uv9Var.f47117q0) {
+                    canvas.restore();
                 }
-                b66 b66Var22 = z8bVar.f89469B0;
-                if (b66Var22 != null) {
+                if (uv9Var != null && uv9Var.f47121s0 != null) {
+                    canvas.save();
+                    canvas.translate(uv9Var.f47121s0.getLeft(), uv9Var.f47121s0.getTranslationY() + uv9Var.f47121s0.getTop());
+                    uv9Var.f47121s0.draw(canvas);
+                    canvas.restore();
+                    break;
                 }
-                j6bVar.f33319r1 = z;
-                j6bVar.f33320s1 = m3611a2;
-                j6bVar.f33321t1 = z2;
-                j6bVar.f33325x1 = m2327m;
-                View[] viewPages22 = j6bVar.f33309h1.getViewPages();
-                view2 = viewPages22[0];
-                if (view2 instanceof e6b) {
-                }
-                view3 = viewPages22[1];
-                if (view3 instanceof e6b) {
-                }
-                j6bVar.f33299J1 = new rt6(y38Var, j6bVar, (byte) 26);
-                j6bVar.show();
-            case 1:
-                d48 d48Var2 = y38Var.f85709x;
-                y38 y38Var3 = d48Var2.f11234T0;
-                if (y38Var3 != null) {
-                    y38Var3.m7265a();
-                }
-                AlertDialog$Builder alertDialog$Builder = new AlertDialog$Builder(0, q13Var, d48Var2.getContext());
-                String m24195M0 = s76.m24195M0(2131748561, null);
-                DialogC1536sd dialogC1536sd = alertDialog$Builder.f50649a;
-                dialogC1536sd.f66220S = m24195M0;
-                dialogC1536sd.f66224U = s76.m24195M0(2131748562, null);
-                alertDialog$Builder.m18800j(s76.m24195M0(2131748563, null), new rt6(y38Var, z8bVar, (byte) 27));
-                alertDialog$Builder.m18797g(s76.m24195M0(2131752563, null), null);
-                alertDialog$Builder.m18793c(-1);
-                alertDialog$Builder.m18805o();
                 break;
             default:
-                d48 d48Var3 = y38Var.f85709x;
-                z8bVar.f89544k1 = true;
-                z8bVar.m32179U();
-                int i = d48Var3.f11268c2;
-                Context context = d48Var3.getContext();
-                TL_stories.StoryItem storyItem3 = d48Var3.f11315o1.f7607a;
-                j38 j38Var = d48Var3.f11180C0;
-                q13 q13Var2 = this.f75149c;
-                a01 a01Var = new a01(j38Var, q13Var2);
-                cf7 cf7Var = new cf7(z8bVar, (byte) 11);
-                int i2 = p89.f56482r1;
-                p89.m21582y0(i, context, storyItem3.dialogId, true, false, new ArrayList(Collections.singleton(Integer.valueOf(storyItem3.f50486id))), a01Var, q13Var2, new byte[0], null, cf7Var);
-                y38 y38Var4 = d48Var3.f11234T0;
-                if (y38Var4 != null) {
-                    y38Var4.m7265a();
+                super.dispatchDraw(canvas);
+                break;
+        }
+    }
+
+    @Override // p000.o59, android.view.ViewGroup, android.view.View
+    public final boolean dispatchTouchEvent(MotionEvent motionEvent) {
+        byte b = this.f77434i3;
+        Object obj = this.f77435j3;
+        switch (b) {
+            case 1:
+                z29 z29Var = (z29) obj;
+                if (motionEvent.getAction() == 1 || motionEvent.getAction() == 3) {
+                    if (motionEvent.getAction() == 1 && z29Var.getPullingLeftProgress() > 0.95f) {
+                        z29Var.m33471o();
+                    } else if (z29Var.f92070F0 != 0.0f) {
+                        ValueAnimator valueAnimator = z29Var.f92067C0;
+                        if (valueAnimator != null) {
+                            valueAnimator.cancel();
+                        }
+                        ValueAnimator ofFloat = ValueAnimator.ofFloat(z29Var.f92070F0, 0.0f);
+                        z29Var.f92067C0 = ofFloat;
+                        ofFloat.addUpdateListener(new dp8(z29Var, (byte) 11));
+                        z29Var.f92067C0.setDuration(150L);
+                        z29Var.f92067C0.start();
+                    }
+                }
+                break;
+            case 3:
+                LinearLayout linearLayout = ((dv9) obj).f13477f;
+                if (linearLayout == null || linearLayout.getAlpha() <= 0.5f) {
+                    break;
+                }
+                break;
+            case 9:
+                pne pneVar = (pne) obj;
+                if (motionEvent.getAction() == 0 && motionEvent.getY() < pneVar.m23152C0(true) - getTop()) {
+                    pneVar.dismiss();
+                    break;
+                } else {
+                    break;
+                }
+                break;
+        }
+        return super.dispatchTouchEvent(motionEvent);
+    }
+
+    @Override // p000.o59, androidx.recyclerview.widget.RecyclerView, android.view.ViewGroup
+    public final boolean drawChild(Canvas canvas, View view, long j) {
+        byte b = this.f77434i3;
+        Object obj = this.f77435j3;
+        switch (b) {
+            case 1:
+                m39 m39Var = ((z29) obj).f92145p0;
+                if (m39Var == null || !(view instanceof x29) || !((x29) view).f84541e.equals(m39Var)) {
+                    break;
+                }
+                break;
+            case 8:
+                l1b l1bVar = (l1b) obj;
+                C0954jq c0954jq = l1bVar.f39397e2;
+                if (!(view instanceof qza) || !l1bVar.f39377K1) {
+                    break;
+                } else {
+                    int m18322b = l1bVar.f39405l1.m1304W(view).m18322b();
+                    canvas.save();
+                    ArrayList arrayList = (ArrayList) c0954jq.f34943d;
+                    canvas.rotate(arrayList.isEmpty() ? 0.0f : ((Float) arrayList.get(m18322b - ((m18322b / 6) * 6))).floatValue(), (view.getMeasuredWidth() / 2.0f) + view.getLeft(), (view.getMeasuredHeight() / 2.0f) + view.getTop());
+                    ArrayList arrayList2 = (ArrayList) c0954jq.f34944e;
+                    float floatValue = arrayList2.isEmpty() ? 0.0f : ((Float) arrayList2.get(m18322b - ((m18322b / 6) * 6))).floatValue();
+                    ArrayList arrayList3 = (ArrayList) c0954jq.f34945f;
+                    canvas.translate(floatValue, arrayList3.isEmpty() ? 0.0f : ((Float) arrayList3.get(m18322b - ((m18322b / 6) * 6))).floatValue());
+                    boolean drawChild = super.drawChild(canvas, view, j);
+                    canvas.restore();
+                    invalidate();
+                    break;
+                }
+                break;
+        }
+        return super.drawChild(canvas, view, j);
+    }
+
+    @Override // android.view.View
+    public final void invalidate() {
+        switch (this.f77434i3) {
+            case 0:
+                super.invalidate();
+                e38 e38Var = ((w38) this.f77435j3).f80588J;
+                if (e38Var != null) {
+                    e38Var.run();
+                    break;
+                }
+                break;
+            default:
+                super.invalidate();
+                break;
+        }
+    }
+
+    @Override // p000.o59, androidx.recyclerview.widget.RecyclerView, android.view.ViewGroup
+    public final boolean onInterceptTouchEvent(MotionEvent motionEvent) {
+        byte b = this.f77434i3;
+        s7e s7eVar = this.f49483r2;
+        Object obj = this.f77435j3;
+        switch (b) {
+            case 6:
+                return super.onInterceptTouchEvent(motionEvent) || bu2.m2697e().m2704h(motionEvent, ((lga) obj).f40555k1, null, s7eVar);
+            case 7:
+            default:
+                return super.onInterceptTouchEvent(motionEvent);
+            case 8:
+                l1b l1bVar = (l1b) obj;
+                if (l1bVar.f39377K1) {
+                    return super.onInterceptTouchEvent(motionEvent);
+                }
+                return super.onInterceptTouchEvent(motionEvent) || bu2.m2697e().m2704h(motionEvent, l1bVar.f39405l1, l1bVar.f39398f2, s7eVar);
+        }
+    }
+
+    @Override // p000.o59, androidx.recyclerview.widget.RecyclerView, android.view.ViewGroup, android.view.View
+    public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
+        byte b = this.f77434i3;
+        Object obj = this.f77435j3;
+        switch (b) {
+            case 2:
+                super.onLayout(z, i, i2, i3, i4);
+                ((qu9) obj).m25144a();
+                break;
+            case 7:
+                ((aoa) obj).m2821z0();
+                super.onLayout(z, i, i2, i3, i4);
+                break;
+            default:
+                super.onLayout(z, i, i2, i3, i4);
+                break;
+        }
+    }
+
+    @Override // androidx.recyclerview.widget.RecyclerView, android.view.ViewGroup
+    public final boolean onRequestFocusInDescendants(int i, Rect rect) {
+        switch (this.f77434i3) {
+            case 9:
+                return true;
+            default:
+                return super.onRequestFocusInDescendants(i, rect);
+        }
+    }
+
+    @Override // androidx.recyclerview.widget.RecyclerView, android.view.ViewGroup, android.view.ViewParent
+    public final void requestChildFocus(View view, View view2) {
+        switch (this.f77434i3) {
+            case 9:
+                break;
+            default:
+                super.requestChildFocus(view, view2);
+                break;
+        }
+    }
+
+    @Override // p000.o59, androidx.recyclerview.widget.RecyclerView, android.view.View, android.view.ViewParent
+    public final void requestLayout() {
+        byte b = this.f77434i3;
+        Object obj = this.f77435j3;
+        switch (b) {
+            case 6:
+                if (!((lga) obj).f40560p1) {
+                    super.requestLayout();
+                    break;
+                }
+                break;
+            case 7:
+            default:
+                super.requestLayout();
+                break;
+            case 8:
+                if (!((l1b) obj).f39392Z1) {
+                    super.requestLayout();
                     break;
                 }
                 break;
         }
     }
 
-    public /* synthetic */ v38(y38 y38Var, q13 q13Var, z8b z8bVar, byte b) {
-        this.f75147a = b;
-        this.f75148b = y38Var;
-        this.f75149c = q13Var;
-        this.f75150d = z8bVar;
+    @Override // android.view.View
+    public final void setAlpha(float f) {
+        switch (this.f77434i3) {
+            case 11:
+                super.setAlpha(f);
+                ((g4f) this.f77435j3).invalidate();
+                break;
+            default:
+                super.setAlpha(f);
+                break;
+        }
+    }
+
+    @Override // p000.o59, android.view.View
+    public final void setTranslationY(float f) {
+        switch (this.f77434i3) {
+            case 10:
+                super.setTranslationY(f);
+                getLocationInWindow(new int[2]);
+                break;
+            default:
+                super.setTranslationY(f);
+                break;
+        }
+    }
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ v38(KeyEvent.Callback callback, Context context, s7e s7eVar, byte b) {
+        super(context, s7eVar);
+        this.f77434i3 = b;
+        this.f77435j3 = callback;
+    }
+
+    /* renamed from: I1 */
+    private final void m29751I1(View view, View view2) {
     }
 }

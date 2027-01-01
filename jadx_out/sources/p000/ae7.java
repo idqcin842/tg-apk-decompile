@@ -1,43 +1,40 @@
 package p000;
 
-import p003j$.util.Objects;
+import java.nio.charset.CharsetEncoder;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class ae7 {
 
     /* renamed from: a */
-    public final rxb f1680a;
+    public final int f1407a;
 
     /* renamed from: b */
-    public final ayb f1681b;
+    public final byte f1408b;
 
     /* renamed from: c */
-    public final zxb f1682c;
+    public final boolean f1409c;
 
     /* renamed from: d */
-    public final h2c f1683d;
+    public final int f1410d;
 
     /* renamed from: e */
-    public final boolean f1684e;
+    public final ae7 f1411e;
 
     /* renamed from: f */
-    public final boolean f1685f;
+    public final int f1412f;
 
-    /* renamed from: g */
-    public int f1686g;
-
-    /* renamed from: h */
-    public uj4 f1687h;
-
-    public ae7(rxb rxbVar, ayb aybVar, zxb zxbVar) {
-        this.f1680a = rxbVar;
-        this.f1681b = aybVar;
-        this.f1682c = zxbVar;
-        int i = rxbVar.f64851b;
-        uj4 uj4Var = rxbVar.f64856g;
-        this.f1684e = i == 2;
-        this.f1685f = Objects.equals(uj4Var.f73457t, "application/x-itut-t35");
-        this.f1683d = "audio/true-hd".equals(uj4Var.f73457t) ? new h2c() : null;
+    /* JADX WARN: Multi-variable type inference failed */
+    public ae7(String str, int i, int i2, up3 up3Var, int i3, ae7 ae7Var) {
+        CharsetEncoder[] charsetEncoderArr = up3Var.f76135a;
+        this.f1407a = i;
+        this.f1408b = i2;
+        boolean z = i2 == 1 && str.charAt(i) == 65535;
+        this.f1409c = z;
+        this.f1410d = i3;
+        this.f1411e = ae7Var;
+        int length = z ? 1 : i2 == 2 ? str.substring(i, i + 2).getBytes(charsetEncoderArr[i3].charset()).length : String.valueOf(str.charAt(i)).getBytes(charsetEncoderArr[i3].charset()).length;
+        length = (ae7Var != null ? ae7Var.f1410d : 0) != i3 ? length + 3 : length;
+        this.f1412f = ae7Var != null ? length + ae7Var.f1412f : length;
     }
 }

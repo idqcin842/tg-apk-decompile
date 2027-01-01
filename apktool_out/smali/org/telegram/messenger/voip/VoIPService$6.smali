@@ -1,14 +1,14 @@
 .class Lorg/telegram/messenger/voip/VoIPService$6;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lio9;
+.implements Lmp9;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lorg/telegram/messenger/voip/VoIPService;->getRtmpStreamPlayer()Loo9;
+    value = Lorg/telegram/messenger/voip/VoIPService;->getRtmpStreamPlayer()Lsp9;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -20,11 +20,11 @@
 # instance fields
 .field final synthetic this$0:Lorg/telegram/messenger/voip/VoIPService;
 
-.field final synthetic val$call:Lfa2;
+.field final synthetic val$call:Lga2;
 
 
 # direct methods
-.method public constructor <init>(Lorg/telegram/messenger/voip/VoIPService;Lfa2;)V
+.method public constructor <init>(Lorg/telegram/messenger/voip/VoIPService;Lga2;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -37,7 +37,7 @@
 
     .line 2
     .line 3
-    iput-object p2, p0, Lorg/telegram/messenger/voip/VoIPService$6;->val$call:Lfa2;
+    iput-object p2, p0, Lorg/telegram/messenger/voip/VoIPService$6;->val$call:Lga2;
 
     .line 4
     .line 5
@@ -49,11 +49,11 @@
     return-void
 .end method
 
-.method public static synthetic a(Lorg/telegram/messenger/voip/VoIPService$6;Lfa2;)V
+.method public static synthetic a(Lorg/telegram/messenger/voip/VoIPService$6;Lga2;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0, p1}, Lorg/telegram/messenger/voip/VoIPService$6;->lambda$onRejoinRequested$1(Lfa2;)V
+    invoke-direct {p0, p1}, Lorg/telegram/messenger/voip/VoIPService$6;->lambda$onRejoinRequested$1(Lga2;)V
 
     .line 2
     .line 3
@@ -61,11 +61,11 @@
     return-void
 .end method
 
-.method public static synthetic b(Lorg/telegram/messenger/voip/VoIPService$6;Lfa2;Ljava/util/ArrayList;)V
+.method public static synthetic b(Lorg/telegram/messenger/voip/VoIPService$6;Lga2;Ljava/util/ArrayList;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0, p1, p2}, Lorg/telegram/messenger/voip/VoIPService$6;->lambda$onStreamChannels$0(Lfa2;Ljava/util/ArrayList;)V
+    invoke-direct {p0, p1, p2}, Lorg/telegram/messenger/voip/VoIPService$6;->lambda$onStreamChannels$0(Lga2;Ljava/util/ArrayList;)V
 
     .line 2
     .line 3
@@ -73,7 +73,7 @@
     return-void
 .end method
 
-.method private synthetic lambda$onRejoinRequested$1(Lfa2;)V
+.method private synthetic lambda$onRejoinRequested$1(Lga2;)V
     .locals 2
 
     .line 1
@@ -81,7 +81,7 @@
 
     .line 2
     .line 3
-    iget-object v1, v0, Lorg/telegram/messenger/voip/VoIPService;->groupCall:Lfa2;
+    iget-object v1, v0, Lorg/telegram/messenger/voip/VoIPService;->groupCall:Lga2;
 
     .line 4
     .line 5
@@ -107,7 +107,7 @@
     return-void
 .end method
 
-.method private synthetic lambda$onStreamChannels$0(Lfa2;Ljava/util/ArrayList;)V
+.method private synthetic lambda$onStreamChannels$0(Lga2;Ljava/util/ArrayList;)V
     .locals 0
 
     .line 1
@@ -115,7 +115,7 @@
 
     .line 2
     .line 3
-    iget-object p0, p0, Lorg/telegram/messenger/voip/VoIPService;->groupCall:Lfa2;
+    iget-object p0, p0, Lorg/telegram/messenger/voip/VoIPService;->groupCall:Lga2;
 
     .line 4
     .line 5
@@ -123,7 +123,7 @@
 
     .line 6
     .line 7
-    iget-boolean p0, p1, Lfa2;->B:Z
+    iget-boolean p0, p1, Lga2;->B:Z
 
     .line 8
     .line 9
@@ -143,7 +143,7 @@
 
     .line 16
     .line 17
-    invoke-virtual {p1, p2}, Lfa2;->g(Ljava/util/List;)V
+    invoke-virtual {p1, p2}, Lga2;->g(Ljava/util/List;)V
 
     .line 18
     .line 19
@@ -151,7 +151,7 @@
     const/4 p0, 0x1
 
     .line 21
-    iput-boolean p0, p1, Lfa2;->B:Z
+    iput-boolean p0, p1, Lga2;->B:Z
 
     .line 22
     .line 23
@@ -165,7 +165,7 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/voip/VoIPService$6;->val$call:Lfa2;
+    iget-object v0, p0, Lorg/telegram/messenger/voip/VoIPService$6;->val$call:Lga2;
 
     .line 2
     .line 3
@@ -173,12 +173,12 @@
 
     .line 4
     .line 5
-    invoke-direct {v1, p0, v0}, Lorg/telegram/messenger/voip/g;-><init>(Lorg/telegram/messenger/voip/VoIPService$6;Lfa2;)V
+    invoke-direct {v1, p0, v0}, Lorg/telegram/messenger/voip/g;-><init>(Lorg/telegram/messenger/voip/VoIPService$6;Lga2;)V
 
     .line 6
     .line 7
     .line 8
-    invoke-static {v1}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {v1}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 9
     .line 10
@@ -192,13 +192,13 @@
         value = {
             "(",
             "Ljava/util/ArrayList<",
-            "Lorg/telegram/tgnet/tl/TL_phone$TL_groupCallStreamChannel;",
+            "Lzpb;",
             ">;)V"
         }
     .end annotation
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/voip/VoIPService$6;->val$call:Lfa2;
+    iget-object v0, p0, Lorg/telegram/messenger/voip/VoIPService$6;->val$call:Lga2;
 
     .line 2
     .line 3
@@ -206,12 +206,12 @@
 
     .line 4
     .line 5
-    invoke-direct {v1, p0, v0, p1}, Lorg/telegram/messenger/voip/h;-><init>(Lorg/telegram/messenger/voip/VoIPService$6;Lfa2;Ljava/util/ArrayList;)V
+    invoke-direct {v1, p0, v0, p1}, Lorg/telegram/messenger/voip/h;-><init>(Lorg/telegram/messenger/voip/VoIPService$6;Lga2;Ljava/util/ArrayList;)V
 
     .line 6
     .line 7
     .line 8
-    invoke-static {v1}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {v1}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 9
     .line 10

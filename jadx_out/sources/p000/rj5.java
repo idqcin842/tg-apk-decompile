@@ -1,23 +1,65 @@
 package p000;
 
-import org.telegram.tgnet.TLRPC;
+import android.app.Activity;
+import android.view.View;
+import android.view.ViewGroup;
+import android.view.Window;
+import android.widget.FrameLayout;
+import java.util.List;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class rj5 extends TLRPC.PhotoSize {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public interface rj5 {
+    AbstractC1224e getBackgroundFragment();
 
-    /* renamed from: a */
-    public final TLRPC.Photo f63378a;
+    bv0 getBottomSheet();
 
-    /* renamed from: b */
-    public final TLRPC.TL_inputPhoto f63379b;
+    List getFragmentStack();
 
-    public rj5(TLRPC.Photo photo) {
-        this.f63378a = photo;
-        TLRPC.TL_inputPhoto tL_inputPhoto = new TLRPC.TL_inputPhoto();
-        tL_inputPhoto.f50284id = photo.f50291id;
-        tL_inputPhoto.file_reference = photo.file_reference;
-        tL_inputPhoto.access_hash = photo.access_hash;
-        this.f63379b = tL_inputPhoto;
-    }
+    AbstractC1224e getLastFragment();
+
+    i17 getMessageDrawableOutMediaStart();
+
+    i17 getMessageDrawableOutStart();
+
+    FrameLayout getOverlayContainerView();
+
+    Activity getParentActivity();
+
+    List getPulledDialogs();
+
+    AbstractC1224e getSafeLastFragment();
+
+    float getThemeAnimationValue();
+
+    ViewGroup getView();
+
+    Window getWindow();
+
+    void setBackgroundView(View view);
+
+    void setDelegate(nj5 nj5Var);
+
+    void setDrawerLayoutContainer(fo3 fo3Var);
+
+    void setFragmentPanTranslationOffset(int i);
+
+    void setFragmentStack(List list);
+
+    void setHighlightActionButtons(boolean z);
+
+    void setInBubbleMode(boolean z);
+
+    void setIsSheet(boolean z);
+
+    void setNavigationBarColor(int i);
+
+    void setPulledDialogs(List list);
+
+    void setRemoveActionBarExtraHeight(boolean z);
+
+    void setUseAlphaAnimations(boolean z);
+
+    void setWindow(Window window);
 }

@@ -1,677 +1,136 @@
 package p000;
 
-import java.util.Arrays;
-import java.util.List;
+import android.os.Bundle;
+import android.view.View;
+import java.util.ArrayList;
+import org.scilab.forge.jlatexmath.TeXSymbolParser;
+import org.telegram.messenger.web.R;
+import org.telegram.p006ui.ActionBar.ActionBarPopupWindow$ActionBarPopupWindowLayout;
+import org.telegram.p006ui.SaveToGallerySettingsActivity;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class vr9 {
-
-    /* renamed from: a */
-    public static final Class f77563a;
-
-    /* renamed from: b */
-    public static final x5c f77564b;
-
-    /* renamed from: c */
-    public static final x5c f77565c;
-
-    static {
-        Class<?> cls;
-        Class<?> cls2;
-        cu8 cu8Var = cu8.f10145c;
-        x5c x5cVar = null;
-        try {
-            cls = Class.forName("androidx.datastore.preferences.protobuf.GeneratedMessage");
-        } catch (Throwable unused) {
-            cls = null;
-        }
-        f77563a = cls;
-        try {
-            cu8 cu8Var2 = cu8.f10145c;
-            try {
-                cls2 = Class.forName("androidx.datastore.preferences.protobuf.UnknownFieldSetSchema");
-            } catch (Throwable unused2) {
-                cls2 = null;
-            }
-            if (cls2 != null) {
-                x5cVar = (x5c) cls2.getConstructor(null).newInstance(null);
-            }
-        } catch (Throwable unused3) {
-        }
-        f77564b = x5cVar;
-        f77565c = new x5c();
-    }
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class vr9 implements d59, f59, jg3 {
 
     /* renamed from: a */
-    public static int m28492a(List list) {
-        int size = list.size();
-        if (size == 0) {
-            return 0;
-        }
-        if (list instanceof pn5) {
-            if (size <= 0) {
-                return 0;
-            }
-            throw null;
-        }
-        int i = 0;
-        for (int i2 = 0; i2 < size; i2++) {
-            i += hi2.m10568i(((Integer) list.get(i2)).intValue());
-        }
-        return i;
+    public final /* synthetic */ SaveToGallerySettingsActivity f79740a;
+
+    public /* synthetic */ vr9(SaveToGallerySettingsActivity saveToGallerySettingsActivity) {
+        this.f79740a = saveToGallerySettingsActivity;
     }
 
-    /* renamed from: b */
-    public static int m28493b(int i, List list) {
-        int size = list.size();
-        if (size == 0) {
-            return 0;
-        }
-        return (hi2.m10566g(i) + 4) * size;
+    @Override // p000.jg3
+    /* renamed from: K */
+    public final boolean mo1492K() {
+        return false;
     }
 
+    @Override // p000.d59
     /* renamed from: c */
-    public static int m28494c(int i, List list) {
-        int size = list.size();
-        if (size == 0) {
-            return 0;
+    public final void mo196c(float f, float f2, int i, View view) {
+        SaveToGallerySettingsActivity saveToGallerySettingsActivity = this.f79740a;
+        ArrayList arrayList = saveToGallerySettingsActivity.f55861s;
+        if (i == saveToGallerySettingsActivity.f55856e) {
+            saveToGallerySettingsActivity.m21233j0().f94124a = !r9.f94124a;
+            saveToGallerySettingsActivity.m21234k0();
+            saveToGallerySettingsActivity.m21235m0();
+            return;
         }
-        return (hi2.m10566g(i) + 8) * size;
+        if (i == saveToGallerySettingsActivity.f55857f) {
+            saveToGallerySettingsActivity.m21233j0().f94125b = !r9.f94125b;
+            saveToGallerySettingsActivity.m21234k0();
+            saveToGallerySettingsActivity.m21235m0();
+            return;
+        }
+        if (((wr9) arrayList.get(i)).f26322a != 1) {
+            if (((wr9) arrayList.get(i)).f26322a == 2) {
+                Bundle bundle = new Bundle();
+                bundle.putLong("dialog_id", ((wr9) arrayList.get(i)).f83726c.f90719d);
+                bundle.putInt(TeXSymbolParser.TYPE_ATTR, saveToGallerySettingsActivity.f55852a);
+                saveToGallerySettingsActivity.presentFragment(new SaveToGallerySettingsActivity(bundle));
+                return;
+            }
+            if (((wr9) arrayList.get(i)).f26322a == 4) {
+                DialogC1643ve dialogC1643ve = AbstractC1059mk.m16790L(saveToGallerySettingsActivity.getParentActivity(), x96.m31732M0(2131747478, null), x96.m31732M0(2131747479, null), x96.m31732M0(2131751521, null), new sh9(saveToGallerySettingsActivity, (byte) 16), null).f52302a;
+                dialogC1643ve.show();
+                dialogC1643ve.m30061i();
+                return;
+            }
+            return;
+        }
+        Bundle bundle2 = new Bundle();
+        bundle2.putBoolean("onlySelect", true);
+        bundle2.putBoolean("checkCanWrite", false);
+        int i2 = saveToGallerySettingsActivity.f55852a;
+        if (i2 == 2) {
+            bundle2.putInt("dialogsType", 6);
+        } else if (i2 == 4) {
+            bundle2.putInt("dialogsType", 5);
+        } else {
+            bundle2.putInt("dialogsType", 4);
+        }
+        bundle2.putBoolean("allowGlobalSearch", false);
+        pg3 pg3Var = new pg3(bundle2);
+        pg3Var.f59031H2 = new vr9(saveToGallerySettingsActivity);
+        saveToGallerySettingsActivity.presentFragment(pg3Var);
     }
 
-    /* renamed from: d */
-    public static int m28495d(List list) {
-        int size = list.size();
-        if (size == 0) {
-            return 0;
-        }
-        if (list instanceof pn5) {
-            if (size <= 0) {
-                return 0;
-            }
-            throw null;
-        }
-        int i = 0;
-        for (int i2 = 0; i2 < size; i2++) {
-            i += hi2.m10568i(((Integer) list.get(i2)).intValue());
-        }
-        return i;
+    @Override // p000.d59
+    /* renamed from: r */
+    public final boolean mo198r(View view) {
+        return false;
     }
 
-    /* renamed from: e */
-    public static int m28496e(List list) {
-        int size = list.size();
-        if (size == 0) {
-            return 0;
-        }
-        if (list instanceof wd6) {
-            if (size <= 0) {
-                return 0;
-            }
-            throw null;
-        }
-        int i = 0;
-        for (int i2 = 0; i2 < size; i2++) {
-            i += hi2.m10568i(((Long) list.get(i2)).longValue());
-        }
-        return i;
-    }
-
-    /* renamed from: f */
-    public static int m28497f(List list) {
-        int size = list.size();
-        if (size != 0) {
-            if (!(list instanceof pn5)) {
-                int i = 0;
-                for (int i2 = 0; i2 < size; i2++) {
-                    int intValue = ((Integer) list.get(i2)).intValue();
-                    i += hi2.m10567h((intValue << 1) ^ (intValue >> 31));
-                }
-                return i;
-            }
-            op2.m17887t(list);
-            if (size > 0) {
-                throw null;
-            }
-        }
-        return 0;
-    }
-
-    /* renamed from: g */
-    public static int m28498g(List list) {
-        int size = list.size();
-        if (size != 0) {
-            if (!(list instanceof wd6)) {
-                int i = 0;
-                for (int i2 = 0; i2 < size; i2++) {
-                    long longValue = ((Long) list.get(i2)).longValue();
-                    i += hi2.m10568i((longValue << 1) ^ (longValue >> 63));
-                }
-                return i;
-            }
-            op2.m17887t(list);
-            if (size > 0) {
-                throw null;
-            }
-        }
-        return 0;
-    }
-
-    /* renamed from: h */
-    public static int m28499h(List list) {
-        int size = list.size();
-        if (size == 0) {
-            return 0;
-        }
-        if (list instanceof pn5) {
-            if (size <= 0) {
-                return 0;
-            }
-            throw null;
-        }
-        int i = 0;
-        for (int i2 = 0; i2 < size; i2++) {
-            i += hi2.m10567h(((Integer) list.get(i2)).intValue());
-        }
-        return i;
-    }
-
-    /* renamed from: i */
-    public static int m28500i(List list) {
-        int size = list.size();
-        if (size == 0) {
-            return 0;
-        }
-        if (list instanceof wd6) {
-            if (size <= 0) {
-                return 0;
-            }
-            throw null;
-        }
-        int i = 0;
-        for (int i2 = 0; i2 < size; i2++) {
-            i += hi2.m10568i(((Long) list.get(i2)).longValue());
-        }
-        return i;
-    }
-
-    /* renamed from: k */
-    public static void m28502k(x5c x5cVar, Object obj, Object obj2) {
-        x5cVar.getClass();
-        lq4 lq4Var = (lq4) obj;
-        w5c w5cVar = lq4Var.unknownFields;
-        w5c w5cVar2 = ((lq4) obj2).unknownFields;
-        w5c w5cVar3 = w5c.f79677f;
-        if (!w5cVar3.equals(w5cVar2)) {
-            if (w5cVar3.equals(w5cVar)) {
-                int i = w5cVar.f79678a + w5cVar2.f79678a;
-                int[] copyOf = Arrays.copyOf(w5cVar.f79679b, i);
-                System.arraycopy(w5cVar2.f79679b, 0, copyOf, w5cVar.f79678a, w5cVar2.f79678a);
-                Object[] copyOf2 = Arrays.copyOf(w5cVar.f79680c, i);
-                System.arraycopy(w5cVar2.f79680c, 0, copyOf2, w5cVar.f79678a, w5cVar2.f79678a);
-                w5cVar = new w5c(i, copyOf, copyOf2, true);
-            } else {
-                w5cVar.getClass();
-                if (!w5cVar2.equals(w5cVar3)) {
-                    if (!w5cVar.f79682e) {
-                        p0d.m21363a();
-                        return;
-                    }
-                    int i2 = w5cVar.f79678a + w5cVar2.f79678a;
-                    w5cVar.m29335a(i2);
-                    System.arraycopy(w5cVar2.f79679b, 0, w5cVar.f79679b, w5cVar.f79678a, w5cVar2.f79678a);
-                    System.arraycopy(w5cVar2.f79680c, 0, w5cVar.f79680c, w5cVar.f79678a, w5cVar2.f79678a);
-                    w5cVar.f79678a = i2;
-                }
-            }
-        }
-        lq4Var.unknownFields = w5cVar;
-    }
-
-    /* renamed from: l */
-    public static boolean m28503l(Object obj, Object obj2) {
-        if (obj != obj2) {
-            return obj != null && obj.equals(obj2);
-        }
+    @Override // p000.jg3
+    /* renamed from: t */
+    public final boolean mo1494t(pg3 pg3Var, ArrayList arrayList, CharSequence charSequence, boolean z, boolean z2, int i, int i2, mje mjeVar) {
+        Bundle bundle = new Bundle();
+        bundle.putLong("dialog_id", ((gd7) arrayList.get(0)).f22063a);
+        SaveToGallerySettingsActivity saveToGallerySettingsActivity = this.f79740a;
+        bundle.putInt(TeXSymbolParser.TYPE_ATTR, saveToGallerySettingsActivity.f55852a);
+        saveToGallerySettingsActivity.presentFragment(new SaveToGallerySettingsActivity(bundle), true);
         return true;
     }
 
-    /* renamed from: m */
-    public static void m28504m(int i, List list, re6 re6Var, boolean z) {
-        if (list == null || list.isEmpty()) {
-            return;
-        }
-        hi2 hi2Var = (hi2) re6Var.f62989b;
-        if (list instanceof kj0) {
-            xub.m31019f();
-            return;
-        }
-        int i2 = 0;
-        if (!z) {
-            while (i2 < list.size()) {
-                hi2Var.m10583n(i, ((Boolean) list.get(i2)).booleanValue());
-                i2++;
-            }
-            return;
-        }
-        hi2Var.m10569A(i, 2);
-        int i3 = 0;
-        for (int i4 = 0; i4 < list.size(); i4++) {
-            ((Boolean) list.get(i4)).getClass();
-            i3++;
-        }
-        hi2Var.m10571C(i3);
-        while (i2 < list.size()) {
-            hi2Var.m10581l(((Boolean) list.get(i2)).booleanValue() ? (byte) 1 : (byte) 0);
-            i2++;
-        }
-    }
-
-    /* renamed from: n */
-    public static void m28505n(int i, List list, re6 re6Var, boolean z) {
-        if (list == null || list.isEmpty()) {
-            return;
-        }
-        hi2 hi2Var = (hi2) re6Var.f62989b;
-        if (list instanceof dl3) {
-            xub.m31019f();
-            return;
-        }
-        int i2 = 0;
-        if (!z) {
-            while (i2 < list.size()) {
-                hi2Var.m10588s(i, Double.doubleToRawLongBits(((Double) list.get(i2)).doubleValue()));
-                i2++;
-            }
-            return;
-        }
-        hi2Var.m10569A(i, 2);
-        int i3 = 0;
-        for (int i4 = 0; i4 < list.size(); i4++) {
-            ((Double) list.get(i4)).getClass();
-            i3 += 8;
-        }
-        hi2Var.m10571C(i3);
-        while (i2 < list.size()) {
-            hi2Var.m10589t(Double.doubleToRawLongBits(((Double) list.get(i2)).doubleValue()));
-            i2++;
-        }
-    }
-
-    /* renamed from: o */
-    public static void m28506o(int i, List list, re6 re6Var, boolean z) {
-        if (list == null || list.isEmpty()) {
-            return;
-        }
-        hi2 hi2Var = (hi2) re6Var.f62989b;
-        if (list instanceof pn5) {
-            xub.m31019f();
-            return;
-        }
-        int i2 = 0;
-        if (!z) {
-            while (i2 < list.size()) {
-                hi2Var.m10590u(i, ((Integer) list.get(i2)).intValue());
-                i2++;
-            }
-            return;
-        }
-        hi2Var.m10569A(i, 2);
-        int i3 = 0;
-        for (int i4 = 0; i4 < list.size(); i4++) {
-            i3 += hi2.m10568i(((Integer) list.get(i4)).intValue());
-        }
-        hi2Var.m10571C(i3);
-        while (i2 < list.size()) {
-            hi2Var.m10591v(((Integer) list.get(i2)).intValue());
-            i2++;
-        }
-    }
-
-    /* renamed from: p */
-    public static void m28507p(int i, List list, re6 re6Var, boolean z) {
-        if (list == null || list.isEmpty()) {
-            return;
-        }
-        hi2 hi2Var = (hi2) re6Var.f62989b;
-        if (list instanceof pn5) {
-            xub.m31019f();
-            return;
-        }
-        int i2 = 0;
-        if (!z) {
-            while (i2 < list.size()) {
-                hi2Var.m10586q(i, ((Integer) list.get(i2)).intValue());
-                i2++;
-            }
-            return;
-        }
-        hi2Var.m10569A(i, 2);
-        int i3 = 0;
-        for (int i4 = 0; i4 < list.size(); i4++) {
-            ((Integer) list.get(i4)).getClass();
-            i3 += 4;
-        }
-        hi2Var.m10571C(i3);
-        while (i2 < list.size()) {
-            hi2Var.m10587r(((Integer) list.get(i2)).intValue());
-            i2++;
-        }
-    }
-
-    /* renamed from: q */
-    public static void m28508q(int i, List list, re6 re6Var, boolean z) {
-        if (list == null || list.isEmpty()) {
-            return;
-        }
-        hi2 hi2Var = (hi2) re6Var.f62989b;
-        if (list instanceof wd6) {
-            xub.m31019f();
-            return;
-        }
-        int i2 = 0;
-        if (!z) {
-            while (i2 < list.size()) {
-                hi2Var.m10588s(i, ((Long) list.get(i2)).longValue());
-                i2++;
-            }
-            return;
-        }
-        hi2Var.m10569A(i, 2);
-        int i3 = 0;
-        for (int i4 = 0; i4 < list.size(); i4++) {
-            ((Long) list.get(i4)).getClass();
-            i3 += 8;
-        }
-        hi2Var.m10571C(i3);
-        while (i2 < list.size()) {
-            hi2Var.m10589t(((Long) list.get(i2)).longValue());
-            i2++;
-        }
-    }
-
-    /* renamed from: r */
-    public static void m28509r(int i, List list, re6 re6Var, boolean z) {
-        if (list == null || list.isEmpty()) {
-            return;
-        }
-        hi2 hi2Var = (hi2) re6Var.f62989b;
-        if (list instanceof gg4) {
-            xub.m31019f();
-            return;
-        }
-        int i2 = 0;
-        if (!z) {
-            while (i2 < list.size()) {
-                hi2Var.m10586q(i, Float.floatToRawIntBits(((Float) list.get(i2)).floatValue()));
-                i2++;
-            }
-            return;
-        }
-        hi2Var.m10569A(i, 2);
-        int i3 = 0;
-        for (int i4 = 0; i4 < list.size(); i4++) {
-            ((Float) list.get(i4)).getClass();
-            i3 += 4;
-        }
-        hi2Var.m10571C(i3);
-        while (i2 < list.size()) {
-            hi2Var.m10587r(Float.floatToRawIntBits(((Float) list.get(i2)).floatValue()));
-            i2++;
-        }
-    }
-
-    /* renamed from: s */
-    public static void m28510s(int i, List list, re6 re6Var, boolean z) {
-        if (list == null || list.isEmpty()) {
-            return;
-        }
-        hi2 hi2Var = (hi2) re6Var.f62989b;
-        if (list instanceof pn5) {
-            xub.m31019f();
-            return;
-        }
-        int i2 = 0;
-        if (!z) {
-            while (i2 < list.size()) {
-                hi2Var.m10590u(i, ((Integer) list.get(i2)).intValue());
-                i2++;
-            }
-            return;
-        }
-        hi2Var.m10569A(i, 2);
-        int i3 = 0;
-        for (int i4 = 0; i4 < list.size(); i4++) {
-            i3 += hi2.m10568i(((Integer) list.get(i4)).intValue());
-        }
-        hi2Var.m10571C(i3);
-        while (i2 < list.size()) {
-            hi2Var.m10591v(((Integer) list.get(i2)).intValue());
-            i2++;
-        }
-    }
-
-    /* renamed from: t */
-    public static void m28511t(int i, List list, re6 re6Var, boolean z) {
-        if (list == null || list.isEmpty()) {
-            return;
-        }
-        hi2 hi2Var = (hi2) re6Var.f62989b;
-        if (list instanceof wd6) {
-            xub.m31019f();
-            return;
-        }
-        int i2 = 0;
-        if (!z) {
-            while (i2 < list.size()) {
-                hi2Var.m10572D(i, ((Long) list.get(i2)).longValue());
-                i2++;
-            }
-            return;
-        }
-        hi2Var.m10569A(i, 2);
-        int i3 = 0;
-        for (int i4 = 0; i4 < list.size(); i4++) {
-            i3 += hi2.m10568i(((Long) list.get(i4)).longValue());
-        }
-        hi2Var.m10571C(i3);
-        while (i2 < list.size()) {
-            hi2Var.m10573E(((Long) list.get(i2)).longValue());
-            i2++;
-        }
-    }
-
-    /* renamed from: u */
-    public static void m28512u(int i, List list, re6 re6Var, boolean z) {
-        if (list == null || list.isEmpty()) {
-            return;
-        }
-        hi2 hi2Var = (hi2) re6Var.f62989b;
-        if (list instanceof pn5) {
-            xub.m31019f();
-            return;
-        }
-        int i2 = 0;
-        if (!z) {
-            while (i2 < list.size()) {
-                hi2Var.m10586q(i, ((Integer) list.get(i2)).intValue());
-                i2++;
-            }
-            return;
-        }
-        hi2Var.m10569A(i, 2);
-        int i3 = 0;
-        for (int i4 = 0; i4 < list.size(); i4++) {
-            ((Integer) list.get(i4)).getClass();
-            i3 += 4;
-        }
-        hi2Var.m10571C(i3);
-        while (i2 < list.size()) {
-            hi2Var.m10587r(((Integer) list.get(i2)).intValue());
-            i2++;
-        }
-    }
-
-    /* renamed from: v */
-    public static void m28513v(int i, List list, re6 re6Var, boolean z) {
-        if (list == null || list.isEmpty()) {
-            return;
-        }
-        hi2 hi2Var = (hi2) re6Var.f62989b;
-        if (list instanceof wd6) {
-            xub.m31019f();
-            return;
-        }
-        int i2 = 0;
-        if (!z) {
-            while (i2 < list.size()) {
-                hi2Var.m10588s(i, ((Long) list.get(i2)).longValue());
-                i2++;
-            }
-            return;
-        }
-        hi2Var.m10569A(i, 2);
-        int i3 = 0;
-        for (int i4 = 0; i4 < list.size(); i4++) {
-            ((Long) list.get(i4)).getClass();
-            i3 += 8;
-        }
-        hi2Var.m10571C(i3);
-        while (i2 < list.size()) {
-            hi2Var.m10589t(((Long) list.get(i2)).longValue());
-            i2++;
-        }
-    }
-
-    /* renamed from: w */
-    public static void m28514w(int i, List list, re6 re6Var, boolean z) {
-        if (list == null || list.isEmpty()) {
-            return;
-        }
-        hi2 hi2Var = (hi2) re6Var.f62989b;
-        if (list instanceof pn5) {
-            xub.m31019f();
-            return;
-        }
-        int i2 = 0;
-        if (!z) {
-            while (i2 < list.size()) {
-                int intValue = ((Integer) list.get(i2)).intValue();
-                hi2Var.m10570B(i, (intValue << 1) ^ (intValue >> 31));
-                i2++;
-            }
-            return;
-        }
-        hi2Var.m10569A(i, 2);
-        int i3 = 0;
-        for (int i4 = 0; i4 < list.size(); i4++) {
-            int intValue2 = ((Integer) list.get(i4)).intValue();
-            i3 += hi2.m10567h((intValue2 << 1) ^ (intValue2 >> 31));
-        }
-        hi2Var.m10571C(i3);
-        while (i2 < list.size()) {
-            int intValue3 = ((Integer) list.get(i2)).intValue();
-            hi2Var.m10571C((intValue3 << 1) ^ (intValue3 >> 31));
-            i2++;
-        }
-    }
-
+    @Override // p000.jg3
     /* renamed from: x */
-    public static void m28515x(int i, List list, re6 re6Var, boolean z) {
-        if (list == null || list.isEmpty()) {
-            return;
-        }
-        hi2 hi2Var = (hi2) re6Var.f62989b;
-        if (list instanceof wd6) {
-            xub.m31019f();
-            return;
-        }
-        int i2 = 0;
-        if (!z) {
-            while (i2 < list.size()) {
-                long longValue = ((Long) list.get(i2)).longValue();
-                hi2Var.m10572D(i, (longValue << 1) ^ (longValue >> 63));
-                i2++;
-            }
-            return;
-        }
-        hi2Var.m10569A(i, 2);
-        int i3 = 0;
-        for (int i4 = 0; i4 < list.size(); i4++) {
-            long longValue2 = ((Long) list.get(i4)).longValue();
-            i3 += hi2.m10568i((longValue2 << 1) ^ (longValue2 >> 63));
-        }
-        hi2Var.m10571C(i3);
-        while (i2 < list.size()) {
-            long longValue3 = ((Long) list.get(i2)).longValue();
-            hi2Var.m10573E((longValue3 << 1) ^ (longValue3 >> 63));
-            i2++;
-        }
+    public final boolean mo1495x(pg3 pg3Var) {
+        return false;
     }
 
-    /* renamed from: y */
-    public static void m28516y(int i, List list, re6 re6Var, boolean z) {
-        if (list == null || list.isEmpty()) {
-            return;
-        }
-        hi2 hi2Var = (hi2) re6Var.f62989b;
-        if (list instanceof pn5) {
-            xub.m31019f();
-            return;
-        }
-        int i2 = 0;
-        if (!z) {
-            while (i2 < list.size()) {
-                hi2Var.m10570B(i, ((Integer) list.get(i2)).intValue());
-                i2++;
-            }
-            return;
-        }
-        hi2Var.m10569A(i, 2);
-        int i3 = 0;
-        for (int i4 = 0; i4 < list.size(); i4++) {
-            i3 += hi2.m10567h(((Integer) list.get(i4)).intValue());
-        }
-        hi2Var.m10571C(i3);
-        while (i2 < list.size()) {
-            hi2Var.m10571C(((Integer) list.get(i2)).intValue());
-            i2++;
-        }
+    @Override // p000.f59
+    /* renamed from: e */
+    public final void mo706e() {
     }
 
-    /* renamed from: z */
-    public static void m28517z(int i, List list, re6 re6Var, boolean z) {
-        if (list == null || list.isEmpty()) {
-            return;
-        }
-        hi2 hi2Var = (hi2) re6Var.f62989b;
-        if (list instanceof wd6) {
-            xub.m31019f();
-            return;
-        }
-        int i2 = 0;
-        if (!z) {
-            while (i2 < list.size()) {
-                hi2Var.m10572D(i, ((Long) list.get(i2)).longValue());
-                i2++;
-            }
-            return;
-        }
-        hi2Var.m10569A(i, 2);
-        int i3 = 0;
-        for (int i4 = 0; i4 < list.size(); i4++) {
-            i3 += hi2.m10568i(((Long) list.get(i4)).longValue());
-        }
-        hi2Var.m10571C(i3);
-        while (i2 < list.size()) {
-            hi2Var.m10573E(((Long) list.get(i2)).longValue());
-            i2++;
-        }
+    @Override // p000.f59
+    /* renamed from: g */
+    public final void mo708g(float f) {
     }
 
-    /* renamed from: j */
-    public static Object m28501j(Object obj, int i, wn5 wn5Var, Object obj2, x5c x5cVar) {
-        return obj2;
+    @Override // p000.d59
+    /* renamed from: l */
+    public final void mo197l(View view, float f, float f2) {
+    }
+
+    @Override // p000.f59
+    /* renamed from: c */
+    public final boolean mo704c(float f, float f2, int i, View view) {
+        SaveToGallerySettingsActivity saveToGallerySettingsActivity = this.f79740a;
+        ArrayList arrayList = saveToGallerySettingsActivity.f55861s;
+        if (((wr9) arrayList.get(i)).f26322a != 2) {
+            return false;
+        }
+        yr9 yr9Var = ((wr9) arrayList.get(i)).f83726c;
+        ActionBarPopupWindow$ActionBarPopupWindowLayout actionBarPopupWindow$ActionBarPopupWindowLayout = new ActionBarPopupWindow$ActionBarPopupWindowLayout(saveToGallerySettingsActivity.getParentActivity(), null);
+        C1747y7 m22487c = C1412p7.m22487c(false, false, actionBarPopupWindow$ActionBarPopupWindowLayout, R.drawable.msg_customize, x96.m31732M0(2131751203, null), false, null);
+        C1747y7 m22487c2 = C1412p7.m22487c(false, false, actionBarPopupWindow$ActionBarPopupWindowLayout, R.drawable.msg_delete, x96.m31732M0(2131751465, null), false, null);
+        int i2 = w7e.f81753j7;
+        m22487c2.m32704d(w7e.m30898v0(null, i2, false), w7e.m30898v0(null, i2, false));
+        C0973k8 m16792N = AbstractC1059mk.m16792N(saveToGallerySettingsActivity, actionBarPopupWindow$ActionBarPopupWindowLayout, view, f, f2);
+        actionBarPopupWindow$ActionBarPopupWindowLayout.setParentWindow(m16792N);
+        m22487c.setOnClickListener(new ViewOnClickListenerC1607uf((Object) saveToGallerySettingsActivity, (Object) m16792N, i, (byte) 14));
+        m22487c2.setOnClickListener(new tv4(saveToGallerySettingsActivity, m16792N, yr9Var, (byte) 19));
+        return true;
     }
 }

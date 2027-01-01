@@ -1,30 +1,39 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final /* synthetic */ class hp7 extends fo4 implements dn4 {
+import android.view.View;
+import org.telegram.p006ui.NotificationsSettingsActivity;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class hp7 implements d59, InterfaceC1090ne {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f27853a;
+    public final /* synthetic */ NotificationsSettingsActivity f27704a;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ hp7(int i, Object obj, Class cls, String str, String str2, int i2, byte b) {
-        super(i, obj, cls, str, str2, i2);
-        this.f27853a = b;
+    public /* synthetic */ hp7(NotificationsSettingsActivity notificationsSettingsActivity) {
+        this.f27704a = notificationsSettingsActivity;
     }
 
-    @Override // p000.dn4
-    public final Object invoke() {
-        byte b = this.f27853a;
-        k5c k5cVar = k5c.f35904a;
-        switch (b) {
-            case 0:
-                ((ip7) this.receiver).m11995c();
-                break;
-            default:
-                ((ip7) this.receiver).m11995c();
-                break;
-        }
-        return k5cVar;
+    @Override // p000.d59
+    /* renamed from: c */
+    public final void mo196c(float f, float f2, int i, View view) {
+        this.f27704a.m20614H0(f, i, view);
+    }
+
+    @Override // p000.d59
+    /* renamed from: r */
+    public final boolean mo198r(View view) {
+        return false;
+    }
+
+    @Override // p000.InterfaceC1090ne
+    /* renamed from: u */
+    public final void mo188u(DialogC1643ve dialogC1643ve, int i) {
+        this.f27704a.m20616J0();
+    }
+
+    @Override // p000.d59
+    /* renamed from: l */
+    public final void mo197l(View view, float f, float f2) {
     }
 }

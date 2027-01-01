@@ -1,21 +1,55 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class dlc extends wt4 {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-    /* renamed from: E */
-    public final /* synthetic */ ai1 f13139E;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class dlc extends rhc {
+    public z6c notify_settings;
+    public m5c peer;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public dlc(ai1 ai1Var, ai1 ai1Var2) {
-        super(ai1Var, 1.0f);
-        this.f13139E = ai1Var2;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "updateNotifySettings";
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public final void invalidateSelf() {
-        super.invalidateSelf();
-        this.f13139E.invalidate();
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        TLObject r5cVar;
+        int readInt32 = inputSerializedData.readInt32(z);
+        switch (readInt32) {
+            case -1613493288:
+                r5cVar = new r5c();
+                break;
+            case -1261946036:
+                r5cVar = new s5c();
+                break;
+            case -1103664743:
+                r5cVar = new p5c();
+                break;
+            case -1073230141:
+                r5cVar = new o5c();
+                break;
+            case -703403793:
+                r5cVar = new n5c();
+                break;
+            case 577659656:
+                r5cVar = new q5c();
+                break;
+            default:
+                r5cVar = null;
+                break;
+        }
+        this.peer = (m5c) TLObject.TLdeserialize("NotifyPeer", r5cVar, inputSerializedData, readInt32, z);
+        this.notify_settings = z6c.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1094555409);
+        this.peer.serializeToStream(outputSerializedData);
+        this.notify_settings.serializeToStream(outputSerializedData);
     }
 }

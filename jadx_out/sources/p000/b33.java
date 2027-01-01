@@ -1,30 +1,62 @@
 package p000;
 
-import java.io.IOException;
+import android.content.Context;
+import android.graphics.BitmapFactory;
+import android.net.Uri;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public class b33 extends IOException {
+public final class b33 implements zh0 {
+
+    /* renamed from: e */
+    public static final hcb f4066e = rkh.m26243a(new k60((byte) 1));
 
     /* renamed from: a */
-    public final int f4357a;
+    public final ue7 f4067a;
 
-    public b33(int i) {
-        this.f4357a = i;
+    /* renamed from: b */
+    public final hv6 f4068b;
+
+    /* renamed from: c */
+    public final BitmapFactory.Options f4069c;
+
+    /* renamed from: d */
+    public final int f4070d;
+
+    public b33(m5i m5iVar) {
+        this.f4068b = new hv6((Context) m5iVar.f42626b, (byte) 22);
+        ue7 ue7Var = (ue7) m5iVar.f42627c;
+        if (ue7Var == null) {
+            ue7Var = (ue7) f4066e.get();
+            ue7Var.getClass();
+        }
+        this.f4067a = ue7Var;
+        this.f4069c = (BitmapFactory.Options) m5iVar.f42628d;
+        this.f4070d = m5iVar.f42625a;
     }
 
-    public b33(Exception exc, int i) {
-        super(exc);
-        this.f4357a = i;
+    @Override // p000.zh0
+    /* renamed from: L */
+    public final i66 mo1903L(gr6 gr6Var) {
+        byte[] bArr = gr6Var.f23679k;
+        if (bArr != null) {
+            return mo1905x0(bArr);
+        }
+        Uri uri = gr6Var.f23682n;
+        if (uri != null) {
+            return m1904a(uri);
+        }
+        return null;
     }
 
-    public b33(String str, int i) {
-        super(str);
-        this.f4357a = i;
+    /* renamed from: a */
+    public final i66 m1904a(Uri uri) {
+        return this.f4067a.m28941a(new a33(this, uri, (byte) 1));
     }
 
-    public b33(String str, Exception exc, int i) {
-        super(str, exc);
-        this.f4357a = i;
+    @Override // p000.zh0
+    /* renamed from: x0 */
+    public final i66 mo1905x0(byte[] bArr) {
+        return this.f4067a.m28941a(new a33(this, bArr, (byte) 0));
     }
 }

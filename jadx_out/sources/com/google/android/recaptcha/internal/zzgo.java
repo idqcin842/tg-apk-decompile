@@ -6,13 +6,13 @@ import android.database.sqlite.SQLiteDatabase;
 import android.database.sqlite.SQLiteOpenHelper;
 import java.util.ArrayList;
 import java.util.List;
-import p000.c63;
-import p000.cj2;
-import p000.dj2;
-import p000.fn4;
-import p000.gy3;
+import p000.ej2;
+import p000.fj2;
+import p000.hp4;
+import p000.kz3;
+import p000.m63;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class zzgo extends SQLiteOpenHelper {
     public static final zzgn zza = new zzgn(null);
@@ -29,7 +29,7 @@ public final class zzgo extends SQLiteOpenHelper {
         zzc = zzd2;
     }
 
-    public /* synthetic */ zzgo(Context context, c63 c63Var) {
+    public /* synthetic */ zzgo(Context context, m63 m63Var) {
         super(context, zzc, (SQLiteDatabase.CursorFactory) null, zzb);
     }
 
@@ -54,8 +54,8 @@ public final class zzgo extends SQLiteOpenHelper {
         if (list.isEmpty()) {
             return 0;
         }
-        return getWritableDatabase().delete("ce", "id IN ".concat(cj2.m4168f(list, ", ", "(", ")", new fn4() { // from class: com.google.android.recaptcha.internal.zzgm
-            @Override // p000.fn4
+        return getWritableDatabase().delete("ce", "id IN ".concat(ej2.m6060f(list, ", ", "(", ")", new hp4() { // from class: com.google.android.recaptcha.internal.zzgm
+            @Override // p000.hp4
             public final Object invoke(Object obj) {
                 zzgn zzgnVar = zzgo.zza;
                 return String.valueOf(((zzgp) obj).zza());
@@ -91,7 +91,7 @@ public final class zzgo extends SQLiteOpenHelper {
                     string.getClass();
                     arrayList.add(new zzgp(string, j, i));
                 } catch (Exception unused) {
-                    arrayList = gy3.f25318a;
+                    arrayList = kz3.f39211a;
                 }
             } finally {
                 query.close();
@@ -101,6 +101,6 @@ public final class zzgo extends SQLiteOpenHelper {
     }
 
     public final boolean zzf(zzgp zzgpVar) {
-        return zza(dj2.m5720a(zzgpVar)) == 1;
+        return zza(fj2.m7102a(zzgpVar)) == 1;
     }
 }

@@ -4,20 +4,20 @@ import android.content.BroadcastReceiver;
 import android.content.Context;
 import android.content.Intent;
 import android.util.Base64;
-import p000.RunnableC1459qc;
-import p000.c9a;
-import p000.g80;
-import p000.jk8;
-import p000.k1c;
-import p000.ot6;
-import p000.v6c;
+import p000.RunnableC1126od;
+import p000.caa;
+import p000.cm8;
+import p000.f90;
+import p000.hpe;
+import p000.iv6;
+import p000.kue;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class AlarmManagerSchedulerBroadcastReceiver extends BroadcastReceiver {
 
     /* renamed from: a */
-    public static final /* synthetic */ int f9422a = 0;
+    public static final /* synthetic */ int f9106a = 0;
 
     @Override // android.content.BroadcastReceiver
     public final void onReceive(Context context, Intent intent) {
@@ -25,14 +25,14 @@ public class AlarmManagerSchedulerBroadcastReceiver extends BroadcastReceiver {
         String queryParameter2 = intent.getData().getQueryParameter("extras");
         int intValue = Integer.valueOf(intent.getData().getQueryParameter("priority")).intValue();
         int i = intent.getExtras().getInt("attemptNumber");
-        k1c.m13692b(context);
-        ot6 m8439a = g80.m8439a();
-        m8439a.m21212p0(queryParameter);
-        m8439a.f55250d = jk8.m13390b(intValue);
+        hpe.m10907b(context);
+        iv6 m6824a = f90.m6824a();
+        m6824a.m12123h0(queryParameter);
+        m6824a.f31341d = cm8.m3849b(intValue);
         if (queryParameter2 != null) {
-            m8439a.f55249c = Base64.decode(queryParameter2, 0);
+            m6824a.f31340c = Base64.decode(queryParameter2, 0);
         }
-        v6c v6cVar = k1c.m13691a().f35629d;
-        v6cVar.f75344e.execute(new c9a(v6cVar, m8439a.m21206l(), i, new RunnableC1459qc((byte) 0), (byte) 16));
+        kue kueVar = hpe.m10906a().f27724d;
+        kueVar.f38939e.execute(new caa(kueVar, m6824a.m12140v(), i, new RunnableC1126od((byte) 0), (byte) 18));
     }
 }

@@ -1,53 +1,55 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.Canvas;
-import android.graphics.drawable.Drawable;
-import android.view.MotionEvent;
-import android.widget.FrameLayout;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class m6c extends FrameLayout {
+public final class m6c extends TLObject {
 
     /* renamed from: a */
-    public final /* synthetic */ o6c f41373a;
+    public static final /* synthetic */ int f42688a = 0;
+    public int date;
+    private int flags;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public m6c(o6c o6cVar, Context context) {
-        super(context);
-        this.f41373a = o6cVar;
+    /* renamed from: id */
+    public String f42689id;
+    public int last_usage_date;
+    public String name;
+    public long software_emoji_id;
+
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "passkey";
     }
 
-    @Override // android.view.View
-    public final void onDraw(Canvas canvas) {
-        o6c o6cVar = this.f41373a;
-        int translationY = (int) ((o6cVar.f48012o1 - o6cVar.f40375r0) - getTranslationY());
-        Drawable drawable = o6cVar.f48007j1;
-        drawable.setBounds(0, translationY, getMeasuredWidth(), getMeasuredHeight());
-        drawable.draw(canvas);
-    }
-
-    @Override // android.view.ViewGroup
-    public final boolean onInterceptTouchEvent(MotionEvent motionEvent) {
-        if (motionEvent.getAction() == 0) {
-            o6c o6cVar = this.f41373a;
-            if (o6cVar.f48012o1 != 0 && motionEvent.getY() < o6cVar.f48012o1) {
-                o6cVar.dismiss();
-                return true;
-            }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.flags = inputSerializedData.readInt32(z);
+        this.f42689id = inputSerializedData.readString(z);
+        this.name = inputSerializedData.readString(z);
+        this.date = inputSerializedData.readInt32(z);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.software_emoji_id = inputSerializedData.readInt64(z);
         }
-        return super.onInterceptTouchEvent(motionEvent);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.last_usage_date = inputSerializedData.readInt32(z);
+        }
     }
 
-    @Override // android.view.View
-    public final boolean onTouchEvent(MotionEvent motionEvent) {
-        return !this.f41373a.f40307I && super.onTouchEvent(motionEvent);
-    }
-
-    @Override // android.view.View
-    public final void setTranslationY(float f) {
-        super.setTranslationY(f);
-        this.f41373a.m17264z0();
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1738457409);
+        outputSerializedData.writeInt32(this.flags);
+        outputSerializedData.writeString(this.f42689id);
+        outputSerializedData.writeString(this.name);
+        outputSerializedData.writeInt32(this.date);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            outputSerializedData.writeInt64(this.software_emoji_id);
+        }
+        if (TLObject.hasFlag(this.flags, 2)) {
+            outputSerializedData.writeInt32(this.last_usage_date);
+        }
     }
 }

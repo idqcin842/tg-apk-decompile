@@ -1,6 +1,6 @@
 .class public Lorg/telegram/messenger/ChatsWidgetService;
 .super Landroid/widget/RemoteViewsService;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # direct methods
@@ -22,7 +22,7 @@
     .locals 4
 
     .line 1
-    new-instance v0, Lxd2;
+    new-instance v0, Lbe2;
 
     .line 2
     .line 3
@@ -48,41 +48,41 @@
     .line 13
     .line 14
     .line 15
-    iput-object v1, v0, Lxd2;->a:Ljava/util/ArrayList;
+    iput-object v1, v0, Lbe2;->a:Ljava/util/ArrayList;
 
     .line 16
     .line 17
-    new-instance v1, Lzd6;
+    new-instance v1, Ljg6;
 
     .line 18
     .line 19
-    invoke-direct {v1}, Lzd6;-><init>()V
+    invoke-direct {v1}, Ljg6;-><init>()V
 
     .line 20
     .line 21
     .line 22
-    iput-object v1, v0, Lxd2;->g:Lzd6;
+    iput-object v1, v0, Lbe2;->g:Ljg6;
 
     .line 23
     .line 24
-    new-instance v1, Lzd6;
+    new-instance v1, Ljg6;
 
     .line 25
     .line 26
-    invoke-direct {v1}, Lzd6;-><init>()V
+    invoke-direct {v1}, Ljg6;-><init>()V
 
     .line 27
     .line 28
     .line 29
-    iput-object v1, v0, Lxd2;->h:Lzd6;
+    iput-object v1, v0, Lbe2;->h:Ljg6;
 
     .line 30
     .line 31
-    iput-object p0, v0, Lxd2;->b:Landroid/content/Context;
+    iput-object p0, v0, Lbe2;->b:Landroid/content/Context;
 
     .line 32
     .line 33
-    invoke-static {p0}, Lgkb;->S(Landroid/content/Context;)V
+    invoke-static {p0}, Lw7e;->Q(Landroid/content/Context;)V
 
     .line 34
     .line 35
@@ -102,7 +102,7 @@
     move-result p1
 
     .line 43
-    iput p1, v0, Lxd2;->c:I
+    iput p1, v0, Lbe2;->c:I
 
     .line 44
     .line 45
@@ -159,7 +159,7 @@
 
     .line 71
     .line 72
-    invoke-static {v1}, Li5;->a(I)Li5;
+    invoke-static {v1}, Lh5;->a(I)Lh5;
 
     .line 73
     .line 74
@@ -167,7 +167,7 @@
     move-result-object v1
 
     .line 76
-    iput-object v1, v0, Lxd2;->d:Li5;
+    iput-object v1, v0, Lbe2;->d:Lh5;
 
     .line 77
     .line 78
@@ -210,7 +210,7 @@
 
     .line 97
     .line 98
-    iget-object p0, v0, Lxd2;->d:Li5;
+    iget-object p0, v0, Lbe2;->d:Lh5;
 
     .line 99
     .line 100
@@ -223,7 +223,7 @@
 
     .line 103
     :cond_2
-    iput-boolean v2, v0, Lxd2;->i:Z
+    iput-boolean v2, v0, Lbe2;->i:Z
 
     .line 104
     .line 105

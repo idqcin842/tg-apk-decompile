@@ -1,18 +1,26 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class eee {
-    /* renamed from: a */
-    public static long m6476a(double d) {
-        yqe.m31863e("not a normal value", m6477b(d));
-        int exponent = Math.getExponent(d);
-        long doubleToRawLongBits = Double.doubleToRawLongBits(d) & 4503599627370495L;
-        return exponent == -1023 ? doubleToRawLongBits << 1 : doubleToRawLongBits | 4503599627370496L;
+public enum eee extends mge {
+    public eee() {
+        super("ScriptDataLessthanSign", 16);
     }
 
-    /* renamed from: b */
-    public static boolean m6477b(double d) {
-        return Math.getExponent(d) <= 1023;
+    @Override // p000.mge
+    /* renamed from: c */
+    public final void mo649c(wde wdeVar, qh1 qh1Var) {
+        char m24817d = qh1Var.m24817d();
+        if (m24817d == '!') {
+            wdeVar.m31000h("<!");
+            wdeVar.f82666c = mge.f43845M;
+        } else if (m24817d == '/') {
+            wdeVar.m30997e();
+            wdeVar.f82666c = mge.f43841K;
+        } else {
+            wdeVar.m31000h("<");
+            qh1Var.m24830q();
+            wdeVar.f82666c = mge.f43871f;
+        }
     }
 }

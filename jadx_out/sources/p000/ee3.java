@@ -1,161 +1,149 @@
 package p000;
 
-import android.animation.Animator;
-import android.animation.AnimatorListenerAdapter;
-import android.app.Activity;
 import android.view.View;
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
+import org.telegram.p006ui.LaunchActivity;
+import org.telegram.p006ui.PremiumPreviewFragment;
+import org.telegram.p006ui.SessionsActivity;
+import org.telegram.p006ui.ThemeActivity;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class ee3 extends AnimatorListenerAdapter {
+public final /* synthetic */ class ee3 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f15291a;
+    public final /* synthetic */ byte f15261a;
 
     /* renamed from: b */
-    public final /* synthetic */ boolean f15292b;
+    public final /* synthetic */ pg3 f15262b;
 
-    /* renamed from: c */
-    public final /* synthetic */ gf3 f15293c;
-
-    public /* synthetic */ ee3(gf3 gf3Var, boolean z, byte b) {
-        this.f15291a = b;
-        this.f15293c = gf3Var;
-        this.f15292b = z;
+    public /* synthetic */ ee3(pg3 pg3Var, byte b) {
+        this.f15261a = b;
+        this.f15262b = pg3Var;
     }
 
-    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
-    public final void onAnimationCancel(Animator animator) {
-        switch (this.f15291a) {
-            case 0:
-                gf3 gf3Var = this.f15293c;
-                gf3Var.f22592r3.m1624e();
-                if (gf3Var.f22629y1 == animator) {
-                    ff3[] ff3VarArr = gf3Var.f22526f0;
-                    if (this.f15292b) {
-                        ff3VarArr[0].f18283a.m10117h1();
-                    } else {
-                        cf3 cf3Var = ff3VarArr[0].f18283a;
-                        if (cf3Var.f25929h1) {
-                            cf3Var.f25929h1 = false;
-                            cf3Var.m10101P0(false);
-                        }
-                    }
-                    gf3Var.f22629y1 = null;
-                    break;
-                }
-                break;
-            default:
-                super.onAnimationCancel(animator);
-                break;
-        }
-    }
-
-    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
-    public final void onAnimationEnd(Animator animator) {
-        int i;
-        C1491r7 c1491r7;
-        byte b = this.f15291a;
-        int i2 = 0;
-        boolean z = this.f15292b;
-        gf3 gf3Var = this.f15293c;
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f15261a;
+        pg3 pg3Var = this.f15262b;
         switch (b) {
             case 0:
-                gf3Var.f22592r3.m1624e();
-                if (gf3Var.f22629y1 == animator) {
-                    gf3Var.m9185V4(false, true);
-                    if (z) {
-                        gf3Var.f22526f0[0].f18283a.m10117h1();
-                        vd3 vd3Var = gf3Var.f22391F0;
-                        if (vd3Var != null) {
-                            vd3Var.setVisibility(8);
-                        }
-                        gf3Var.f22603t3 = true;
-                        Activity parentActivity = gf3Var.getParentActivity();
-                        i = ((AbstractC1227e) gf3Var).classGuid;
-                        AbstractC1097nl.m16703X2(parentActivity, i);
-                        gf3Var.f22552k0.setVisibility(8);
-                        yd3 yd3Var = gf3Var.f22404H3;
-                        if (yd3Var != null) {
-                            yd3Var.setVisibility(8);
-                        }
-                    } else {
-                        gf3Var.f22608u3 = false;
-                        ne3 ne3Var = gf3Var.f22379D0;
-                        if (ne3Var != null) {
-                            ne3Var.setVisibility(8);
-                        }
-                        te3 te3Var = gf3Var.f22485Y;
-                        if (te3Var != null) {
-                            te3Var.m3009d();
-                        }
-                        ne3 ne3Var2 = gf3Var.f22379D0;
-                        if (ne3Var2 != null) {
-                            ne3Var2.f6891D0.clear();
-                            ne3Var2.m3296L();
-                        }
-                        cf3 cf3Var = gf3Var.f22526f0[0].f18283a;
-                        if (cf3Var.f25929h1) {
-                            cf3Var.f25929h1 = false;
-                            cf3Var.m10101P0(false);
-                        }
-                        gf3Var.f22603t3 = false;
-                        yd3 yd3Var2 = gf3Var.f22404H3;
-                        if (yd3Var2 != null) {
-                            yd3Var2.setVisibility(0);
-                        }
-                    }
-                    View view = gf3Var.fragmentView;
-                    if (view != null) {
-                        view.requestLayout();
-                    }
-                    gf3Var.m9194Y4(z ? 1.0f : 0.0f);
-                    gf3Var.f22526f0[0].f18283a.setVerticalScrollBarEnabled(true);
-                    ne3 ne3Var3 = gf3Var.f22379D0;
-                    if (ne3Var3 != null) {
-                        ne3Var3.setBackground(null);
-                    }
-                    gf3Var.f22629y1 = null;
-                    break;
-                }
+                pg3Var.fragmentView.dispatchTouchEvent(AbstractC0361gm.m8826S());
                 break;
             case 1:
-                gf3Var.f22474V3 = null;
-                if (!z && (c1491r7 = gf3Var.f22568n0) != null) {
-                    c1491r7.setVisibility(8);
+                pg3Var.presentFragment(new ThemeActivity(1));
+                break;
+            case 2:
+                pg3Var.getMessagesController().m25735e5(pg3Var.m22846E3(), false);
+                break;
+            case 3:
+                if (LaunchActivity.m20503Q() != null) {
+                    pg3Var.presentFragment(new PremiumPreviewFragment(0, "noncontacts"));
                     break;
                 }
                 break;
-            default:
-                gf3Var.f22410J = null;
-                gf3Var.f22420L = z;
-                if (!z && !gf3Var.f22425M) {
-                    gf3Var.f22391F0.setVisibility(8);
-                }
-                if (z) {
-                    gf3Var.f22367A3 = -AbstractC1097nl.m16645M(81.0f);
-                    gf3Var.m9191X4(-gf3Var.m9245q3());
-                } else {
-                    gf3Var.m9191X4(0.0f);
-                    gf3Var.f22367A3 = AbstractC1097nl.m16645M(81.0f);
-                }
-                while (true) {
-                    ff3[] ff3VarArr = gf3Var.f22526f0;
-                    if (i2 >= ff3VarArr.length) {
-                        View view2 = gf3Var.fragmentView;
-                        if (view2 != null) {
-                            view2.requestLayout();
-                            break;
-                        }
-                    } else {
-                        ff3 ff3Var = ff3VarArr[i2];
-                        if (ff3Var != null) {
-                            ff3Var.f18283a.requestLayout();
-                        }
-                        i2++;
+            case 4:
+                og3[] og3VarArr = pg3Var.f59171i0;
+                if (og3VarArr != null) {
+                    for (og3 og3Var : og3VarArr) {
+                        og3Var.f50765a.requestLayout();
                     }
                 }
+                pg3Var.m22990x5();
+                View view = pg3Var.fragmentView;
+                if (view != null) {
+                    view.invalidate();
+                    break;
+                }
+                break;
+            case 5:
+                xf3 xf3Var = pg3Var.f59023G0;
+                if (xf3Var == null || !xf3Var.f6621E0) {
+                    pg3Var.f59131b0.f72785r.getText().clear();
+                    AbstractC0361gm.m8987x1(pg3Var.f59131b0.f72785r);
+                    pg3Var.f59131b0.f72785r.clearFocus();
+                    pg3Var.f59137c0.m9319b(false);
+                    break;
+                } else {
+                    xf3Var.m2836Q(false);
+                    break;
+                }
+            case 6:
+                if (pg3Var.f59105W0 != 10) {
+                    pg3Var.m22859I3(false);
+                }
+                if (!pg3Var.f59069P || !pg3Var.m22840C3().m28494H()) {
+                    pg3Var.m22922a5(true, true);
+                    break;
+                } else {
+                    pg3Var.f59035I0.m18570h();
+                    break;
+                }
+                break;
+            case 7:
+                l72 l72Var = pg3Var.f59009D1;
+                if (l72Var != null) {
+                    l72Var.m15280d();
+                }
+                pg3Var.m22905V2();
+                pg3Var.m22908W2();
+                bf3 bf3Var = pg3Var.f59030H1;
+                if (bf3Var != null) {
+                    bf3Var.setTranslationY(-pg3Var.f59244w.m31247d());
+                    break;
+                }
+                break;
+            case 8:
+                pg3Var.m22850F4();
+                break;
+            case 9:
+                pg3Var.m22927c4();
+                break;
+            case 10:
+                pg3Var.getNotificationCenter().m32101k(24, new Object[0]);
+                break;
+            case 11:
+                pg3Var.m22965p3();
+                break;
+            case 12:
+                pg3Var.m22996z5();
+                break;
+            case 13:
+                pg3Var.m22915Y3();
+                break;
+            case 14:
+                pg3Var.m22900T3();
+                break;
+            case 15:
+                pg3Var.getMessagesController().m25558C4(0L, "SETUP_LOGIN_EMAIL");
+                break;
+            case 16:
+                hf5 hf5Var = pg3Var.f59234u0;
+                if (hf5Var != null) {
+                    hf5Var.m10588f(true);
+                }
+                pg3Var.presentFragment(new PremiumPreviewFragment(0, "stories"));
+                break;
+            case 17:
+                pg3Var.f59171i0[0].f50765a.requestLayout();
+                jf3 jf3Var = pg3Var.f59048K3;
+                mje mjeVar = (jf3Var == null || !(jf3Var.getFragment() instanceof mje)) ? null : (mje) pg3Var.f59048K3.getFragment();
+                if (mjeVar != null) {
+                    mjeVar.m16755K0();
+                }
+                pg3Var.m22947j3(false);
+                pg3Var.m22990x5();
+                xf3 xf3Var2 = pg3Var.f59023G0;
+                if (xf3Var2 != null) {
+                    xf3Var2.invalidate();
+                    break;
+                }
+                break;
+            case 18:
+                pg3Var.m22857H5();
+                break;
+            default:
+                j01.m12818e();
+                pg3Var.presentFragment(new SessionsActivity(0));
                 break;
         }
     }

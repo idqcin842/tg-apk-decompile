@@ -1,36 +1,53 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class k05 implements Runnable {
+import android.location.Location;
+import com.google.android.gms.tasks.OnCompleteListener;
+import com.google.android.gms.tasks.Task;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final /* synthetic */ class k05 implements OnCompleteListener {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f35549a;
+    public final /* synthetic */ byte f35720a;
 
     /* renamed from: b */
-    public final /* synthetic */ h05 f35550b;
+    public final /* synthetic */ dr2 f35721b;
 
-    /* renamed from: c */
-    public final /* synthetic */ String f35551c;
-
-    public /* synthetic */ k05(h05 h05Var, String str, byte b) {
-        this.f35549a = b;
-        this.f35550b = h05Var;
-        this.f35551c = str;
+    public /* synthetic */ k05(dr2 dr2Var, byte b) {
+        this.f35720a = b;
+        this.f35721b = dr2Var;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f35549a;
-        String str = this.f35551c;
-        h05 h05Var = this.f35550b;
+    @Override // com.google.android.gms.tasks.OnCompleteListener
+    public final void onComplete(Task task) {
+        byte b = this.f35720a;
+        dr2 dr2Var = this.f35721b;
         switch (b) {
             case 0:
-                h05Var.mo82a(str);
+                if (task.getException() == null) {
+                    dr2Var.accept((Location) task.getResult());
+                    break;
+                }
                 break;
             default:
-                h05Var.mo82a(str);
-                break;
+                try {
+                    task.getResult(C0364gp.class);
+                    dr2Var.accept(0);
+                    break;
+                } catch (C0364gp e) {
+                    int statusCode = e.getStatusCode();
+                    if (statusCode == 6) {
+                        dr2Var.accept(1);
+                        return;
+                    } else {
+                        if (statusCode == 8502) {
+                            dr2Var.accept(2);
+                            return;
+                        }
+                        return;
+                    }
+                }
         }
     }
 }

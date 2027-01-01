@@ -3,46 +3,46 @@ package com.google.android.gms.vision.clearcut;
 import android.content.Context;
 import android.util.Log;
 import java.io.IOException;
-import p000.ane;
-import p000.f2e;
-import p000.fle;
-import p000.g2e;
-import p000.gde;
-import p000.hxe;
-import p000.kg2;
-import p000.o0e;
-import p000.qwe;
-import p000.t49;
-import p000.tb0;
-import p000.ule;
-import p000.zje;
+import p000.b9h;
+import p000.cch;
+import p000.fbb;
+import p000.hah;
+import p000.imh;
+import p000.j2h;
+import p000.lg2;
+import p000.pc0;
+import p000.qrg;
+import p000.rlh;
+import p000.rrg;
+import p000.zbh;
+import p000.zpg;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class VisionClearcutLogger {
-    private final kg2 zza;
+    private final lg2 zza;
     private boolean zzb = true;
 
     public VisionClearcutLogger(Context context) {
-        this.zza = new kg2(context);
+        this.zza = new lg2(context);
     }
 
-    public final void zza(int i, g2e g2eVar) {
-        fle fleVar;
-        g2eVar.getClass();
+    public final void zza(int i, rrg rrgVar) {
+        hah hahVar;
+        rrgVar.getClass();
         try {
-            int m1652h = g2eVar.m1652h();
-            byte[] bArr = new byte[m1652h];
-            zje zjeVar = new zje(m1652h, bArr);
-            qwe qweVar = qwe.f61331c;
-            qweVar.getClass();
-            hxe m22969a = qweVar.m22969a(g2eVar.getClass());
-            t49 t49Var = zjeVar.f90478a;
-            if (t49Var == null) {
-                t49Var = new t49(zjeVar);
+            int m3400h = rrgVar.m3400h();
+            byte[] bArr = new byte[m3400h];
+            b9h b9hVar = new b9h(m3400h, bArr);
+            rlh rlhVar = rlh.f66743c;
+            rlhVar.getClass();
+            imh m26248a = rlhVar.m26248a(rrgVar.getClass());
+            fbb fbbVar = b9hVar.f4666a;
+            if (fbbVar == null) {
+                fbbVar = new fbb(b9hVar);
             }
-            m22969a.mo1944c(g2eVar, t49Var);
-            if (zjeVar.m32452e() != 0) {
+            m26248a.mo5028d(rrgVar, fbbVar);
+            if (b9hVar.m2074e() != 0) {
                 throw new IllegalStateException("Did not write as much data as expected.");
             }
             if (i < 0 || i > 3) {
@@ -55,40 +55,40 @@ public class VisionClearcutLogger {
             }
             try {
                 if (this.zzb) {
-                    kg2 kg2Var = this.zza;
-                    kg2Var.getClass();
-                    tb0 tb0Var = new tb0(kg2Var, bArr);
-                    ((gde) tb0Var.f69823e).f22176c = i;
-                    tb0Var.m25636a();
+                    lg2 lg2Var = this.zza;
+                    lg2Var.getClass();
+                    pc0 pc0Var = new pc0(lg2Var, bArr);
+                    ((j2h) pc0Var.f58685e).f32926c = i;
+                    pc0Var.m22607d();
                     return;
                 }
-                f2e m8251k = g2e.m8251k();
+                qrg m26315k = rrg.m26315k();
                 try {
-                    fle fleVar2 = fle.f19039b;
-                    if (fleVar2 == null) {
-                        synchronized (fle.class) {
-                            fleVar = fle.f19039b;
-                            if (fleVar == null) {
-                                fleVar = ane.m1619a();
-                                fle.f19039b = fleVar;
+                    hah hahVar2 = hah.f26348b;
+                    if (hahVar2 == null) {
+                        synchronized (hah.class) {
+                            hahVar = hah.f26348b;
+                            if (hahVar == null) {
+                                hahVar = cch.m3356a();
+                                hah.f26348b = hahVar;
                             }
                         }
-                        fleVar2 = fleVar;
+                        hahVar2 = hahVar;
                     }
-                    m8251k.m30862c(bArr, m1652h, fleVar2);
-                    String obj = m8251k.toString();
+                    m26315k.m32834c(bArr, m3400h, hahVar2);
+                    String obj = m26315k.toString();
                     if (Log.isLoggable("Vision", 6)) {
                         Log.e("Vision", "Would have logged:\n" + obj);
                     }
                 } catch (Exception e) {
-                    ule.m26914a(e, "Parsing error", new Object[0]);
+                    zbh.m33963a(e, "Parsing error", new Object[0]);
                 }
             } catch (Exception e2) {
-                o0e.f47472a.mo6087a(e2);
-                ule.m26914a(e2, "Failed to log", new Object[0]);
+                zpg.f94043a.mo14790b(e2);
+                zbh.m33963a(e2, "Failed to log", new Object[0]);
             }
         } catch (IOException e3) {
-            String name = g2e.class.getName();
+            String name = rrg.class.getName();
             StringBuilder sb = new StringBuilder(name.length() + 72);
             sb.append("Serializing ");
             sb.append(name);

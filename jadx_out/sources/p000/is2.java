@@ -1,75 +1,39 @@
 package p000;
 
-import java.util.ArrayList;
-import java.util.HashMap;
+import java.text.Collator;
+import java.util.Comparator;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final /* synthetic */ class is2 implements Runnable {
+public final /* synthetic */ class is2 implements Comparator {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f31096a;
+    public final /* synthetic */ byte f31117a;
 
     /* renamed from: b */
-    public final /* synthetic */ vs2 f31097b;
+    public final /* synthetic */ Collator f31118b;
 
     /* renamed from: c */
-    public final /* synthetic */ HashMap f31098c;
+    public final /* synthetic */ Object f31119c;
 
-    /* renamed from: d */
-    public final /* synthetic */ ArrayList f31099d;
-
-    /* renamed from: e */
-    public final /* synthetic */ HashMap f31100e;
-
-    public /* synthetic */ is2(vs2 vs2Var, ArrayList arrayList, HashMap hashMap, HashMap hashMap2) {
-        this.f31096a = (byte) 4;
-        this.f31097b = vs2Var;
-        this.f31099d = arrayList;
-        this.f31098c = hashMap;
-        this.f31100e = hashMap2;
+    public /* synthetic */ is2(Object obj, Collator collator, byte b) {
+        this.f31117a = b;
+        this.f31119c = obj;
+        this.f31118b = collator;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f31096a;
-        HashMap hashMap = this.f31100e;
-        HashMap hashMap2 = this.f31098c;
-        ArrayList arrayList = this.f31099d;
-        vs2 vs2Var = this.f31097b;
+    @Override // java.util.Comparator
+    public final int compare(Object obj, Object obj2) {
+        byte b = this.f31117a;
+        Collator collator = this.f31118b;
+        Object obj3 = this.f31119c;
         switch (b) {
             case 0:
-                vs2Var.m28539E(hashMap2, arrayList, hashMap, true);
-                vs2Var.m28548N();
-                vs2Var.getNotificationCenter().m32473k(25, new Object[0]);
-                vs2Var.getNotificationCenter().m32473k(26, new Object[0]);
-                break;
-            case 1:
-                vs2Var.m28539E(hashMap2, arrayList, hashMap, true);
-                vs2Var.m28548N();
-                vs2Var.getNotificationCenter().m32473k(25, new Object[0]);
-                vs2Var.getNotificationCenter().m32473k(26, new Object[0]);
-                break;
-            case 2:
-                vs2Var.m28539E(hashMap2, arrayList, hashMap, true);
-                break;
-            case 3:
-                vs2Var.m28539E(hashMap2, arrayList, hashMap, true);
-                vs2Var.getNotificationCenter().m32473k(26, new Object[0]);
-                break;
+                ws2 ws2Var = (ws2) obj3;
+                return collator.compare(eve.m6520k(ws2Var.getMessagesController().m25713b2(Long.valueOf(((imb) obj).user_id)), true), eve.m6520k(ws2Var.getMessagesController().m25713b2(Long.valueOf(((imb) obj2).user_id)), true));
             default:
-                vs2Var.f77640d0 = arrayList;
-                vs2Var.f77642e0 = hashMap2;
-                vs2Var.f77638c0 = hashMap;
-                break;
+                jg6 jg6Var = (jg6) obj3;
+                return collator.compare(eve.m6520k((ioc) jg6Var.m13134f(((imb) obj).user_id), true), eve.m6520k((ioc) jg6Var.m13134f(((imb) obj2).user_id), true));
         }
-    }
-
-    public /* synthetic */ is2(vs2 vs2Var, HashMap hashMap, ArrayList arrayList, HashMap hashMap2, byte b) {
-        this.f31096a = b;
-        this.f31097b = vs2Var;
-        this.f31098c = hashMap;
-        this.f31099d = arrayList;
-        this.f31100e = hashMap2;
     }
 }

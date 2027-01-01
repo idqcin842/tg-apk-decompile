@@ -1,39 +1,35 @@
 package p000;
 
-import org.telegram.messenger.voip.VoIPService;
-import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final /* synthetic */ class qhc implements Runnable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class qhc extends TLObject {
+    public int offset;
+    public int time_ms;
 
     /* renamed from: a */
-    public final /* synthetic */ byte f59788a;
-
-    /* renamed from: b */
-    public final /* synthetic */ VoIPService f59789b;
-
-    /* renamed from: c */
-    public final /* synthetic */ TLRPC.GroupCallParticipant f59790c;
-
-    public /* synthetic */ qhc(VoIPService voIPService, TLRPC.GroupCallParticipant groupCallParticipant, byte b) {
-        this.f59788a = b;
-        this.f59789b = voIPService;
-        this.f59790c = groupCallParticipant;
+    public static qhc m24855a(InputSerializedData inputSerializedData, int i, boolean z) {
+        return (qhc) TLObject.TLdeserialize("transcriptionTimestamp", 202388210 != i ? null : new qhc(), inputSerializedData, i, z);
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f59788a;
-        TLRPC.GroupCallParticipant groupCallParticipant = this.f59790c;
-        VoIPService voIPService = this.f59789b;
-        switch (b) {
-            case 0:
-                voIPService.lambda$startGroupCall$29(groupCallParticipant);
-                break;
-            default:
-                voIPService.lambda$startConferenceGroupCall$40(groupCallParticipant);
-                break;
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "transcriptionTimestamp";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.offset = inputSerializedData.readInt32(z);
+        this.time_ms = inputSerializedData.readInt32(z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(202388210);
+        outputSerializedData.writeInt32(this.offset);
+        outputSerializedData.writeInt32(this.time_ms);
     }
 }

@@ -1,153 +1,195 @@
 .class public final Lwl4;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Landroid/os/Parcelable;
-
-
-# static fields
-.field public static final CREATOR:Landroid/os/Parcelable$Creator;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Landroid/os/Parcelable$Creator<",
-            "Lwl4;",
-            ">;"
-        }
-    .end annotation
-.end field
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public a:Ljava/util/ArrayList;
+.field public final synthetic a:B
 
-.field public b:Ljava/util/ArrayList;
-
-.field public c:[Lya0;
-
-.field public d:I
-
-.field public e:Ljava/lang/String;
-
-.field public f:Ljava/util/ArrayList;
-
-.field public h:Ljava/util/ArrayList;
-
-.field public n:Ljava/util/ArrayList;
+.field public final synthetic b:Lxl4;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public synthetic constructor <init>(Lxl4;B)V
+    .locals 0
 
     .line 1
-    new-instance v0, Ld01;
+    iput-byte p2, p0, Lwl4;->a:B
 
     .line 2
     .line 3
-    const/16 v1, 0x13
+    iput-object p1, p0, Lwl4;->b:Lxl4;
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Ld01;-><init>(B)V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 6
     .line 7
     .line 8
-    sput-object v0, Lwl4;->CREATOR:Landroid/os/Parcelable$Creator;
-
-    .line 9
-    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final describeContents()I
-    .locals 0
+.method public final run()V
+    .locals 11
 
     .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    return p0
-.end method
-
-.method public final writeToParcel(Landroid/os/Parcel;I)V
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lwl4;->a:Ljava/util/ArrayList;
+    iget-byte v0, p0, Lwl4;->a:B
 
     .line 2
     .line 3
-    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeStringList(Ljava/util/List;)V
+    const/4 v1, 0x1
 
     .line 4
+    iget-object p0, p0, Lwl4;->b:Lxl4;
+
     .line 5
     .line 6
-    iget-object v0, p0, Lwl4;->b:Ljava/util/ArrayList;
+    packed-switch v0, :pswitch_data_0
 
     .line 7
     .line 8
-    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeStringList(Ljava/util/List;)V
-
     .line 9
+    invoke-virtual {p0}, Lxl4;->a()V
+
     .line 10
     .line 11
-    iget-object v0, p0, Lwl4;->c:[Lya0;
-
     .line 12
-    .line 13
-    invoke-virtual {p1, v0, p2}, Landroid/os/Parcel;->writeTypedArray([Landroid/os/Parcelable;I)V
+    iget-object v0, p0, Lxl4;->d:Landroid/view/View;
 
+    .line 13
     .line 14
+    invoke-virtual {v0}, Landroid/view/View;->isEnabled()Z
+
     .line 15
     .line 16
-    iget p2, p0, Lwl4;->d:I
-
     .line 17
+    move-result v2
+
     .line 18
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
+    if-eqz v2, :cond_0
 
     .line 19
     .line 20
-    .line 21
-    iget-object p2, p0, Lwl4;->e:Ljava/lang/String;
+    invoke-virtual {v0}, Landroid/view/View;->isLongClickable()Z
 
+    .line 21
     .line 22
     .line 23
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+    move-result v2
 
     .line 24
+    if-nez v2, :cond_0
+
     .line 25
     .line 26
-    iget-object p2, p0, Lwl4;->f:Ljava/util/ArrayList;
+    invoke-virtual {p0}, Lxl4;->c()Z
 
     .line 27
     .line 28
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeStringList(Ljava/util/List;)V
-
     .line 29
+    move-result v2
+
     .line 30
+    if-eqz v2, :cond_0
+
     .line 31
-    iget-object p2, p0, Lwl4;->h:Ljava/util/ArrayList;
-
     .line 32
-    .line 33
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeTypedList(Ljava/util/List;)V
+    invoke-virtual {v0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
+    .line 33
     .line 34
     .line 35
+    move-result-object v2
+
     .line 36
-    iget-object p0, p0, Lwl4;->n:Ljava/util/ArrayList;
+    invoke-interface {v2, v1}, Landroid/view/ViewParent;->requestDisallowInterceptTouchEvent(Z)V
 
     .line 37
     .line 38
-    invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeTypedList(Ljava/util/List;)V
-
     .line 39
+    invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
+
     .line 40
     .line 41
+    .line 42
+    move-result-wide v3
+
+    .line 43
+    const/4 v9, 0x0
+
+    .line 44
+    const/4 v10, 0x0
+
+    .line 45
+    const/4 v7, 0x3
+
+    .line 46
+    const/4 v8, 0x0
+
+    .line 47
+    move-wide v5, v3
+
+    .line 48
+    invoke-static/range {v3 .. v10}, Landroid/view/MotionEvent;->obtain(JJIFFI)Landroid/view/MotionEvent;
+
+    .line 49
+    .line 50
+    .line 51
+    move-result-object v2
+
+    .line 52
+    invoke-virtual {v0, v2}, Landroid/view/View;->onTouchEvent(Landroid/view/MotionEvent;)Z
+
+    .line 53
+    .line 54
+    .line 55
+    invoke-virtual {v2}, Landroid/view/MotionEvent;->recycle()V
+
+    .line 56
+    .line 57
+    .line 58
+    iput-boolean v1, p0, Lxl4;->h:Z
+
+    .line 59
+    .line 60
+    :cond_0
     return-void
+
+    .line 61
+    :pswitch_0
+    iget-object p0, p0, Lxl4;->d:Landroid/view/View;
+
+    .line 62
+    .line 63
+    invoke-virtual {p0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+
+    .line 64
+    .line 65
+    .line 66
+    move-result-object p0
+
+    .line 67
+    if-eqz p0, :cond_1
+
+    .line 68
+    .line 69
+    invoke-interface {p0, v1}, Landroid/view/ViewParent;->requestDisallowInterceptTouchEvent(Z)V
+
+    .line 70
+    .line 71
+    .line 72
+    :cond_1
+    return-void
+
+    .line 73
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

@@ -1,70 +1,66 @@
 package p000;
 
-import android.content.Context;
-import android.net.Uri;
-import android.os.Build;
-import android.webkit.RenderProcessGoneDetail;
-import android.webkit.WebView;
-import android.webkit.WebViewClient;
-import org.telegram.p006ui.ActionBar.AlertDialog$Builder;
+import android.os.Bundle;
+import org.telegram.messenger.web.R;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class gs0 extends WebViewClient {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class gs0 extends pr1 {
 
-    /* renamed from: a */
-    public final /* synthetic */ WebView f24792a;
+    /* renamed from: je */
+    public final /* synthetic */ byte f23754je = 1;
 
-    /* renamed from: b */
-    public final /* synthetic */ hs0 f24793b;
+    /* renamed from: ke */
+    public boolean f23755ke;
 
-    public gs0(hs0 hs0Var, WebView webView) {
-        this.f24793b = hs0Var;
-        this.f24792a = webView;
+    /* renamed from: le */
+    public final /* synthetic */ ioc f23756le;
+
+    /* renamed from: me */
+    public final /* synthetic */ long f23757me;
+
+    /* renamed from: ne */
+    public final /* synthetic */ Object f23758ne;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public gs0(Bundle bundle, ioc iocVar, ioc[] iocVarArr, long j) {
+        super(bundle);
+        this.f23756le = iocVar;
+        this.f23758ne = iocVarArr;
+        this.f23757me = j;
     }
 
-    @Override // android.webkit.WebViewClient
-    public final boolean onRenderProcessGone(WebView webView, RenderProcessGoneDetail renderProcessGoneDetail) {
-        int i = Build.VERSION.SDK_INT;
-        ks0 ks0Var = this.f24793b.f28069e;
-        if (i >= 26) {
-            StringBuilder sb = new StringBuilder("newWebView.onRenderProcessGone priority=");
-            sb.append(renderProcessGoneDetail == null ? null : Integer.valueOf(renderProcessGoneDetail.rendererPriorityAtExit()));
-            sb.append(" didCrash=");
-            sb.append(renderProcessGoneDetail == null ? null : Boolean.valueOf(renderProcessGoneDetail.didCrash()));
-            ks0Var.m14378b(sb.toString());
-        } else {
-            ks0Var.m14378b("newWebView.onRenderProcessGone");
-        }
-        try {
-            if (!AbstractC1097nl.m16652N1(ks0Var.getContext())) {
-                return true;
-            }
-            Context context = ks0Var.getContext();
-            ps0 ps0Var = ks0Var.f37653R;
-            AlertDialog$Builder alertDialog$Builder = new AlertDialog$Builder(0, ps0Var == null ? null : ps0Var.f57849e, context);
-            DialogC1536sd dialogC1536sd = alertDialog$Builder.f50649a;
-            dialogC1536sd.f66220S = s76.m24195M0(2131752062, null);
-            dialogC1536sd.f66224U = AbstractC1097nl.m16663P2(s76.m24195M0(2131752063, null), -1, 0, new cs0(this, (byte) 1), null);
-            alertDialog$Builder.m18800j(s76.m24195M0(2131747506, null), null);
-            dialogC1536sd.setOnDismissListener(new DialogInterfaceOnDismissListenerC1003l1(this, (byte) 8));
-            alertDialog$Builder.m18805o();
-            return true;
-        } catch (Exception e) {
-            f84.m7252g(e);
-            return false;
+    @Override // p000.pr1, org.telegram.p006ui.ActionBar.AbstractC1224e
+    public final void onBecomeFullyVisible() {
+        byte b = this.f23754je;
+        long j = this.f23757me;
+        Object obj = this.f23758ne;
+        ioc iocVar = this.f23756le;
+        switch (b) {
+            case 0:
+                super.onBecomeFullyVisible();
+                if (!this.f23755ke) {
+                    this.f23755ke = true;
+                    q01.m24279b0(this).m24292I(R.raw.contact_check, x96.m31752a0(null, null, 2131751662, eve.m6527r(iocVar)), AbstractC0361gm.m8829S2(x96.m31752a0(null, null, 2131751663, eve.m6527r(((et0) obj).f16285b0)), -1, 0, new RunnableC1398ou((Object) this, j, (byte) 3), null)).mo11281j();
+                    break;
+                }
+                break;
+            default:
+                super.onBecomeFullyVisible();
+                if (!this.f23755ke) {
+                    this.f23755ke = true;
+                    q01.m24279b0(this).m24292I(R.raw.contact_check, x96.m31752a0(null, null, 2131751662, eve.m6527r(iocVar)), AbstractC0361gm.m8829S2(x96.m31752a0(null, null, 2131751663, eve.m6527r(((ioc[]) obj)[0])), -1, 0, new RunnableC1398ou((Object) this, j, (byte) 18), null)).mo11281j();
+                    break;
+                }
+                break;
         }
     }
 
-    @Override // android.webkit.WebViewClient
-    public final boolean shouldOverrideUrlLoading(WebView webView, String str) {
-        ps0 ps0Var = this.f24793b.f28069e.f37653R;
-        if (ps0Var != null) {
-            Uri parse = Uri.parse(str);
-            boolean z = ps0.f57802R0;
-            ps0Var.m22068E(parse, null, !ps0Var.f57864p0, false, false);
-            this.f24792a.destroy();
-        }
-        return true;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public gs0(et0 et0Var, Bundle bundle, ioc iocVar, long j) {
+        super(bundle);
+        this.f23758ne = et0Var;
+        this.f23756le = iocVar;
+        this.f23757me = j;
     }
 }

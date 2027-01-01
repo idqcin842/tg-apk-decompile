@@ -1,9 +1,9 @@
 .class public Lorg/telegram/messenger/NotificationBadge$HuaweiHomeBadger;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lnk7;
+.implements Lkm7;
 
 
 # direct methods
@@ -55,7 +55,7 @@
     .line 15
     .line 16
     .line 17
-    sget-object v0, Lpk7;->d:Landroid/content/ComponentName;
+    sget-object v0, Lnm7;->d:Landroid/content/ComponentName;
 
     .line 18
     .line 19
@@ -85,20 +85,20 @@
     .line 31
     .line 32
     .line 33
-    new-instance p1, Laf7;
+    new-instance p1, Lqy6;
 
     .line 34
     .line 35
-    const/16 v0, 0xe
+    const/16 v0, 0x1b
 
     .line 36
     .line 37
-    invoke-direct {p1, p0, v0}, Laf7;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {p1, p0, v0}, Lqy6;-><init>(Ljava/lang/Object;B)V
 
     .line 38
     .line 39
     .line 40
-    invoke-static {p1}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {p1}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 41
     .line 42

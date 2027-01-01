@@ -1,109 +1,110 @@
 package p000;
 
-import org.telegram.tgnet.TLObject;
+import java.util.ArrayList;
 import org.telegram.tgnet.TLRPC;
-import org.telegram.tgnet.p005tl.TL_bots;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final /* synthetic */ class g57 implements v8c {
+public final /* synthetic */ class g57 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f20540a = 1;
+    public final /* synthetic */ byte f20363a;
 
     /* renamed from: b */
-    public final /* synthetic */ d97 f20541b;
+    public final /* synthetic */ ra7 f20364b;
 
     /* renamed from: c */
-    public final /* synthetic */ int f20542c;
+    public final /* synthetic */ ArrayList f20365c;
 
     /* renamed from: d */
-    public final /* synthetic */ Object f20543d;
+    public final /* synthetic */ long f20366d;
 
-    /* renamed from: e */
-    public final /* synthetic */ Object f20544e;
-
-    /* renamed from: f */
-    public final /* synthetic */ TLObject f20545f;
-
-    /* renamed from: g */
-    public final /* synthetic */ Runnable f20546g;
-
-    public /* synthetic */ g57(d97 d97Var, TLRPC.TL_messages_invitedUsers tL_messages_invitedUsers, int[] iArr, int i, TLRPC.Chat chat, l48 l48Var) {
-        this.f20541b = d97Var;
-        this.f20543d = tL_messages_invitedUsers;
-        this.f20544e = iArr;
-        this.f20542c = i;
-        this.f20545f = chat;
-        this.f20546g = l48Var;
+    public /* synthetic */ g57(ra7 ra7Var, long j, ArrayList arrayList, byte b) {
+        this.f20363a = b;
+        this.f20364b = ra7Var;
+        this.f20366d = j;
+        this.f20365c = arrayList;
     }
 
-    @Override // p000.v8c
-    /* renamed from: a */
-    public final void mo82a(Object obj) {
-        byte b = this.f20540a;
-        Runnable runnable = this.f20546g;
-        TLObject tLObject = this.f20545f;
-        int i = this.f20542c;
-        Object obj2 = this.f20544e;
-        Object obj3 = this.f20543d;
-        d97 d97Var = this.f20541b;
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f20363a;
+        long j = this.f20366d;
+        ArrayList arrayList = this.f20365c;
+        ra7 ra7Var = this.f20364b;
         switch (b) {
             case 0:
-                boolean[] zArr = (boolean[]) obj3;
-                TL_bots.BotInfo[] botInfoArr = (TL_bots.BotInfo[]) obj2;
-                TLRPC.User user = (TLRPC.User) tLObject;
-                f57 f57Var = (f57) runnable;
-                TL_bots.BotInfo botInfo = (TL_bots.BotInfo) obj;
-                if (!zArr[0]) {
-                    botInfoArr[0] = botInfo;
-                    if (botInfo != null) {
-                        f57Var.run();
-                        break;
-                    } else {
-                        TLRPC.UserFull m5277Y1 = d97Var.m5277Y1(user.f50426id);
-                        if (m5277Y1 != null) {
-                            botInfoArr[0] = m5277Y1.bot_info;
-                            f57Var.run();
-                            break;
-                        } else if (!zArr[0]) {
-                            d97Var.m5320f3(user, i, true, new C1589tt(zArr, botInfoArr, f57Var, (byte) 29));
-                            break;
+                hd7 messagesStorage = ra7Var.getMessagesStorage();
+                long j2 = this.f20366d;
+                ArrayList arrayList2 = this.f20365c;
+                ra7Var.getMessagesStorage().m10458X1(j2, -j2, arrayList2, messagesStorage.m10445T0(j2, arrayList2, false, true, 0, 0));
+                break;
+            case 1:
+                ra7Var.getNotificationCenter().m32101k(7, arrayList, Long.valueOf(j), Boolean.FALSE);
+                if (j == 0) {
+                    int size = arrayList.size();
+                    for (int i = 0; i < size; i++) {
+                        h27 h27Var = (h27) ra7Var.f65467a0.get(((Integer) arrayList.get(i)).intValue());
+                        if (h27Var != null) {
+                            h27Var.f25291Z = true;
                         }
+                    }
+                    break;
+                } else {
+                    ArrayList arrayList3 = (ArrayList) ra7Var.f65448X.m13134f(-j);
+                    if (arrayList3 != null) {
+                        for (int i2 = 0; i2 < arrayList3.size(); i2++) {
+                            h27 h27Var2 = (h27) arrayList3.get(i2);
+                            int size2 = arrayList.size();
+                            int i3 = 0;
+                            while (true) {
+                                if (i3 >= size2) {
+                                    break;
+                                } else if (h27Var2.m9922j1() == ((Integer) arrayList.get(i3)).intValue()) {
+                                    h27Var2.f25291Z = true;
+                                } else {
+                                    i3++;
+                                }
+                            }
+                        }
+                        break;
                     }
                 }
                 break;
+            case 2:
+                AbstractC0361gm.m8909h3(new g57(this.f20364b, this.f20366d, this.f20365c, (byte) 5));
+                break;
+            case 3:
+                if (arrayList != null) {
+                    ra7Var.getClass();
+                    for (int i4 = 0; i4 < arrayList.size(); i4++) {
+                        TLRPC.TL_forumTopic tL_forumTopic = (TLRPC.TL_forumTopic) arrayList.get(i4);
+                        ra7 messagesController = ra7Var.getMessagesController();
+                        int i5 = tL_forumTopic.top_message;
+                        TLRPC.Message message = tL_forumTopic.topMessage;
+                        int i6 = message != null ? message.date : 0;
+                        long j3 = this.f20366d;
+                        messagesController.m25840w3(j3, i5, 0, i6, false, ra7Var.m25577F2(j3) ? uc3.m28846n(tL_forumTopic.from_id) : tL_forumTopic.f52129id, 0, true, 0);
+                        ra7Var.getMessagesStorage().m10503k2(tL_forumTopic.top_message, 0, -j3, ra7Var.m25577F2(j3) ? uc3.m28846n(tL_forumTopic.from_id) : tL_forumTopic.f52129id);
+                    }
+                }
+                ra7Var.getMessagesStorage().f26607a.m31119b(new i87(ra7Var, (byte) 2));
+                break;
+            case 4:
+                ra7Var.m25594H5(0, -j, arrayList);
+                ra7Var.getNotificationCenter().m32101k(3, new Object[0]);
+                break;
             default:
-                TLRPC.TL_messages_invitedUsers tL_messages_invitedUsers = (TLRPC.TL_messages_invitedUsers) obj3;
-                int[] iArr = (int[]) obj2;
-                TLRPC.Chat chat = (TLRPC.Chat) tLObject;
-                l48 l48Var = (l48) runnable;
-                TLRPC.TL_messages_invitedUsers tL_messages_invitedUsers2 = (TLRPC.TL_messages_invitedUsers) obj;
-                d97Var.getClass();
-                if (tL_messages_invitedUsers2 != null) {
-                    tL_messages_invitedUsers.missing_invitees.addAll(tL_messages_invitedUsers2.missing_invitees);
-                }
-                int i2 = iArr[0] + 1;
-                iArr[0] = i2;
-                if (i2 >= i) {
-                    if (!tL_messages_invitedUsers.missing_invitees.isEmpty()) {
-                        AbstractC1097nl.m16739e3(new ao6((Object) d97Var, (Object) chat, (Object) tL_messages_invitedUsers, (byte) 2));
-                    }
-                    if (l48Var != null) {
-                        l48Var.run();
-                        break;
-                    }
-                }
+                ra7Var.m25594H5(0, j, arrayList);
+                ra7Var.getNotificationCenter().m32101k(3, new Object[0]);
                 break;
         }
     }
 
-    public /* synthetic */ g57(d97 d97Var, boolean[] zArr, TL_bots.BotInfo[] botInfoArr, TLRPC.User user, int i, f57 f57Var) {
-        this.f20541b = d97Var;
-        this.f20543d = zArr;
-        this.f20544e = botInfoArr;
-        this.f20545f = user;
-        this.f20542c = i;
-        this.f20546g = f57Var;
+    public /* synthetic */ g57(ra7 ra7Var, ArrayList arrayList, long j, byte b) {
+        this.f20363a = b;
+        this.f20364b = ra7Var;
+        this.f20365c = arrayList;
+        this.f20366d = j;
     }
 }

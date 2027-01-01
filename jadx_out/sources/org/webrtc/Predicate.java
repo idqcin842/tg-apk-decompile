@@ -1,32 +1,32 @@
 package org.webrtc;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
 public interface Predicate<T> {
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     /* renamed from: org.webrtc.Predicate$1 */
-    class C13681 implements Predicate {
+    class C13631 implements Predicate {
         final /* synthetic */ Predicate val$other;
 
-        public C13681(Predicate predicate) {
+        public C13631(Predicate predicate) {
             this.val$other = predicate;
         }
 
         @Override // org.webrtc.Predicate
         public final Predicate and(Predicate predicate) {
-            return new C13692(predicate);
+            return new C13642(predicate);
         }
 
         @Override // org.webrtc.Predicate
         public final Predicate negate() {
-            return new C13703();
+            return new C13653();
         }
 
         @Override // org.webrtc.Predicate
         /* renamed from: or */
-        public final Predicate mo20921or(Predicate predicate) {
-            return new C13681(predicate);
+        public final Predicate mo21923or(Predicate predicate) {
+            return new C13631(predicate);
         }
 
         @Override // org.webrtc.Predicate
@@ -35,29 +35,29 @@ public interface Predicate<T> {
         }
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     /* renamed from: org.webrtc.Predicate$2 */
-    class C13692 implements Predicate {
+    class C13642 implements Predicate {
         final /* synthetic */ Predicate val$other;
 
-        public C13692(Predicate predicate) {
+        public C13642(Predicate predicate) {
             this.val$other = predicate;
         }
 
         @Override // org.webrtc.Predicate
         public final Predicate and(Predicate predicate) {
-            return new C13692(predicate);
+            return new C13642(predicate);
         }
 
         @Override // org.webrtc.Predicate
         public final Predicate negate() {
-            return new C13703();
+            return new C13653();
         }
 
         @Override // org.webrtc.Predicate
         /* renamed from: or */
-        public final Predicate mo20921or(Predicate predicate) {
-            return new C13681(predicate);
+        public final Predicate mo21923or(Predicate predicate) {
+            return new C13631(predicate);
         }
 
         @Override // org.webrtc.Predicate
@@ -66,26 +66,26 @@ public interface Predicate<T> {
         }
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     /* renamed from: org.webrtc.Predicate$3 */
-    class C13703 implements Predicate {
-        public C13703() {
+    class C13653 implements Predicate {
+        public C13653() {
         }
 
         @Override // org.webrtc.Predicate
         public final Predicate and(Predicate predicate) {
-            return new C13692(predicate);
+            return new C13642(predicate);
         }
 
         @Override // org.webrtc.Predicate
         public final Predicate negate() {
-            return new C13703();
+            return new C13653();
         }
 
         @Override // org.webrtc.Predicate
         /* renamed from: or */
-        public final Predicate mo20921or(Predicate predicate) {
-            return new C13681(predicate);
+        public final Predicate mo21923or(Predicate predicate) {
+            return new C13631(predicate);
         }
 
         @Override // org.webrtc.Predicate
@@ -99,7 +99,7 @@ public interface Predicate<T> {
     Predicate<T> negate();
 
     /* renamed from: or */
-    Predicate<T> mo20921or(Predicate<? super T> predicate);
+    Predicate<T> mo21923or(Predicate<? super T> predicate);
 
     boolean test(T t);
 }

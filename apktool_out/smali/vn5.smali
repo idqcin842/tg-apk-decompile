@@ -1,100 +1,23 @@
 .class public final Lvn5;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Landroid/os/Parcelable;
-
-
-# static fields
-.field public static final CREATOR:Landroid/os/Parcelable$Creator;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Landroid/os/Parcelable$Creator<",
-            "Lvn5;",
-            ">;"
-        }
-    .end annotation
-.end field
-
-
-# instance fields
-.field public final a:Landroid/content/IntentSender;
-
-.field public final b:Landroid/content/Intent;
-
-.field public final c:I
-
-.field public final d:I
-
-
-# direct methods
-.method static constructor <clinit>()V
-    .locals 2
-
-    .line 1
-    new-instance v0, Ld01;
-
-    .line 2
-    .line 3
-    const/16 v1, 0x17
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ld01;-><init>(B)V
-
-    .line 6
-    .line 7
-    .line 8
-    sput-object v0, Lvn5;->CREATOR:Landroid/os/Parcelable$Creator;
-
-    .line 9
-    .line 10
-    return-void
-.end method
-
-.method public constructor <init>(Landroid/content/IntentSender;Landroid/content/Intent;II)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-object p1, p0, Lvn5;->a:Landroid/content/IntentSender;
-
-    .line 5
-    .line 6
-    iput-object p2, p0, Lvn5;->b:Landroid/content/Intent;
-
-    .line 7
-    .line 8
-    iput p3, p0, Lvn5;->c:I
-
-    .line 9
-    .line 10
-    iput p4, p0, Lvn5;->d:I
-
-    .line 11
-    .line 12
-    return-void
-.end method
+.super Ldn5;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # virtual methods
-.method public final describeContents()I
+.method public final bridge synthetic a(Ljava/lang/Object;)Len5;
     .locals 0
 
     .line 1
-    const/4 p0, 0x0
+    invoke-virtual {p0, p1}, Lvn5;->f(Ljava/lang/Object;)V
 
     .line 2
-    return p0
+    .line 3
+    .line 4
+    return-object p0
 .end method
 
-.method public final writeToParcel(Landroid/os/Parcel;I)V
-    .locals 1
+.method public final f(Ljava/lang/Object;)V
+    .locals 0
 
     .line 1
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
@@ -102,41 +25,118 @@
     .line 2
     .line 3
     .line 4
-    iget-object v0, p0, Lvn5;->a:Landroid/content/IntentSender;
+    invoke-virtual {p0, p1}, Ldn5;->c(Ljava/lang/Object;)V
 
     .line 5
     .line 6
-    invoke-virtual {p1, v0, p2}, Landroid/os/Parcel;->writeParcelable(Landroid/os/Parcelable;I)V
-
     .line 7
+    return-void
+.end method
+
+.method public final g(Ljava/util/Collection;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-virtual {p0, p1}, Ldn5;->d(Ljava/lang/Iterable;)V
+
+    .line 5
+    .line 6
+    .line 7
+    return-void
+.end method
+
+.method public final h()Lwn5;
+    .locals 3
+
+    .line 1
+    iget v0, p0, Ldn5;->b:I
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_1
+
+    .line 4
+    .line 5
+    iget-object v1, p0, Ldn5;->a:[Ljava/lang/Object;
+
+    .line 6
+    .line 7
+    const/4 v2, 0x1
+
     .line 8
+    if-eq v0, v2, :cond_0
+
     .line 9
-    iget-object v0, p0, Lvn5;->b:Landroid/content/Intent;
-
     .line 10
-    .line 11
-    invoke-virtual {p1, v0, p2}, Landroid/os/Parcel;->writeParcelable(Landroid/os/Parcelable;I)V
+    invoke-static {v0, v1}, Lwn5;->p(I[Ljava/lang/Object;)Lwn5;
 
+    .line 11
     .line 12
     .line 13
+    move-result-object v0
+
     .line 14
-    iget p2, p0, Lvn5;->c:I
+    invoke-virtual {v0}, Ljava/util/AbstractCollection;->size()I
 
     .line 15
     .line 16
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
-
     .line 17
+    move-result v1
+
     .line 18
+    iput v1, p0, Ldn5;->b:I
+
     .line 19
-    iget p0, p0, Lvn5;->d:I
-
     .line 20
-    .line 21
-    invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeInt(I)V
+    iput-boolean v2, p0, Ldn5;->c:Z
 
+    .line 21
     .line 22
+    return-object v0
+
     .line 23
+    :cond_0
+    const/4 p0, 0x0
+
     .line 24
-    return-void
+    aget-object p0, v1, p0
+
+    .line 25
+    .line 26
+    invoke-static {p0}, Lj$/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 27
+    .line 28
+    .line 29
+    sget v0, Lwn5;->c:I
+
+    .line 30
+    .line 31
+    new-instance v0, Loja;
+
+    .line 32
+    .line 33
+    invoke-direct {v0, p0}, Loja;-><init>(Ljava/lang/Object;)V
+
+    .line 34
+    .line 35
+    .line 36
+    return-object v0
+
+    .line 37
+    :cond_1
+    sget p0, Lwn5;->c:I
+
+    .line 38
+    .line 39
+    sget-object p0, Lz79;->s:Lz79;
+
+    .line 40
+    .line 41
+    return-object p0
 .end method

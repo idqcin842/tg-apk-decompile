@@ -1,6 +1,6 @@
 .class public final synthetic Lorg/telegram/ui/ActionBar/c;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Ljava/lang/Runnable;
@@ -9,11 +9,11 @@
 # instance fields
 .field public final synthetic a:Lorg/telegram/ui/ActionBar/e;
 
-.field public final synthetic b:Lni0;
+.field public final synthetic b:Lnj0;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lorg/telegram/ui/ActionBar/e;Lni0;)V
+.method public synthetic constructor <init>(Lorg/telegram/ui/ActionBar/e;Lnj0;)V
     .locals 0
 
     .line 1
@@ -26,7 +26,7 @@
 
     .line 5
     .line 6
-    iput-object p2, p0, Lorg/telegram/ui/ActionBar/c;->b:Lni0;
+    iput-object p2, p0, Lorg/telegram/ui/ActionBar/c;->b:Lnj0;
 
     .line 7
     .line 8
@@ -43,11 +43,11 @@
 
     .line 2
     .line 3
-    iget-object v0, v0, Lorg/telegram/ui/ActionBar/e;->glassEngine:Lwu4;
+    iget-object v0, v0, Lorg/telegram/ui/ActionBar/e;->glassEngine:Lky4;
 
     .line 4
     .line 5
-    iget-object v1, v0, Lwu4;->c:Ljava/util/ArrayList;
+    iget-object v1, v0, Lky4;->c:Ljava/util/ArrayList;
 
     .line 6
     .line 7
@@ -78,15 +78,15 @@
     move-result-object v4
 
     .line 19
-    check-cast v4, Lvu4;
+    check-cast v4, Ljy4;
 
     .line 20
     .line 21
-    iget-object v4, v4, Lvu4;->b:Llu4;
+    iget-object v4, v4, Ljy4;->b:Lay4;
 
     .line 22
     .line 23
-    iget-object v5, p0, Lorg/telegram/ui/ActionBar/c;->b:Lni0;
+    iget-object v5, p0, Lorg/telegram/ui/ActionBar/c;->b:Lnj0;
 
     .line 24
     .line 25
@@ -102,11 +102,11 @@
     move-result-object v4
 
     .line 31
-    check-cast v4, Lvu4;
+    check-cast v4, Ljy4;
 
     .line 32
     .line 33
-    iget-boolean v4, v4, Lvu4;->i:Z
+    iget-boolean v4, v4, Ljy4;->i:Z
 
     .line 34
     .line 35
@@ -114,7 +114,7 @@
 
     .line 36
     .line 37
-    iput-boolean v3, v0, Lwu4;->f:Z
+    iput-boolean v3, v0, Lky4;->f:Z
 
     .line 38
     .line 39

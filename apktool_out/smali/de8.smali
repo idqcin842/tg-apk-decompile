@@ -1,71 +1,41 @@
 .class public final Lde8;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public a:Landroid/media/metrics/LogSessionId;
+.field public a:I
 
+.field public b:I
 
-# direct methods
-.method public constructor <init>()V
-    .locals 1
+.field public c:I
 
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+.field public d:I
 
-    .line 2
-    .line 3
-    .line 4
-    invoke-static {}, Lct7;->e()Landroid/media/metrics/LogSessionId;
+.field public e:Ljava/lang/String;
 
-    .line 5
-    .line 6
-    .line 7
-    move-result-object v0
+.field public f:[Lce8;
 
-    .line 8
-    iput-object v0, p0, Lde8;->a:Landroid/media/metrics/LogSessionId;
+.field public g:[Lce8;
 
-    .line 9
-    .line 10
-    return-void
-.end method
+.field public h:[Lce8;
 
+.field public i:[Lce8;
 
-# virtual methods
-.method public final a(Landroid/media/metrics/LogSessionId;)V
-    .locals 2
+.field public j:Landroid/graphics/Bitmap;
 
-    .line 1
-    iget-object v0, p0, Lde8;->a:Landroid/media/metrics/LogSessionId;
+.field public k:Landroid/graphics/Bitmap;
 
-    .line 2
-    .line 3
-    invoke-static {}, Lct7;->e()Landroid/media/metrics/LogSessionId;
+.field public l:Landroid/graphics/Bitmap;
 
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v1
+.field public m:Landroid/graphics/Bitmap;
 
-    .line 7
-    invoke-virtual {v0, v1}, Landroid/media/metrics/LogSessionId;->equals(Ljava/lang/Object;)Z
+.field public n:Landroid/graphics/Bitmap;
 
-    .line 8
-    .line 9
-    .line 10
-    move-result v0
+.field public o:Landroid/graphics/Bitmap;
 
-    .line 11
-    invoke-static {v0}, Lyqe;->p(Z)V
+.field public p:I
 
-    .line 12
-    .line 13
-    .line 14
-    iput-object p1, p0, Lde8;->a:Landroid/media/metrics/LogSessionId;
+.field public q:Landroid/graphics/Bitmap;
 
-    .line 15
-    .line 16
-    return-void
-.end method
+.field public r:Ljava/lang/String;

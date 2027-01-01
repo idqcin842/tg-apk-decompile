@@ -1,40 +1,65 @@
 package p000;
 
-import java.io.File;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class ngb {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class ngb extends TLObject {
+    public ArrayList<TLRPC.MessageEntity> entities;
+    private int flags;
+    public String link;
+    public String message;
+    public String title;
+    public int views;
 
     /* renamed from: a */
-    public final File f45669a;
+    public static ngb m17599a(InputSerializedData inputSerializedData, int i, boolean z) {
+        ngb ngbVar;
+        if (-1263638929 != i) {
+            ngbVar = null;
+        } else {
+            ngbVar = new ngb();
+            ngbVar.entities = new ArrayList<>();
+        }
+        return (ngb) TLObject.TLdeserialize("businessChatLink", ngbVar, inputSerializedData, i, z);
+    }
 
-    /* renamed from: b */
-    public long f45670b;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "businessChatLink";
+    }
 
-    /* renamed from: c */
-    public long f45671c;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.flags = inputSerializedData.readInt32(z);
+        this.link = inputSerializedData.readString(z);
+        this.message = inputSerializedData.readString(z);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.entities = Vector.deserialize(inputSerializedData, new ax6((byte) 11), z);
+        }
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.title = inputSerializedData.readString(z);
+        }
+        this.views = inputSerializedData.readInt32(z);
+    }
 
-    /* renamed from: d */
-    public boolean f45672d;
-
-    /* renamed from: e */
-    public boolean f45673e;
-
-    /* renamed from: f */
-    public TLRPC.InputFile f45674f;
-
-    /* renamed from: g */
-    public TLRPC.InputEncryptedFile f45675g;
-
-    /* renamed from: h */
-    public byte[] f45676h;
-
-    /* renamed from: i */
-    public byte[] f45677i;
-
-    public ngb(File file) {
-        this.f45669a = file;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1263638929);
+        outputSerializedData.writeInt32(this.flags);
+        outputSerializedData.writeString(this.link);
+        outputSerializedData.writeString(this.message);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            Vector.serialize(outputSerializedData, this.entities);
+        }
+        if (TLObject.hasFlag(this.flags, 2)) {
+            outputSerializedData.writeString(this.title);
+        }
+        outputSerializedData.writeInt32(this.views);
     }
 }

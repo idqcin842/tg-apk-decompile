@@ -1,46 +1,372 @@
-.class public abstract Laqe;
+.class public final Laqe;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+
+# instance fields
+.field public final a:[B
+
+.field public b:Z
+
+.field public c:I
+
+.field public d:J
+
+.field public e:I
+
+.field public f:I
+
+.field public g:I
 
 
 # direct methods
-.method public static a(Ljava/lang/Object;Ljava/lang/Object;)Z
-    .locals 2
+.method public constructor <init>()V
+    .locals 1
 
     .line 1
-    const/4 v0, 0x1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    if-eq p0, p1, :cond_1
-
     .line 3
     .line 4
-    const/4 v1, 0x0
+    const/16 v0, 0xa
 
     .line 5
-    if-eqz p0, :cond_0
+    .line 6
+    new-array v0, v0, [B
+
+    .line 7
+    .line 8
+    iput-object v0, p0, Laqe;->a:[B
+
+    .line 9
+    .line 10
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Lsle;Lrle;)V
+    .locals 8
+
+    .line 1
+    iget v0, p0, Laqe;->c:I
+
+    .line 2
+    .line 3
+    if-lez v0, :cond_0
+
+    .line 4
+    .line 5
+    iget-wide v2, p0, Laqe;->d:J
 
     .line 6
     .line 7
-    invoke-virtual {p0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+    iget v4, p0, Laqe;->e:I
 
     .line 8
     .line 9
-    .line 10
-    move-result p0
+    iget v5, p0, Laqe;->f:I
 
+    .line 10
     .line 11
-    if-eqz p0, :cond_0
+    iget v6, p0, Laqe;->g:I
 
     .line 12
     .line 13
-    return v0
+    move-object v1, p1
 
     .line 14
-    :cond_0
-    return v1
+    move-object v7, p2
 
     .line 15
+    invoke-interface/range {v1 .. v7}, Lsle;->a(JIIILrle;)V
+
+    .line 16
+    .line 17
+    .line 18
+    const/4 p1, 0x0
+
+    .line 19
+    iput p1, p0, Laqe;->c:I
+
+    .line 20
+    .line 21
+    :cond_0
+    return-void
+.end method
+
+.method public final b(Lsle;JIIILrle;)V
+    .locals 3
+
+    .line 1
+    iget v0, p0, Laqe;->g:I
+
+    .line 2
+    .line 3
+    add-int v1, p5, p6
+
+    .line 4
+    .line 5
+    const/4 v2, 0x0
+
+    .line 6
+    if-gt v0, v1, :cond_0
+
+    .line 7
+    .line 8
+    const/4 v0, 0x1
+
+    .line 9
+    goto :goto_0
+
+    .line 10
+    :cond_0
+    move v0, v2
+
+    .line 11
+    :goto_0
+    const-string v1, "TrueHD chunk samples must be contiguous in the sample queue."
+
+    .line 12
+    .line 13
+    invoke-static {v1, v0}, Lfhh;->p(Ljava/lang/Object;Z)V
+
+    .line 14
+    .line 15
+    .line 16
+    iget-boolean v0, p0, Laqe;->b:Z
+
+    .line 17
+    .line 18
+    if-eqz v0, :cond_2
+
+    .line 19
+    .line 20
+    iget v0, p0, Laqe;->c:I
+
+    .line 21
+    .line 22
+    add-int/lit8 v1, v0, 0x1
+
+    .line 23
+    .line 24
+    iput v1, p0, Laqe;->c:I
+
+    .line 25
+    .line 26
+    if-nez v0, :cond_1
+
+    .line 27
+    .line 28
+    iput-wide p2, p0, Laqe;->d:J
+
+    .line 29
+    .line 30
+    iput p4, p0, Laqe;->e:I
+
+    .line 31
+    .line 32
+    iput v2, p0, Laqe;->f:I
+
+    .line 33
+    .line 34
     :cond_1
-    return v0
+    iget p2, p0, Laqe;->f:I
+
+    .line 35
+    .line 36
+    add-int/2addr p2, p5
+
+    .line 37
+    iput p2, p0, Laqe;->f:I
+
+    .line 38
+    .line 39
+    iput p6, p0, Laqe;->g:I
+
+    .line 40
+    .line 41
+    const/16 p2, 0x10
+
+    .line 42
+    .line 43
+    if-lt v1, p2, :cond_2
+
+    .line 44
+    .line 45
+    invoke-virtual {p0, p1, p7}, Laqe;->a(Lsle;Lrle;)V
+
+    .line 46
+    .line 47
+    .line 48
+    :cond_2
+    return-void
+.end method
+
+.method public final c(Lz44;)V
+    .locals 7
+
+    .line 1
+    iget-boolean v0, p0, Laqe;->b:Z
+
+    .line 2
+    .line 3
+    if-nez v0, :cond_3
+
+    .line 4
+    .line 5
+    const/16 v0, 0xa
+
+    .line 6
+    .line 7
+    const/4 v1, 0x0
+
+    .line 8
+    iget-object v2, p0, Laqe;->a:[B
+
+    .line 9
+    .line 10
+    invoke-interface {p1, v1, v0, v2}, Lz44;->c(II[B)V
+
+    .line 11
+    .line 12
+    .line 13
+    invoke-interface {p1}, Lz44;->r()V
+
+    .line 14
+    .line 15
+    .line 16
+    const/4 p1, 0x4
+
+    .line 17
+    aget-byte v0, v2, p1
+
+    .line 18
+    .line 19
+    const/4 v3, -0x8
+
+    .line 20
+    const/4 v4, 0x1
+
+    .line 21
+    if-ne v0, v3, :cond_2
+
+    .line 22
+    .line 23
+    const/4 v0, 0x5
+
+    .line 24
+    aget-byte v0, v2, v0
+
+    .line 25
+    .line 26
+    const/16 v3, 0x72
+
+    .line 27
+    .line 28
+    if-ne v0, v3, :cond_2
+
+    .line 29
+    .line 30
+    const/4 v0, 0x6
+
+    .line 31
+    aget-byte v0, v2, v0
+
+    .line 32
+    .line 33
+    const/16 v3, 0x6f
+
+    .line 34
+    .line 35
+    if-ne v0, v3, :cond_2
+
+    .line 36
+    .line 37
+    const/4 v0, 0x7
+
+    .line 38
+    aget-byte v3, v2, v0
+
+    .line 39
+    .line 40
+    and-int/lit16 v5, v3, 0xfe
+
+    .line 41
+    .line 42
+    const/16 v6, 0xba
+
+    .line 43
+    .line 44
+    if-ne v5, v6, :cond_2
+
+    .line 45
+    .line 46
+    and-int/lit16 v3, v3, 0xff
+
+    .line 47
+    .line 48
+    const/16 v5, 0xbb
+
+    .line 49
+    .line 50
+    if-ne v3, v5, :cond_0
+
+    .line 51
+    .line 52
+    move v1, v4
+
+    .line 53
+    :cond_0
+    if-eqz v1, :cond_1
+
+    .line 54
+    .line 55
+    const/16 v1, 0x9
+
+    .line 56
+    .line 57
+    goto :goto_0
+
+    .line 58
+    :cond_1
+    const/16 v1, 0x8
+
+    .line 59
+    .line 60
+    :goto_0
+    aget-byte v1, v2, v1
+
+    .line 61
+    .line 62
+    shr-int/2addr v1, p1
+
+    .line 63
+    and-int/2addr v1, v0
+
+    .line 64
+    const/16 p1, 0x28
+
+    .line 65
+    .line 66
+    shl-int v1, p1, v1
+
+    .line 67
+    .line 68
+    :cond_2
+    if-nez v1, :cond_4
+
+    .line 69
+    .line 70
+    :cond_3
+    return-void
+
+    .line 71
+    :cond_4
+    iput-boolean v4, p0, Laqe;->b:Z
+
+    .line 72
+    .line 73
+    return-void
 .end method

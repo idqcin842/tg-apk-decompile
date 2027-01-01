@@ -1,22 +1,52 @@
 package p000;
 
-import android.graphics.Outline;
-import android.view.View;
-import android.view.ViewOutlineProvider;
+import java.io.File;
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.HashSet;
+import org.telegram.messenger.Utilities;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class sn9 extends ViewOutlineProvider {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public abstract class sn9 {
 
     /* renamed from: a */
-    public final /* synthetic */ co9 f67176a;
+    public static final HashMap f70059a = new HashMap();
 
-    public sn9(co9 co9Var) {
-        this.f67176a = co9Var;
+    /* renamed from: b */
+    public static final HashSet f70060b = new HashSet();
+
+    /* renamed from: c */
+    public static final HashMap f70061c = new HashMap();
+
+    /* renamed from: a */
+    public static int m27235a(long j) {
+        long[] jArr = (long[]) f70059a.get(Long.valueOf(j));
+        if (jArr != null) {
+            return (int) jArr[0];
+        }
+        return 0;
     }
 
-    @Override // android.view.ViewOutlineProvider
-    public final void getOutline(View view, Outline outline) {
-        outline.setRoundRect(0, 0, view.getWidth(), view.getHeight(), (1.0f - this.f67176a.f9311U) * AbstractC1097nl.m16645M(12.0f));
+    /* renamed from: b */
+    public static void m27236b(long j, File file, Runnable runnable) {
+        if (f70059a.containsKey(Long.valueOf(j))) {
+            return;
+        }
+        HashMap hashMap = f70061c;
+        ArrayList arrayList = (ArrayList) hashMap.get(Long.valueOf(j));
+        if (arrayList == null) {
+            Long valueOf = Long.valueOf(j);
+            ArrayList arrayList2 = new ArrayList();
+            hashMap.put(valueOf, arrayList2);
+            arrayList = arrayList2;
+        }
+        if (!arrayList.contains(runnable)) {
+            arrayList.add(runnable);
+        }
+        if (file == null || !f70060b.add(Long.valueOf(j))) {
+            return;
+        }
+        Utilities.f52011e.m31119b(new rn9(file, j, (byte) 0));
     }
 }

@@ -1,14 +1,14 @@
 package org.webrtc;
 
 import java.util.Map;
-import p000.xf4;
+import p000.hb4;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
 public class RTCStats {
 
     /* renamed from: id */
-    private final String f55097id;
+    private final String f56973id;
     private final Map<String, Object> members;
     private final long timestampUs;
     private final String type;
@@ -16,7 +16,7 @@ public class RTCStats {
     public RTCStats(long j, String str, String str2, Map<String, Object> map) {
         this.timestampUs = j;
         this.type = str;
-        this.f55097id = str2;
+        this.f56973id = str2;
         this.members = map;
     }
 
@@ -47,7 +47,7 @@ public class RTCStats {
     }
 
     public String getId() {
-        return this.f55097id;
+        return this.f56973id;
     }
 
     public Map<String, Object> getMembers() {
@@ -63,19 +63,19 @@ public class RTCStats {
     }
 
     public String toString() {
-        StringBuilder m30587r = xf4.m30587r("{ timestampUs: ");
-        m30587r.append(this.timestampUs);
-        m30587r.append(", type: ");
-        m30587r.append(this.type);
-        m30587r.append(", id: ");
-        m30587r.append(this.f55097id);
+        StringBuilder m10337t = hb4.m10337t("{ timestampUs: ");
+        m10337t.append(this.timestampUs);
+        m10337t.append(", type: ");
+        m10337t.append(this.type);
+        m10337t.append(", id: ");
+        m10337t.append(this.f56973id);
         for (Map.Entry<String, Object> entry : this.members.entrySet()) {
-            m30587r.append(", ");
-            m30587r.append(entry.getKey());
-            m30587r.append(": ");
-            appendValue(m30587r, entry.getValue());
+            m10337t.append(", ");
+            m10337t.append(entry.getKey());
+            m10337t.append(": ");
+            appendValue(m10337t, entry.getValue());
         }
-        m30587r.append(" }");
-        return m30587r.toString();
+        m10337t.append(" }");
+        return m10337t.toString();
     }
 }

@@ -1,103 +1,48 @@
 package p000;
 
-import android.net.Uri;
-import java.util.Arrays;
-import java.util.UUID;
-import p003j$.util.Objects;
+import org.telegram.SQLite.SQLitePreparedStatement;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class uo6 {
-
-    /* renamed from: i */
-    public static final String f73846i;
-
-    /* renamed from: j */
-    public static final String f73847j;
-
-    /* renamed from: k */
-    public static final String f73848k;
-
-    /* renamed from: l */
-    public static final String f73849l;
-
-    /* renamed from: m */
-    public static final String f73850m;
-
-    /* renamed from: n */
-    public static final String f73851n;
-
-    /* renamed from: o */
-    public static final String f73852o;
-
-    /* renamed from: p */
-    public static final String f73853p;
+public final /* synthetic */ class uo6 implements Runnable {
 
     /* renamed from: a */
-    public final UUID f73854a;
+    public final /* synthetic */ dq6 f76094a;
 
     /* renamed from: b */
-    public final Uri f73855b;
+    public final /* synthetic */ long f76095b;
 
     /* renamed from: c */
-    public final fl5 f73856c;
+    public final /* synthetic */ byte f76096c;
 
     /* renamed from: d */
-    public final boolean f73857d;
+    public final /* synthetic */ double f76097d;
 
-    /* renamed from: e */
-    public final boolean f73858e;
-
-    /* renamed from: f */
-    public final boolean f73859f;
-
-    /* renamed from: g */
-    public final bl5 f73860g;
-
-    /* renamed from: h */
-    public final byte[] f73861h;
-
-    static {
-        String str = m8c.f41573a;
-        f73846i = "0";
-        f73847j = "1";
-        f73848k = "2";
-        f73849l = "3";
-        f73850m = "4";
-        f73851n = "5";
-        f73852o = "6";
-        f73853p = "7";
+    /* JADX WARN: Multi-variable type inference failed */
+    public /* synthetic */ uo6(dq6 dq6Var, long j, int i, double d) {
+        this.f76094a = dq6Var;
+        this.f76095b = j;
+        this.f76096c = i;
+        this.f76097d = d;
     }
 
-    public uo6(to6 to6Var) {
-        yqe.m31874p((to6Var.f70995f && to6Var.f70991b == null) ? false : true);
-        UUID uuid = to6Var.f70990a;
-        uuid.getClass();
-        this.f73854a = uuid;
-        this.f73855b = to6Var.f70991b;
-        this.f73856c = to6Var.f70992c;
-        this.f73857d = to6Var.f70993d;
-        this.f73859f = to6Var.f70995f;
-        this.f73858e = to6Var.f70994e;
-        this.f73860g = to6Var.f70996g;
-        byte[] bArr = to6Var.f70997h;
-        this.f73861h = bArr != null ? Arrays.copyOf(bArr, bArr.length) : null;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    @Override // java.lang.Runnable
+    public final void run() {
+        dq6 dq6Var = this.f76094a;
+        long j = this.f76095b;
+        byte b = this.f76096c;
+        double d = this.f76097d;
+        try {
+            SQLitePreparedStatement executeFast = dq6Var.getMessagesStorage().f26609b.executeFast("REPLACE INTO chat_hints VALUES(?, ?, ?, ?)");
+            executeFast.requery();
+            executeFast.bindLong(1, j);
+            executeFast.bindInteger(2, b);
+            executeFast.bindDouble(3, d);
+            executeFast.bindInteger(4, ((int) System.currentTimeMillis()) / 1000);
+            executeFast.step();
+            executeFast.dispose();
+        } catch (Exception e) {
+            u94.m28732g(e);
         }
-        if (!(obj instanceof uo6)) {
-            return false;
-        }
-        uo6 uo6Var = (uo6) obj;
-        return this.f73854a.equals(uo6Var.f73854a) && Objects.equals(this.f73855b, uo6Var.f73855b) && Objects.equals(this.f73856c, uo6Var.f73856c) && this.f73857d == uo6Var.f73857d && this.f73859f == uo6Var.f73859f && this.f73858e == uo6Var.f73858e && this.f73860g.equals(uo6Var.f73860g) && Arrays.equals(this.f73861h, uo6Var.f73861h);
-    }
-
-    public final int hashCode() {
-        int hashCode = this.f73854a.hashCode() * 31;
-        Uri uri = this.f73855b;
-        return Arrays.hashCode(this.f73861h) + ((this.f73860g.hashCode() + ((((((((this.f73856c.hashCode() + ((hashCode + (uri != null ? uri.hashCode() : 0)) * 31)) * 31) + (this.f73857d ? 1 : 0)) * 31) + (this.f73859f ? 1 : 0)) * 31) + (this.f73858e ? 1 : 0)) * 31)) * 31);
     }
 }

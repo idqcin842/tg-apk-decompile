@@ -1,37 +1,67 @@
 package p000;
 
-import android.content.Context;
-import android.view.View;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class ff7 implements od7 {
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class ff7 extends f4c {
+    /* renamed from: a */
+    public final long f18216a;
 
     /* renamed from: b */
-    public static final /* synthetic */ int f18329b = 0;
+    public final long f18217b;
 
-    static {
-        f4c.m7194h(new ff7());
-    }
+    /* renamed from: c */
+    public final long f18218c;
 
-    @Override // p000.f4c
-    /* renamed from: b */
-    public final void mo477b(View view, g4c g4cVar, boolean z, p5c p5cVar, u5c u5cVar) {
-        gf7 gf7Var = (gf7) view;
-        gf7Var.m9275a(g4cVar.f20493d, g4cVar.f20482A, (o4b) g4cVar.f20489H);
-        gf7Var.m9276b(g4cVar.f20494e, false);
-        boolean z2 = g4cVar.f20495f;
-        if (gf7Var.f22647h != z2) {
-            gf7Var.f22647h = z2;
-            gf7Var.f22640G.m24796a(z2);
-            gf7Var.invalidate();
-        }
-        gf7Var.setOnCheckboxClick(g4cVar.f20486E);
-    }
-
-    @Override // p000.f4c
     /* renamed from: d */
-    public final View mo479d(Context context, h49 h49Var, int i, ckb ckbVar) {
-        return new gf7(context, ckbVar);
+    public final long f18219d;
+
+    /* renamed from: e */
+    public final long f18220e;
+
+    public ff7(long j, long j2, long j3, long j4, long j5) {
+        this.f18216a = j;
+        this.f18217b = j2;
+        this.f18218c = j3;
+        this.f18219d = j4;
+        this.f18220e = j5;
+    }
+
+    @Override // p000.od7
+    /* renamed from: a */
+    public final nl4 mo4792a() {
+        return null;
+    }
+
+    @Override // p000.od7
+    /* renamed from: c */
+    public final byte[] mo4794c() {
+        return null;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (obj != null && ff7.class == obj.getClass()) {
+            ff7 ff7Var = (ff7) obj;
+            if (this.f18216a == ff7Var.f18216a && this.f18217b == ff7Var.f18217b && this.f18218c == ff7Var.f18218c && this.f18219d == ff7Var.f18219d && this.f18220e == ff7Var.f18220e) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    public final int hashCode() {
+        return ydh.m32854b(this.f18220e) + ((ydh.m32854b(this.f18219d) + ((ydh.m32854b(this.f18218c) + ((ydh.m32854b(this.f18217b) + ((ydh.m32854b(this.f18216a) + 527) * 31)) * 31)) * 31)) * 31);
+    }
+
+    public final String toString() {
+        return "Motion photo metadata: photoStartPosition=" + this.f18216a + ", photoSize=" + this.f18217b + ", photoPresentationTimestampUs=" + this.f18218c + ", videoStartPosition=" + this.f18219d + ", videoSize=" + this.f18220e;
+    }
+
+    @Override // p000.od7
+    /* renamed from: b */
+    public final void mo4793b(er6 er6Var) {
     }
 }

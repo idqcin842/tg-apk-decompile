@@ -1,26 +1,57 @@
 package p000;
 
-import android.app.PendingIntent;
-import android.os.Parcel;
-import android.os.Parcelable;
+import java.util.Locale;
+import org.telegram.messenger.Utilities;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class ve0 extends AbstractC0005a4 {
-    public static final Parcelable.Creator<ve0> CREATOR = new p2d((byte) 18);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class ve0 implements Runnable {
 
     /* renamed from: a */
-    public final PendingIntent f75816a;
+    public final /* synthetic */ byte f78674a;
 
-    public ve0(PendingIntent pendingIntent) {
-        vqe.m27774h(pendingIntent);
-        this.f75816a = pendingIntent;
+    /* renamed from: b */
+    public final /* synthetic */ fb6 f78675b;
+
+    /* renamed from: c */
+    public final /* synthetic */ String f78676c;
+
+    public /* synthetic */ ve0(fb6 fb6Var, String str, byte b) {
+        this.f78674a = b;
+        this.f78675b = fb6Var;
+        this.f78676c = str;
     }
 
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        int m29788r = wse.m29788r(parcel, 20293);
-        wse.m29781k(parcel, 1, this.f75816a, i);
-        wse.m29789s(parcel, m29788r);
+    @Override // java.lang.Runnable
+    public final void run() {
+        Locale locale;
+        byte b = 1;
+        switch (this.f78674a) {
+            case 0:
+                fb6 fb6Var = this.f78675b;
+                String str = this.f78676c;
+                fb6Var.getClass();
+                AbstractC0361gm.m8909h3(new ve0(fb6Var, str, b));
+                break;
+            default:
+                fb6 fb6Var2 = this.f78675b;
+                String str2 = this.f78676c;
+                Locale locale2 = null;
+                fb6Var2.f85727r = null;
+                int i = fb6Var2.f85728s + 1;
+                fb6Var2.f85728s = i;
+                Locale locale3 = x96.m31716D0().f85359y;
+                if (fb6Var2.f85722d) {
+                    if (locale3.getLanguage().contains("en")) {
+                        locale = locale3;
+                        Utilities.f52011e.m31119b(new b57((Object) fb6Var2, (Object) locale3, (Object) str2, (Object) locale, i, (byte) 5));
+                        break;
+                    } else {
+                        locale2 = Locale.US;
+                    }
+                }
+                locale = locale2;
+                Utilities.f52011e.m31119b(new b57((Object) fb6Var2, (Object) locale3, (Object) str2, (Object) locale, i, (byte) 5));
+        }
     }
 }

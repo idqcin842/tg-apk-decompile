@@ -1,73 +1,57 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.Rect;
-import android.graphics.drawable.Drawable;
-import android.graphics.drawable.InsetDrawable;
-import android.graphics.drawable.ShapeDrawable;
-import android.view.View;
-import android.widget.FrameLayout;
-import java.util.ArrayList;
-import org.telegram.tgnet.p005tl.TL_wallet;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class dmc extends qec {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class dmc extends rhc {
+    private int flags;
+    public int folder_id;
+    public int max_id;
+    public u6c peer;
+    public int pts;
+    public int pts_count;
+    public int still_unread_count;
+    public int top_msg_id;
 
-    /* renamed from: a */
-    public final /* synthetic */ ArrayList f13216a;
-
-    /* renamed from: b */
-    public final /* synthetic */ Context f13217b;
-
-    /* renamed from: c */
-    public final /* synthetic */ ckb f13218c;
-
-    /* renamed from: d */
-    public final /* synthetic */ Rect f13219d;
-
-    /* renamed from: e */
-    public final /* synthetic */ int f13220e;
-
-    /* renamed from: f */
-    public final /* synthetic */ fh7[] f13221f;
-
-    public dmc(ArrayList arrayList, Context context, ckb ckbVar, Rect rect, int i, fh7[] fh7VarArr) {
-        this.f13216a = arrayList;
-        this.f13217b = context;
-        this.f13218c = ckbVar;
-        this.f13219d = rect;
-        this.f13220e = i;
-        this.f13221f = fh7VarArr;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "updateReadHistoryInbox";
     }
 
-    @Override // p000.qec
-    /* renamed from: b */
-    public final void mo3182b(View view, int i, int i2) {
-        FrameLayout frameLayout = (FrameLayout) view;
-        frameLayout.removeAllViews();
-        frameLayout.addView(cnc.m4296k0(this.f13217b, this.f13220e, (TL_wallet.walletTransaction) this.f13216a.get(i), null, null, null, null, this.f13218c, this.f13221f, true), ame.m1236c(-2.0f, -1));
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        if (TLObject.hasFlag(readInt32, 1)) {
+            this.folder_id = inputSerializedData.readInt32(z);
+        }
+        this.peer = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.top_msg_id = inputSerializedData.readInt32(z);
+        }
+        this.max_id = inputSerializedData.readInt32(z);
+        this.still_unread_count = inputSerializedData.readInt32(z);
+        this.pts = inputSerializedData.readInt32(z);
+        this.pts_count = inputSerializedData.readInt32(z);
     }
 
-    @Override // p000.qec
-    /* renamed from: d */
-    public final View mo3184d(int i) {
-        FrameLayout frameLayout = new FrameLayout(this.f13217b);
-        int m16645M = AbstractC1097nl.m16645M(20.0f);
-        int i2 = gkb.f23741d6;
-        ckb ckbVar = this.f13218c;
-        ShapeDrawable m9593c0 = gkb.m9593c0(m16645M, 0, gkb.m9653w0(i2, ckbVar));
-        Rect rect = this.f13219d;
-        InsetDrawable insetDrawable = new InsetDrawable((Drawable) m9593c0, rect.left, 0, rect.right, 0);
-        alb m6683L = elb.m6683L(i2);
-        frameLayout.setBackground(insetDrawable);
-        elb.m6709j(frameLayout, insetDrawable, m6683L, null, ckbVar);
-        return frameLayout;
-    }
-
-    @Override // p000.qec
-    /* renamed from: e */
-    public final int mo3185e() {
-        return this.f13216a.size();
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1635468135);
+        outputSerializedData.writeInt32(this.flags);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            outputSerializedData.writeInt32(this.folder_id);
+        }
+        this.peer.serializeToStream(outputSerializedData);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            outputSerializedData.writeInt32(this.top_msg_id);
+        }
+        outputSerializedData.writeInt32(this.max_id);
+        outputSerializedData.writeInt32(this.still_unread_count);
+        outputSerializedData.writeInt32(this.pts);
+        outputSerializedData.writeInt32(this.pts_count);
     }
 }

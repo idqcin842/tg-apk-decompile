@@ -1,20 +1,29 @@
 package p000;
 
-import android.graphics.Matrix;
-import android.graphics.RectF;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class asc {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class asc extends yrc {
+    public String email;
+    public kuc sent_code;
 
-    /* renamed from: a */
-    public final RectF f3416a;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "account.emailVerifiedLogin";
+    }
 
-    /* renamed from: b */
-    public final Matrix f3417b;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.email = inputSerializedData.readString(z);
+        this.sent_code = kuc.m14877a(inputSerializedData, inputSerializedData.readInt32(z), z);
+    }
 
-    public asc(RectF rectF, Matrix matrix) {
-        this.f3416a = rectF;
-        this.f3417b = matrix;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-507835039);
+        outputSerializedData.writeString(this.email);
+        this.sent_code.serializeToStream(outputSerializedData);
     }
 }

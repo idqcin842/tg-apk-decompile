@@ -1,21 +1,67 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class ped {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLEnumObject;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-    /* renamed from: a */
-    public static final a44 f56933a;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class ped extends TLMethod {
+    public String about;
+    public sxb bot;
+    public String description;
+    public yrb description_document;
+    public vub description_photo;
+    private int flags;
+    public String lang_code;
+    public String name;
 
-    /* renamed from: b */
-    public static final a44[] f56934b;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return TLEnumObject.TLdeserialize(inputSerializedData, i, z, new q4d((byte) 25));
+    }
 
-    static {
-        a44 a44Var = new a44("fpnv_exchange_credential_response_for_phone_number_api", -1, 1L, true);
-        a44 a44Var2 = new a44("fpnv_get_consent_screen_intent", -1, 1L, true);
-        a44 a44Var3 = new a44("fpnv_get_digital_credential_payload_api", -1, 1L, true);
-        a44 a44Var4 = new a44("fpnv_get_verification_support_info", -1, 1L, true);
-        f56933a = a44Var4;
-        f56934b = new a44[]{a44Var, a44Var2, a44Var3, a44Var4, new a44("fpnv_test_sessions", -1, 1L, true), new a44("fpnv_verify_phone_number", -1, 1L, true)};
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "bots.setBotInfo";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1193502914);
+        int flag = TLObject.setFlag(this.flags, 4, this.bot != null);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 8, this.name != null);
+        this.flags = flag2;
+        int flag3 = TLObject.setFlag(flag2, 1, this.about != null);
+        this.flags = flag3;
+        int flag4 = TLObject.setFlag(flag3, 2, this.description != null);
+        this.flags = flag4;
+        int flag5 = TLObject.setFlag(flag4, 16, this.description_photo != null);
+        this.flags = flag5;
+        int flag6 = TLObject.setFlag(flag5, 32, this.description_document != null);
+        this.flags = flag6;
+        outputSerializedData.writeInt32(flag6);
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.bot.serializeToStream(outputSerializedData);
+        }
+        outputSerializedData.writeString(this.lang_code);
+        if (TLObject.hasFlag(this.flags, 8)) {
+            outputSerializedData.writeString(this.name);
+        }
+        if (TLObject.hasFlag(this.flags, 1)) {
+            outputSerializedData.writeString(this.about);
+        }
+        if (TLObject.hasFlag(this.flags, 2)) {
+            outputSerializedData.writeString(this.description);
+        }
+        if (TLObject.hasFlag(this.flags, 16)) {
+            this.description_photo.serializeToStream(outputSerializedData);
+        }
+        if (TLObject.hasFlag(this.flags, 32)) {
+            this.description_document.serializeToStream(outputSerializedData);
+        }
     }
 }

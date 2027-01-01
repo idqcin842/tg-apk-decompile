@@ -4,277 +4,248 @@ import android.graphics.Canvas;
 import android.graphics.Matrix;
 import android.graphics.Paint;
 import android.graphics.Path;
-import android.graphics.Rect;
-import android.graphics.RectF;
+import java.util.Random;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class mi0 {
-
-    /* renamed from: d */
-    public int f42396d;
-
-    /* renamed from: e */
-    public boolean f42397e;
-
-    /* renamed from: f */
-    public int f42398f;
-
-    /* renamed from: i */
-    public float f42401i;
-
-    /* renamed from: j */
-    public float f42402j;
-
-    /* renamed from: o */
-    public float f42407o;
-
-    /* renamed from: p */
-    public float f42408p;
-
-    /* renamed from: q */
-    public float f42409q;
-
-    /* renamed from: r */
-    public float f42410r;
-
-    /* renamed from: t */
-    public float f42412t;
-
-    /* renamed from: u */
-    public float f42413u;
-
-    /* renamed from: v */
-    public float f42414v;
-
-    /* renamed from: w */
-    public float f42415w;
-
-    /* renamed from: x */
-    public long f42416x;
+public class mi0 {
 
     /* renamed from: a */
-    public final Rect f42393a = new Rect();
+    public float f43976a;
 
     /* renamed from: b */
-    public final float[] f42394b = new float[8];
+    public float f43977b;
 
     /* renamed from: c */
-    public final float[] f42395c = new float[8];
+    private Path f43978c;
+
+    /* renamed from: d */
+    public final Paint f43979d;
+
+    /* renamed from: e */
+    public final float[] f43980e;
+
+    /* renamed from: f */
+    public final float[] f43981f;
 
     /* renamed from: g */
-    public float f42399g = 0.75f;
+    public final float[] f43982g;
 
     /* renamed from: h */
-    public final float f42400h = 1.5f;
+    public final float[] f43983h;
+
+    /* renamed from: i */
+    public final float[] f43984i;
+
+    /* renamed from: j */
+    public final float[] f43985j;
 
     /* renamed from: k */
-    final Path f42403k = new Path();
+    public final float[] f43986k;
 
     /* renamed from: l */
-    public boolean f42404l = true;
+    public final float[] f43987l;
 
     /* renamed from: m */
-    public final Rect f42405m = new Rect();
+    public final Random f43988m;
 
     /* renamed from: n */
-    public int f42406n = -1;
+    public final float f43989n;
+
+    /* renamed from: o */
+    public final float f43990o;
+
+    /* renamed from: p */
+    public final float f43991p;
+
+    /* renamed from: q */
+    public final Matrix f43992q;
+
+    /* renamed from: r */
+    public final int f43993r;
 
     /* renamed from: s */
-    public final RectF f42411s = new RectF();
+    public float f43994s;
 
-    /* renamed from: y */
-    public final Matrix f42417y = new Matrix();
+    /* renamed from: t */
+    public float f43995t;
 
-    /* renamed from: z */
-    public final RectF f42418z = new RectF();
+    /* renamed from: u */
+    public float f43996u;
 
-    /* renamed from: A */
-    public final float[] f42392A = new float[4];
-
-    /* renamed from: f */
-    public static long m15653f(int i, long j) {
-        return (j ^ i) * 1099511628211L;
+    public mi0(int i, int i2) {
+        this.f43978c = new Path();
+        this.f43979d = new Paint(1);
+        this.f43986k = new float[4];
+        this.f43987l = new float[4];
+        this.f43988m = new Random();
+        this.f43991p = 1.0f;
+        this.f43992q = new Matrix();
+        this.f43989n = i;
+        this.f43990o = (float) (Math.tan(3.141592653589793d / (r0 * 2.0f)) * 1.3333333333333333d);
+        this.f43980e = new float[i];
+        this.f43981f = new float[i];
+        this.f43982g = new float[i];
+        this.f43983h = new float[i];
+        this.f43984i = new float[i];
+        this.f43985j = new float[i];
+        for (int i3 = 0; i3 < this.f43989n; i3++) {
+            m16656c(this.f43980e, this.f43981f, i3);
+            m16656c(this.f43982g, this.f43983h, i3);
+            this.f43984i[i3] = 0.0f;
+        }
+        this.f43993r = i2;
     }
 
     /* renamed from: a */
-    public final void m15654a() {
-        float width;
-        float height;
-        float[] fArr;
-        float f;
-        float f2;
-        float[] fArr2 = this.f42394b;
-        this.f42404l = rre.m23826a(fArr2);
-        Rect rect = this.f42393a;
-        Rect rect2 = this.f42405m;
-        rect2.set(rect);
-        int i = this.f42396d;
-        rect2.inset(i, i);
-        RectF rectF = this.f42411s;
-        rectF.set(rect2);
-        this.f42403k.rewind();
-        if (m15658e()) {
-            int i2 = this.f42406n;
-            boolean z = i2 == 0 || i2 == 2;
-            if (i2 == 0) {
-                rectF.left += this.f42408p;
-            } else if (i2 == 1) {
-                rectF.top += this.f42408p;
-            } else if (i2 != 2) {
-                rectF.bottom -= this.f42408p;
-            } else {
-                rectF.right -= this.f42408p;
-            }
-            if (z) {
-                width = rectF.height();
-                height = rectF.width();
-            } else {
-                width = rectF.width();
-                height = rectF.height();
-            }
-            int i3 = this.f42406n;
-            int i4 = i3 != 0 ? i3 != 1 ? i3 != 2 ? 2 : 1 : 0 : 3;
-            float max = Math.max(0.0f, Math.min(width, height) / 2.0f);
-            int i5 = 0;
-            while (true) {
-                fArr = this.f42392A;
-                if (i5 >= 4) {
-                    break;
-                }
-                fArr[i5] = Math.min(fArr2[((i4 + i5) % 4) << 1], max);
-                i5++;
-            }
-            float f3 = fArr[0];
-            float f4 = fArr[1];
-            float f5 = fArr[2];
-            float f6 = fArr[3];
-            float f7 = this.f42408p;
-            float min = Math.min(this.f42409q, f7);
-            float f8 = this.f42410r;
-            float m26561u = ug9.m26561u(min, f8, 0.41421354f, f7);
-            this.f42413u = m26561u;
-            int i6 = this.f42406n;
-            if (i6 == 0) {
-                f = rectF.bottom;
-                f2 = this.f42407o;
-            } else if (i6 == 1) {
-                f = this.f42407o;
-                f2 = rectF.left;
-            } else if (i6 != 2) {
-                f = rectF.right;
-                f2 = this.f42407o;
-            } else {
-                f = this.f42407o;
-                f2 = rectF.top;
-            }
-            float f9 = f - f2;
-            float f10 = f3 + m26561u;
-            float f11 = width - f4;
-            float f12 = f11 - m26561u;
-            float m7753a = f10 <= f12 ? foe.m7753a(f9, f10, f12) : width / 2.0f;
-            this.f42412t = m7753a;
-            this.f42414v = m7753a - f3;
-            this.f42415w = f11 - m7753a;
-            this.f42403k.moveTo(f3, 0.0f);
-            float f13 = this.f42413u;
-            float f14 = m7753a - f13;
-            float f15 = f14 - f8;
-            float f16 = width;
-            float f17 = f8 * (-2.0f);
-            float f18 = m7753a;
-            float f19 = f14 + f8;
-            RectF rectF2 = this.f42418z;
-            rectF2.set(f15, f17, f19, 0.0f);
-            float f20 = height;
-            this.f42403k.arcTo(rectF2, 90.0f, -45.0f, false);
-            float f21 = -f7;
-            rectF2.set(f18 - min, f21, f18 + min, (min * 2.0f) + f21);
-            this.f42403k.arcTo(rectF2, 225.0f, 90.0f, false);
-            float f22 = f18 + f13;
-            rectF2.set(f22 - f8, f17, f22 + f8, 0.0f);
-            this.f42403k.arcTo(rectF2, 135.0f, -45.0f, false);
-            m15655b(f16 - (f4 * 2.0f), 0.0f, f4, 270.0f);
-            float f23 = f5 * 2.0f;
-            m15655b(f16 - f23, f20 - f23, f5, 0.0f);
-            m15655b(0.0f, f20 - (f6 * 2.0f), f6, 90.0f);
-            m15655b(0.0f, 0.0f, f3, 180.0f);
-            int i7 = this.f42406n;
-            Matrix matrix = this.f42417y;
-            if (i7 == 0) {
-                matrix.setRotate(-90.0f);
-                matrix.postTranslate(rectF.left, rectF.bottom);
-            } else if (i7 == 1) {
-                matrix.setTranslate(rectF.left, rectF.top);
-            } else if (i7 != 2) {
-                matrix.setRotate(180.0f);
-                matrix.postTranslate(rectF.right, rectF.bottom);
-            } else {
-                matrix.setRotate(90.0f);
-                matrix.postTranslate(rectF.right, rectF.top);
-            }
-            this.f42403k.transform(matrix);
-            long m15653f = m15653f(Math.round(f8 * 4.0f), m15653f(Math.round(min * 4.0f), m15653f(Math.round(f7 * 4.0f), m15653f(Math.round(f18 * 4.0f), m15653f(Math.round(f20 * 4.0f), m15653f(Math.round(f16 * 4.0f), m15653f(this.f42406n, -3750763034362895579L)))))));
-            for (float f24 : fArr) {
-                m15653f = m15653f(Math.round(f24 * 4.0f), m15653f);
-            }
-            this.f42416x = m15653f(Math.round((rectF.top - rect2.top) * 4.0f), m15653f(Math.round((rectF.left - rect2.left) * 4.0f), m15653f));
-        } else {
-            this.f42403k.addRoundRect(rect2.left, rect2.top, rect2.right, rect2.bottom, fArr2, Path.Direction.CW);
+    public final void m16654a(float f, float f2, Canvas canvas, Paint paint) {
+        int i = this.f43993r;
+        if (i >= 0 && !rdh.m25977e(i)) {
+            return;
         }
-        this.f42403k.close();
+        this.f43978c.reset();
+        int i2 = 0;
+        while (true) {
+            float f3 = i2;
+            float f4 = this.f43989n;
+            if (f3 >= f4) {
+                canvas.save();
+                canvas.drawPath(this.f43978c, paint);
+                canvas.restore();
+                return;
+            }
+            float[] fArr = this.f43984i;
+            float f5 = fArr[i2];
+            int i3 = i2 + 1;
+            int i4 = ((float) i3) < f4 ? i3 : 0;
+            float f6 = fArr[i4];
+            float[] fArr2 = this.f43980e;
+            float f7 = 1.0f - f5;
+            float f8 = fArr2[i2] * f7;
+            float[] fArr3 = this.f43982g;
+            float f9 = (fArr3[i2] * f5) + f8;
+            float f10 = 1.0f - f6;
+            float f11 = (fArr3[i4] * f6) + (fArr2[i4] * f10);
+            float[] fArr4 = this.f43981f;
+            float f12 = fArr4[i2] * f7;
+            float[] fArr5 = this.f43983h;
+            float f13 = (fArr5[i2] * f5) + f12;
+            float f14 = (fArr5[i4] * f6) + (fArr4[i4] * f10);
+            float max = (((Math.max(f9, f11) - Math.min(f9, f11)) / 2.0f) + Math.min(f9, f11)) * this.f43990o * this.f43991p;
+            Matrix matrix = this.f43992q;
+            matrix.reset();
+            matrix.setRotate(f13, f, f2);
+            float[] fArr6 = this.f43986k;
+            fArr6[0] = f;
+            float f15 = f2 - f9;
+            fArr6[1] = f15;
+            fArr6[2] = f + max;
+            fArr6[3] = f15;
+            matrix.mapPoints(fArr6);
+            float[] fArr7 = this.f43987l;
+            fArr7[0] = f;
+            float f16 = f2 - f11;
+            fArr7[1] = f16;
+            fArr7[2] = f - max;
+            fArr7[3] = f16;
+            matrix.reset();
+            matrix.setRotate(f14, f, f2);
+            matrix.mapPoints(fArr7);
+            if (i2 == 0) {
+                this.f43978c.moveTo(fArr6[0], fArr6[1]);
+            }
+            this.f43978c.cubicTo(fArr6[2], fArr6[3], fArr7[2], fArr7[3], fArr7[0], fArr7[1]);
+            i2 = i3;
+        }
     }
 
     /* renamed from: b */
-    public final void m15655b(float f, float f2, float f3, float f4) {
-        if (f3 <= 0.0f) {
-            this.f42403k.lineTo(f, f2);
-            return;
+    public final void m16655b() {
+        for (int i = 0; i < this.f43989n; i++) {
+            m16656c(this.f43980e, this.f43981f, i);
+            m16656c(this.f43982g, this.f43983h, i);
+            this.f43984i[i] = 0.0f;
         }
-        float f5 = f3 * 2.0f;
-        RectF rectF = this.f42418z;
-        rectF.set(f, f2, f + f5, f5 + f2);
-        this.f42403k.arcTo(rectF, f4, 90.0f, false);
     }
 
     /* renamed from: c */
-    public final void m15656c(Canvas canvas, Paint paint) {
-        if (!this.f42404l || m15658e()) {
-            canvas.drawPath(this.f42403k, paint);
-            return;
-        }
-        Rect rect = this.f42405m;
-        float f = rect.left;
-        float f2 = rect.top;
-        float f3 = rect.right;
-        float f4 = rect.bottom;
-        float f5 = this.f42394b[0];
-        canvas.drawRoundRect(f, f2, f3, f4, f5, f5, paint);
+    public final void m16656c(float[] fArr, float[] fArr2, int i) {
+        float f = this.f43989n;
+        float f2 = this.f43977b;
+        float f3 = this.f43976a;
+        Random random = this.f43988m;
+        fArr[i] = (Math.abs((random.nextInt() % 100.0f) / 100.0f) * (f2 - f3)) + f3;
+        fArr2[i] = (((random.nextInt() % 100.0f) / 100.0f) * (360.0f / f) * 0.05f) + ((360.0f / f) * i);
+        this.f43985j[i] = (float) (((Math.abs(random.nextInt() % 100.0f) / 100.0f) * 0.003d) + 0.017d);
     }
 
     /* renamed from: d */
-    public final void m15657d(Canvas canvas, Paint paint, boolean z) {
-        if (!z || m15658e()) {
-            m15656c(canvas, paint);
-            return;
+    public final void m16657d(boolean z, float f) {
+        this.f43994s = f;
+        int i = this.f43993r;
+        if (i < 0 || rdh.m25977e(i)) {
+            float f2 = this.f43994s;
+            float f3 = this.f43995t;
+            if (z) {
+                float f4 = f2 - f3;
+                if (f2 > f3) {
+                    this.f43996u = f4 / 205.0f;
+                    return;
+                } else {
+                    this.f43996u = f4 / 275.0f;
+                    return;
+                }
+            }
+            float f5 = f2 - f3;
+            if (f2 > f3) {
+                this.f43996u = f5 / 320.0f;
+            } else {
+                this.f43996u = f5 / 375.0f;
+            }
         }
-        Rect rect = this.f42405m;
-        float f = rect.top;
-        float[] fArr = this.f42394b;
-        float m7753a = foe.m7753a((fArr[0] * 2.0f) + f, f, rect.bottom);
-        canvas.save();
-        Rect rect2 = this.f42393a;
-        canvas.clipRect(rect2.left, rect2.top, rect2.right, m7753a);
-        float f2 = rect.left;
-        float f3 = rect.top;
-        float f4 = rect.right;
-        float f5 = fArr[0];
-        canvas.drawRoundRect(f2, f3, f4, m7753a, f5, f5, paint);
-        canvas.restore();
     }
 
     /* renamed from: e */
-    public final boolean m15658e() {
-        return this.f42406n != -1 && this.f42408p > 0.0f;
+    public final void m16658e(float f, float f2) {
+        int i = this.f43993r;
+        if (i < 0 || rdh.m25977e(i)) {
+            for (int i2 = 0; i2 < this.f43989n; i2++) {
+                float[] fArr = this.f43984i;
+                float f3 = fArr[i2];
+                float f4 = this.f43985j[i2];
+                float f5 = (f4 * f * 8.2f * f2) + (0.8f * f4) + f3;
+                fArr[i2] = f5;
+                if (f5 >= 1.0f) {
+                    fArr[i2] = 0.0f;
+                    float[] fArr2 = this.f43982g;
+                    this.f43980e[i2] = fArr2[i2];
+                    float[] fArr3 = this.f43983h;
+                    this.f43981f[i2] = fArr3[i2];
+                    m16656c(fArr2, fArr3, i2);
+                }
+            }
+        }
+    }
+
+    /* renamed from: f */
+    public final void m16659f(long j) {
+        float f = this.f43994s;
+        float f2 = this.f43995t;
+        if (f != f2) {
+            float f3 = this.f43996u;
+            float f4 = (j * f3) + f2;
+            this.f43995t = f4;
+            if (f3 > 0.0f) {
+                if (f4 > f) {
+                    this.f43995t = f;
+                }
+            } else if (f4 < f) {
+                this.f43995t = f;
+            }
+        }
+    }
+
+    public mi0(int i) {
+        this(i, 512);
     }
 }

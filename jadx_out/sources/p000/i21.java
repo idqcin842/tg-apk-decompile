@@ -1,157 +1,107 @@
 package p000;
 
-import java.util.Iterator;
-import java.util.NoSuchElementException;
+import android.animation.ValueAnimator;
+import android.view.View;
+import android.view.animation.OvershootInterpolator;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class i21 implements Iterator {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public class i21 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f28689a = 1;
+    public View f28934a;
 
     /* renamed from: b */
-    public int f28690b = 0;
+    public final float f28935b;
 
     /* renamed from: c */
-    public final int f28691c;
+    public final float f28936c;
 
     /* renamed from: d */
-    public final /* synthetic */ Object f28692d;
+    public final float f28937d;
 
-    public i21(bed bedVar) {
-        this.f28692d = bedVar;
-        this.f28691c = bedVar.size();
+    /* renamed from: e */
+    public byte f28938e;
+
+    /* renamed from: f */
+    public Runnable f28939f;
+
+    /* renamed from: g */
+    public ValueAnimator f28940g;
+
+    /* renamed from: h */
+    public final float f28941h;
+
+    /* renamed from: i */
+    public boolean f28942i;
+
+    /* renamed from: j */
+    public float f28943j;
+
+    public i21(xw7 xw7Var) {
+        this.f28938e = (byte) 0;
+        this.f28941h = 1.0f;
+        this.f28934a = xw7Var;
+        this.f28935b = 1.5f;
+        this.f28936c = 1.0f;
+        this.f28937d = 2.0f;
     }
 
-    @Override // java.util.Iterator
-    public final boolean hasNext() {
-        switch (this.f28689a) {
-            case 0:
-                if (this.f28690b < this.f28691c) {
-                }
-                break;
-            case 1:
-                if (this.f28690b < this.f28691c) {
-                }
-                break;
-            case 2:
-                if (this.f28690b < this.f28691c) {
-                }
-                break;
-            case 3:
-                if (this.f28690b < this.f28691c) {
-                }
-                break;
-            case 4:
-                if (this.f28690b < this.f28691c) {
-                }
-                break;
-            default:
-                if (this.f28690b < this.f28691c) {
-                }
-                break;
+    /* renamed from: a */
+    public final float m11357a(float f) {
+        return hb4.m10316A(1.0f, this.f28943j, f, 1.0f - f) * this.f28941h;
+    }
+
+    /* renamed from: b */
+    public void mo11358b() {
+        View view = this.f28934a;
+        if (view != null) {
+            view.invalidate();
         }
-        return false;
-    }
-
-    @Override // java.util.Iterator
-    public final Object next() {
-        byte b = this.f28689a;
-        int i = this.f28691c;
-        Object obj = this.f28692d;
-        switch (b) {
-            case 0:
-                int i2 = this.f28690b;
-                if (i2 < i) {
-                    this.f28690b = i2 + 1;
-                    return Byte.valueOf(((l21) obj).mo12929m(i2));
-                }
-                ix5.m12223g();
-                return null;
-            case 1:
-                try {
-                    int i3 = this.f28690b;
-                    this.f28690b = i3 + 1;
-                    return Byte.valueOf(((bed) obj).m2710j(i3));
-                } catch (IndexOutOfBoundsException e) {
-                    throw new NoSuchElementException(e.getMessage());
-                }
-            case 2:
-                int i4 = this.f28690b;
-                if (i4 < i) {
-                    this.f28690b = i4 + 1;
-                    return Byte.valueOf(((fvd) obj).mo8019i(i4));
-                }
-                ix5.m12223g();
-                return null;
-            case 3:
-                int i5 = this.f28690b;
-                if (i5 < i) {
-                    this.f28690b = i5 + 1;
-                    return Byte.valueOf(((dbe) obj).mo5493i(i5));
-                }
-                ix5.m12223g();
-                return null;
-            case 4:
-                int i6 = this.f28690b;
-                if (i6 < i) {
-                    this.f28690b = i6 + 1;
-                    return Byte.valueOf(((gje) obj).mo9505k(i6));
-                }
-                ix5.m12223g();
-                return null;
-            default:
-                int i7 = this.f28690b;
-                if (i7 < i) {
-                    this.f28690b = i7 + 1;
-                    return Byte.valueOf(((cef) obj).mo4018i(i7));
-                }
-                ix5.m12223g();
-                return null;
+        Runnable runnable = this.f28939f;
+        if (runnable != null) {
+            runnable.run();
         }
     }
 
-    @Override // java.util.Iterator
-    public final void remove() {
-        switch (this.f28689a) {
-            case 0:
-                throw new UnsupportedOperationException();
-            case 1:
-                throw new UnsupportedOperationException();
-            case 2:
-                throw new UnsupportedOperationException();
-            case 3:
-                throw new UnsupportedOperationException();
-            case 4:
-                throw new UnsupportedOperationException();
-            default:
-                throw new UnsupportedOperationException();
+    /* renamed from: c */
+    public final void m11359c(boolean z) {
+        if (this.f28942i != z) {
+            this.f28942i = z;
+            ValueAnimator valueAnimator = this.f28940g;
+            this.f28940g = null;
+            if (valueAnimator != null) {
+                valueAnimator.cancel();
+            }
+            ValueAnimator ofFloat = ValueAnimator.ofFloat(this.f28943j, z ? 1.0f : 0.0f);
+            this.f28940g = ofFloat;
+            ofFloat.addUpdateListener(new C0302f0(this, (byte) 24));
+            this.f28940g.addListener(new C1673w7((byte) 8, (Object) this, z));
+            boolean z2 = this.f28942i;
+            ValueAnimator valueAnimator2 = this.f28940g;
+            if (z2) {
+                valueAnimator2.setInterpolator(b03.f3706f);
+                this.f28940g.setDuration((long) (this.f28935b * 60.0f));
+                this.f28940g.setStartDelay(0L);
+            } else {
+                valueAnimator2.setInterpolator(new OvershootInterpolator(this.f28937d));
+                this.f28940g.setDuration((long) (this.f28936c * 350.0f));
+                this.f28940g.setStartDelay(this.f28938e);
+            }
+            this.f28940g.start();
         }
     }
 
-    public i21(fvd fvdVar) {
-        this.f28692d = fvdVar;
-        this.f28691c = fvdVar.mo8020j();
+    public i21(View view, float f, float f2) {
+        this.f28938e = (byte) 0;
+        this.f28941h = 1.0f;
+        this.f28934a = view;
+        this.f28936c = f;
+        this.f28935b = f;
+        this.f28937d = f2;
     }
 
-    public i21(dbe dbeVar) {
-        this.f28692d = dbeVar;
-        this.f28691c = dbeVar.mo5495k();
-    }
-
-    public i21(cef cefVar) {
-        this.f28692d = cefVar;
-        this.f28691c = cefVar.mo4019j();
-    }
-
-    public i21(gje gjeVar) {
-        this.f28692d = gjeVar;
-        this.f28691c = gjeVar.mo9504i();
-    }
-
-    public i21(l21 l21Var) {
-        this.f28692d = l21Var;
-        this.f28691c = l21Var.size();
+    public i21(View view) {
+        this(view, 1.0f, 5.0f);
     }
 }

@@ -1,161 +1,269 @@
 package p000;
 
-import android.content.ActivityNotFoundException;
-import android.content.Context;
-import android.content.Intent;
-import android.net.Uri;
-import android.webkit.RenderProcessGoneDetail;
-import android.webkit.WebView;
-import android.webkit.WebViewClient;
-import org.telegram.p006ui.ActionBar.AlertDialog$Builder;
-import org.telegram.p006ui.C1299p;
+import java.util.ArrayList;
+import org.telegram.messenger.Utilities;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
+import org.telegram.tgnet.ConnectionsManager;
+import org.telegram.tgnet.RequestDelegate;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class d08 extends WebViewClient {
+public final class d08 implements RequestDelegate {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f10831a;
+    public final /* synthetic */ ue4 f10334a;
 
     /* renamed from: b */
-    public final /* synthetic */ Context f10832b;
+    public final /* synthetic */ String f10335b;
 
     /* renamed from: c */
-    public final /* synthetic */ C1299p f10833c;
+    public final /* synthetic */ xad f10336c;
 
-    public /* synthetic */ d08(C1299p c1299p, Context context, byte b) {
-        this.f10831a = b;
-        this.f10833c = c1299p;
-        this.f10832b = context;
+    /* renamed from: d */
+    public final /* synthetic */ ubc f10337d;
+
+    /* renamed from: e */
+    public final /* synthetic */ ubc f10338e;
+
+    /* renamed from: f */
+    public final /* synthetic */ ArrayList f10339f;
+
+    /* renamed from: g */
+    public final /* synthetic */ dx9 f10340g;
+
+    /* renamed from: h */
+    public final /* synthetic */ dx9 f10341h;
+
+    /* renamed from: i */
+    public final /* synthetic */ dx9 f10342i;
+
+    /* renamed from: j */
+    public final /* synthetic */ ArrayList f10343j;
+
+    /* renamed from: k */
+    public final /* synthetic */ String f10344k;
+
+    /* renamed from: l */
+    public final /* synthetic */ String f10345l;
+
+    /* renamed from: m */
+    public final /* synthetic */ Runnable f10346m;
+
+    /* renamed from: n */
+    public final /* synthetic */ jw0 f10347n;
+
+    /* renamed from: o */
+    public final /* synthetic */ dwb f10348o;
+
+    /* renamed from: p */
+    public final /* synthetic */ jw0 f10349p;
+
+    public d08(jw0 jw0Var, ue4 ue4Var, String str, xad xadVar, ubc ubcVar, ubc ubcVar2, ArrayList arrayList, dx9 dx9Var, dx9 dx9Var2, dx9 dx9Var3, ArrayList arrayList2, String str2, String str3, Runnable runnable, jw0 jw0Var2, dwb dwbVar) {
+        this.f10349p = jw0Var;
+        this.f10334a = ue4Var;
+        this.f10335b = str;
+        this.f10336c = xadVar;
+        this.f10337d = ubcVar;
+        this.f10338e = ubcVar2;
+        this.f10339f = arrayList;
+        this.f10340g = dx9Var;
+        this.f10341h = dx9Var2;
+        this.f10342i = dx9Var3;
+        this.f10343j = arrayList2;
+        this.f10344k = str2;
+        this.f10345l = str3;
+        this.f10346m = runnable;
+        this.f10347n = jw0Var2;
+        this.f10348o = dwbVar;
     }
 
-    @Override // android.webkit.WebViewClient
-    public final void onPageFinished(WebView webView, String str) {
-        byte b = this.f10831a;
-        C1299p c1299p = this.f10833c;
-        switch (b) {
-            case 0:
-                super.onPageFinished(webView, str);
-                c1299p.f54689A0 = false;
-                c1299p.m20631N0(true, false);
-                c1299p.m20634Q0();
-                break;
-            default:
-                super.onPageFinished(webView, str);
-                c1299p.f54689A0 = false;
-                c1299p.m20631N0(true, false);
-                c1299p.m20634Q0();
-                break;
-        }
-    }
-
-    @Override // android.webkit.WebViewClient
-    public final boolean onRenderProcessGone(WebView webView, RenderProcessGoneDetail renderProcessGoneDetail) {
-        byte b = this.f10831a;
-        C1299p c1299p = this.f10833c;
-        switch (b) {
-            case 0:
-                try {
-                    if (AbstractC1097nl.m16652N1(c1299p.getParentActivity())) {
-                        AlertDialog$Builder alertDialog$Builder = new AlertDialog$Builder(0, c1299p.f54736Z0, c1299p.getParentActivity());
-                        DialogC1536sd dialogC1536sd = alertDialog$Builder.f50649a;
-                        dialogC1536sd.f66220S = s76.m24195M0(2131752062, null);
-                        dialogC1536sd.f66224U = AbstractC1097nl.m16663P2(s76.m24195M0(2131752063, null), -1, 0, new my7(this, (byte) 1), null);
-                        alertDialog$Builder.m18800j(s76.m24195M0(2131747506, null), null);
-                        alertDialog$Builder.m18805o();
+    /* renamed from: a */
+    public final void m4294a(final TLRPC.TL_error tL_error, final xbc xbcVar, final xbc xbcVar2) {
+        jw0 jw0Var = this.f10349p;
+        final boolean z = jw0Var.f35357b;
+        final int i = jw0Var.f35358c;
+        final ue4 ue4Var = this.f10334a;
+        final String str = this.f10335b;
+        final xad xadVar = this.f10336c;
+        final ubc ubcVar = this.f10337d;
+        final ubc ubcVar2 = this.f10338e;
+        final ArrayList arrayList = this.f10339f;
+        final dx9 dx9Var = this.f10340g;
+        final dx9 dx9Var2 = this.f10341h;
+        final dx9 dx9Var3 = this.f10342i;
+        final ArrayList arrayList2 = this.f10343j;
+        final String str2 = this.f10344k;
+        final String str3 = this.f10345l;
+        final Runnable runnable = this.f10346m;
+        AbstractC0361gm.m8909h3(new Runnable() { // from class: c08
+            @Override // java.lang.Runnable
+            public final void run() {
+                ubc ubcVar3;
+                int i2;
+                jw0 jw0Var2 = d08.this.f10349p;
+                TLRPC.TL_error tL_error2 = tL_error;
+                String str4 = str;
+                if (tL_error2 != null) {
+                    ue4 ue4Var2 = ue4Var;
+                    if (ue4Var2 != null) {
+                        ue4Var2.m28930i0(tL_error2.text, str4);
                     }
-                    break;
-                } catch (Exception e) {
-                    f84.m7252g(e);
-                    return false;
+                    i2 = ((AbstractC1224e) ((v08) jw0Var2.f35360e)).currentAccount;
+                    AbstractC1059mk.m16810c0(i2, tL_error2, (v08) jw0Var2.f35360e, xadVar, str4);
+                    return;
                 }
-            default:
-                try {
-                    if (AbstractC1097nl.m16652N1(c1299p.getParentActivity())) {
-                        AlertDialog$Builder alertDialog$Builder2 = new AlertDialog$Builder(0, c1299p.f54736Z0, c1299p.getParentActivity());
-                        DialogC1536sd dialogC1536sd2 = alertDialog$Builder2.f50649a;
-                        dialogC1536sd2.f66220S = s76.m24195M0(2131752062, null);
-                        dialogC1536sd2.f66224U = AbstractC1097nl.m16663P2(s76.m24195M0(2131752063, null), -1, 0, new my7(this, (byte) 3), null);
-                        alertDialog$Builder2.m18800j(s76.m24195M0(2131747506, null), null);
-                        alertDialog$Builder2.m18805o();
-                    }
-                    break;
-                } catch (Exception e2) {
-                    f84.m7252g(e2);
-                    return false;
+                boolean z2 = z;
+                ubc ubcVar4 = ubcVar;
+                ubc ubcVar5 = ubcVar2;
+                if (!z2) {
+                    ((v08) jw0Var2.f35360e).m29608S1(ubcVar5);
+                    ((v08) jw0Var2.f35360e).m29608S1(ubcVar4);
+                } else if (ubcVar4 != null) {
+                    ((v08) jw0Var2.f35360e).m29608S1(ubcVar4);
+                } else {
+                    ((v08) jw0Var2.f35360e).m29608S1(ubcVar5);
                 }
-        }
-        return false;
-    }
-
-    /* JADX WARN: Code restructure failed: missing block: B:24:0x0081, code lost:
-    
-        r8 = super.shouldOverrideUrlLoading(r13, r14);
-     */
-    @Override // android.webkit.WebViewClient
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public final boolean shouldOverrideUrlLoading(WebView webView, String str) {
-        Uri parse;
-        byte b = this.f10831a;
-        Context context = this.f10832b;
-        boolean z = true;
-        C1299p c1299p = this.f10833c;
-        switch (b) {
-            case 0:
-                try {
-                    Uri parse2 = Uri.parse(str);
-                    if ("t.me".equals(parse2.getHost())) {
-                        c1299p.m20643i0();
-                    } else if (!C1299p.f54688i1.contains(parse2.getScheme())) {
-                        if (C1299p.f54687h1.contains(parse2.getScheme())) {
-                            return false;
-                        }
-                        try {
-                            if (c1299p.getParentActivity() != null) {
-                                c1299p.getParentActivity().startActivityForResult(new Intent("android.intent.action.VIEW", parse2), zk7.f90756m3);
+                xbc xbcVar3 = xbcVar;
+                if (xbcVar3 != null) {
+                    ((v08) jw0Var2.f35360e).f77154H.values.add(xbcVar3);
+                }
+                xbc xbcVar4 = xbcVar2;
+                if (xbcVar4 != null) {
+                    ((v08) jw0Var2.f35360e).f77154H.values.add(xbcVar4);
+                }
+                ArrayList arrayList3 = arrayList;
+                if (arrayList3 != null && !arrayList3.isEmpty()) {
+                    int size = arrayList3.size();
+                    int i3 = 0;
+                    while (i3 < size) {
+                        dx9 dx9Var4 = (dx9) arrayList3.get(i3);
+                        if (dx9Var4.f13641d != null) {
+                            int size2 = xbcVar3.files.size();
+                            int i4 = 0;
+                            while (i4 < size2) {
+                                ibc ibcVar = xbcVar3.files.get(i4);
+                                if (ibcVar instanceof jbc) {
+                                    jbc jbcVar = (jbc) ibcVar;
+                                    ubcVar3 = ubcVar5;
+                                    if (Utilities.m19078d(dx9Var4.f13642e, jbcVar.secret, 0)) {
+                                        jw0Var2.getClass();
+                                        jw0.m13747o(dx9Var4, jbcVar);
+                                        break;
+                                    }
+                                } else {
+                                    ubcVar3 = ubcVar5;
+                                }
+                                i4++;
+                                ubcVar5 = ubcVar3;
                             }
-                        } catch (ActivityNotFoundException unused) {
-                            AlertDialog$Builder alertDialog$Builder = new AlertDialog$Builder(context);
-                            DialogC1536sd dialogC1536sd = alertDialog$Builder.f50649a;
-                            dialogC1536sd.f66220S = c1299p.f54768q0;
-                            dialogC1536sd.f66224U = s76.m24195M0(2131747104, null);
-                            alertDialog$Builder.m18800j(s76.m24195M0(2131747506, null), null);
-                            alertDialog$Builder.m18805o();
+                        }
+                        ubcVar3 = ubcVar5;
+                        i3++;
+                        ubcVar5 = ubcVar3;
+                    }
+                }
+                ubc ubcVar6 = ubcVar5;
+                dx9 dx9Var5 = dx9Var;
+                if (dx9Var5 != null && dx9Var5.f13641d != null) {
+                    ibc ibcVar2 = xbcVar3.selfie;
+                    if (ibcVar2 instanceof jbc) {
+                        jbc jbcVar2 = (jbc) ibcVar2;
+                        if (Utilities.m19078d(dx9Var5.f13642e, jbcVar2.secret, 0)) {
+                            jw0Var2.getClass();
+                            jw0.m13747o(dx9Var5, jbcVar2);
                         }
                     }
-                    return true;
-                } catch (Exception unused2) {
-                    return false;
                 }
-            default:
-                c1299p.f54693E = !str.equals(c1299p.f54780y);
-                try {
-                    parse = Uri.parse(str);
-                } catch (Exception unused3) {
-                    z = super.shouldOverrideUrlLoading(webView, str);
+                dx9 dx9Var6 = dx9Var2;
+                if (dx9Var6 != null && dx9Var6.f13641d != null) {
+                    ibc ibcVar3 = xbcVar3.front_side;
+                    if (ibcVar3 instanceof jbc) {
+                        jbc jbcVar3 = (jbc) ibcVar3;
+                        if (Utilities.m19078d(dx9Var6.f13642e, jbcVar3.secret, 0)) {
+                            jw0Var2.getClass();
+                            jw0.m13747o(dx9Var6, jbcVar3);
+                        }
+                    }
                 }
-                if ("t.me".equals(parse.getHost())) {
-                    c1299p.m20643i0();
-                } else if (!C1299p.f54688i1.contains(parse.getScheme())) {
-                    if (!C1299p.f54687h1.contains(parse.getScheme())) {
-                        try {
-                            if (c1299p.getParentActivity() != null) {
-                                c1299p.getParentActivity().startActivityForResult(new Intent("android.intent.action.VIEW", parse), zk7.f90756m3);
+                dx9 dx9Var7 = dx9Var3;
+                if (dx9Var7 != null && dx9Var7.f13641d != null) {
+                    ibc ibcVar4 = xbcVar3.reverse_side;
+                    if (ibcVar4 instanceof jbc) {
+                        jbc jbcVar4 = (jbc) ibcVar4;
+                        if (Utilities.m19078d(dx9Var7.f13642e, jbcVar4.secret, 0)) {
+                            jw0Var2.getClass();
+                            jw0.m13747o(dx9Var7, jbcVar4);
+                        }
+                    }
+                }
+                ArrayList arrayList4 = arrayList2;
+                if (arrayList4 != null && !arrayList4.isEmpty()) {
+                    int size3 = arrayList4.size();
+                    for (int i5 = 0; i5 < size3; i5++) {
+                        dx9 dx9Var8 = (dx9) arrayList4.get(i5);
+                        if (dx9Var8.f13641d != null) {
+                            int size4 = xbcVar3.translation.size();
+                            int i6 = 0;
+                            while (true) {
+                                if (i6 < size4) {
+                                    ibc ibcVar5 = xbcVar3.translation.get(i6);
+                                    if (ibcVar5 instanceof jbc) {
+                                        jbc jbcVar5 = (jbc) ibcVar5;
+                                        if (Utilities.m19078d(dx9Var8.f13642e, jbcVar5.secret, 0)) {
+                                            jw0Var2.getClass();
+                                            jw0.m13747o(dx9Var8, jbcVar5);
+                                            break;
+                                        }
+                                    }
+                                    i6++;
+                                }
                             }
-                        } catch (ActivityNotFoundException unused4) {
-                            AlertDialog$Builder alertDialog$Builder2 = new AlertDialog$Builder(context);
-                            DialogC1536sd dialogC1536sd2 = alertDialog$Builder2.f50649a;
-                            dialogC1536sd2.f66220S = c1299p.f54768q0;
-                            dialogC1536sd2.f66224U = s76.m24195M0(2131747104, null);
-                            alertDialog$Builder2.m18800j(s76.m24195M0(2131747506, null), null);
-                            alertDialog$Builder2.m18805o();
                         }
                     }
-                    z = super.shouldOverrideUrlLoading(webView, str);
                 }
-                return z;
+                ((v08) jw0Var2.f35360e).m29616W1(ubcVar6, str4, str2, ubcVar4, str3, z2, i);
+                runnable.run();
+            }
+        });
+    }
+
+    @Override // org.telegram.tgnet.RequestDelegate
+    public final void run(TLObject tLObject, TLRPC.TL_error tL_error) {
+        d08 d08Var;
+        int i;
+        int i2;
+        jw0 jw0Var = this.f10349p;
+        if (tL_error != null) {
+            boolean equals = tL_error.text.equals("EMAIL_VERIFICATION_NEEDED");
+            String str = this.f10335b;
+            if (equals) {
+                cbd cbdVar = new cbd();
+                cbdVar.purpose = new pnb((byte) 1);
+                cbdVar.email = str;
+                i2 = ((AbstractC1224e) ((v08) jw0Var.f35360e)).currentAccount;
+                ConnectionsManager.getInstance(i2).sendRequest(cbdVar, new gl0((Object) this, (Object) this.f10335b, (Object) this.f10338e, (Object) this.f10347n, (Object) this.f10334a, (byte) 11));
+                return;
+            }
+            d08Var = this;
+            if (tL_error.text.equals("PHONE_VERIFICATION_NEEDED")) {
+                AbstractC0361gm.m8909h3(new u87((Object) d08Var.f10334a, (Object) tL_error, (Object) str, (byte) 29));
+                return;
+            }
+        } else {
+            d08Var = this;
+            dwb dwbVar = d08Var.f10348o;
+            if (dwbVar != null) {
+                xad xadVar = new xad();
+                xadVar.value = dwbVar;
+                v08 v08Var = (v08) jw0Var.f35360e;
+                xadVar.secure_secret_id = v08Var.f77222f1;
+                i = ((AbstractC1224e) v08Var).currentAccount;
+                ConnectionsManager.getInstance(i).sendRequest(xadVar, new o87(d08Var, (xbc) tLObject, (byte) 4));
+                return;
+            }
         }
+        d08Var.m4294a(tL_error, (xbc) tLObject, null);
     }
 }

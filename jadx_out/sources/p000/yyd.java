@@ -1,24 +1,34 @@
 package p000;
 
-import android.os.Parcel;
-import android.os.Parcelable;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class yyd extends AbstractC0005a4 {
-    public static final Parcelable.Creator<yyd> CREATOR = new xyd((byte) 8);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class yyd extends TLMethod {
+    private int flags;
+    public boolean future;
+    public boolean past;
 
-    /* renamed from: a */
-    public final String f88574a;
-
-    public yyd(String str) {
-        this.f88574a = str;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return wnc.m31181a(inputSerializedData, i, z);
     }
 
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        int m29788r = wse.m29788r(parcel, 20293);
-        wse.m29782l(parcel, 2, this.f88574a);
-        wse.m29789s(parcel, m29788r);
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "stories.activateStealthMode";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1471926630);
+        int flag = TLObject.setFlag(this.flags, 1, this.past);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 2, this.future);
+        this.flags = flag2;
+        outputSerializedData.writeInt32(flag2);
     }
 }

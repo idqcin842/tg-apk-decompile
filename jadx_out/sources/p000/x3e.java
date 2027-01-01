@@ -1,22 +1,49 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import java.util.concurrent.TimeUnit;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class x3e implements lo7 {
+public abstract class x3e {
 
     /* renamed from: a */
-    public static final x3e f82475a = new x3e();
+    public static final String f84717a;
+
+    /* renamed from: b */
+    public static final long f84718b;
+
+    /* renamed from: c */
+    public static final int f84719c;
+
+    /* renamed from: d */
+    public static final int f84720d;
+
+    /* renamed from: e */
+    public static final long f84721e;
+
+    /* renamed from: f */
+    public static final toh f84722f;
 
     static {
-        eqb.m6874x(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, new ygd(1)), 2)), 3)));
-    }
-
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
+        String str;
+        int i = zdb.f93203a;
+        try {
+            str = System.getProperty("kotlinx.coroutines.scheduler.default.name");
+        } catch (SecurityException unused) {
+            str = null;
         }
-        throw null;
+        if (str == null) {
+            str = "DefaultDispatcher";
+        }
+        f84717a = str;
+        f84718b = ukh.m29185a("kotlinx.coroutines.scheduler.resolution.ns", 100000L, 1L, Long.MAX_VALUE);
+        int i2 = zdb.f93203a;
+        if (i2 < 2) {
+            i2 = 2;
+        }
+        f84719c = ukh.m29186b(i2, 8, "kotlinx.coroutines.scheduler.core.pool.size");
+        f84720d = ukh.m29186b(2097150, 4, "kotlinx.coroutines.scheduler.max.pool.size");
+        f84721e = TimeUnit.SECONDS.toNanos(ukh.m29185a("kotlinx.coroutines.scheduler.keep.alive.sec", 60L, 1L, Long.MAX_VALUE));
+        f84722f = toh.f72873c;
     }
 }

@@ -1,142 +1,109 @@
-.class public abstract Lxn5;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final Lxn5;
+.super La4;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
-.field public static final a:Ljava/nio/charset/Charset;
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/os/Parcelable$Creator<",
+            "Lxn5;",
+            ">;"
+        }
+    .end annotation
+.end field
 
-.field public static final b:[B
+
+# instance fields
+.field public final a:Landroid/os/Bundle;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 3
+    .locals 2
 
     .line 1
-    const-string v0, "US-ASCII"
+    new-instance v0, Lt01;
 
     .line 2
     .line 3
-    invoke-static {v0}, Ljava/nio/charset/Charset;->forName(Ljava/lang/String;)Ljava/nio/charset/Charset;
+    const/16 v1, 0x16
 
     .line 4
     .line 5
-    .line 6
-    const-string v0, "UTF-8"
+    invoke-direct {v0, v1}, Lt01;-><init>(B)V
 
+    .line 6
     .line 7
     .line 8
-    invoke-static {v0}, Ljava/nio/charset/Charset;->forName(Ljava/lang/String;)Ljava/nio/charset/Charset;
+    sput-object v0, Lxn5;->CREATOR:Landroid/os/Parcelable$Creator;
 
     .line 9
     .line 10
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/os/Bundle;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 5
+    .line 6
+    .line 7
+    iput-object p1, p0, Lxn5;->a:Landroid/os/Bundle;
+
+    .line 8
+    .line 9
+    return-void
+.end method
+
+
+# virtual methods
+.method public final writeToParcel(Landroid/os/Parcel;I)V
+    .locals 1
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    const/16 p2, 0x4f45
+
+    .line 5
+    .line 6
+    invoke-static {p1, p2}, Lkjh;->r(Landroid/os/Parcel;I)I
+
+    .line 7
+    .line 8
+    .line 9
+    move-result p2
+
+    .line 10
+    const/4 v0, 0x1
+
     .line 11
-    move-result-object v0
+    iget-object p0, p0, Lxn5;->a:Landroid/os/Bundle;
 
     .line 12
-    sput-object v0, Lxn5;->a:Ljava/nio/charset/Charset;
-
     .line 13
-    .line 14
-    const-string v0, "ISO-8859-1"
+    invoke-static {p1, v0, p0}, Lkjh;->b(Landroid/os/Parcel;ILandroid/os/Bundle;)V
 
+    .line 14
     .line 15
     .line 16
-    invoke-static {v0}, Ljava/nio/charset/Charset;->forName(Ljava/lang/String;)Ljava/nio/charset/Charset;
+    invoke-static {p1, p2}, Lkjh;->s(Landroid/os/Parcel;I)V
 
     .line 17
     .line 18
     .line 19
-    const/4 v0, 0x0
-
-    .line 20
-    new-array v1, v0, [B
-
-    .line 21
-    .line 22
-    sput-object v1, Lxn5;->b:[B
-
-    .line 23
-    .line 24
-    invoke-static {v1}, Ljava/nio/ByteBuffer;->wrap([B)Ljava/nio/ByteBuffer;
-
-    .line 25
-    .line 26
-    .line 27
-    new-instance v2, Ldi2;
-
-    .line 28
-    .line 29
-    invoke-direct {v2, v1, v0, v0, v0}, Ldi2;-><init>([BIIZ)V
-
-    .line 30
-    .line 31
-    .line 32
-    :try_start_0
-    invoke-virtual {v2, v0}, Ldi2;->e(I)I
-    :try_end_0
-    .catch Ljo5; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 33
-    .line 34
-    .line 35
     return-void
-
-    .line 36
-    :catch_0
-    move-exception v0
-
-    .line 37
-    new-instance v1, Ljava/lang/IllegalArgumentException;
-
-    .line 38
-    .line 39
-    invoke-direct {v1, v0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/Throwable;)V
-
-    .line 40
-    .line 41
-    .line 42
-    throw v1
-.end method
-
-.method public static a(Ljava/lang/Object;Ljava/lang/String;)V
-    .locals 0
-
-    .line 1
-    if-eqz p0, :cond_0
-
-    .line 2
-    .line 3
-    return-void
-
-    .line 4
-    :cond_0
-    invoke-static {p1}, Lrwc;->c(Ljava/lang/String;)V
-
-    .line 5
-    .line 6
-    .line 7
-    return-void
-.end method
-
-.method public static b(J)I
-    .locals 2
-
-    .line 1
-    const/16 v0, 0x20
-
-    .line 2
-    .line 3
-    ushr-long v0, p0, v0
-
-    .line 4
-    .line 5
-    xor-long/2addr p0, v0
-
-    .line 6
-    long-to-int p0, p0
-
-    .line 7
-    return p0
 .end method

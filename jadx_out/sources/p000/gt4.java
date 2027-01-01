@@ -1,12 +1,26 @@
 package p000;
 
-import android.view.ViewTreeObserver;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class gt4 extends at4 {
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class gt4 implements ViewTreeObserver.OnPreDrawListener {
-    @Override // android.view.ViewTreeObserver.OnPreDrawListener
-    public final boolean onPreDraw() {
-        return false;
+    /* renamed from: b */
+    public static final /* synthetic */ int f23861b = 0;
+
+    /* renamed from: c */
+    public static final /* synthetic */ int f23862c = 0;
+
+    /* JADX WARN: Illegal instructions before constructor call */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public gt4(C0266e1 c0266e1, String str) {
+        super(str, r2);
+        String concat = "androidx.credentials.TYPE_GET_PUBLIC_KEY_CREDENTIAL_DOM_EXCEPTION/".concat(c0266e1.f13953a);
+        if (concat.length() > 0) {
+            return;
+        }
+        kp5.m14729j("type must not be empty");
+        throw null;
     }
 }

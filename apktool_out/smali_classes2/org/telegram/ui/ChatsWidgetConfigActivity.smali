@@ -1,14 +1,14 @@
 .class public Lorg/telegram/ui/ChatsWidgetConfigActivity;
 .super Lorg/telegram/ui/ExternalActionActivity;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
-.field public static final synthetic G:I
+.field public static final synthetic J:I
 
 
 # instance fields
-.field public F:I
+.field public I:I
 
 
 # direct methods
@@ -24,7 +24,7 @@
     const/4 v0, 0x0
 
     .line 5
-    iput v0, p0, Lorg/telegram/ui/ChatsWidgetConfigActivity;->F:I
+    iput v0, p0, Lorg/telegram/ui/ChatsWidgetConfigActivity;->I:I
 
     .line 6
     .line 7
@@ -80,12 +80,12 @@
     move-result p2
 
     .line 21
-    iput p2, p0, Lorg/telegram/ui/ChatsWidgetConfigActivity;->F:I
+    iput p2, p0, Lorg/telegram/ui/ChatsWidgetConfigActivity;->I:I
 
     .line 22
     .line 23
     :cond_1
-    iget p2, p0, Lorg/telegram/ui/ChatsWidgetConfigActivity;->F:I
+    iget p2, p0, Lorg/telegram/ui/ChatsWidgetConfigActivity;->I:I
 
     .line 24
     .line 25
@@ -108,7 +108,7 @@
     const/4 p6, 0x1
 
     .line 34
-    invoke-static {p4, p5, p2, p6}, Lxf4;->j(ILjava/lang/String;Ljava/lang/String;Z)Landroid/os/Bundle;
+    invoke-static {p4, p5, p2, p6}, Lhb4;->k(ILjava/lang/String;Ljava/lang/String;Z)Landroid/os/Bundle;
 
     .line 35
     .line 36
@@ -125,37 +125,37 @@
     .line 41
     .line 42
     .line 43
-    new-instance p2, Lbq3;
+    new-instance p2, Lor3;
 
     .line 44
     .line 45
-    iget p4, p0, Lorg/telegram/ui/ChatsWidgetConfigActivity;->F:I
+    iget p4, p0, Lorg/telegram/ui/ChatsWidgetConfigActivity;->I:I
 
     .line 46
     .line 47
-    invoke-direct {p2, p3, p4}, Lbq3;-><init>(II)V
+    invoke-direct {p2, p3, p4}, Lor3;-><init>(II)V
 
     .line 48
     .line 49
     .line 50
-    new-instance p3, Lza1;
+    new-instance p3, Lh91;
 
     .line 51
     .line 52
-    const/16 p4, 0x1b
+    const/16 p4, 0x1d
 
     .line 53
     .line 54
-    invoke-direct {p3, p0, p4}, Lza1;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {p3, p0, p4}, Lh91;-><init>(Ljava/lang/Object;B)V
 
     .line 55
     .line 56
     .line 57
-    iput-object p3, p2, Lbq3;->E:Lxp3;
+    iput-object p3, p2, Lor3;->H:Llr3;
 
     .line 58
     .line 59
-    invoke-static {}, Lnl;->R1()Z
+    invoke-static {}, Lgm;->T1()Z
 
     .line 60
     .line 61
@@ -174,7 +174,7 @@
 
     .line 67
     .line 68
-    invoke-interface {p3}, Ljh5;->getFragmentStack()Ljava/util/List;
+    invoke-interface {p3}, Lrj5;->getFragmentStack()Ljava/util/List;
 
     .line 69
     .line 70
@@ -211,7 +211,7 @@
 
     .line 85
     .line 86
-    invoke-interface {p3}, Ljh5;->getFragmentStack()Ljava/util/List;
+    invoke-interface {p3}, Lrj5;->getFragmentStack()Ljava/util/List;
 
     .line 87
     .line 88
@@ -242,7 +242,7 @@
     .line 101
     :cond_3
     :goto_0
-    invoke-static {}, Lnl;->R1()Z
+    invoke-static {}, Lgm;->T1()Z
 
     .line 102
     .line 103
@@ -254,7 +254,7 @@
 
     .line 106
     .line 107
-    iget-object p2, p0, Lorg/telegram/ui/ExternalActionActivity;->e:Lfja;
+    iget-object p2, p0, Lorg/telegram/ui/ExternalActionActivity;->e:Lvja;
 
     .line 108
     .line 109
@@ -277,7 +277,7 @@
     .line 117
     .line 118
     .line 119
-    invoke-static {}, Lnl;->R1()Z
+    invoke-static {}, Lgm;->T1()Z
 
     .line 120
     .line 121

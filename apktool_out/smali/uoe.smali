@@ -1,18 +1,28 @@
 .class public final Luoe;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final a:Lxfe;
+.field public a:Ldda;
 
-.field public final b:Lahe;
+.field public final b:Ljava/util/ArrayList;
 
-.field public final c:Lvne;
+.field public final c:Ljava/util/ArrayList;
+
+.field public final d:Ljava/util/ArrayList;
+
+.field public e:Ljava/lang/String;
+
+.field public f:I
+
+.field public g:I
+
+.field public h:I
 
 
 # direct methods
-.method public synthetic constructor <init>(Lnfe;)V
+.method public constructor <init>()V
     .locals 1
 
     .line 1
@@ -21,41 +31,59 @@
     .line 2
     .line 3
     .line 4
-    iget-object v0, p1, Lnfe;->a:Ljava/lang/Object;
+    new-instance v0, Ljava/util/ArrayList;
 
     .line 5
     .line 6
-    check-cast v0, Lxfe;
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
     .line 7
     .line 8
-    iput-object v0, p0, Luoe;->a:Lxfe;
-
     .line 9
+    iput-object v0, p0, Luoe;->b:Ljava/util/ArrayList;
+
     .line 10
-    iget-object v0, p1, Lnfe;->b:Ljava/lang/Object;
-
     .line 11
+    new-instance v0, Ljava/util/ArrayList;
+
     .line 12
-    check-cast v0, Lahe;
-
     .line 13
-    .line 14
-    iput-object v0, p0, Luoe;->b:Lahe;
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
+    .line 14
     .line 15
     .line 16
-    iget-object p1, p1, Lnfe;->c:Ljava/lang/Object;
+    iput-object v0, p0, Luoe;->c:Ljava/util/ArrayList;
 
     .line 17
     .line 18
-    check-cast p1, Lvne;
+    new-instance v0, Ljava/util/ArrayList;
 
     .line 19
     .line 20
-    iput-object p1, p0, Luoe;->c:Lvne;
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
     .line 21
     .line 22
+    .line 23
+    iput-object v0, p0, Luoe;->d:Ljava/util/ArrayList;
+
+    .line 24
+    .line 25
+    const/16 v0, 0x50
+
+    .line 26
+    .line 27
+    iput v0, p0, Luoe;->f:I
+
+    .line 28
+    .line 29
+    const/4 v0, -0x1
+
+    .line 30
+    iput v0, p0, Luoe;->h:I
+
+    .line 31
+    .line 32
     return-void
 .end method

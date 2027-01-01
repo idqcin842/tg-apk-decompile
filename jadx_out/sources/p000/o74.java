@@ -1,103 +1,65 @@
 package p000;
 
-import org.telegram.messenger.Utilities;
-import org.telegram.tgnet.TLObject;
-import org.telegram.tgnet.p005tl.TL_stories;
+import android.content.Context;
+import android.text.TextUtils;
+import android.widget.TextView;
+import java.util.HashSet;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final /* synthetic */ class o74 implements Runnable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class o74 extends TextView implements p7e {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f48043a = 0;
+    public final boolean f49663a;
 
     /* renamed from: b */
-    public final /* synthetic */ long f48044b;
+    public final /* synthetic */ p74 f49664b;
 
-    /* renamed from: c */
-    public final /* synthetic */ boolean f48045c;
-
-    /* renamed from: d */
-    public final /* synthetic */ long f48046d;
-
-    /* renamed from: e */
-    public final /* synthetic */ Object f48047e;
-
-    /* renamed from: f */
-    public final /* synthetic */ Object f48048f;
-
-    /* renamed from: h */
-    public final /* synthetic */ Object f48049h;
-
-    public /* synthetic */ o74(b84 b84Var, boolean z, String str, long j, long j2, Float f) {
-        this.f48047e = b84Var;
-        this.f48045c = z;
-        this.f48048f = str;
-        this.f48044b = j;
-        this.f48046d = j2;
-        this.f48049h = f;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public o74(p74 p74Var, Context context, boolean z) {
+        super(context);
+        this.f49664b = p74Var;
+        this.f49663a = z;
+        setTextSize(14.0f);
+        setTypeface(AbstractC0361gm.m8940o());
+        setIncludeFontPadding(false);
+        setGravity(17);
+        setSingleLine();
+        setEllipsize(TextUtils.TruncateAt.END);
+        setPadding(AbstractC0361gm.m8796M(14.0f), 0, AbstractC0361gm.m8796M(14.0f), 0);
+        setMinWidth(AbstractC0361gm.m8796M(72.0f));
+        pjh.m23047b(this, 0.04f, 1.2f);
+        updateColors();
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        switch (this.f48043a) {
-            case 0:
-                b84 b84Var = (b84) this.f48047e;
-                boolean z = this.f48045c;
-                String str = (String) this.f48048f;
-                long j = this.f48044b;
-                long j2 = this.f48046d;
-                Float f = (Float) this.f48049h;
-                o94 o94Var = z ? (o94) b84Var.f4888n.get(str) : (o94) b84Var.f4887h.get(str);
-                if (o94Var != null) {
-                    Utilities.f50154d.m10678b(new m40((Object) o94Var, (Object) f, j2, j, (byte) 3));
-                    break;
-                } else if (j2 != 0) {
-                    b84Var.f4893y.put(str, Long.valueOf(j2));
-                    break;
-                }
-                break;
-            default:
-                p2b p2bVar = (p2b) this.f48047e;
-                long j3 = this.f48044b;
-                boolean z2 = this.f48045c;
-                TL_stories.PeerStories peerStories = (TL_stories.PeerStories) this.f48048f;
-                long j4 = this.f48046d;
-                TLObject tLObject = (TLObject) this.f48049h;
-                p2bVar.f55976D.remove(Long.valueOf(j3));
-                if (!z2) {
-                    peerStories = p2bVar.m21461x(j4);
-                }
-                if (peerStories != null) {
-                    byte b = 0;
-                    if (tLObject instanceof TL_stories.TL_stories_stories) {
-                        TL_stories.TL_stories_stories tL_stories_stories = (TL_stories.TL_stories_stories) tLObject;
-                        for (int i = 0; i < tL_stories_stories.stories.size(); i++) {
-                            for (int i2 = 0; i2 < peerStories.stories.size(); i2++) {
-                                if (peerStories.stories.get(i2).f50486id == tL_stories_stories.stories.get(i).f50486id) {
-                                    peerStories.stories.set(i2, tL_stories_stories.stories.get(i));
-                                    p2bVar.m21419Y(j4, tL_stories_stories.stories.get(i));
-                                }
-                            }
-                        }
-                        if (!z2) {
-                            b3b b3bVar = p2bVar.f56006k;
-                            b3bVar.f4472b.f66098a.m10678b(new z2b(b3bVar, peerStories, b));
-                        }
-                    }
-                    zk7.m32464f(p2bVar.f55996a).m32473k(zk7.f90503A5, new Object[0]);
-                    break;
-                }
-                break;
+    @Override // android.widget.TextView, android.view.View
+    public void setEnabled(boolean z) {
+        super.setEnabled(z);
+        updateColors();
+    }
+
+    @Override // p000.p7e
+    public final void updateColors() {
+        float f;
+        s7e s7eVar = this.f49664b.f58349a;
+        boolean z = this.f49663a;
+        int m30895u0 = w7e.m30895u0(z ? w7e.f82100xi : w7e.f81705h6, s7eVar);
+        int m30895u02 = w7e.m30895u0(z ? w7e.f80973Bi : w7e.f81705h6, s7eVar);
+        setTextColor(isEnabled() ? m30895u02 : w7e.m30884q1(0.6f, m30895u02));
+        setBackground(w7e.m30832Z(AbstractC0361gm.m8796M(15.0f), z ? m30895u0 : w7e.m30884q1(0.1f, m30895u0)));
+        int m8796M = AbstractC0361gm.m8796M(15.0f);
+        if (z) {
+            f = 0.18f;
+            m30895u0 = m30895u02;
+        } else {
+            f = 0.25f;
         }
+        int m30884q1 = w7e.m30884q1(f, m30895u0);
+        setForeground(w7e.m30856h0(m8796M, m8796M, m8796M, m8796M, 0, m30884q1, m30884q1));
+        invalidate();
     }
 
-    public /* synthetic */ o74(p2b p2bVar, long j, boolean z, TL_stories.PeerStories peerStories, long j2, TLObject tLObject) {
-        this.f48047e = p2bVar;
-        this.f48044b = j;
-        this.f48045c = z;
-        this.f48048f = peerStories;
-        this.f48046d = j2;
-        this.f48049h = tLObject;
+    @Override // p000.p7e
+    public final void addColorKeys(HashSet hashSet) {
     }
 }

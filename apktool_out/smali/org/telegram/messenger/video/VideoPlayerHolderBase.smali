@@ -1,6 +1,6 @@
 .class public Lorg/telegram/messenger/video/VideoPlayerHolderBase;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
@@ -20,7 +20,7 @@
 
 .field public volatile currentSeekThread:F
 
-.field final dispatchQueue:Lik3;
+.field final dispatchQueue:Lxl3;
 
 .field public document:Lorg/telegram/tgnet/TLRPC$Document;
 
@@ -78,7 +78,7 @@
 
 .field public uri:Landroid/net/Uri;
 
-.field videoPlayer:Lobc;
+.field videoPlayer:Ls0f;
 
 
 # direct methods
@@ -91,7 +91,7 @@
     .line 2
     .line 3
     .line 4
-    sget-object v0, Lorg/telegram/messenger/Utilities;->k:Lik3;
+    sget-object v0, Lorg/telegram/messenger/Utilities;->k:Lxl3;
 
     .line 5
     .line 6
@@ -102,7 +102,7 @@
 
     .line 8
     .line 9
-    new-instance v0, Lik3;
+    new-instance v0, Lxl3;
 
     .line 10
     .line 11
@@ -110,21 +110,21 @@
 
     .line 12
     .line 13
-    invoke-direct {v0, v2, v1}, Lik3;-><init>(Ljava/lang/String;Z)V
+    invoke-direct {v0, v2, v1}, Lxl3;-><init>(Ljava/lang/String;Z)V
 
     .line 14
     .line 15
     .line 16
-    sput-object v0, Lorg/telegram/messenger/Utilities;->k:Lik3;
+    sput-object v0, Lorg/telegram/messenger/Utilities;->k:Lxl3;
 
     .line 17
     .line 18
     :cond_0
-    sget-object v0, Lorg/telegram/messenger/Utilities;->k:Lik3;
+    sget-object v0, Lorg/telegram/messenger/Utilities;->k:Lxl3;
 
     .line 19
     .line 20
-    iput-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lik3;
+    iput-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lxl3;
 
     .line 21
     .line 22
@@ -175,14 +175,14 @@
 
     .line 44
     .line 45
-    new-instance v0, Lrbc;
+    new-instance v0, Lv0f;
 
     .line 46
     .line 47
     const/4 v1, 0x0
 
     .line 48
-    invoke-direct {v0, p0, v1}, Lrbc;-><init>(Lorg/telegram/messenger/video/VideoPlayerHolderBase;B)V
+    invoke-direct {v0, p0, v1}, Lv0f;-><init>(Lorg/telegram/messenger/video/VideoPlayerHolderBase;B)V
 
     .line 49
     .line 50
@@ -191,14 +191,14 @@
 
     .line 52
     .line 53
-    new-instance v0, Lrbc;
+    new-instance v0, Lv0f;
 
     .line 54
     .line 55
     const/4 v1, 0x2
 
     .line 56
-    invoke-direct {v0, p0, v1}, Lrbc;-><init>(Lorg/telegram/messenger/video/VideoPlayerHolderBase;B)V
+    invoke-direct {v0, p0, v1}, Lv0f;-><init>(Lorg/telegram/messenger/video/VideoPlayerHolderBase;B)V
 
     .line 57
     .line 58
@@ -274,7 +274,7 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 2
     .line 3
@@ -282,25 +282,25 @@
 
     .line 4
     .line 5
-    invoke-virtual {v0}, Lobc;->l0()V
+    invoke-virtual {v0}, Ls0f;->l0()V
 
     .line 6
     .line 7
     .line 8
     :cond_0
-    new-instance v0, Lobc;
+    new-instance v0, Ls0f;
 
     .line 9
     .line 10
     const/4 v1, 0x0
 
     .line 11
-    invoke-direct {v0, v1, p1}, Lobc;-><init>(ZZ)V
+    invoke-direct {v0, v1, p1}, Ls0f;-><init>(ZZ)V
 
     .line 12
     .line 13
     .line 14
-    iput-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iput-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 15
     .line 16
@@ -308,7 +308,7 @@
 
     .line 17
     .line 18
-    iput-boolean p1, v0, Lobc;->E:Z
+    iput-boolean p1, v0, Ls0f;->H:Z
 
     .line 19
     .line 20
@@ -321,18 +321,18 @@
     .line 23
     .line 24
     .line 25
-    iput-object p1, v0, Lobc;->K:Lmbc;
+    iput-object p1, v0, Ls0f;->N:Lq0f;
 
     .line 26
     .line 27
-    iget-object p0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object p0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 28
     .line 29
     const/4 p1, 0x1
 
     .line 30
-    iput-boolean p1, p0, Lobc;->c:Z
+    iput-boolean p1, p0, Ls0f;->c:Z
 
     .line 31
     .line 32
@@ -427,7 +427,7 @@
     .locals 3
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 2
     .line 3
@@ -439,7 +439,7 @@
 
     .line 6
     .line 7
-    invoke-virtual {v0, v1, v2}, Lobc;->o0(J)V
+    invoke-virtual {v0, v1, v2}, Ls0f;->o0(J)V
 
     .line 8
     .line 9
@@ -470,7 +470,7 @@
     .locals 6
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 2
     .line 3
@@ -575,7 +575,7 @@
 
     .line 48
     .line 49
-    iget-object v2, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lik3;
+    iget-object v2, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lxl3;
 
     .line 50
     .line 51
@@ -583,12 +583,12 @@
 
     .line 52
     .line 53
-    invoke-virtual {v2, v3}, Lik3;->cancelRunnable(Ljava/lang/Runnable;)V
+    invoke-virtual {v2, v3}, Lxl3;->cancelRunnable(Ljava/lang/Runnable;)V
 
     .line 54
     .line 55
     .line 56
-    iget-object v2, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lik3;
+    iget-object v2, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lxl3;
 
     .line 57
     .line 58
@@ -600,12 +600,12 @@
 
     .line 61
     .line 62
-    invoke-virtual {v2, v3, v4, v5}, Lik3;->postRunnable(Ljava/lang/Runnable;J)Z
+    invoke-virtual {v2, v3, v4, v5}, Lxl3;->postRunnable(Ljava/lang/Runnable;J)Z
 
     .line 63
     .line 64
     .line 65
-    iget-object v2, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object v2, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 66
     .line 67
@@ -616,7 +616,7 @@
     const/4 p0, 0x1
 
     .line 70
-    invoke-virtual {v2, v0, v1, p0}, Lobc;->p0(JZ)V
+    invoke-virtual {v2, v0, v1, p0}, Ls0f;->p0(JZ)V
 
     .line 71
     .line 72
@@ -629,7 +629,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object p0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 2
     .line 3
@@ -637,7 +637,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {p0}, Lobc;->f0()V
+    invoke-virtual {p0}, Ls0f;->f0()V
 
     .line 6
     .line 7
@@ -650,7 +650,7 @@
     .locals 5
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 2
     .line 3
@@ -666,7 +666,7 @@
 
     .line 8
     .line 9
-    invoke-virtual {v0, v1}, Lobc;->x0(Landroid/view/Surface;)V
+    invoke-virtual {v0, v1}, Ls0f;->x0(Landroid/view/Surface;)V
 
     .line 10
     .line 11
@@ -683,7 +683,7 @@
 
     .line 16
     .line 17
-    invoke-virtual {v0, v1}, Lobc;->y0(Landroid/view/SurfaceView;)V
+    invoke-virtual {v0, v1}, Ls0f;->y0(Landroid/view/SurfaceView;)V
 
     .line 18
     .line 19
@@ -696,7 +696,7 @@
 
     .line 22
     .line 23
-    invoke-virtual {v0, v1}, Lobc;->z0(Landroid/view/TextureView;)V
+    invoke-virtual {v0, v1}, Ls0f;->z0(Landroid/view/TextureView;)V
 
     .line 24
     .line 25
@@ -718,11 +718,11 @@
 
     .line 33
     .line 34
-    iget-object v4, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object v4, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 35
     .line 36
-    invoke-virtual {v4, v0, v1}, Lobc;->o0(J)V
+    invoke-virtual {v4, v0, v1}, Ls0f;->o0(J)V
 
     .line 37
     .line 38
@@ -732,14 +732,14 @@
     .line 40
     .line 41
     :cond_2
-    iget-object p0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object p0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 42
     .line 43
     const/4 v0, 0x1
 
     .line 44
-    invoke-virtual {p0, v0}, Lobc;->t0(Z)V
+    invoke-virtual {p0, v0}, Ls0f;->t0(Z)V
 
     .line 45
     .line 46
@@ -752,7 +752,7 @@
     .locals 5
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 2
     .line 3
@@ -768,7 +768,7 @@
 
     .line 8
     .line 9
-    invoke-virtual {v0, v1}, Lobc;->x0(Landroid/view/Surface;)V
+    invoke-virtual {v0, v1}, Ls0f;->x0(Landroid/view/Surface;)V
 
     .line 10
     .line 11
@@ -785,7 +785,7 @@
 
     .line 16
     .line 17
-    invoke-virtual {v0, v1}, Lobc;->y0(Landroid/view/SurfaceView;)V
+    invoke-virtual {v0, v1}, Ls0f;->y0(Landroid/view/SurfaceView;)V
 
     .line 18
     .line 19
@@ -798,7 +798,7 @@
 
     .line 22
     .line 23
-    invoke-virtual {v0, v1}, Lobc;->z0(Landroid/view/TextureView;)V
+    invoke-virtual {v0, v1}, Ls0f;->z0(Landroid/view/TextureView;)V
 
     .line 24
     .line 25
@@ -820,11 +820,11 @@
 
     .line 33
     .line 34
-    iget-object v4, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object v4, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 35
     .line 36
-    invoke-virtual {v4, v0, v1}, Lobc;->o0(J)V
+    invoke-virtual {v4, v0, v1}, Ls0f;->o0(J)V
 
     .line 37
     .line 38
@@ -834,23 +834,23 @@
     .line 40
     .line 41
     :cond_2
-    iget-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 42
     .line 43
-    invoke-virtual {v0, p1}, Lobc;->u0(F)V
+    invoke-virtual {v0, p1}, Ls0f;->u0(F)V
 
     .line 44
     .line 45
     .line 46
-    iget-object p0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object p0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 47
     .line 48
     const/4 p1, 0x1
 
     .line 49
-    invoke-virtual {p0, p1}, Lobc;->t0(Z)V
+    invoke-virtual {p0, p1}, Ls0f;->t0(Z)V
 
     .line 50
     .line 51
@@ -880,11 +880,11 @@
     .line 7
     .line 8
     .line 9
-    iget-object p1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object p1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 10
     .line 11
-    invoke-virtual {p1, p2}, Lobc;->u0(F)V
+    invoke-virtual {p1, p2}, Ls0f;->u0(F)V
 
     .line 12
     .line 13
@@ -915,12 +915,12 @@
     move-result-object p1
 
     .line 28
-    invoke-static {p1}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {p1}, Lu94;->b(Ljava/lang/String;)V
 
     .line 29
     .line 30
     .line 31
-    iget-object p1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object p1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 32
     .line 33
@@ -932,32 +932,32 @@
 
     .line 36
     .line 37
-    invoke-virtual {p1, v0, v1, p3, p2}, Lobc;->h0(JLandroid/net/Uri;Ljava/lang/String;)V
+    invoke-virtual {p1, v0, v1, p3, p2}, Ls0f;->h0(JLandroid/net/Uri;Ljava/lang/String;)V
 
     .line 38
     .line 39
     .line 40
-    iget-object p1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object p1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 41
     .line 42
     const/4 p2, 0x0
 
     .line 43
-    invoke-virtual {p1, p2}, Lobc;->t0(Z)V
+    invoke-virtual {p1, p2}, Ls0f;->t0(Z)V
 
     .line 44
     .line 45
     .line 46
-    iget-object p1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object p1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 47
     .line 48
-    iget-object p0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lik3;
+    iget-object p0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lxl3;
 
     .line 49
     .line 50
-    invoke-virtual {p1, p0}, Lobc;->B0(Lik3;)V
+    invoke-virtual {p1, p0}, Ls0f;->C0(Lxl3;)V
 
     .line 51
     .line 52
@@ -969,7 +969,7 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 2
     .line 3
@@ -980,34 +980,34 @@
 
     .line 5
     .line 6
-    invoke-virtual {v0, v1}, Lobc;->x0(Landroid/view/Surface;)V
+    invoke-virtual {v0, v1}, Ls0f;->x0(Landroid/view/Surface;)V
 
     .line 7
     .line 8
     .line 9
-    iget-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 10
     .line 11
-    invoke-virtual {v0, v1}, Lobc;->z0(Landroid/view/TextureView;)V
+    invoke-virtual {v0, v1}, Ls0f;->z0(Landroid/view/TextureView;)V
 
     .line 12
     .line 13
     .line 14
-    iget-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 15
     .line 16
-    invoke-virtual {v0, v1}, Lobc;->y0(Landroid/view/SurfaceView;)V
+    invoke-virtual {v0, v1}, Ls0f;->y0(Landroid/view/SurfaceView;)V
 
     .line 17
     .line 18
     .line 19
-    iget-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 20
     .line 21
-    invoke-virtual {v0}, Lobc;->l0()V
+    invoke-virtual {v0}, Ls0f;->l0()V
 
     .line 22
     .line 23
@@ -1021,7 +1021,7 @@
 
     .line 27
     .line 28
-    invoke-static {v0}, Lb84;->H(I)Lb84;
+    invoke-static {v0}, Lq94;->I(I)Lq94;
 
     .line 29
     .line 30
@@ -1029,7 +1029,7 @@
     move-result-object v0
 
     .line 32
-    invoke-virtual {v0, p1}, Lb84;->g(Lorg/telegram/tgnet/TLRPC$Document;)V
+    invoke-virtual {v0, p1}, Lq94;->g(Lorg/telegram/tgnet/TLRPC$Document;)V
 
     .line 33
     .line 34
@@ -1039,17 +1039,17 @@
 
     .line 36
     .line 37
-    invoke-static {p2}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {p2}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 38
     .line 39
     .line 40
     :cond_2
-    iput-object v1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iput-object v1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 41
     .line 42
-    iget-object p1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lik3;
+    iget-object p1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lxl3;
 
     .line 43
     .line 44
@@ -1057,7 +1057,7 @@
 
     .line 45
     .line 46
-    invoke-virtual {p1, p0}, Lik3;->cancelRunnable(Ljava/lang/Runnable;)V
+    invoke-virtual {p1, p0}, Lxl3;->cancelRunnable(Ljava/lang/Runnable;)V
 
     .line 47
     .line 48
@@ -1069,7 +1069,7 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 2
     .line 3
@@ -1085,7 +1085,7 @@
 
     .line 8
     :cond_0
-    invoke-virtual {v0, p1, p2}, Lobc;->o0(J)V
+    invoke-virtual {v0, p1, p2}, Ls0f;->o0(J)V
 
     .line 9
     .line 10
@@ -1097,7 +1097,7 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 2
     .line 3
@@ -1113,7 +1113,7 @@
 
     .line 8
     :cond_0
-    invoke-virtual {v0, p1, p2, p3, p4}, Lobc;->q0(JZLjava/lang/Runnable;)V
+    invoke-virtual {v0, p1, p2, p3, p4}, Ls0f;->q0(JZLjava/lang/Runnable;)V
 
     .line 9
     .line 10
@@ -1125,7 +1125,7 @@
     .locals 5
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 2
     .line 3
@@ -1137,7 +1137,7 @@
 
     .line 6
     :cond_0
-    invoke-virtual {v0}, Lobc;->c0()Z
+    invoke-virtual {v0}, Ls0f;->c0()Z
 
     .line 7
     .line 8
@@ -1149,11 +1149,11 @@
 
     .line 11
     .line 12
-    iget-object v1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object v1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 13
     .line 14
-    iget-boolean v2, v1, Lobc;->d0:Z
+    iget-boolean v2, v1, Ls0f;->h0:Z
 
     .line 15
     .line 16
@@ -1161,16 +1161,16 @@
 
     .line 17
     .line 18
-    invoke-virtual {v1}, Lobc;->f0()V
+    invoke-virtual {v1}, Ls0f;->f0()V
 
     .line 19
     .line 20
     .line 21
-    iget-object p1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object p1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 22
     .line 23
-    invoke-virtual {p1}, Lobc;->S()J
+    invoke-virtual {p1}, Ls0f;->S()J
 
     .line 24
     .line 25
@@ -1178,11 +1178,11 @@
     move-result-wide v1
 
     .line 27
-    iget-object p1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object p1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 28
     .line 29
-    invoke-virtual {p1}, Lobc;->l0()V
+    invoke-virtual {p1}, Ls0f;->l0()V
 
     .line 30
     .line 31
@@ -1190,7 +1190,7 @@
     const/4 p1, 0x0
 
     .line 33
-    iput-object p1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iput-object p1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 34
     .line 35
@@ -1242,12 +1242,12 @@
     move-result-object v3
 
     .line 60
-    invoke-static {v3}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {v3}, Lu94;->b(Ljava/lang/String;)V
 
     .line 61
     .line 62
     .line 63
-    iget-object v3, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object v3, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 64
     .line 65
@@ -1255,20 +1255,20 @@
 
     .line 66
     .line 67
-    invoke-virtual {v3, p1, v4}, Lobc;->i0(Landroid/net/Uri;Ljava/lang/String;)V
+    invoke-virtual {v3, p1, v4}, Ls0f;->i0(Landroid/net/Uri;Ljava/lang/String;)V
 
     .line 68
     .line 69
     .line 70
-    iget-object p1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object p1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 71
     .line 72
-    iget-object v3, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lik3;
+    iget-object v3, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lxl3;
 
     .line 73
     .line 74
-    invoke-virtual {p1, v3}, Lobc;->B0(Lik3;)V
+    invoke-virtual {p1, v3}, Ls0f;->C0(Lxl3;)V
 
     .line 75
     .line 76
@@ -1285,11 +1285,11 @@
 
     .line 82
     .line 83
-    iget-object v3, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object v3, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 84
     .line 85
-    invoke-virtual {v3, p1}, Lobc;->x0(Landroid/view/Surface;)V
+    invoke-virtual {v3, p1}, Ls0f;->x0(Landroid/view/Surface;)V
 
     .line 86
     .line 87
@@ -1302,7 +1302,7 @@
 
     .line 90
     .line 91
-    iget-object v3, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object v3, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 92
     .line 93
@@ -1310,7 +1310,7 @@
 
     .line 94
     .line 95
-    invoke-virtual {v3, p1}, Lobc;->y0(Landroid/view/SurfaceView;)V
+    invoke-virtual {v3, p1}, Ls0f;->y0(Landroid/view/SurfaceView;)V
 
     .line 96
     .line 97
@@ -1323,14 +1323,14 @@
 
     .line 100
     .line 101
-    invoke-virtual {v3, p1}, Lobc;->z0(Landroid/view/TextureView;)V
+    invoke-virtual {v3, p1}, Ls0f;->z0(Landroid/view/TextureView;)V
 
     .line 102
     .line 103
     .line 104
     :cond_4
     :goto_0
-    iget-object p1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object p1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 105
     .line 106
@@ -1341,7 +1341,7 @@
     add-long/2addr v1, v3
 
     .line 109
-    invoke-virtual {p1, v1, v2}, Lobc;->o0(J)V
+    invoke-virtual {p1, v1, v2}, Ls0f;->o0(J)V
 
     .line 110
     .line 111
@@ -1354,23 +1354,23 @@
 
     .line 115
     .line 116
-    iget-object p1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object p1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 117
     .line 118
     const/4 p2, 0x1
 
     .line 119
-    invoke-virtual {p1, p2}, Lobc;->t0(Z)V
+    invoke-virtual {p1, p2}, Ls0f;->t0(Z)V
 
     .line 120
     .line 121
     .line 122
-    iget-object p0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object p0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 123
     .line 124
-    invoke-virtual {p0}, Lobc;->g0()V
+    invoke-virtual {p0}, Ls0f;->g0()V
 
     .line 125
     .line 126
@@ -1379,23 +1379,23 @@
 
     .line 128
     :cond_5
-    iget-object p1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object p1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 129
     .line 130
     const/4 p2, 0x0
 
     .line 131
-    invoke-virtual {p1, p2}, Lobc;->t0(Z)V
+    invoke-virtual {p1, p2}, Ls0f;->t0(Z)V
 
     .line 132
     .line 133
     .line 134
-    iget-object p0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object p0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 135
     .line 136
-    invoke-virtual {p0}, Lobc;->f0()V
+    invoke-virtual {p0}, Ls0f;->f0()V
 
     .line 137
     .line 138
@@ -1404,7 +1404,7 @@
 
     .line 140
     :cond_6
-    iget-object p0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object p0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 141
     .line 142
@@ -1424,7 +1424,7 @@
 
     .line 148
     :goto_1
-    invoke-virtual {p0, p1}, Lobc;->A0(F)V
+    invoke-virtual {p0, p1}, Ls0f;->B0(F)V
 
     .line 149
     .line 150
@@ -1436,7 +1436,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object p0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 2
     .line 3
@@ -1444,7 +1444,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {p0, p1}, Lobc;->u0(F)V
+    invoke-virtual {p0, p1}, Ls0f;->u0(F)V
 
     .line 6
     .line 7
@@ -1457,7 +1457,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object p0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 2
     .line 3
@@ -1465,7 +1465,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {p0, p1}, Lobc;->A0(F)V
+    invoke-virtual {p0, p1}, Ls0f;->B0(F)V
 
     .line 6
     .line 7
@@ -1504,7 +1504,7 @@
 
     .line 6
     .line 7
-    invoke-static {p0}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {p0}, Lu94;->b(Ljava/lang/String;)V
 
     .line 8
     .line 9
@@ -1513,7 +1513,7 @@
 
     .line 11
     :cond_0
-    iget-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 12
     .line 13
@@ -1532,11 +1532,11 @@
     .line 18
     .line 19
     .line 20
-    iget-object p1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object p1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 21
     .line 22
-    invoke-virtual {p1, p2}, Lobc;->u0(F)V
+    invoke-virtual {p1, p2}, Ls0f;->u0(F)V
 
     .line 23
     .line 24
@@ -1567,12 +1567,12 @@
     move-result-object p1
 
     .line 39
-    invoke-static {p1}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {p1}, Lu94;->b(Ljava/lang/String;)V
 
     .line 40
     .line 41
     .line 42
-    iget-object p1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object p1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 43
     .line 44
@@ -1580,20 +1580,20 @@
 
     .line 45
     .line 46
-    invoke-virtual {p1, p3, p2}, Lobc;->i0(Landroid/net/Uri;Ljava/lang/String;)V
+    invoke-virtual {p1, p3, p2}, Ls0f;->i0(Landroid/net/Uri;Ljava/lang/String;)V
 
     .line 47
     .line 48
     .line 49
-    iget-object p1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object p1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 50
     .line 51
-    iget-object p2, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lik3;
+    iget-object p2, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lxl3;
 
     .line 52
     .line 53
-    invoke-virtual {p1, p2}, Lobc;->B0(Lik3;)V
+    invoke-virtual {p1, p2}, Ls0f;->C0(Lxl3;)V
 
     .line 54
     .line 55
@@ -1610,11 +1610,11 @@
 
     .line 61
     .line 62
-    iget-object p2, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object p2, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 63
     .line 64
-    invoke-virtual {p2, p1}, Lobc;->x0(Landroid/view/Surface;)V
+    invoke-virtual {p2, p1}, Ls0f;->x0(Landroid/view/Surface;)V
 
     .line 65
     .line 66
@@ -1627,7 +1627,7 @@
 
     .line 69
     .line 70
-    iget-object p2, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object p2, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 71
     .line 72
@@ -1635,7 +1635,7 @@
 
     .line 73
     .line 74
-    invoke-virtual {p2, p1}, Lobc;->y0(Landroid/view/SurfaceView;)V
+    invoke-virtual {p2, p1}, Ls0f;->y0(Landroid/view/SurfaceView;)V
 
     .line 75
     .line 76
@@ -1648,17 +1648,17 @@
 
     .line 79
     .line 80
-    invoke-virtual {p2, p1}, Lobc;->z0(Landroid/view/TextureView;)V
+    invoke-virtual {p2, p1}, Ls0f;->z0(Landroid/view/TextureView;)V
 
     .line 81
     .line 82
     .line 83
     :goto_0
-    iget-object p1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object p1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 84
     .line 85
-    invoke-virtual {p1, v1}, Lobc;->t0(Z)V
+    invoke-virtual {p1, v1}, Ls0f;->t0(Z)V
 
     .line 86
     .line 87
@@ -1680,11 +1680,11 @@
 
     .line 95
     .line 96
-    iget-object p2, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object p2, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 97
     .line 98
-    invoke-virtual {p2, p1}, Lobc;->x0(Landroid/view/Surface;)V
+    invoke-virtual {p2, p1}, Ls0f;->x0(Landroid/view/Surface;)V
 
     .line 99
     .line 100
@@ -1697,7 +1697,7 @@
 
     .line 103
     .line 104
-    iget-object p2, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object p2, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 105
     .line 106
@@ -1705,7 +1705,7 @@
 
     .line 107
     .line 108
-    invoke-virtual {p2, p1}, Lobc;->y0(Landroid/view/SurfaceView;)V
+    invoke-virtual {p2, p1}, Ls0f;->y0(Landroid/view/SurfaceView;)V
 
     .line 109
     .line 110
@@ -1718,17 +1718,17 @@
 
     .line 113
     .line 114
-    invoke-virtual {p2, p1}, Lobc;->z0(Landroid/view/TextureView;)V
+    invoke-virtual {p2, p1}, Ls0f;->z0(Landroid/view/TextureView;)V
 
     .line 115
     .line 116
     .line 117
     :goto_1
-    iget-object p1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object p1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 118
     .line 119
-    invoke-virtual {p1, v2}, Lobc;->t0(Z)V
+    invoke-virtual {p1, v2}, Ls0f;->t0(Z)V
 
     .line 120
     .line 121
@@ -1741,7 +1741,7 @@
 
     .line 124
     .line 125
-    invoke-static {p1}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {p1}, Lu94;->b(Ljava/lang/String;)V
 
     .line 126
     .line 127
@@ -1758,11 +1758,11 @@
 
     .line 133
     .line 134
-    iget-object p2, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object p2, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 135
     .line 136
-    invoke-virtual {p2, p1}, Lobc;->x0(Landroid/view/Surface;)V
+    invoke-virtual {p2, p1}, Ls0f;->x0(Landroid/view/Surface;)V
 
     .line 137
     .line 138
@@ -1775,7 +1775,7 @@
 
     .line 141
     .line 142
-    iget-object p2, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object p2, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 143
     .line 144
@@ -1783,7 +1783,7 @@
 
     .line 145
     .line 146
-    invoke-virtual {p2, p1}, Lobc;->y0(Landroid/view/SurfaceView;)V
+    invoke-virtual {p2, p1}, Ls0f;->y0(Landroid/view/SurfaceView;)V
 
     .line 147
     .line 148
@@ -1796,17 +1796,17 @@
 
     .line 151
     .line 152
-    invoke-virtual {p2, p1}, Lobc;->z0(Landroid/view/TextureView;)V
+    invoke-virtual {p2, p1}, Ls0f;->z0(Landroid/view/TextureView;)V
 
     .line 153
     .line 154
     .line 155
     :goto_2
-    iget-object p1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object p1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 156
     .line 157
-    invoke-virtual {p1}, Lobc;->g0()V
+    invoke-virtual {p1}, Ls0f;->g0()V
 
     .line 158
     .line 159
@@ -1827,11 +1827,11 @@
 
     .line 166
     .line 167
-    iget-object p2, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object p2, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 168
     .line 169
-    invoke-virtual {p2, p1}, Lobc;->x0(Landroid/view/Surface;)V
+    invoke-virtual {p2, p1}, Ls0f;->x0(Landroid/view/Surface;)V
 
     .line 170
     .line 171
@@ -1844,7 +1844,7 @@
 
     .line 174
     .line 175
-    iget-object p2, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object p2, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 176
     .line 177
@@ -1852,7 +1852,7 @@
 
     .line 178
     .line 179
-    invoke-virtual {p2, p1}, Lobc;->y0(Landroid/view/SurfaceView;)V
+    invoke-virtual {p2, p1}, Ls0f;->y0(Landroid/view/SurfaceView;)V
 
     .line 180
     .line 181
@@ -1865,17 +1865,17 @@
 
     .line 184
     .line 185
-    invoke-virtual {p2, p1}, Lobc;->z0(Landroid/view/TextureView;)V
+    invoke-virtual {p2, p1}, Ls0f;->z0(Landroid/view/TextureView;)V
 
     .line 186
     .line 187
     .line 188
     :goto_3
-    iget-object p1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object p1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 189
     .line 190
-    invoke-virtual {p1, v2}, Lobc;->t0(Z)V
+    invoke-virtual {p1, v2}, Ls0f;->t0(Z)V
 
     .line 191
     .line 192
@@ -1894,26 +1894,26 @@
 
     .line 198
     .line 199
-    iget-object p1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object p1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 200
     .line 201
-    invoke-virtual {p1, p6, p7}, Lobc;->o0(J)V
+    invoke-virtual {p1, p6, p7}, Ls0f;->o0(J)V
 
     .line 202
     .line 203
     .line 204
     :cond_d
-    new-instance p1, Lrbc;
+    new-instance p1, Lv0f;
 
     .line 205
     .line 206
-    invoke-direct {p1, p0, v1}, Lrbc;-><init>(Lorg/telegram/messenger/video/VideoPlayerHolderBase;B)V
+    invoke-direct {p1, p0, v1}, Lv0f;-><init>(Lorg/telegram/messenger/video/VideoPlayerHolderBase;B)V
 
     .line 207
     .line 208
     .line 209
-    invoke-static {p1}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {p1}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 210
     .line 211
@@ -2274,23 +2274,23 @@
 
     .line 6
     .line 7
-    iget-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lik3;
+    iget-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lxl3;
 
     .line 8
     .line 9
-    new-instance v1, Lrbc;
+    new-instance v1, Lv0f;
 
     .line 10
     .line 11
     const/4 v2, 0x5
 
     .line 12
-    invoke-direct {v1, p0, v2}, Lrbc;-><init>(Lorg/telegram/messenger/video/VideoPlayerHolderBase;B)V
+    invoke-direct {v1, p0, v2}, Lv0f;-><init>(Lorg/telegram/messenger/video/VideoPlayerHolderBase;B)V
 
     .line 13
     .line 14
     .line 15
-    invoke-virtual {v0, v1}, Lik3;->postRunnable(Ljava/lang/Runnable;)Z
+    invoke-virtual {v0, v1}, Lxl3;->postRunnable(Ljava/lang/Runnable;)Z
 
     .line 16
     .line 17
@@ -2366,23 +2366,23 @@
     .line 14
     .line 15
     .line 16
-    iget-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lik3;
+    iget-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lxl3;
 
     .line 17
     .line 18
-    new-instance v1, Lrbc;
+    new-instance v1, Lv0f;
 
     .line 19
     .line 20
     const/4 v2, 0x4
 
     .line 21
-    invoke-direct {v1, p0, v2}, Lrbc;-><init>(Lorg/telegram/messenger/video/VideoPlayerHolderBase;B)V
+    invoke-direct {v1, p0, v2}, Lv0f;-><init>(Lorg/telegram/messenger/video/VideoPlayerHolderBase;B)V
 
     .line 22
     .line 23
     .line 24
-    invoke-virtual {v0, v1}, Lik3;->postRunnable(Ljava/lang/Runnable;)Z
+    invoke-virtual {v0, v1}, Lxl3;->postRunnable(Ljava/lang/Runnable;)Z
 
     .line 25
     .line 26
@@ -2422,23 +2422,23 @@
 
     .line 12
     .line 13
-    iget-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lik3;
+    iget-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lxl3;
 
     .line 14
     .line 15
-    new-instance v1, Lrbc;
+    new-instance v1, Lv0f;
 
     .line 16
     .line 17
     const/4 v2, 0x3
 
     .line 18
-    invoke-direct {v1, p0, v2}, Lrbc;-><init>(Lorg/telegram/messenger/video/VideoPlayerHolderBase;B)V
+    invoke-direct {v1, p0, v2}, Lv0f;-><init>(Lorg/telegram/messenger/video/VideoPlayerHolderBase;B)V
 
     .line 19
     .line 20
     .line 21
-    invoke-virtual {v0, v1}, Lik3;->postRunnable(Ljava/lang/Runnable;)Z
+    invoke-virtual {v0, v1}, Lxl3;->postRunnable(Ljava/lang/Runnable;)Z
 
     .line 22
     .line 23
@@ -2469,15 +2469,15 @@
     iput-boolean v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->paused:Z
 
     .line 28
-    iget-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lik3;
+    iget-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lxl3;
 
-    new-instance v1, Lsbc;
+    new-instance v1, Lw0f;
 
     const/4 v2, 0x1
 
-    invoke-direct {v1, p0, p1, v2}, Lsbc;-><init>(Lorg/telegram/messenger/video/VideoPlayerHolderBase;FB)V
+    invoke-direct {v1, p0, p1, v2}, Lw0f;-><init>(Lorg/telegram/messenger/video/VideoPlayerHolderBase;FB)V
 
-    invoke-virtual {v0, v1}, Lik3;->postRunnable(Ljava/lang/Runnable;)Z
+    invoke-virtual {v0, v1}, Lxl3;->postRunnable(Ljava/lang/Runnable;)Z
 
     return-void
 .end method
@@ -2517,25 +2517,25 @@
 
     .line 15
     .line 16
-    iget-object v1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lik3;
+    iget-object v1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lxl3;
 
     .line 17
     .line 18
-    invoke-virtual {v1, v0}, Lik3;->cancelRunnable(Ljava/lang/Runnable;)V
+    invoke-virtual {v1, v0}, Lxl3;->cancelRunnable(Ljava/lang/Runnable;)V
 
     .line 19
     .line 20
     .line 21
     :cond_0
-    iget-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lik3;
+    iget-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lxl3;
 
     .line 22
     .line 23
-    new-instance v1, Ltbc;
+    new-instance v1, Lx0f;
 
     .line 24
     .line 25
-    invoke-direct {v1, p0, p2, p3, p1}, Ltbc;-><init>(Lorg/telegram/messenger/video/VideoPlayerHolderBase;ZFLandroid/net/Uri;)V
+    invoke-direct {v1, p0, p2, p3, p1}, Lx0f;-><init>(Lorg/telegram/messenger/video/VideoPlayerHolderBase;ZFLandroid/net/Uri;)V
 
     .line 26
     .line 27
@@ -2544,7 +2544,7 @@
 
     .line 29
     .line 30
-    invoke-virtual {v0, v1}, Lik3;->postRunnable(Ljava/lang/Runnable;)Z
+    invoke-virtual {v0, v1}, Lxl3;->postRunnable(Ljava/lang/Runnable;)Z
 
     .line 31
     .line 32
@@ -2673,7 +2673,7 @@
 
     .line 58
     .line 59
-    invoke-static {v0, v1}, Lnl;->z0(Landroid/view/SurfaceView;Landroid/graphics/Bitmap;)V
+    invoke-static {v0, v1}, Lgm;->A0(Landroid/view/SurfaceView;Landroid/graphics/Bitmap;)V
 
     .line 60
     .line 61
@@ -2717,7 +2717,7 @@
 
     .line 4
     .line 5
-    sget-object v0, Li94;->J:Lj$/util/concurrent/ConcurrentHashMap;
+    sget-object v0, Lya4;->M:Lj$/util/concurrent/ConcurrentHashMap;
 
     .line 6
     .line 7
@@ -2801,7 +2801,7 @@
 
     .line 44
     .line 45
-    invoke-static {v0}, Lb84;->H(I)Lb84;
+    invoke-static {v0}, Lq94;->I(I)Lq94;
 
     .line 46
     .line 47
@@ -2824,7 +2824,7 @@
     const/4 v4, 0x0
 
     .line 54
-    invoke-virtual/range {v0 .. v6}, Lb84;->i(ILorg/telegram/tgnet/TLRPC$Document;Ldw9;Lguc;Lorg/telegram/tgnet/TLRPC$FileLocation;Ljava/lang/String;)V
+    invoke-virtual/range {v0 .. v6}, Lq94;->i(ILorg/telegram/tgnet/TLRPC$Document;Ldx9;Ljjf;Lorg/telegram/tgnet/TLRPC$FileLocation;Ljava/lang/String;)V
 
     .line 55
     .line 56
@@ -2837,7 +2837,7 @@
 
     .line 59
     .line 60
-    iget-object v1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lik3;
+    iget-object v1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lxl3;
 
     .line 61
     .line 62
@@ -2845,12 +2845,12 @@
 
     .line 63
     .line 64
-    invoke-virtual {v1, v3}, Lik3;->cancelRunnable(Ljava/lang/Runnable;)V
+    invoke-virtual {v1, v3}, Lxl3;->cancelRunnable(Ljava/lang/Runnable;)V
 
     .line 65
     .line 66
     .line 67
-    iget-object v1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lik3;
+    iget-object v1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lxl3;
 
     .line 68
     .line 69
@@ -2858,7 +2858,7 @@
 
     .line 70
     .line 71
-    invoke-virtual {v1, v3}, Lik3;->cancelRunnable(Ljava/lang/Runnable;)V
+    invoke-virtual {v1, v3}, Lxl3;->cancelRunnable(Ljava/lang/Runnable;)V
 
     .line 72
     .line 73
@@ -2870,24 +2870,24 @@
 
     .line 76
     .line 77
-    iget-object v3, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lik3;
+    iget-object v3, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lxl3;
 
     .line 78
     .line 79
-    new-instance v4, Lzob;
+    new-instance v4, Lz4b;
 
     .line 80
     .line 81
-    const/16 v5, 0xe
+    const/16 v5, 0x1b
 
     .line 82
     .line 83
-    invoke-direct {v4, p0, v2, p1, v5}, Lzob;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v4, p0, v2, p1, v5}, Lz4b;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 84
     .line 85
     .line 86
-    invoke-virtual {v3, v4}, Lik3;->postRunnable(Ljava/lang/Runnable;)Z
+    invoke-virtual {v3, v4}, Lxl3;->postRunnable(Ljava/lang/Runnable;)Z
 
     .line 87
     .line 88
@@ -2900,7 +2900,7 @@
 
     .line 92
     .line 93
-    invoke-static {p1}, Lnl;->y2(Landroid/graphics/Bitmap;)V
+    invoke-static {p1}, Lgm;->A2(Landroid/graphics/Bitmap;)V
 
     .line 94
     .line 95
@@ -2917,7 +2917,7 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 2
     .line 3
@@ -2967,7 +2967,7 @@
 
     .line 23
     .line 24
-    iget-object p1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lik3;
+    iget-object p1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lxl3;
 
     .line 25
     .line 26
@@ -2975,12 +2975,12 @@
 
     .line 27
     .line 28
-    invoke-virtual {p1, p2}, Lik3;->cancelRunnable(Ljava/lang/Runnable;)V
+    invoke-virtual {p1, p2}, Lxl3;->cancelRunnable(Ljava/lang/Runnable;)V
 
     .line 29
     .line 30
     .line 31
-    iget-object p1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lik3;
+    iget-object p1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lxl3;
 
     .line 32
     .line 33
@@ -2988,7 +2988,7 @@
 
     .line 34
     .line 35
-    invoke-virtual {p1, p2}, Lik3;->postRunnable(Ljava/lang/Runnable;)Z
+    invoke-virtual {p1, p2}, Lxl3;->postRunnable(Ljava/lang/Runnable;)Z
 
     .line 36
     .line 37
@@ -3004,15 +3004,15 @@
     .locals 3
 
     .line 18
-    iget-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lik3;
+    iget-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lxl3;
 
-    new-instance v1, Lwma;
+    new-instance v1, Lrn9;
 
-    const/16 v2, 0x8
+    const/16 v2, 0xb
 
-    invoke-direct {v1, p0, p1, p2, v2}, Lwma;-><init>(Ljava/lang/Object;JB)V
+    invoke-direct {v1, p0, p1, p2, v2}, Lrn9;-><init>(Ljava/lang/Object;JB)V
 
-    invoke-virtual {v0, v1}, Lik3;->postRunnable(Ljava/lang/Runnable;)Z
+    invoke-virtual {v0, v1}, Lxl3;->postRunnable(Ljava/lang/Runnable;)Z
 
     return-void
 .end method
@@ -3021,11 +3021,11 @@
     .locals 8
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lik3;
+    iget-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lxl3;
 
     .line 2
     .line 3
-    new-instance v1, Lg31;
+    new-instance v1, Lx31;
 
     .line 4
     .line 5
@@ -3045,12 +3045,12 @@
     move-object v6, p4
 
     .line 11
-    invoke-direct/range {v1 .. v7}, Lg31;-><init>(Ljava/lang/Object;JZLjava/lang/Object;B)V
+    invoke-direct/range {v1 .. v7}, Lx31;-><init>(Ljava/lang/Object;JZLjava/lang/Object;B)V
 
     .line 12
     .line 13
     .line 14
-    invoke-virtual {v0, v1}, Lik3;->postRunnable(Ljava/lang/Runnable;)Z
+    invoke-virtual {v0, v1}, Lxl3;->postRunnable(Ljava/lang/Runnable;)Z
 
     .line 15
     .line 16
@@ -3089,23 +3089,23 @@
 
     .line 12
     .line 13
-    iget-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lik3;
+    iget-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lxl3;
 
     .line 14
     .line 15
-    new-instance v1, Lvu3;
+    new-instance v1, Lmw3;
 
     .line 16
     .line 17
     const/4 v2, 0x2
 
     .line 18
-    invoke-direct {v1, p0, p1, p2, v2}, Lvu3;-><init>(Ljava/lang/Object;ZZB)V
+    invoke-direct {v1, p0, p1, p2, v2}, Lmw3;-><init>(Ljava/lang/Object;ZZB)V
 
     .line 19
     .line 20
     .line 21
-    invoke-virtual {v0, v1}, Lik3;->postRunnable(Ljava/lang/Runnable;)Z
+    invoke-virtual {v0, v1}, Lxl3;->postRunnable(Ljava/lang/Runnable;)Z
 
     .line 22
     .line 23
@@ -3178,7 +3178,7 @@
 
     .line 13
     .line 14
-    iget-object p1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lik3;
+    iget-object p1, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lxl3;
 
     .line 15
     .line 16
@@ -3186,7 +3186,7 @@
 
     .line 17
     .line 18
-    invoke-virtual {p1, p0}, Lik3;->cancelRunnable(Ljava/lang/Runnable;)V
+    invoke-virtual {p1, p0}, Lxl3;->cancelRunnable(Ljava/lang/Runnable;)V
 
     .line 19
     .line 20
@@ -3211,23 +3211,23 @@
 
     .line 6
     :cond_0
-    iget-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lik3;
+    iget-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lxl3;
 
     .line 7
     .line 8
-    new-instance v1, Lsbc;
+    new-instance v1, Lw0f;
 
     .line 9
     .line 10
     const/4 v2, 0x0
 
     .line 11
-    invoke-direct {v1, p0, p1, v2}, Lsbc;-><init>(Lorg/telegram/messenger/video/VideoPlayerHolderBase;FB)V
+    invoke-direct {v1, p0, p1, v2}, Lw0f;-><init>(Lorg/telegram/messenger/video/VideoPlayerHolderBase;FB)V
 
     .line 12
     .line 13
     .line 14
-    invoke-virtual {v0, v1}, Lik3;->postRunnable(Ljava/lang/Runnable;)Z
+    invoke-virtual {v0, v1}, Lxl3;->postRunnable(Ljava/lang/Runnable;)Z
 
     .line 15
     .line 16
@@ -3239,23 +3239,23 @@
     .locals 3
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lik3;
+    iget-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lxl3;
 
     .line 2
     .line 3
-    new-instance v1, Lsbc;
+    new-instance v1, Lw0f;
 
     .line 4
     .line 5
     const/4 v2, 0x2
 
     .line 6
-    invoke-direct {v1, p0, p1, v2}, Lsbc;-><init>(Lorg/telegram/messenger/video/VideoPlayerHolderBase;FB)V
+    invoke-direct {v1, p0, p1, v2}, Lw0f;-><init>(Lorg/telegram/messenger/video/VideoPlayerHolderBase;FB)V
 
     .line 7
     .line 8
     .line 9
-    invoke-virtual {v0, v1}, Lik3;->postRunnable(Ljava/lang/Runnable;)Z
+    invoke-virtual {v0, v1}, Lxl3;->postRunnable(Ljava/lang/Runnable;)Z
 
     .line 10
     .line 11
@@ -3315,11 +3315,11 @@
     .line 23
     .line 24
     :cond_0
-    iget-object v9, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lik3;
+    iget-object v9, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lxl3;
 
     .line 25
     .line 26
-    new-instance v0, Lubc;
+    new-instance v0, Ly0f;
 
     .line 27
     .line 28
@@ -3342,7 +3342,7 @@
 
     .line 34
     .line 35
-    invoke-direct/range {v0 .. v8}, Lubc;-><init>(Lorg/telegram/messenger/video/VideoPlayerHolderBase;ZFLandroid/net/Uri;ZZJ)V
+    invoke-direct/range {v0 .. v8}, Ly0f;-><init>(Lorg/telegram/messenger/video/VideoPlayerHolderBase;ZFLandroid/net/Uri;ZZJ)V
 
     .line 36
     .line 37
@@ -3351,7 +3351,7 @@
 
     .line 39
     .line 40
-    invoke-virtual {v9, v0}, Lik3;->postRunnable(Ljava/lang/Runnable;)Z
+    invoke-virtual {v9, v0}, Lxl3;->postRunnable(Ljava/lang/Runnable;)Z
 
     .line 41
     .line 42

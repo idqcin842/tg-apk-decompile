@@ -1,22 +1,48 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class ile implements lo7 {
+public final class ile {
 
     /* renamed from: a */
-    public static final ile f30335a = new ile();
+    public int f30766a;
 
-    static {
-        eqb.m6874x(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, new ygd(1)), 2)));
-    }
+    /* renamed from: b */
+    public int f30767b;
 
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
-        }
-        throw null;
-    }
+    /* renamed from: c */
+    public long f30768c;
+
+    /* renamed from: d */
+    public long f30769d;
+
+    /* renamed from: e */
+    public long f30770e;
+
+    /* renamed from: f */
+    public long f30771f;
+
+    /* renamed from: g */
+    public nl4 f30772g;
+
+    /* renamed from: h */
+    public boolean f30773h;
+
+    /* renamed from: i */
+    public mle[] f30774i;
+
+    /* renamed from: j */
+    public int f30775j;
+
+    /* renamed from: k */
+    public mn5 f30776k;
+
+    /* renamed from: l */
+    public mn5 f30777l;
+
+    /* renamed from: m */
+    public boolean f30778m;
+
+    /* renamed from: n */
+    public int f30779n;
 }

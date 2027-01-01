@@ -1,22 +1,49 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.os.Parcel;
+import android.os.Parcelable;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class tde implements lo7 {
+public enum tde implements Parcelable {
+    /* JADX INFO: Fake field, exist only in values array */
+    PRESENT("present"),
+    /* JADX INFO: Fake field, exist only in values array */
+    SUPPORTED("supported"),
+    /* JADX INFO: Fake field, exist only in values array */
+    NOT_SUPPORTED("not-supported");
+
+    public static final Parcelable.Creator<tde> CREATOR = new tzf((byte) 8);
 
     /* renamed from: a */
-    public static final tde f70069a = new tde();
+    public final String f71963a;
 
-    static {
-        eqb.m6874x(eqb.m6867q(xkd.class, eqb.m6871u(eqb.m6867q(xkd.class, eqb.m6871u(eqb.m6867q(xkd.class, eqb.m6871u(eqb.m6867q(xkd.class, new yjd(1)), 2)), 3)), 4)));
+    tde(String str) {
+        this.f71963a = str;
     }
 
-    @Override // p000.uy3
     /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
+    public static tde m27729a(String str) {
+        for (tde tdeVar : values()) {
+            if (str.equals(tdeVar.f71963a)) {
+                return tdeVar;
+            }
         }
-        throw null;
+        throw new ude(fk6.m7175o("TokenBindingStatus ", str, " not supported"));
+    }
+
+    @Override // android.os.Parcelable
+    public final int describeContents() {
+        return 0;
+    }
+
+    @Override // java.lang.Enum
+    public final String toString() {
+        return this.f71963a;
+    }
+
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        parcel.writeString(this.f71963a);
     }
 }
